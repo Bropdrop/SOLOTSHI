@@ -37,3 +37,7 @@ GitHub Actions runs these checks on pushes and pull requests. The manual workflo
 | What remains unresolved? | [Limitations](LIMITATIONS.md) · [Final determination](reports/FORENSIC-001.md) |
 
 The freeze is preserved in Git history at `ebe2006` and `428b7dd`. The statistical code and extractor were committed at `b8c363e` before target scoring. The repository contains the analysis, metadata and derived results. Historical software and articles remain available through their registered sources under their original rights and restrictions.
+
+## FORENSIC-002 · Longitudinal validation
+
+Across 24 independent C-to-C++ author pairs separated by a median of ten publication years, the frozen instrument detected 1 of 24 same-author pairs and incorrectly matched 19 of 495 different-author pairs. Sensitivity was 4.17%, below the required 80%. The stopping rule barred a new E4M–Bitcoin score or rank. [FORENSIC-002 report](reports/FORENSIC-002.md) · [Source registers, published measurements and reproduction](forensic002/README.md) · [Independent historical corroboration](forensic002/corroboration/REPORT.md)

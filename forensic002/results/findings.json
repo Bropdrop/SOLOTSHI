@@ -1,0 +1,828 @@
+[
+  {
+    "alternative_or_limit": "Conditional error rates concern this purposive panel and these already fitted folds.",
+    "classification": "validation",
+    "id": "F002-001",
+    "measurements": {
+      "gate": {
+        "criteria": {
+          "author_bootstrap_fpr_upper_at_most_10pct": true,
+          "author_bootstrap_sensitivity_lower_at_least_60pct": false,
+          "complete_predictions": true,
+          "enough_valid_cluster_draws": true,
+          "fpr_at_most_5pct": true,
+          "one_hundred_negative_pairs": true,
+          "sensitivity_at_least_80pct": false,
+          "twenty_positive_authors": true,
+          "twenty_positive_program_pairs": true,
+          "wilson_fpr_upper_at_most_10pct": true,
+          "wilson_sensitivity_lower_at_least_60pct": false
+        },
+        "passes": false
+      },
+      "intervals": {
+        "fpr": {
+          "ci95": [
+            0.005950619892927585,
+            0.09129516243295212
+          ],
+          "valid_draws": 1999,
+          "value": 0.03838383838383838
+        },
+        "sensitivity": {
+          "ci95": [
+            0.0,
+            0.125
+          ],
+          "valid_draws": 1999,
+          "value": 0.041666666666666664
+        }
+      },
+      "rates": {
+        "fpr": {
+          "author_groups": 24,
+          "denominator": 495,
+          "numerator": 19,
+          "rate": 0.03838383838383838,
+          "wilson95": [
+            0.024708554054314238,
+            0.05916871412546191
+          ]
+        },
+        "sensitivity": {
+          "author_groups": 24,
+          "denominator": 24,
+          "numerator": 1,
+          "rate": 0.041666666666666664,
+          "wilson95": [
+            0.0073934561655057815,
+            0.20241806478655938
+          ]
+        }
+      }
+    },
+    "observation": "Held-out error rates determine whether the instrument may be applied to historical targets.",
+    "reproduce": "python forensic002/validate.py --replay-recorded",
+    "sources": [
+      {
+        "file": "forensic002/results/validation.json",
+        "location": "rates.primary, estimates.operating/primary/*, gate",
+        "sha256": "7cb27ee0aab8be086613ec21e2327a91ba19009f3f6f9f9386c678198868a8b8"
+      }
+    ],
+    "strength": "direct validation on the admitted cohort"
+  },
+  {
+    "alternative_or_limit": "Registered authors and single-file credits can be much easier to establish in some projects than in others.",
+    "classification": "coverage",
+    "id": "F002-002",
+    "measurements": {
+      "matched": {
+        "different_author": {
+          "metadata_matched_pairs": 495,
+          "pairs_with_any_library_family_in_common": 158,
+          "pairs_with_any_named_library_in_common": 149,
+          "publication_year_gap": {
+            "max": 13,
+            "median": 10,
+            "min": 7,
+            "n": 495
+          },
+          "shared_compiler_counts": {
+            "gcc": 495
+          },
+          "shared_library_label_count": {
+            "max": 3,
+            "median": 0,
+            "min": 0,
+            "n": 495
+          },
+          "shared_os_counts": {
+            "posix": 495
+          }
+        },
+        "same_author": {
+          "metadata_matched_pairs": 24,
+          "pairs_with_any_library_family_in_common": 10,
+          "pairs_with_any_named_library_in_common": 10,
+          "publication_year_gap": {
+            "max": 13,
+            "median": 10.0,
+            "min": 7,
+            "n": 24
+          },
+          "shared_compiler_counts": {
+            "gcc": 24
+          },
+          "shared_library_label_count": {
+            "max": 1,
+            "median": 0.0,
+            "min": 0,
+            "n": 24
+          },
+          "shared_os_counts": {
+            "posix": 24
+          }
+        }
+      },
+      "nominated_programs": 58,
+      "selected_programs": 48
+    },
+    "observation": "The archived cohort supports independent positive cases across languages, periods and domains.",
+    "reproduce": "python forensic002/study.py && python forensic002/confounds.py",
+    "sources": [
+      {
+        "file": "forensic002/results/panel.json",
+        "location": "inventory, selected, omissions",
+        "sha256": "81baa3dfce0e35c1d64dea91f3fc5e78219cb99d4328772d2ed505e34b204730"
+      },
+      {
+        "file": "forensic002/results/confounds.json",
+        "location": "selected_endpoint_size, matched_summary",
+        "sha256": "b2043318706da816b8ab4b6905b069d869ec607164fc732b07f21825f77cd832"
+      }
+    ],
+    "strength": "source and custody records"
+  },
+  {
+    "alternative_or_limit": "Domain, toolchain and exposure change together with language and time.",
+    "classification": "persistence",
+    "id": "F002-003",
+    "measurements": {
+      "drift/behavior_mean/negative_minus_positive": {
+        "ci95": [
+          -0.028774666494762163,
+          0.03182377119699542
+        ],
+        "valid_draws": 1999,
+        "value": -0.006918569915684514
+      },
+      "drift/component_only/negative_minus_positive": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 1999,
+        "value": 0.0
+      },
+      "drift/component_raw/negative_minus_positive": {
+        "ci95": [
+          -0.010695187165775333,
+          0.052989130434782594
+        ],
+        "valid_draws": 1999,
+        "value": 0.018540080609046106
+      },
+      "drift/conjunction_only/negative_minus_positive": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 1999,
+        "value": 0.0
+      },
+      "drift/conjunction_raw/negative_minus_positive": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 1999,
+        "value": 0.0
+      },
+      "drift/conversion_buffer/negative_minus_positive": {
+        "ci95": [
+          -0.035459662288930494,
+          0.16432313206506755
+        ],
+        "valid_draws": 1999,
+        "value": 0.04888888888888887
+      },
+      "drift/decomposition/negative_minus_positive": {
+        "ci95": [
+          -0.06766939650773826,
+          0.02814612668168418
+        ],
+        "valid_draws": 1999,
+        "value": -0.02641637300081323
+      },
+      "drift/exit/negative_minus_positive": {
+        "ci95": [
+          -0.040000000000000036,
+          0.08369956897544895
+        ],
+        "valid_draws": 1999,
+        "value": 0.02402597402597406
+      },
+      "drift/guard/negative_minus_positive": {
+        "ci95": [
+          -0.054147465437788034,
+          0.09495362454970158
+        ],
+        "valid_draws": 1999,
+        "value": -0.005571654831523332
+      },
+      "drift/isolated/negative_minus_positive": {
+        "ci95": [
+          -0.026471019306339993,
+          0.022947972848486223
+        ],
+        "valid_draws": 1999,
+        "value": -0.01089798639629358
+      },
+      "drift/primary/negative_minus_positive": {
+        "ci95": [
+          -0.024317955120595598,
+          0.02657626563282265
+        ],
+        "valid_draws": 1999,
+        "value": -0.005765474929737113
+      },
+      "drift/resource/negative_minus_positive": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 1999,
+        "value": 0.0
+      }
+    },
+    "observation": "Drift in each normalized behavioral family was measured against unrelated programmers.",
+    "reproduce": "python forensic002/validate.py --replay-recorded",
+    "sources": [
+      {
+        "file": "forensic002/results/validation.json",
+        "location": "estimates.drift/*",
+        "sha256": "7cb27ee0aab8be086613ec21e2327a91ba19009f3f6f9f9386c678198868a8b8"
+      }
+    ],
+    "strength": "descriptive author-cluster estimates"
+  },
+  {
+    "alternative_or_limit": "Rare syntax can reflect a small project sample or a common library.",
+    "classification": "ablation",
+    "id": "F002-004",
+    "measurements": {
+      "paired/fpr/primary_minus_isolated": {
+        "ci95": [
+          0.0,
+          0.06288096240448034
+        ],
+        "valid_draws": 1999,
+        "value": 0.02626262626262626
+      },
+      "paired/positive_mean_similarity/conjunction_raw_minus_component_raw": {
+        "ci95": [
+          -0.061355888697264445,
+          -0.024586221503504556
+        ],
+        "valid_draws": 1999,
+        "value": -0.041513758801063366
+      },
+      "paired/positive_mean_similarity/primary_minus_isolated": {
+        "ci95": [
+          -0.0028010737249867697,
+          0.01048843467321728
+        ],
+        "valid_draws": 1999,
+        "value": 0.002850309915527307
+      },
+      "paired/sensitivity/primary_minus_isolated": {
+        "ci95": [
+          0.0,
+          0.125
+        ],
+        "valid_draws": 1999,
+        "value": 0.041666666666666664
+      }
+    },
+    "observation": "Matched component and conjunction models were evaluated on the same outer comparisons.",
+    "reproduce": "python forensic002/validate.py --replay-recorded",
+    "sources": [
+      {
+        "file": "forensic002/results/validation.json",
+        "location": "rates.primary, rates.isolated, estimates.paired/*",
+        "sha256": "7cb27ee0aab8be086613ec21e2327a91ba19009f3f6f9f9386c678198868a8b8"
+      }
+    ],
+    "strength": "paired held-out comparison"
+  },
+  {
+    "alternative_or_limit": "Two observations may derive from the same statement. Small archives and training frequencies influence apparent rarity.",
+    "classification": "rare structural witnesses",
+    "id": "F002-005",
+    "measurements": {
+      "positive_matches": [
+        {
+          "author": "John Ousterhout",
+          "conjunction_jaccard": 0.3333333333333333,
+          "heldout_primary_prediction": false,
+          "matches": [
+            {
+              "event": "exit=return.absent.if.nonterminal&&decomposition=call.bare.1",
+              "sources": [
+                {
+                  "artifact_sha256": "f273d09427915c91b68f8ba40509f393bd117c964160aa73d1a4bdab694b4b9e",
+                  "files": [
+                    {
+                      "lines": [
+                        331,
+                        341
+                      ],
+                      "member_sha256": "49fc598bd6e2b86ee4eab85bbe2282e1875ca66b1b19e4803e5ff54c55592ad3",
+                      "path": "tcl8.0/generic/tclStringObj.c"
+                    }
+                  ],
+                  "id": "ousterhout-tcl",
+                  "occurrences": 1
+                },
+                {
+                  "artifact_sha256": "3b0a9ff2d5a59341a1fa18523620e24a05d5beb1a5587a753deed146e6b1f790",
+                  "files": [
+                    {
+                      "lines": [
+                        228,
+                        250
+                      ],
+                      "member_sha256": "3b0a9ff2d5a59341a1fa18523620e24a05d5beb1a5587a753deed146e6b1f790",
+                      "path": "TcpTransport2.cc"
+                    }
+                  ],
+                  "id": "ousterhout-ramcloud",
+                  "occurrences": 1
+                }
+              ],
+              "training_authors_with_event": 3
+            }
+          ],
+          "programs": [
+            "ousterhout-tcl",
+            "ousterhout-ramcloud"
+          ],
+          "training_authors": 23
+        },
+        {
+          "author": "Thomas Sailer",
+          "conjunction_jaccard": 0.3333333333333333,
+          "heldout_primary_prediction": true,
+          "matches": [
+            {
+              "event": "exit=return.absent.if.nonterminal&&guard=if.not.name.return",
+              "sources": [
+                {
+                  "artifact_sha256": "744e153db3298199cdd85c2cfc95b7e3bcdb7dcc386e6a87edde44b4f6633e09",
+                  "files": [
+                    {
+                      "lines": [
+                        325,
+                        326
+                      ],
+                      "member_sha256": "b052c1d0dfaf1adc14dfa936681aa4e694f8d26469e77f5a2b63e52a09d56652",
+                      "path": "ax25-tools-0.0.5/kiss/net2kiss.c"
+                    }
+                  ],
+                  "id": "net2kiss1999",
+                  "occurrences": 1
+                },
+                {
+                  "artifact_sha256": "24c804ae6f1653d60667b02e6845238ce30ded4ab8e4a3d33cb01aa56e6350db",
+                  "files": [
+                    {
+                      "lines": [
+                        239,
+                        240
+                      ],
+                      "member_sha256": "d3f7e8e5b876deae34ae24b2cae4c1dac041ed531178f8b0175bd9d29aca990b",
+                      "path": "vfrnav-0.3/utils/fplan.cc"
+                    }
+                  ],
+                  "id": "vfrnav2009",
+                  "occurrences": 1
+                }
+              ],
+              "training_authors_with_event": 2
+            }
+          ],
+          "programs": [
+            "net2kiss1999",
+            "vfrnav2009"
+          ],
+          "training_authors": 23
+        },
+        {
+          "author": "Olly Betts",
+          "conjunction_jaccard": 0.043478260869565216,
+          "heldout_primary_prediction": false,
+          "matches": [
+            {
+              "event": "exit=return.name.top.terminal&&conversion_buffer=int.unmarked.binary_expression",
+              "sources": [
+                {
+                  "artifact_sha256": "8160a1fecc1ab81002401231c1cbebd93280ee64312a1f93600f164e8558c0ba",
+                  "files": [
+                    {
+                      "lines": [
+                        46,
+                        52
+                      ],
+                      "member_sha256": "844b956c68338946122b6f7febbc6359ef9bf64f859c655527948a4e430cd1cb",
+                      "path": "survex-0.95/src/ini.c"
+                    }
+                  ],
+                  "id": "survex2000",
+                  "occurrences": 1
+                },
+                {
+                  "artifact_sha256": "75f2e805399ce61c423d7945f7f0d14aac53943538345425f6a1033b9fe59631",
+                  "files": [
+                    {
+                      "lines": [
+                        60,
+                        80
+                      ],
+                      "member_sha256": "2319a47b3d3abe3367fb2325545efd1e8360082103064d63f6b177bdd6b7a74e",
+                      "path": "xapian-core-1.0.7/api/sorter.cc"
+                    }
+                  ],
+                  "id": "xapian2008",
+                  "occurrences": 1
+                }
+              ],
+              "training_authors_with_event": 2
+            }
+          ],
+          "programs": [
+            "survex2000",
+            "xapian2008"
+          ],
+          "training_authors": 23
+        },
+        {
+          "author": "Zhanyong Wan",
+          "conjunction_jaccard": 0.07692307692307693,
+          "heldout_primary_prediction": false,
+          "matches": [
+            {
+              "event": "exit=return.absent.if.nonterminal&&decomposition=call.bare.2",
+              "sources": [
+                {
+                  "artifact_sha256": "d5230282bf658290d63bb5f5d5b68e957c073a321b4b7177ed889391fc15381c",
+                  "files": [
+                    {
+                      "lines": [
+                        127,
+                        129
+                      ],
+                      "member_sha256": "eabc498c516991ac0cabbd1a88152cd73a4b977f65bf72d4526d817357097663",
+                      "path": "coda-4413c38deab2a5c3ba7f71f47abbc4c62d145c03/kernel-src/vfs/linux21/stats.c"
+                    }
+                  ],
+                  "id": "coda1998",
+                  "occurrences": 1
+                },
+                {
+                  "artifact_sha256": "39b7c28524eea7db87b74107d7ddd3412e8cebd8fc31de666cc815fdb0caa9a0",
+                  "files": [
+                    {
+                      "lines": [
+                        4435,
+                        4438
+                      ],
+                      "member_sha256": "1dd8d2b4ef5dcff2a15710d2f570da395be0cf55becb9f38a36d2fa9d50b34ae",
+                      "path": "gtest-1.4.0/src/gtest.cc"
+                    }
+                  ],
+                  "id": "gtest2009",
+                  "occurrences": 1
+                }
+              ],
+              "training_authors_with_event": 2
+            }
+          ],
+          "programs": [
+            "coda1998",
+            "gtest2009"
+          ],
+          "training_authors": 23
+        }
+      ],
+      "unrelated_pair_support_by_event": {
+        "exit=return.absent.if.nonterminal&&decomposition=call.bare.1": {
+          "passes_own_training_filter": 495,
+          "present_in_both": 4,
+          "present_in_both_and_passes_own_filter": 4
+        },
+        "exit=return.absent.if.nonterminal&&decomposition=call.bare.2": {
+          "passes_own_training_filter": 489,
+          "present_in_both": 2,
+          "present_in_both_and_passes_own_filter": 0
+        },
+        "exit=return.absent.if.nonterminal&&guard=if.not.name.return": {
+          "passes_own_training_filter": 491,
+          "present_in_both": 2,
+          "present_in_both_and_passes_own_filter": 0
+        },
+        "exit=return.name.top.terminal&&conversion_buffer=int.unmarked.binary_expression": {
+          "passes_own_training_filter": 489,
+          "present_in_both": 2,
+          "present_in_both_and_passes_own_filter": 0
+        }
+      }
+    },
+    "observation": "Each of the four same-author pairs with a shared eligible conjunction had exactly one such conjunction.",
+    "reproduce": "python forensic002/rare_witnesses.py",
+    "sources": [
+      {
+        "file": "forensic002/results/rare_witnesses.json",
+        "location": "positive_matches[*].matches[*].sources, training author counts and unrelated_pair_support_by_event",
+        "sha256": "242fcc0259524d8deee04fad53c43ec39b7bdbe5aef50c138c9c150ad26a74cf"
+      }
+    ],
+    "strength": "localized observations with external control frequencies"
+  },
+  {
+    "alternative_or_limit": "Renamed, edited, partial or externally inherited material can escape this screen.",
+    "classification": "contamination check",
+    "id": "F002-006",
+    "measurements": {
+      "counts": {
+        "cross_endpoint_nontrivial_body_groups": 0,
+        "cross_endpoint_raw_groups": 0,
+        "cross_endpoint_short_body_groups": 1,
+        "distinct_body_token_digests": 498,
+        "distinct_raw_member_digests": 102,
+        "endpoints": 58
+      },
+      "coverage": {
+        "admitted_functions": 523,
+        "at_least_20_tokens": 385,
+        "candidate_functions": 1563,
+        "nested_or_preprocessor_omissions": 48,
+        "outside_admission": 955,
+        "parse_omissions": 37,
+        "source_members": 102
+      }
+    },
+    "observation": "Exact member and body matches were counted across registered endpoints before scoring.",
+    "reproduce": "python forensic002/audit.py",
+    "sources": [
+      {
+        "file": "forensic002/results/source_audit.json",
+        "location": "counts, coverage, identical_raw_members, exact_nontrivial_bodies, exact_short_bodies",
+        "sha256": "2796c383eaf3899d3ba12bfe13f1e989be0926cccf77250152d1b4580d85b0ad"
+      }
+    ],
+    "strength": "exact equality under declared tokenization"
+  },
+  {
+    "alternative_or_limit": "Indentation, names and comments reflect project guidelines and sample length.",
+    "classification": "descriptive style",
+    "id": "F002-007",
+    "measurements": {
+      "blank_interior_lines": {
+        "different_author": {
+          "median_absolute_rate_difference": 0.09375,
+          "missing_pairs": 0,
+          "observed_pairs": 495
+        },
+        "same_author": {
+          "median_absolute_rate_difference": 0.05312556193201498,
+          "missing_pairs": 0,
+          "observed_pairs": 24
+        }
+      },
+      "comment_ends_sentence_punctuation": {
+        "different_author": {
+          "median_absolute_rate_difference": 0.4523809523809524,
+          "missing_pairs": 225,
+          "observed_pairs": 270
+        },
+        "same_author": {
+          "median_absolute_rate_difference": 0.47058823529411764,
+          "missing_pairs": 9,
+          "observed_pairs": 15
+        }
+      },
+      "comments_per_100_code_tokens": {
+        "different_author": {
+          "median_absolute_rate_difference": 1.0298661174047374,
+          "missing_pairs": 0,
+          "observed_pairs": 495
+        },
+        "same_author": {
+          "median_absolute_rate_difference": 1.1937440165132815,
+          "missing_pairs": 0,
+          "observed_pairs": 24
+        }
+      },
+      "identifiers_containing_underscore": {
+        "different_author": {
+          "median_absolute_rate_difference": 0.1546897546897547,
+          "missing_pairs": 0,
+          "observed_pairs": 495
+        },
+        "same_author": {
+          "median_absolute_rate_difference": 0.0900303536283775,
+          "missing_pairs": 0,
+          "observed_pairs": 24
+        }
+      },
+      "identifiers_lower_camel": {
+        "different_author": {
+          "median_absolute_rate_difference": 0.0,
+          "missing_pairs": 0,
+          "observed_pairs": 495
+        },
+        "same_author": {
+          "median_absolute_rate_difference": 0.0040650406504065045,
+          "missing_pairs": 0,
+          "observed_pairs": 24
+        }
+      },
+      "indent_starts_tab": {
+        "different_author": {
+          "median_absolute_rate_difference": 0.29329273522600563,
+          "missing_pairs": 0,
+          "observed_pairs": 495
+        },
+        "same_author": {
+          "median_absolute_rate_difference": 0.47342735063187813,
+          "missing_pairs": 0,
+          "observed_pairs": 24
+        }
+      },
+      "line_comment_share": {
+        "different_author": {
+          "median_absolute_rate_difference": 1.0,
+          "missing_pairs": 225,
+          "observed_pairs": 270
+        },
+        "same_author": {
+          "median_absolute_rate_difference": 1.0,
+          "missing_pairs": 9,
+          "observed_pairs": 15
+        }
+      },
+      "mean_words_per_comment": {
+        "different_author": {
+          "median_absolute_rate_difference": 4.273809523809524,
+          "missing_pairs": 225,
+          "observed_pairs": 270
+        },
+        "same_author": {
+          "median_absolute_rate_difference": 4.6,
+          "missing_pairs": 9,
+          "observed_pairs": 15
+        }
+      },
+      "trailing_horizontal_space": {
+        "different_author": {
+          "median_absolute_rate_difference": 0.0,
+          "missing_pairs": 0,
+          "observed_pairs": 495
+        },
+        "same_author": {
+          "median_absolute_rate_difference": 0.0,
+          "missing_pairs": 0,
+          "observed_pairs": 24
+        }
+      }
+    },
+    "observation": "Surface-style changes were measured on the same bodies as the normalized model.",
+    "reproduce": "python forensic002/style.py",
+    "sources": [
+      {
+        "file": "forensic002/results/raw_style.json",
+        "location": "definitions, drift",
+        "sha256": "c542bf4ce3e45e2aeafe930de9a4bb49d07ae6f738ce96a42e383594195e6cd2"
+      }
+    ],
+    "strength": "exploratory medians"
+  },
+  {
+    "alternative_or_limit": "The identity of a person fixing an issue may differ from its originator.",
+    "classification": "documented implementation decisions",
+    "id": "F002-008",
+    "measurements": {
+      "control_frequency": "one specifically documented dyad; prevalence and comparable errata coverage across all authors unestimated"
+    },
+    "observation": "One developer recorded a change to comply with project style; his early image-row and later paused-input corrections concern different behaviors.",
+    "reproduce": "python forensic002/study.py --offline; git show 8bec5ff1e087a869812fd20aba205ba1835ec5a1 --stat (in upstream FLTK checkout)",
+    "sources": [
+      {
+        "file": "forensic002/docs/multimedia.md",
+        "location": "Direct evidence of changed conventions and implementation corrections",
+        "sha256": "0590b2699a4ca6143f16c79472d2dfca185c5da6bb713e3872c5fd1ea29051f3"
+      },
+      {
+        "file": "forensic002/corpus/multimedia.json",
+        "location": "sharpen1999, source member sharpen.c lines 64–66 and 92–95; blocks2008",
+        "sha256": "c9b7db620ee08114e129a55ed87cab7a51e46db32b5aaf1a1e2854a58bebdb41"
+      }
+    ],
+    "strength": "dated examples, no validated recurring defect"
+  },
+  {
+    "alternative_or_limit": "Unpublished, inaccessible or pseudonymous software could escape discovery.",
+    "classification": "corroboration",
+    "id": "F002-009",
+    "measurements": {
+      "artifact_sha256": {
+        "drive40": "05182974053aa44d438e22c1de23f379175171be6fa849d4b238957f2c51053f",
+        "e4m202": "7aa5faf51ce60d028de70069b64b1eb6e20bb6f62f199ba473c04af38a3c945a",
+        "e4m202a": "28cd5edf4a5477d5f5c5f98bad27191dcd61c034873a3f3cc8fa8a51b6bc4397",
+        "tc100": "bb50e9a7af2b7cbb30795767211cea1a198bd967c76a9d92789212df8a1f4e56"
+      },
+      "control_frequency": "not applicable",
+      "e4m_signatures": {
+        "e4m202": "2000-10-05T04:16:17+00:00",
+        "e4m202a": "2000-11-18T05:20:32+00:00"
+      },
+      "identical_truecrypt_members": 12,
+      "new_individual_files": 0
+    },
+    "observation": "The public search located no individually authenticated new Le Roux source in 2003–09.",
+    "reproduce": "python forensic002/corroboration/verify.py",
+    "sources": [
+      {
+        "file": "forensic002/corroboration/REPORT.md",
+        "location": "Le Roux and possible later code",
+        "sha256": "51f9f838e77535b33c6a47bc809a25c98ad005ea5410db0c00ede29a94ea6b7d"
+      },
+      {
+        "file": "forensic002/corroboration/results.json",
+        "location": "signed_e4m_utc, drive40_zip_members, byte_identical_tc_to_e4m202",
+        "sha256": "0b6b60b7ab5fb0992303e5b6fe11dd7db69c800d0989c4c86c3b602eec295230"
+      },
+      {
+        "file": "forensic002/corroboration/searches.json",
+        "location": "bounded public queries and outcomes",
+        "sha256": "effe09a2a929370d2fc229f05b090037ac837894553842e83a1a99c932643a56"
+      }
+    ],
+    "strength": "strong custody of located bytes; a bounded negative search"
+  },
+  {
+    "alternative_or_limit": "A wrong clock, rewritten metadata or later repackaging can explain the discrepancy.",
+    "classification": "disputed artifact",
+    "id": "F002-010",
+    "measurements": {
+      "artifact_sha256": {
+        "btc-release-email": "dc44592910e2d8e04556227a225167f2c0149b6a6bb956205cfa5adb6bd00bb4",
+        "btc010-rar": "8b17eb9a5707f2519defda4cdf8d14fa1b8dee630e11e6ef85ff9f5547555b56",
+        "finney-correspondence": "41b4fc834cb2ebf6eb87f6042f3d0d108c51f1801df8ad8d1abae660102655d2"
+      },
+      "control_frequency": "not applicable",
+      "pe": {
+        "coff_timestamp_offset": 136,
+        "sha256": "fbcac071d92e26d82ec917214e334bd43850c0691f113bab1d4741c9bdd30d2d",
+        "size": 6440960,
+        "timestamp_integer": 1231629360,
+        "timestamp_utc": "2009-01-10T23:16:00+00:00"
+      },
+      "seconds_after": 186500
+    },
+    "observation": "The COFF timestamp in the nominal 0.1.0 build is later than the public release announcement.",
+    "reproduce": "python forensic002/corroboration/verify.py",
+    "sources": [
+      {
+        "file": "forensic002/corroboration/results.json",
+        "location": "pe.btc010-rar, coff_seconds_after_announcement, reported_011_rar_bytes",
+        "sha256": "0b6b60b7ab5fb0992303e5b6fe11dd7db69c800d0989c4c86c3b602eec295230"
+      },
+      {
+        "file": "forensic002/corroboration/REPORT.md",
+        "location": "Recovered Bitcoin versions; COFF offset 136, Finney correspondence pp. 3–4",
+        "sha256": "51f9f838e77535b33c6a47bc809a25c98ad005ea5410db0c00ede29a94ea6b7d"
+      }
+    ],
+    "strength": "direct byte observation; patch identity unresolved"
+  },
+  {
+    "alternative_or_limit": "Failure on known authors neither supports nor refutes common authorship for the target.",
+    "classification": "inconclusive",
+    "id": "F002-011",
+    "measurements": {
+      "failed_criteria": [
+        "author_bootstrap_sensitivity_lower_at_least_60pct",
+        "sensitivity_at_least_80pct",
+        "wilson_sensitivity_lower_at_least_60pct"
+      ],
+      "target_evaluated": false
+    },
+    "observation": "The stopping rule bars a new E4M–Bitcoin comparison. Target-relative ranks, intervals, rare fingerprints and contradictions remain unestimated.",
+    "reproduce": "python forensic002/verify.py",
+    "sources": [
+      {
+        "file": "forensic002/METHODOLOGY.md",
+        "location": "Measurement and stopping rule",
+        "sha256": "835059d942045f497c1ec562dd3bcd2ad60e20704e7640a95d0fdd35e528f7ac"
+      },
+      {
+        "file": "forensic002/results/validation.json",
+        "location": "gate, target_evaluated",
+        "sha256": "7cb27ee0aab8be086613ec21e2327a91ba19009f3f6f9f9386c678198868a8b8"
+      }
+    ],
+    "strength": "binding outcome of preregistered decision rule"
+  }
+]

@@ -1,0 +1,33 @@
+name: Longitudinal authorship verification
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      acquire:
+        description: Retrieve all control and custody artifacts and rebuild the study
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - run: python -m unittest discover -s tests -q
+      - run: python forensic002/verify.py
+      - run: python forensic002/validate.py --replay-recorded
+      - run: git diff --exit-code
+      - if: github.event_name == 'workflow_dispatch' && inputs.acquire
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y unrar poppler-utils gnupg
+          ./forensic002/reproduce.sh
+          git diff --exit-code

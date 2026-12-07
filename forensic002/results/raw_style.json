@@ -1,0 +1,5369 @@
+{
+  "definitions": {
+    "blank_interior_lines": {
+      "denominator": "interior_lines",
+      "multiplier": 1,
+      "numerator": "blank_lines"
+    },
+    "comment_ends_sentence_punctuation": {
+      "denominator": "nonempty_comments",
+      "multiplier": 1,
+      "numerator": "terminal_punctuation"
+    },
+    "comments_per_100_code_tokens": {
+      "denominator": "code_tokens",
+      "multiplier": 100,
+      "numerator": "comments"
+    },
+    "identifiers_containing_underscore": {
+      "denominator": "identifier_occurrences",
+      "multiplier": 1,
+      "numerator": "underscore_names"
+    },
+    "identifiers_lower_camel": {
+      "denominator": "identifier_occurrences",
+      "multiplier": 1,
+      "numerator": "lower_camel_names"
+    },
+    "indent_starts_tab": {
+      "denominator": "indented_lines",
+      "multiplier": 1,
+      "numerator": "first_tab"
+    },
+    "line_comment_share": {
+      "denominator": "comments",
+      "multiplier": 1,
+      "numerator": "line_comments"
+    },
+    "mean_words_per_comment": {
+      "denominator": "comments",
+      "multiplier": 1,
+      "numerator": "comment_words"
+    },
+    "trailing_horizontal_space": {
+      "denominator": "nonblank_lines",
+      "multiplier": 1,
+      "numerator": "trailing_space"
+    }
+  },
+  "drift": {
+    "blank_interior_lines": {
+      "different_author": {
+        "median_absolute_rate_difference": 0.09375,
+        "missing_pairs": 0,
+        "observed_pairs": 495
+      },
+      "same_author": {
+        "median_absolute_rate_difference": 0.05312556193201498,
+        "missing_pairs": 0,
+        "observed_pairs": 24
+      }
+    },
+    "comment_ends_sentence_punctuation": {
+      "different_author": {
+        "median_absolute_rate_difference": 0.4523809523809524,
+        "missing_pairs": 225,
+        "observed_pairs": 270
+      },
+      "same_author": {
+        "median_absolute_rate_difference": 0.47058823529411764,
+        "missing_pairs": 9,
+        "observed_pairs": 15
+      }
+    },
+    "comments_per_100_code_tokens": {
+      "different_author": {
+        "median_absolute_rate_difference": 1.0298661174047374,
+        "missing_pairs": 0,
+        "observed_pairs": 495
+      },
+      "same_author": {
+        "median_absolute_rate_difference": 1.1937440165132815,
+        "missing_pairs": 0,
+        "observed_pairs": 24
+      }
+    },
+    "identifiers_containing_underscore": {
+      "different_author": {
+        "median_absolute_rate_difference": 0.1546897546897547,
+        "missing_pairs": 0,
+        "observed_pairs": 495
+      },
+      "same_author": {
+        "median_absolute_rate_difference": 0.0900303536283775,
+        "missing_pairs": 0,
+        "observed_pairs": 24
+      }
+    },
+    "identifiers_lower_camel": {
+      "different_author": {
+        "median_absolute_rate_difference": 0.0,
+        "missing_pairs": 0,
+        "observed_pairs": 495
+      },
+      "same_author": {
+        "median_absolute_rate_difference": 0.0040650406504065045,
+        "missing_pairs": 0,
+        "observed_pairs": 24
+      }
+    },
+    "indent_starts_tab": {
+      "different_author": {
+        "median_absolute_rate_difference": 0.29329273522600563,
+        "missing_pairs": 0,
+        "observed_pairs": 495
+      },
+      "same_author": {
+        "median_absolute_rate_difference": 0.47342735063187813,
+        "missing_pairs": 0,
+        "observed_pairs": 24
+      }
+    },
+    "line_comment_share": {
+      "different_author": {
+        "median_absolute_rate_difference": 1.0,
+        "missing_pairs": 225,
+        "observed_pairs": 270
+      },
+      "same_author": {
+        "median_absolute_rate_difference": 1.0,
+        "missing_pairs": 9,
+        "observed_pairs": 15
+      }
+    },
+    "mean_words_per_comment": {
+      "different_author": {
+        "median_absolute_rate_difference": 4.273809523809524,
+        "missing_pairs": 225,
+        "observed_pairs": 270
+      },
+      "same_author": {
+        "median_absolute_rate_difference": 4.6,
+        "missing_pairs": 9,
+        "observed_pairs": 15
+      }
+    },
+    "trailing_horizontal_space": {
+      "different_author": {
+        "median_absolute_rate_difference": 0.0,
+        "missing_pairs": 0,
+        "observed_pairs": 495
+      },
+      "same_author": {
+        "median_absolute_rate_difference": 0.0,
+        "missing_pairs": 0,
+        "observed_pairs": 24
+      }
+    }
+  },
+  "eligible_pairs": 519,
+  "limitations": "Identifier counts include library and API names. Interior lines include comments. One-line bodies supply no line-layout observations. Different endpoint sizes, dialects and domains affect opportunity. Pairs share endpoints, and these medians are descriptive.",
+  "omissions": {},
+  "projects": {
+    "adler-nautilus": {
+      "admitted_functions": 9,
+      "counts": {
+        "blank_lines": 23,
+        "code_tokens": 547,
+        "comment_words": 110,
+        "comments": 11,
+        "first_tab": 120,
+        "identifier_occurrences": 188,
+        "indented_lines": 120,
+        "interior_lines": 143,
+        "nonblank_lines": 120,
+        "nonempty_comments": 11,
+        "terminal_punctuation": 10,
+        "trailing_space": 1,
+        "underscore_names": 104
+      },
+      "rates": {
+        "blank_interior_lines": {
+          "denominator": 143,
+          "first_positive_numerator_example": {
+            "file_sha256": "8f04e0b20bfd20dd5a8f9829ad2aa77a2485e5998f4ae498e7e83206459cf846",
+            "lines": [
+              51,
+              51
+            ],
+            "path": "nautilus-0.5/libnautilus/nautilus-undo.c"
+          },
+          "numerator": 23,
+          "rate": 0.16083916083916083
+        },
+        "comment_ends_sentence_punctuation": {
+          "denominator": 11,
+          "first_positive_numerator_example": {
+            "file_sha256": "8f04e0b20bfd20dd5a8f9829ad2aa77a2485e5998f4ae498e7e83206459cf846",
+            "lines": [
+              55,
+              55
+            ],
+            "path": "nautilus-0.5/libnautilus/nautilus-undo.c"
+          },
+          "numerator": 10,
+          "rate": 0.9090909090909091
+        },
+        "comments_per_100_code_tokens": {
+          "denominator": 547,
+          "first_positive_numerator_example": {
+            "file_sha256": "8f04e0b20bfd20dd5a8f9829ad2aa77a2485e5998f4ae498e7e83206459cf846",
+            "lines": [
+              55,
+              55
+            ],
+            "path": "nautilus-0.5/libnautilus/nautilus-undo.c"
+          },
+          "numerator": 11,
+          "rate": 2.010968921389397
+        },
+        "identifiers_containing_underscore": {
+          "denominator": 188,
+          "first_positive_numerator_example": {
+            "file_sha256": "8f04e0b20bfd20dd5a8f9829ad2aa77a2485e5998f4ae498e7e83206459cf846",
+            "lines": [
+              50,
+              50
+            ],
+            "path": "nautilus-0.5/libnautilus/nautilus-undo.c"
+          },
+          "numerator": 104,
+          "rate": 0.5531914893617021
+        },
+        "identifiers_lower_camel": {
+          "denominator": 188,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "indent_starts_tab": {
+          "denominator": 120,
+          "first_positive_numerator_example": {
+            "file_sha256": "8f04e0b20bfd20dd5a8f9829ad2aa77a2485e5998f4ae498e7e83206459cf846",
+            "lines": [
+              49,
+              49
+            ],
+            "path": "nautilus-0.5/libnautilus/nautilus-undo.c"
+          },
+          "numerator": 120,
+          "rate": 1.0
+        },
+        "line_comment_share": {
+          "denominator": 11,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "mean_words_per_comment": {
+          "denominator": 11,
+          "first_positive_numerator_example": {
+            "file_sha256": "8f04e0b20bfd20dd5a8f9829ad2aa77a2485e5998f4ae498e7e83206459cf846",
+            "lines": [
+              55,
+              55
+            ],
+            "path": "nautilus-0.5/libnautilus/nautilus-undo.c"
+          },
+          "numerator": 110,
+          "rate": 10.0
+        },
+        "trailing_horizontal_space": {
+          "denominator": 120,
+          "first_positive_numerator_example": {
+            "file_sha256": "8f04e0b20bfd20dd5a8f9829ad2aa77a2485e5998f4ae498e7e83206459cf846",
+            "lines": [
+              98,
+              98
+            ],
+            "path": "nautilus-0.5/libnautilus/nautilus-undo.c"
+          },
+          "numerator": 1,
+          "rate": 0.008333333333333333
+        }
+      }
+    },
+    "adler-webkit": {
+      "admitted_functions": 8,
+      "counts": {
+        "blank_lines": 1,
+        "code_tokens": 273,
+        "comment_words": 19,
+        "comments": 1,
+        "identifier_occurrences": 77,
+        "indented_lines": 27,
+        "interior_lines": 28,
+        "line_comments": 1,
+        "lower_camel_names": 3,
+        "nonblank_lines": 27,
+        "nonempty_comments": 1,
+        "underscore_names": 14
+      },
+      "rates": {
+        "blank_interior_lines": {
+          "denominator": 28,
+          "first_positive_numerator_example": {
+            "file_sha256": "8a28430cd38fdaa5978e54a62784a68ff4ff1e85b8d611e9a03f3e0b9c3f1073",
+            "lines": [
+              57,
+              57
+            ],
+            "path": "JavaScriptCore/kjs/SmallStrings.cpp"
+          },
+          "numerator": 1,
+          "rate": 0.03571428571428571
+        },
+        "comment_ends_sentence_punctuation": {
+          "denominator": 1,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "comments_per_100_code_tokens": {
+          "denominator": 273,
+          "first_positive_numerator_example": {
+            "file_sha256": "8a28430cd38fdaa5978e54a62784a68ff4ff1e85b8d611e9a03f3e0b9c3f1073",
+            "lines": [
+              58,
+              58
+            ],
+            "path": "JavaScriptCore/kjs/SmallStrings.cpp"
+          },
+          "numerator": 1,
+          "rate": 0.3663003663003663
+        },
+        "identifiers_containing_underscore": {
+          "denominator": 77,
+          "first_positive_numerator_example": {
+            "file_sha256": "8a28430cd38fdaa5978e54a62784a68ff4ff1e85b8d611e9a03f3e0b9c3f1073",
+            "lines": [
+              73,
+              73
+            ],
+            "path": "JavaScriptCore/kjs/SmallStrings.cpp"
+          },
+          "numerator": 14,
+          "rate": 0.18181818181818182
+        },
+        "identifiers_lower_camel": {
+          "denominator": 77,
+          "first_positive_numerator_example": {
+            "file_sha256": "8a28430cd38fdaa5978e54a62784a68ff4ff1e85b8d611e9a03f3e0b9c3f1073",
+            "lines": [
+              53,
+              53
+            ],
+            "path": "JavaScriptCore/kjs/SmallStrings.cpp"
+          },
+          "numerator": 3,
+          "rate": 0.03896103896103896
+        },
+        "indent_starts_tab": {
+          "denominator": 27,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "line_comment_share": {
+          "denominator": 1,
+          "first_positive_numerator_example": {
+            "file_sha256": "8a28430cd38fdaa5978e54a62784a68ff4ff1e85b8d611e9a03f3e0b9c3f1073",
+            "lines": [
+              58,
+              58
+            ],
+            "path": "JavaScriptCore/kjs/SmallStrings.cpp"
+          },
+          "numerator": 1,
+          "rate": 1.0
+        },
+        "mean_words_per_comment": {
+          "denominator": 1,
+          "first_positive_numerator_example": {
+            "file_sha256": "8a28430cd38fdaa5978e54a62784a68ff4ff1e85b8d611e9a03f3e0b9c3f1073",
+            "lines": [
+              58,
+              58
+            ],
+            "path": "JavaScriptCore/kjs/SmallStrings.cpp"
+          },
+          "numerator": 19,
+          "rate": 19.0
+        },
+        "trailing_horizontal_space": {
+          "denominator": 27,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      }
+    },
+    "apps-esr-fetchmail": {
+      "admitted_functions": 5,
+      "counts": {
+        "blank_lines": 7,
+        "code_tokens": 303,
+        "comment_words": 36,
+        "comments": 1,
+        "first_tab": 23,
+        "identifier_occurrences": 83,
+        "indented_lines": 55,
+        "interior_lines": 62,
+        "nonblank_lines": 55,
+        "nonempty_comments": 1,
+        "terminal_punctuation": 1,
+        "underscore_names": 4
+      },
+      "rates": {
+        "blank_interior_lines": {
+          "denominator": 62,
+          "first_positive_numerator_example": {
+            "file_sha256": "9f12d14b136196b315174f872640349816d376ef722c26371da927cf3e6e708d",
+            "lines": [
+              32,
+              32
+            ],
+            "path": "conf.c"
+          },
+          "numerator": 7,
+          "rate": 0.11290322580645161
+        },
+        "comment_ends_sentence_punctuation": {
+          "denominator": 1,
+          "first_positive_numerator_example": {
+            "file_sha256": "9f12d14b136196b315174f872640349816d376ef722c26371da927cf3e6e708d",
+            "lines": [
+              36,
+              41
+            ],
+            "path": "conf.c"
+          },
+          "numerator": 1,
+          "rate": 1.0
+        },
+        "comments_per_100_code_tokens": {
+          "denominator": 303,
+          "first_positive_numerator_example": {
+            "file_sha256": "9f12d14b136196b315174f872640349816d376ef722c26371da927cf3e6e708d",
+            "lines": [
+              36,
+              41
+            ],
+            "path": "conf.c"
+          },
+          "numerator": 1,
+          "rate": 0.33003300330033003
+        },
+        "identifiers_containing_underscore": {
+          "denominator": 83,
+          "first_positive_numerator_example": {
+            "file_sha256": "9f12d14b136196b315174f872640349816d376ef722c26371da927cf3e6e708d",
+            "lines": [
+              34,
+              34
+            ],
+            "path": "conf.c"
+          },
+          "numerator": 4,
+          "rate": 0.04819277108433735
+        },
+        "identifiers_lower_camel": {
+          "denominator": 83,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "indent_starts_tab": {
+          "denominator": 55,
+          "first_positive_numerator_example": {
+            "file_sha256": "9f12d14b136196b315174f872640349816d376ef722c26371da927cf3e6e708d",
+            "lines": [
+              34,
+              34
+            ],
+            "path": "conf.c"
+          },
+          "numerator": 23,
+          "rate": 0.41818181818181815
+        },
+        "line_comment_share": {
+          "denominator": 1,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "mean_words_per_comment": {
+          "denominator": 1,
+          "first_positive_numerator_example": {
+            "file_sha256": "9f12d14b136196b315174f872640349816d376ef722c26371da927cf3e6e708d",
+            "lines": [
+              36,
+              41
+            ],
+            "path": "conf.c"
+          },
+          "numerator": 36,
+          "rate": 36.0
+        },
+        "trailing_horizontal_space": {
+          "denominator": 55,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      }
+    },
+    "apps-esr-wesnoth": {
+      "admitted_functions": 1,
+      "counts": {
+        "code_tokens": 55,
+        "comment_words": 8,
+        "comments": 1,
+        "first_tab": 12,
+        "identifier_occurrences": 13,
+        "indented_lines": 12,
+        "interior_lines": 12,
+        "line_comments": 1,
+        "nonblank_lines": 12,
+        "nonempty_comments": 1,
+        "terminal_punctuation": 1,
+        "trailing_space": 1,
+        "underscore_names": 9
+      },
+      "rates": {
+        "blank_interior_lines": {
+          "denominator": 12,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "comment_ends_sentence_punctuation": {
+          "denominator": 1,
+          "first_positive_numerator_example": {
+            "file_sha256": "fd95b1b263c2271074ddc048ca9181ae8fc0eb2f8851f12e06b0b647647505ca",
+            "lines": [
+              127,
+              127
+            ],
+            "path": "src/playsingle_controller.cpp"
+          },
+          "numerator": 1,
+          "rate": 1.0
+        },
+        "comments_per_100_code_tokens": {
+          "denominator": 55,
+          "first_positive_numerator_example": {
+            "file_sha256": "fd95b1b263c2271074ddc048ca9181ae8fc0eb2f8851f12e06b0b647647505ca",
+            "lines": [
+              127,
+              127
+            ],
+            "path": "src/playsingle_controller.cpp"
+          },
+          "numerator": 1,
+          "rate": 1.8181818181818181
+        },
+        "identifiers_containing_underscore": {
+          "denominator": 13,
+          "first_positive_numerator_example": {
+            "file_sha256": "fd95b1b263c2271074ddc048ca9181ae8fc0eb2f8851f12e06b0b647647505ca",
+            "lines": [
+              121,
+              121
+            ],
+            "path": "src/playsingle_controller.cpp"
+          },
+          "numerator": 9,
+          "rate": 0.6923076923076923
+        },
+        "identifiers_lower_camel": {
+          "denominator": 13,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "indent_starts_tab": {
+          "denominator": 12,
+          "first_positive_numerator_example": {
+            "file_sha256": "fd95b1b263c2271074ddc048ca9181ae8fc0eb2f8851f12e06b0b647647505ca",
+            "lines": [
+              121,
+              121
+            ],
+            "path": "src/playsingle_controller.cpp"
+          },
+          "numerator": 12,
+          "rate": 1.0
+        },
+        "line_comment_share": {
+          "denominator": 1,
+          "first_positive_numerator_example": {
+            "file_sha256": "fd95b1b263c2271074ddc048ca9181ae8fc0eb2f8851f12e06b0b647647505ca",
+            "lines": [
+              127,
+              127
+            ],
+            "path": "src/playsingle_controller.cpp"
+          },
+          "numerator": 1,
+          "rate": 1.0
+        },
+        "mean_words_per_comment": {
+          "denominator": 1,
+          "first_positive_numerator_example": {
+            "file_sha256": "fd95b1b263c2271074ddc048ca9181ae8fc0eb2f8851f12e06b0b647647505ca",
+            "lines": [
+              127,
+              127
+            ],
+            "path": "src/playsingle_controller.cpp"
+          },
+          "numerator": 8,
+          "rate": 8.0
+        },
+        "trailing_horizontal_space": {
+          "denominator": 12,
+          "first_positive_numerator_example": {
+            "file_sha256": "fd95b1b263c2271074ddc048ca9181ae8fc0eb2f8851f12e06b0b647647505ca",
+            "lines": [
+              131,
+              131
+            ],
+            "path": "src/playsingle_controller.cpp"
+          },
+          "numerator": 1,
+          "rate": 0.08333333333333333
+        }
+      }
+    },
+    "apps-kohler-click": {
+      "admitted_functions": 3,
+      "counts": {
+        "blank_lines": 8,
+        "code_tokens": 699,
+        "comment_words": 9,
+        "comments": 4,
+        "first_tab": 55,
+        "identifier_occurrences": 210,
+        "indented_lines": 68,
+        "interior_lines": 76,
+        "line_comments": 3,
+        "nonblank_lines": 68,
+        "nonempty_comments": 4,
+        "underscore_names": 46
+      },
+      "rates": {
+        "blank_interior_lines": {
+          "denominator": 76,
+          "first_positive_numerator_example": {
+            "file_sha256": "31a2f32c66374244879651d3b0b76e8bdb5c3c540820d16252a14619f4ec1acb",
+            "lines": [
+              39,
+              39
+            ],
+            "path": "click-3e2cf2e354e8f712b20c1a2e2c40ab04f564ac1e/elements/standard/annotationinfo.cc"
+          },
+          "numerator": 8,
+          "rate": 0.10526315789473684
+        },
+        "comment_ends_sentence_punctuation": {
+          "denominator": 4,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "comments_per_100_code_tokens": {
+          "denominator": 699,
+          "first_positive_numerator_example": {
+            "file_sha256": "31a2f32c66374244879651d3b0b76e8bdb5c3c540820d16252a14619f4ec1acb",
+            "lines": [
+              43,
+              43
+            ],
+            "path": "click-3e2cf2e354e8f712b20c1a2e2c40ab04f564ac1e/elements/standard/annotationinfo.cc"
+          },
+          "numerator": 4,
+          "rate": 0.5722460658082976
+        },
+        "identifiers_containing_underscore": {
+          "denominator": 210,
+          "first_positive_numerator_example": {
+            "file_sha256": "31a2f32c66374244879651d3b0b76e8bdb5c3c540820d16252a14619f4ec1acb",
+            "lines": [
+              42,
+              42
+            ],
+            "path": "click-3e2cf2e354e8f712b20c1a2e2c40ab04f564ac1e/elements/standard/annotationinfo.cc"
+          },
+          "numerator": 46,
+          "rate": 0.21904761904761905
+        },
+        "identifiers_lower_camel": {
+          "denominator": 210,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "indent_starts_tab": {
+          "denominator": 68,
+          "first_positive_numerator_example": {
+            "file_sha256": "31a2f32c66374244879651d3b0b76e8bdb5c3c540820d16252a14619f4ec1acb",
+            "lines": [
+              41,
+              41
+            ],
+            "path": "click-3e2cf2e354e8f712b20c1a2e2c40ab04f564ac1e/elements/standard/annotationinfo.cc"
+          },
+          "numerator": 55,
+          "rate": 0.8088235294117647
+        },
+        "line_comment_share": {
+          "denominator": 4,
+          "first_positive_numerator_example": {
+            "file_sha256": "31a2f32c66374244879651d3b0b76e8bdb5c3c540820d16252a14619f4ec1acb",
+            "lines": [
+              43,
+              43
+            ],
+            "path": "click-3e2cf2e354e8f712b20c1a2e2c40ab04f564ac1e/elements/standard/annotationinfo.cc"
+          },
+          "numerator": 3,
+          "rate": 0.75
+        },
+        "mean_words_per_comment": {
+          "denominator": 4,
+          "first_positive_numerator_example": {
+            "file_sha256": "31a2f32c66374244879651d3b0b76e8bdb5c3c540820d16252a14619f4ec1acb",
+            "lines": [
+              43,
+              43
+            ],
+            "path": "click-3e2cf2e354e8f712b20c1a2e2c40ab04f564ac1e/elements/standard/annotationinfo.cc"
+          },
+          "numerator": 9,
+          "rate": 2.25
+        },
+        "trailing_horizontal_space": {
+          "denominator": 68,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      }
+    },
+    "apps-kohler-gifsicle": {
+      "admitted_functions": 9,
+      "counts": {
+        "blank_lines": 20,
+        "code_tokens": 1377,
+        "comment_words": 79,
+        "comments": 9,
+        "first_tab": 14,
+        "identifier_occurrences": 500,
+        "indented_lines": 164,
+        "interior_lines": 184,
+        "nonblank_lines": 164,
+        "nonempty_comments": 9,
+        "terminal_punctuation": 3,
+        "underscore_names": 105
+      },
+      "rates": {
+        "blank_interior_lines": {
+          "denominator": 184,
+          "first_positive_numerator_example": {
+            "file_sha256": "76650de2ae0e1667d435a4f6f82d5e8fbc2b2f7a14c2cdc8a1ce91f2b2671df9",
+            "lines": [
+              76,
+              76
+            ],
+            "path": "gifsicle-fed9bf6ef4914876620a6574b0afc3d01939d8a9/src/gifdiff.c"
+          },
+          "numerator": 20,
+          "rate": 0.10869565217391304
+        },
+        "comment_ends_sentence_punctuation": {
+          "denominator": 9,
+          "first_positive_numerator_example": {
+            "file_sha256": "76650de2ae0e1667d435a4f6f82d5e8fbc2b2f7a14c2cdc8a1ce91f2b2671df9",
+            "lines": [
+              184,
+              185
+            ],
+            "path": "gifsicle-fed9bf6ef4914876620a6574b0afc3d01939d8a9/src/gifdiff.c"
+          },
+          "numerator": 3,
+          "rate": 0.3333333333333333
+        },
+        "comments_per_100_code_tokens": {
+          "denominator": 1377,
+          "first_positive_numerator_example": {
+            "file_sha256": "76650de2ae0e1667d435a4f6f82d5e8fbc2b2f7a14c2cdc8a1ce91f2b2671df9",
+            "lines": [
+              77,
+              77
+            ],
+            "path": "gifsicle-fed9bf6ef4914876620a6574b0afc3d01939d8a9/src/gifdiff.c"
+          },
+          "numerator": 9,
+          "rate": 0.6535947712418301
+        },
+        "identifiers_containing_underscore": {
+          "denominator": 500,
+          "first_positive_numerator_example": {
+            "file_sha256": "76650de2ae0e1667d435a4f6f82d5e8fbc2b2f7a14c2cdc8a1ce91f2b2671df9",
+            "lines": [
+              50,
+              50
+            ],
+            "path": "gifsicle-fed9bf6ef4914876620a6574b0afc3d01939d8a9/src/gifdiff.c"
+          },
+          "numerator": 105,
+          "rate": 0.21
+        },
+        "identifiers_lower_camel": {
+          "denominator": 500,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "indent_starts_tab": {
+          "denominator": 164,
+          "first_positive_numerator_example": {
+            "file_sha256": "76650de2ae0e1667d435a4f6f82d5e8fbc2b2f7a14c2cdc8a1ce91f2b2671df9",
+            "lines": [
+              94,
+              94
+            ],
+            "path": "gifsicle-fed9bf6ef4914876620a6574b0afc3d01939d8a9/src/gifdiff.c"
+          },
+          "numerator": 14,
+          "rate": 0.08536585365853659
+        },
+        "line_comment_share": {
+          "denominator": 9,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "mean_words_per_comment": {
+          "denominator": 9,
+          "first_positive_numerator_example": {
+            "file_sha256": "76650de2ae0e1667d435a4f6f82d5e8fbc2b2f7a14c2cdc8a1ce91f2b2671df9",
+            "lines": [
+              77,
+              77
+            ],
+            "path": "gifsicle-fed9bf6ef4914876620a6574b0afc3d01939d8a9/src/gifdiff.c"
+          },
+          "numerator": 79,
+          "rate": 8.777777777777779
+        },
+        "trailing_horizontal_space": {
+          "denominator": 164,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      }
+    },
+    "apps-mcgrath-make": {
+      "admitted_functions": 2,
+      "counts": {
+        "blank_lines": 1,
+        "code_tokens": 39,
+        "comment_words": 28,
+        "comments": 2,
+        "identifier_occurrences": 15,
+        "indented_lines": 9,
+        "interior_lines": 10,
+        "nonblank_lines": 9,
+        "nonempty_comments": 2,
+        "terminal_punctuation": 2,
+        "underscore_names": 8
+      },
+      "rates": {
+        "blank_interior_lines": {
+          "denominator": 10,
+          "first_positive_numerator_example": {
+            "file_sha256": "ad62d81cfed82d9aa90d7e1173eef1f35cc801878ff4c24c8842018b12d0cfa0",
+            "lines": [
+              960,
+              960
+            ],
+            "path": "make-3.75/dir.c"
+          },
+          "numerator": 1,
+          "rate": 0.1
+        },
+        "comment_ends_sentence_punctuation": {
+          "denominator": 2,
+          "first_positive_numerator_example": {
+            "file_sha256": "ad62d81cfed82d9aa90d7e1173eef1f35cc801878ff4c24c8842018b12d0cfa0",
+            "lines": [
+              961,
+              961
+            ],
+            "path": "make-3.75/dir.c"
+          },
+          "numerator": 2,
+          "rate": 1.0
+        },
+        "comments_per_100_code_tokens": {
+          "denominator": 39,
+          "first_positive_numerator_example": {
+            "file_sha256": "ad62d81cfed82d9aa90d7e1173eef1f35cc801878ff4c24c8842018b12d0cfa0",
+            "lines": [
+              961,
+              961
+            ],
+            "path": "make-3.75/dir.c"
+          },
+          "numerator": 2,
+          "rate": 5.128205128205129
+        },
+        "identifiers_containing_underscore": {
+          "denominator": 15,
+          "first_positive_numerator_example": {
+            "file_sha256": "ad62d81cfed82d9aa90d7e1173eef1f35cc801878ff4c24c8842018b12d0cfa0",
+            "lines": [
+              962,
+              962
+            ],
+            "path": "make-3.75/dir.c"
+          },
+          "numerator": 8,
+          "rate": 0.5333333333333333
+        },
+        "identifiers_lower_camel": {
+          "denominator": 15,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "indent_starts_tab": {
+          "denominator": 9,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "line_comment_share": {
+          "denominator": 2,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "mean_words_per_comment": {
+          "denominator": 2,
+          "first_positive_numerator_example": {
+            "file_sha256": "ad62d81cfed82d9aa90d7e1173eef1f35cc801878ff4c24c8842018b12d0cfa0",
+            "lines": [
+              961,
+              961
+            ],
+            "path": "make-3.75/dir.c"
+          },
+          "numerator": 28,
+          "rate": 14.0
+        },
+        "trailing_horizontal_space": {
+          "denominator": 9,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      }
+    },
+    "apps-mcgrath-stap": {
+      "admitted_functions": 3,
+      "counts": {
+        "blank_lines": 4,
+        "code_tokens": 160,
+        "comment_words": 11,
+        "comments": 4,
+        "first_tab": 9,
+        "identifier_occurrences": 47,
+        "indented_lines": 27,
+        "interior_lines": 31,
+        "nonblank_lines": 27,
+        "nonempty_comments": 4,
+        "terminal_punctuation": 4,
+        "underscore_names": 16
+      },
+      "rates": {
+        "blank_interior_lines": {
+          "denominator": 31,
+          "first_positive_numerator_example": {
+            "file_sha256": "fe8bce5354e982067f5086bc02c72c454ce47927a9c972b17e38e7b56182ceff",
+            "lines": [
+              1274,
+              1274
+            ],
+            "path": "tapsets.cxx"
+          },
+          "numerator": 4,
+          "rate": 0.12903225806451613
+        },
+        "comment_ends_sentence_punctuation": {
+          "denominator": 4,
+          "first_positive_numerator_example": {
+            "file_sha256": "fe8bce5354e982067f5086bc02c72c454ce47927a9c972b17e38e7b56182ceff",
+            "lines": [
+              1277,
+              1277
+            ],
+            "path": "tapsets.cxx"
+          },
+          "numerator": 4,
+          "rate": 1.0
+        },
+        "comments_per_100_code_tokens": {
+          "denominator": 160,
+          "first_positive_numerator_example": {
+            "file_sha256": "fe8bce5354e982067f5086bc02c72c454ce47927a9c972b17e38e7b56182ceff",
+            "lines": [
+              1277,
+              1277
+            ],
+            "path": "tapsets.cxx"
+          },
+          "numerator": 4,
+          "rate": 2.5
+        },
+        "identifiers_containing_underscore": {
+          "denominator": 47,
+          "first_positive_numerator_example": {
+            "file_sha256": "fe8bce5354e982067f5086bc02c72c454ce47927a9c972b17e38e7b56182ceff",
+            "lines": [
+              1164,
+              1164
+            ],
+            "path": "tapsets.cxx"
+          },
+          "numerator": 16,
+          "rate": 0.3404255319148936
+        },
+        "identifiers_lower_camel": {
+          "denominator": 47,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "indent_starts_tab": {
+          "denominator": 27,
+          "first_positive_numerator_example": {
+            "file_sha256": "fe8bce5354e982067f5086bc02c72c454ce47927a9c972b17e38e7b56182ceff",
+            "lines": [
+              1278,
+              1278
+            ],
+            "path": "tapsets.cxx"
+          },
+          "numerator": 9,
+          "rate": 0.3333333333333333
+        },
+        "line_comment_share": {
+          "denominator": 4,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "mean_words_per_comment": {
+          "denominator": 4,
+          "first_positive_numerator_example": {
+            "file_sha256": "fe8bce5354e982067f5086bc02c72c454ce47927a9c972b17e38e7b56182ceff",
+            "lines": [
+              1277,
+              1277
+            ],
+            "path": "tapsets.cxx"
+          },
+          "numerator": 11,
+          "rate": 2.75
+        },
+        "trailing_horizontal_space": {
+          "denominator": 27,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      }
+    },
+    "blandy-breakpad": {
+      "admitted_functions": 6,
+      "counts": {
+        "blank_lines": 11,
+        "code_tokens": 506,
+        "comment_words": 72,
+        "comments": 11,
+        "identifier_occurrences": 143,
+        "indented_lines": 71,
+        "interior_lines": 82,
+        "line_comments": 11,
+        "nonblank_lines": 71,
+        "nonempty_comments": 11,
+        "terminal_punctuation": 10,
+        "underscore_names": 56
+      },
+      "rates": {
+        "blank_interior_lines": {
+          "denominator": 82,
+          "first_positive_numerator_example": {
+            "file_sha256": "7c2d68ac6c0f604642cadb77f2f11d12b9b527d2ce2fc2c3165a5640ff5beb4f",
+            "lines": [
+              51,
+              51
+            ],
+            "path": "mozilla-1.9.2/toolkit/crashreporter/google-breakpad/src/processor/cfi_frame_info.cc"
+          },
+          "numerator": 11,
+          "rate": 0.13414634146341464
+        },
+        "comment_ends_sentence_punctuation": {
+          "denominator": 11,
+          "first_positive_numerator_example": {
+            "file_sha256": "7c2d68ac6c0f604642cadb77f2f11d12b9b527d2ce2fc2c3165a5640ff5beb4f",
+            "lines": [
+              48,
+              48
+            ],
+            "path": "mozilla-1.9.2/toolkit/crashreporter/google-breakpad/src/processor/cfi_frame_info.cc"
+          },
+          "numerator": 10,
+          "rate": 0.9090909090909091
+        },
+        "comments_per_100_code_tokens": {
+          "denominator": 506,
+          "first_positive_numerator_example": {
+            "file_sha256": "7c2d68ac6c0f604642cadb77f2f11d12b9b527d2ce2fc2c3165a5640ff5beb4f",
+            "lines": [
+              47,
+              47
+            ],
+            "path": "mozilla-1.9.2/toolkit/crashreporter/google-breakpad/src/processor/cfi_frame_info.cc"
+          },
+          "numerator": 11,
+          "rate": 2.1739130434782608
+        },
+        "identifiers_containing_underscore": {
+          "denominator": 143,
+          "first_positive_numerator_example": {
+            "file_sha256": "7c2d68ac6c0f604642cadb77f2f11d12b9b527d2ce2fc2c3165a5640ff5beb4f",
+            "lines": [
+              49,
+              49
+            ],
+            "path": "mozilla-1.9.2/toolkit/crashreporter/google-breakpad/src/processor/cfi_frame_info.cc"
+          },
+          "numerator": 56,
+          "rate": 0.3916083916083916
+        },
+        "identifiers_lower_camel": {
+          "denominator": 143,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "indent_starts_tab": {
+          "denominator": 71,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "line_comment_share": {
+          "denominator": 11,
+          "first_positive_numerator_example": {
+            "file_sha256": "7c2d68ac6c0f604642cadb77f2f11d12b9b527d2ce2fc2c3165a5640ff5beb4f",
+            "lines": [
+              47,
+              47
+            ],
+            "path": "mozilla-1.9.2/toolkit/crashreporter/google-breakpad/src/processor/cfi_frame_info.cc"
+          },
+          "numerator": 11,
+          "rate": 1.0
+        },
+        "mean_words_per_comment": {
+          "denominator": 11,
+          "first_positive_numerator_example": {
+            "file_sha256": "7c2d68ac6c0f604642cadb77f2f11d12b9b527d2ce2fc2c3165a5640ff5beb4f",
+            "lines": [
+              47,
+              47
+            ],
+            "path": "mozilla-1.9.2/toolkit/crashreporter/google-breakpad/src/processor/cfi_frame_info.cc"
+          },
+          "numerator": 72,
+          "rate": 6.545454545454546
+        },
+        "trailing_horizontal_space": {
+          "denominator": 71,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      }
+    },
+    "blandy-guile": {
+      "admitted_functions": 3,
+      "counts": {
+        "blank_lines": 6,
+        "code_tokens": 332,
+        "first_tab": 8,
+        "identifier_occurrences": 123,
+        "indented_lines": 35,
+        "interior_lines": 41,
+        "nonblank_lines": 35,
+        "trailing_space": 6,
+        "underscore_names": 57
+      },
+      "rates": {
+        "blank_interior_lines": {
+          "denominator": 41,
+          "first_positive_numerator_example": {
+            "file_sha256": "a665844dfc34093835f359c6522755af93b1074cb1341636a5a3de1a45b5ec5c",
+            "lines": [
+              130,
+              130
+            ],
+            "path": "guile-1.3.4/libguile/strop.c"
+          },
+          "numerator": 6,
+          "rate": 0.14634146341463414
+        },
+        "comment_ends_sentence_punctuation": {
+          "denominator": 0,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": null
+        },
+        "comments_per_100_code_tokens": {
+          "denominator": 332,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "identifiers_containing_underscore": {
+          "denominator": 123,
+          "first_positive_numerator_example": {
+            "file_sha256": "f767af4d1dc319866d97ecc5c8fa7bca26a6116a8fc01425b0899c530a7c0608",
+            "lines": [
+              188,
+              188
+            ],
+            "path": "guile-1.3.4/libguile/strings.c"
+          },
+          "numerator": 57,
+          "rate": 0.4634146341463415
+        },
+        "identifiers_lower_camel": {
+          "denominator": 123,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "indent_starts_tab": {
+          "denominator": 35,
+          "first_positive_numerator_example": {
+            "file_sha256": "a665844dfc34093835f359c6522755af93b1074cb1341636a5a3de1a45b5ec5c",
+            "lines": [
+              132,
+              132
+            ],
+            "path": "guile-1.3.4/libguile/strop.c"
+          },
+          "numerator": 8,
+          "rate": 0.22857142857142856
+        },
+        "line_comment_share": {
+          "denominator": 0,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": null
+        },
+        "mean_words_per_comment": {
+          "denominator": 0,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": null
+        },
+        "trailing_horizontal_space": {
+          "denominator": 35,
+          "first_positive_numerator_example": {
+            "file_sha256": "a665844dfc34093835f359c6522755af93b1074cb1341636a5a3de1a45b5ec5c",
+            "lines": [
+              131,
+              131
+            ],
+            "path": "guile-1.3.4/libguile/strop.c"
+          },
+          "numerator": 6,
+          "rate": 0.17142857142857143
+        }
+      }
+    },
+    "blocks2008": {
+      "admitted_functions": 13,
+      "counts": {
+        "blank_lines": 31,
+        "code_tokens": 813,
+        "comment_words": 9,
+        "comments": 2,
+        "first_tab": 2,
+        "identifier_occurrences": 232,
+        "indented_lines": 104,
+        "interior_lines": 135,
+        "line_comments": 2,
+        "lower_camel_names": 6,
+        "nonblank_lines": 104,
+        "nonempty_comments": 2,
+        "terminal_punctuation": 2,
+        "underscore_names": 67
+      },
+      "rates": {
+        "blank_interior_lines": {
+          "denominator": 135,
+          "first_positive_numerator_example": {
+            "file_sha256": "f1cd47a71efd5d408321d03b0a02f3515c67c6d9d72a33076a0be1444f17dec0",
+            "lines": [
+              358,
+              358
+            ],
+            "path": "fltk-1.1.9/test/blocks.cxx"
+          },
+          "numerator": 31,
+          "rate": 0.22962962962962963
+        },
+        "comment_ends_sentence_punctuation": {
+          "denominator": 2,
+          "first_positive_numerator_example": {
+            "file_sha256": "f1cd47a71efd5d408321d03b0a02f3515c67c6d9d72a33076a0be1444f17dec0",
+            "lines": [
+              580,
+              580
+            ],
+            "path": "fltk-1.1.9/test/blocks.cxx"
+          },
+          "numerator": 2,
+          "rate": 1.0
+        },
+        "comments_per_100_code_tokens": {
+          "denominator": 813,
+          "first_positive_numerator_example": {
+            "file_sha256": "f1cd47a71efd5d408321d03b0a02f3515c67c6d9d72a33076a0be1444f17dec0",
+            "lines": [
+              580,
+              580
+            ],
+            "path": "fltk-1.1.9/test/blocks.cxx"
+          },
+          "numerator": 2,
+          "rate": 0.24600246002460024
+        },
+        "identifiers_containing_underscore": {
+          "denominator": 232,
+          "first_positive_numerator_example": {
+            "file_sha256": "f1cd47a71efd5d408321d03b0a02f3515c67c6d9d72a33076a0be1444f17dec0",
+            "lines": [
+              355,
+              355
+            ],
+            "path": "fltk-1.1.9/test/blocks.cxx"
+          },
+          "numerator": 67,
+          "rate": 0.28879310344827586
+        },
+        "identifiers_lower_camel": {
+          "denominator": 232,
+          "first_positive_numerator_example": {
+            "file_sha256": "f1cd47a71efd5d408321d03b0a02f3515c67c6d9d72a33076a0be1444f17dec0",
+            "lines": [
+              359,
+              359
+            ],
+            "path": "fltk-1.1.9/test/blocks.cxx"
+          },
+          "numerator": 6,
+          "rate": 0.02586206896551724
+        },
+        "indent_starts_tab": {
+          "denominator": 104,
+          "first_positive_numerator_example": {
+            "file_sha256": "f1cd47a71efd5d408321d03b0a02f3515c67c6d9d72a33076a0be1444f17dec0",
+            "lines": [
+              493,
+              493
+            ],
+            "path": "fltk-1.1.9/test/blocks.cxx"
+          },
+          "numerator": 2,
+          "rate": 0.019230769230769232
+        },
+        "line_comment_share": {
+          "denominator": 2,
+          "first_positive_numerator_example": {
+            "file_sha256": "f1cd47a71efd5d408321d03b0a02f3515c67c6d9d72a33076a0be1444f17dec0",
+            "lines": [
+              580,
+              580
+            ],
+            "path": "fltk-1.1.9/test/blocks.cxx"
+          },
+          "numerator": 2,
+          "rate": 1.0
+        },
+        "mean_words_per_comment": {
+          "denominator": 2,
+          "first_positive_numerator_example": {
+            "file_sha256": "f1cd47a71efd5d408321d03b0a02f3515c67c6d9d72a33076a0be1444f17dec0",
+            "lines": [
+              580,
+              580
+            ],
+            "path": "fltk-1.1.9/test/blocks.cxx"
+          },
+          "numerator": 9,
+          "rate": 4.5
+        },
+        "trailing_horizontal_space": {
+          "denominator": 104,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      }
+    },
+    "cagney-frysk": {
+      "admitted_functions": 8,
+      "counts": {
+        "blank_lines": 4,
+        "code_tokens": 425,
+        "comment_words": 77,
+        "comments": 10,
+        "first_tab": 2,
+        "identifier_occurrences": 129,
+        "indented_lines": 59,
+        "interior_lines": 63,
+        "line_comments": 10,
+        "lower_camel_names": 7,
+        "nonblank_lines": 59,
+        "nonempty_comments": 10,
+        "terminal_punctuation": 3,
+        "underscore_names": 33
+      },
+      "rates": {
+        "blank_interior_lines": {
+          "denominator": 63,
+          "first_positive_numerator_example": {
+            "file_sha256": "cf387ce1157dc970d6a6036366ca218a30590973c2270ac10c19f1592bf0485b",
+            "lines": [
+              77,
+              77
+            ],
+            "path": "frysk-0.4/frysk-sys/frysk/sys/proc/cni/CmdLineBuilder.cxx"
+          },
+          "numerator": 4,
+          "rate": 0.06349206349206349
+        },
+        "comment_ends_sentence_punctuation": {
+          "denominator": 10,
+          "first_positive_numerator_example": {
+            "file_sha256": "0422691dcadd1a530f8c7b6b36948dfbe8e9457d9a41a32729cf34646061e857",
+            "lines": [
+              61,
+              61
+            ],
+            "path": "frysk-0.4/frysk-sys/frysk/sys/proc/cni/Exe.cxx"
+          },
+          "numerator": 3,
+          "rate": 0.3
+        },
+        "comments_per_100_code_tokens": {
+          "denominator": 425,
+          "first_positive_numerator_example": {
+            "file_sha256": "0422691dcadd1a530f8c7b6b36948dfbe8e9457d9a41a32729cf34646061e857",
+            "lines": [
+              58,
+              58
+            ],
+            "path": "frysk-0.4/frysk-sys/frysk/sys/proc/cni/Exe.cxx"
+          },
+          "numerator": 10,
+          "rate": 2.3529411764705883
+        },
+        "identifiers_containing_underscore": {
+          "denominator": 129,
+          "first_positive_numerator_example": {
+            "file_sha256": "0422691dcadd1a530f8c7b6b36948dfbe8e9457d9a41a32729cf34646061e857",
+            "lines": [
+              53,
+              53
+            ],
+            "path": "frysk-0.4/frysk-sys/frysk/sys/proc/cni/Exe.cxx"
+          },
+          "numerator": 33,
+          "rate": 0.2558139534883721
+        },
+        "identifiers_lower_camel": {
+          "denominator": 129,
+          "first_positive_numerator_example": {
+            "file_sha256": "cf387ce1157dc970d6a6036366ca218a30590973c2270ac10c19f1592bf0485b",
+            "lines": [
+              50,
+              50
+            ],
+            "path": "frysk-0.4/frysk-sys/frysk/sys/proc/cni/CmdLineBuilder.cxx"
+          },
+          "numerator": 7,
+          "rate": 0.05426356589147287
+        },
+        "indent_starts_tab": {
+          "denominator": 59,
+          "first_positive_numerator_example": {
+            "file_sha256": "cf387ce1157dc970d6a6036366ca218a30590973c2270ac10c19f1592bf0485b",
+            "lines": [
+              66,
+              66
+            ],
+            "path": "frysk-0.4/frysk-sys/frysk/sys/proc/cni/CmdLineBuilder.cxx"
+          },
+          "numerator": 2,
+          "rate": 0.03389830508474576
+        },
+        "line_comment_share": {
+          "denominator": 10,
+          "first_positive_numerator_example": {
+            "file_sha256": "0422691dcadd1a530f8c7b6b36948dfbe8e9457d9a41a32729cf34646061e857",
+            "lines": [
+              58,
+              58
+            ],
+            "path": "frysk-0.4/frysk-sys/frysk/sys/proc/cni/Exe.cxx"
+          },
+          "numerator": 10,
+          "rate": 1.0
+        },
+        "mean_words_per_comment": {
+          "denominator": 10,
+          "first_positive_numerator_example": {
+            "file_sha256": "0422691dcadd1a530f8c7b6b36948dfbe8e9457d9a41a32729cf34646061e857",
+            "lines": [
+              58,
+              58
+            ],
+            "path": "frysk-0.4/frysk-sys/frysk/sys/proc/cni/Exe.cxx"
+          },
+          "numerator": 77,
+          "rate": 7.7
+        },
+        "trailing_horizontal_space": {
+          "denominator": 59,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      }
+    },
+    "cagney-psim": {
+      "admitted_functions": 17,
+      "counts": {
+        "blank_lines": 13,
+        "code_tokens": 2913,
+        "comment_words": 93,
+        "comments": 30,
+        "first_tab": 85,
+        "identifier_occurrences": 945,
+        "indented_lines": 430,
+        "interior_lines": 443,
+        "nonblank_lines": 430,
+        "nonempty_comments": 30,
+        "trailing_space": 2,
+        "underscore_names": 318
+      },
+      "rates": {
+        "blank_interior_lines": {
+          "denominator": 443,
+          "first_positive_numerator_example": {
+            "file_sha256": "3fbe462591c44ef1771c4ebc0a16c4a4b54319a6a064a84c63125226013b68c8",
+            "lines": [
+              407,
+              407
+            ],
+            "path": "gdb-5.0/sim/ppc/hw_ide.c"
+          },
+          "numerator": 13,
+          "rate": 0.029345372460496615
+        },
+        "comment_ends_sentence_punctuation": {
+          "denominator": 30,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "comments_per_100_code_tokens": {
+          "denominator": 2913,
+          "first_positive_numerator_example": {
+            "file_sha256": "3fbe462591c44ef1771c4ebc0a16c4a4b54319a6a064a84c63125226013b68c8",
+            "lines": [
+              399,
+              399
+            ],
+            "path": "gdb-5.0/sim/ppc/hw_ide.c"
+          },
+          "numerator": 30,
+          "rate": 1.0298661174047374
+        },
+        "identifiers_containing_underscore": {
+          "denominator": 945,
+          "first_positive_numerator_example": {
+            "file_sha256": "3fbe462591c44ef1771c4ebc0a16c4a4b54319a6a064a84c63125226013b68c8",
+            "lines": [
+              201,
+              201
+            ],
+            "path": "gdb-5.0/sim/ppc/hw_ide.c"
+          },
+          "numerator": 318,
+          "rate": 0.33650793650793653
+        },
+        "identifiers_lower_camel": {
+          "denominator": 945,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "indent_starts_tab": {
+          "denominator": 430,
+          "first_positive_numerator_example": {
+            "file_sha256": "3fbe462591c44ef1771c4ebc0a16c4a4b54319a6a064a84c63125226013b68c8",
+            "lines": [
+              279,
+              279
+            ],
+            "path": "gdb-5.0/sim/ppc/hw_ide.c"
+          },
+          "numerator": 85,
+          "rate": 0.19767441860465115
+        },
+        "line_comment_share": {
+          "denominator": 30,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "mean_words_per_comment": {
+          "denominator": 30,
+          "first_positive_numerator_example": {
+            "file_sha256": "3fbe462591c44ef1771c4ebc0a16c4a4b54319a6a064a84c63125226013b68c8",
+            "lines": [
+              399,
+              399
+            ],
+            "path": "gdb-5.0/sim/ppc/hw_ide.c"
+          },
+          "numerator": 93,
+          "rate": 3.1
+        },
+        "trailing_horizontal_space": {
+          "denominator": 430,
+          "first_positive_numerator_example": {
+            "file_sha256": "3fbe462591c44ef1771c4ebc0a16c4a4b54319a6a064a84c63125226013b68c8",
+            "lines": [
+              300,
+              300
+            ],
+            "path": "gdb-5.0/sim/ppc/hw_ide.c"
+          },
+          "numerator": 2,
+          "rate": 0.004651162790697674
+        }
+      }
+    },
+    "coda1998": {
+      "admitted_functions": 16,
+      "counts": {
+        "blank_lines": 30,
+        "code_tokens": 870,
+        "comment_words": 49,
+        "comments": 9,
+        "first_tab": 186,
+        "identifier_occurrences": 270,
+        "indented_lines": 188,
+        "interior_lines": 218,
+        "nonblank_lines": 188,
+        "nonempty_comments": 9,
+        "terminal_punctuation": 4,
+        "trailing_space": 11,
+        "underscore_names": 53
+      },
+      "rates": {
+        "blank_interior_lines": {
+          "denominator": 218,
+          "first_positive_numerator_example": {
+            "file_sha256": "eabc498c516991ac0cabbd1a88152cd73a4b977f65bf72d4526d817357097663",
+            "lines": [
+              107,
+              107
+            ],
+            "path": "coda-4413c38deab2a5c3ba7f71f47abbc4c62d145c03/kernel-src/vfs/linux21/stats.c"
+          },
+          "numerator": 30,
+          "rate": 0.13761467889908258
+        },
+        "comment_ends_sentence_punctuation": {
+          "denominator": 9,
+          "first_positive_numerator_example": {
+            "file_sha256": "eabc498c516991ac0cabbd1a88152cd73a4b977f65bf72d4526d817357097663",
+            "lines": [
+              244,
+              244
+            ],
+            "path": "coda-4413c38deab2a5c3ba7f71f47abbc4c62d145c03/kernel-src/vfs/linux21/stats.c"
+          },
+          "numerator": 4,
+          "rate": 0.4444444444444444
+        },
+        "comments_per_100_code_tokens": {
+          "denominator": 870,
+          "first_positive_numerator_example": {
+            "file_sha256": "eabc498c516991ac0cabbd1a88152cd73a4b977f65bf72d4526d817357097663",
+            "lines": [
+              108,
+              108
+            ],
+            "path": "coda-4413c38deab2a5c3ba7f71f47abbc4c62d145c03/kernel-src/vfs/linux21/stats.c"
+          },
+          "numerator": 9,
+          "rate": 1.0344827586206897
+        },
+        "identifiers_containing_underscore": {
+          "denominator": 270,
+          "first_positive_numerator_example": {
+            "file_sha256": "eabc498c516991ac0cabbd1a88152cd73a4b977f65bf72d4526d817357097663",
+            "lines": [
+              77,
+              77
+            ],
+            "path": "coda-4413c38deab2a5c3ba7f71f47abbc4c62d145c03/kernel-src/vfs/linux21/stats.c"
+          },
+          "numerator": 53,
+          "rate": 0.1962962962962963
+        },
+        "identifiers_lower_camel": {
+          "denominator": 270,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "indent_starts_tab": {
+          "denominator": 188,
+          "first_positive_numerator_example": {
+            "file_sha256": "eabc498c516991ac0cabbd1a88152cd73a4b977f65bf72d4526d817357097663",
+            "lines": [
+              77,
+              77
+            ],
+            "path": "coda-4413c38deab2a5c3ba7f71f47abbc4c62d145c03/kernel-src/vfs/linux21/stats.c"
+          },
+          "numerator": 186,
+          "rate": 0.9893617021276596
+        },
+        "line_comment_share": {
+          "denominator": 9,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "mean_words_per_comment": {
+          "denominator": 9,
+          "first_positive_numerator_example": {
+            "file_sha256": "eabc498c516991ac0cabbd1a88152cd73a4b977f65bf72d4526d817357097663",
+            "lines": [
+              108,
+              108
+            ],
+            "path": "coda-4413c38deab2a5c3ba7f71f47abbc4c62d145c03/kernel-src/vfs/linux21/stats.c"
+          },
+          "numerator": 49,
+          "rate": 5.444444444444445
+        },
+        "trailing_horizontal_space": {
+          "denominator": 188,
+          "first_positive_numerator_example": {
+            "file_sha256": "eabc498c516991ac0cabbd1a88152cd73a4b977f65bf72d4526d817357097663",
+            "lines": [
+              316,
+              316
+            ],
+            "path": "coda-4413c38deab2a5c3ba7f71f47abbc4c62d145c03/kernel-src/vfs/linux21/stats.c"
+          },
+          "numerator": 11,
+          "rate": 0.05851063829787234
+        }
+      }
+    },
+    "demaille-a2ps": {
+      "admitted_functions": 1,
+      "counts": {
+        "code_tokens": 27,
+        "first_tab": 1,
+        "identifier_occurrences": 8,
+        "indented_lines": 4,
+        "interior_lines": 4,
+        "nonblank_lines": 4,
+        "underscore_names": 2
+      },
+      "rates": {
+        "blank_interior_lines": {
+          "denominator": 4,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "comment_ends_sentence_punctuation": {
+          "denominator": 0,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": null
+        },
+        "comments_per_100_code_tokens": {
+          "denominator": 27,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "identifiers_containing_underscore": {
+          "denominator": 8,
+          "first_positive_numerator_example": {
+            "file_sha256": "856733998e2126ae7424eef1367f5b1c98b225acc96b472072bc1c0f630a3d92",
+            "lines": [
+              193,
+              193
+            ],
+            "path": "a2ps-4.12/lib/prolog.c"
+          },
+          "numerator": 2,
+          "rate": 0.25
+        },
+        "identifiers_lower_camel": {
+          "denominator": 8,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "indent_starts_tab": {
+          "denominator": 4,
+          "first_positive_numerator_example": {
+            "file_sha256": "856733998e2126ae7424eef1367f5b1c98b225acc96b472072bc1c0f630a3d92",
+            "lines": [
+              194,
+              194
+            ],
+            "path": "a2ps-4.12/lib/prolog.c"
+          },
+          "numerator": 1,
+          "rate": 0.25
+        },
+        "line_comment_share": {
+          "denominator": 0,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": null
+        },
+        "mean_words_per_comment": {
+          "denominator": 0,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": null
+        },
+        "trailing_horizontal_space": {
+          "denominator": 4,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      }
+    },
+    "demaille-vaucanson": {
+      "admitted_functions": 1,
+      "counts": {
+        "code_tokens": 12,
+        "identifier_occurrences": 4,
+        "indented_lines": 2,
+        "interior_lines": 2,
+        "nonblank_lines": 2,
+        "underscore_names": 1
+      },
+      "rates": {
+        "blank_interior_lines": {
+          "denominator": 2,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "comment_ends_sentence_punctuation": {
+          "denominator": 0,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": null
+        },
+        "comments_per_100_code_tokens": {
+          "denominator": 12,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "identifiers_containing_underscore": {
+          "denominator": 4,
+          "first_positive_numerator_example": {
+            "file_sha256": "89c0fc6f0b67b5c7e1821b552e884e4ecad8908d18d8911401ed678f324798d2",
+            "lines": [
+              73,
+              73
+            ],
+            "path": "vaucanson-1.3/include/vaucanson/algorithms/isomorph.hxx"
+          },
+          "numerator": 1,
+          "rate": 0.25
+        },
+        "identifiers_lower_camel": {
+          "denominator": 4,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "indent_starts_tab": {
+          "denominator": 2,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "line_comment_share": {
+          "denominator": 0,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": null
+        },
+        "mean_words_per_comment": {
+          "denominator": 0,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": null
+        },
+        "trailing_horizontal_space": {
+          "denominator": 2,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      }
+    },
+    "gfx-grobgeld-fribidi": {
+      "admitted_functions": 2,
+      "counts": {
+        "blank_lines": 12,
+        "code_tokens": 372,
+        "comment_words": 89,
+        "comments": 14,
+        "first_tab": 61,
+        "identifier_occurrences": 113,
+        "indented_lines": 98,
+        "interior_lines": 110,
+        "nonblank_lines": 98,
+        "nonempty_comments": 14,
+        "terminal_punctuation": 4,
+        "trailing_space": 2,
+        "underscore_names": 90
+      },
+      "rates": {
+        "blank_interior_lines": {
+          "denominator": 110,
+          "first_positive_numerator_example": {
+            "file_sha256": "7abd62a8c78e42d77e98adadf66189a694cc517d50210ddd1dce683cb59fb7d5",
+            "lines": [
+              132,
+              132
+            ],
+            "path": "fribidi-0.1.15/fribidi_utils.c"
+          },
+          "numerator": 12,
+          "rate": 0.10909090909090909
+        },
+        "comment_ends_sentence_punctuation": {
+          "denominator": 14,
+          "first_positive_numerator_example": {
+            "file_sha256": "7abd62a8c78e42d77e98adadf66189a694cc517d50210ddd1dce683cb59fb7d5",
+            "lines": [
+              250,
+              250
+            ],
+            "path": "fribidi-0.1.15/fribidi_utils.c"
+          },
+          "numerator": 4,
+          "rate": 0.2857142857142857
+        },
+        "comments_per_100_code_tokens": {
+          "denominator": 372,
+          "first_positive_numerator_example": {
+            "file_sha256": "7abd62a8c78e42d77e98adadf66189a694cc517d50210ddd1dce683cb59fb7d5",
+            "lines": [
+              133,
+              133
+            ],
+            "path": "fribidi-0.1.15/fribidi_utils.c"
+          },
+          "numerator": 14,
+          "rate": 3.763440860215054
+        },
+        "identifiers_containing_underscore": {
+          "denominator": 113,
+          "first_positive_numerator_example": {
+            "file_sha256": "7abd62a8c78e42d77e98adadf66189a694cc517d50210ddd1dce683cb59fb7d5",
+            "lines": [
+              131,
+              131
+            ],
+            "path": "fribidi-0.1.15/fribidi_utils.c"
+          },
+          "numerator": 90,
+          "rate": 0.7964601769911505
+        },
+        "identifiers_lower_camel": {
+          "denominator": 113,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "indent_starts_tab": {
+          "denominator": 98,
+          "first_positive_numerator_example": {
+            "file_sha256": "7abd62a8c78e42d77e98adadf66189a694cc517d50210ddd1dce683cb59fb7d5",
+            "lines": [
+              136,
+              136
+            ],
+            "path": "fribidi-0.1.15/fribidi_utils.c"
+          },
+          "numerator": 61,
+          "rate": 0.6224489795918368
+        },
+        "line_comment_share": {
+          "denominator": 14,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "mean_words_per_comment": {
+          "denominator": 14,
+          "first_positive_numerator_example": {
+            "file_sha256": "7abd62a8c78e42d77e98adadf66189a694cc517d50210ddd1dce683cb59fb7d5",
+            "lines": [
+              133,
+              133
+            ],
+            "path": "fribidi-0.1.15/fribidi_utils.c"
+          },
+          "numerator": 89,
+          "rate": 6.357142857142857
+        },
+        "trailing_horizontal_space": {
+          "denominator": 98,
+          "first_positive_numerator_example": {
+            "file_sha256": "7abd62a8c78e42d77e98adadf66189a694cc517d50210ddd1dce683cb59fb7d5",
+            "lines": [
+              227,
+              227
+            ],
+            "path": "fribidi-0.1.15/fribidi_utils.c"
+          },
+          "numerator": 2,
+          "rate": 0.02040816326530612
+        }
+      }
+    },
+    "gfx-grobgeld-giv": {
+      "admitted_functions": 29,
+      "counts": {
+        "blank_lines": 13,
+        "code_tokens": 1519,
+        "comment_words": 42,
+        "comments": 9,
+        "first_tab": 11,
+        "identifier_occurrences": 499,
+        "indented_lines": 230,
+        "interior_lines": 243,
+        "line_comments": 9,
+        "nonblank_lines": 230,
+        "nonempty_comments": 9,
+        "terminal_punctuation": 1,
+        "trailing_space": 5,
+        "underscore_names": 216
+      },
+      "rates": {
+        "blank_interior_lines": {
+          "denominator": 243,
+          "first_positive_numerator_example": {
+            "file_sha256": "ca180ebc4e34c6ebdb96cb969660274b4f060cba743bca6d7e7ab177dc269520",
+            "lines": [
+              277,
+              277
+            ],
+            "path": "giv-0.9.9/src/GivParser.cc"
+          },
+          "numerator": 13,
+          "rate": 0.053497942386831275
+        },
+        "comment_ends_sentence_punctuation": {
+          "denominator": 9,
+          "first_positive_numerator_example": {
+            "file_sha256": "ca180ebc4e34c6ebdb96cb969660274b4f060cba743bca6d7e7ab177dc269520",
+            "lines": [
+              747,
+              747
+            ],
+            "path": "giv-0.9.9/src/GivParser.cc"
+          },
+          "numerator": 1,
+          "rate": 0.1111111111111111
+        },
+        "comments_per_100_code_tokens": {
+          "denominator": 1519,
+          "first_positive_numerator_example": {
+            "file_sha256": "ca180ebc4e34c6ebdb96cb969660274b4f060cba743bca6d7e7ab177dc269520",
+            "lines": [
+              747,
+              747
+            ],
+            "path": "giv-0.9.9/src/GivParser.cc"
+          },
+          "numerator": 9,
+          "rate": 0.5924950625411455
+        },
+        "identifiers_containing_underscore": {
+          "denominator": 499,
+          "first_positive_numerator_example": {
+            "file_sha256": "ca180ebc4e34c6ebdb96cb969660274b4f060cba743bca6d7e7ab177dc269520",
+            "lines": [
+              72,
+              72
+            ],
+            "path": "giv-0.9.9/src/GivParser.cc"
+          },
+          "numerator": 216,
+          "rate": 0.43286573146292584
+        },
+        "identifiers_lower_camel": {
+          "denominator": 499,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "indent_starts_tab": {
+          "denominator": 230,
+          "first_positive_numerator_example": {
+            "file_sha256": "ca180ebc4e34c6ebdb96cb969660274b4f060cba743bca6d7e7ab177dc269520",
+            "lines": [
+              160,
+              160
+            ],
+            "path": "giv-0.9.9/src/GivParser.cc"
+          },
+          "numerator": 11,
+          "rate": 0.04782608695652174
+        },
+        "line_comment_share": {
+          "denominator": 9,
+          "first_positive_numerator_example": {
+            "file_sha256": "ca180ebc4e34c6ebdb96cb969660274b4f060cba743bca6d7e7ab177dc269520",
+            "lines": [
+              747,
+              747
+            ],
+            "path": "giv-0.9.9/src/GivParser.cc"
+          },
+          "numerator": 9,
+          "rate": 1.0
+        },
+        "mean_words_per_comment": {
+          "denominator": 9,
+          "first_positive_numerator_example": {
+            "file_sha256": "ca180ebc4e34c6ebdb96cb969660274b4f060cba743bca6d7e7ab177dc269520",
+            "lines": [
+              747,
+              747
+            ],
+            "path": "giv-0.9.9/src/GivParser.cc"
+          },
+          "numerator": 42,
+          "rate": 4.666666666666667
+        },
+        "trailing_horizontal_space": {
+          "denominator": 230,
+          "first_positive_numerator_example": {
+            "file_sha256": "1c659330fb7112b3254e71f43169e7d7d24acbc429a38207ec03a66a0a097f1a",
+            "lines": [
+              88,
+              88
+            ],
+            "path": "giv-0.9.9/src/GivPainterCairo.cc"
+          },
+          "numerator": 5,
+          "rate": 0.021739130434782608
+        }
+      }
+    },
+    "gnomecc1998": {
+      "admitted_functions": 10,
+      "counts": {
+        "blank_lines": 15,
+        "code_tokens": 805,
+        "comment_words": 72,
+        "comments": 12,
+        "first_tab": 9,
+        "identifier_occurrences": 258,
+        "indented_lines": 125,
+        "interior_lines": 140,
+        "nonblank_lines": 125,
+        "nonempty_comments": 12,
+        "terminal_punctuation": 8,
+        "trailing_space": 3,
+        "underscore_names": 81
+      },
+      "rates": {
+        "blank_interior_lines": {
+          "denominator": 140,
+          "first_positive_numerator_example": {
+            "file_sha256": "8e73236d7f9333d9b86b6ee673d61e8f2af43b42c8ea8e090147d1f844238528",
+            "lines": [
+              28,
+              28
+            ],
+            "path": "control-center-0.99/control-center/callbacks.c"
+          },
+          "numerator": 15,
+          "rate": 0.10714285714285714
+        },
+        "comment_ends_sentence_punctuation": {
+          "denominator": 12,
+          "first_positive_numerator_example": {
+            "file_sha256": "8e73236d7f9333d9b86b6ee673d61e8f2af43b42c8ea8e090147d1f844238528",
+            "lines": [
+              58,
+              58
+            ],
+            "path": "control-center-0.99/control-center/callbacks.c"
+          },
+          "numerator": 8,
+          "rate": 0.6666666666666666
+        },
+        "comments_per_100_code_tokens": {
+          "denominator": 805,
+          "first_positive_numerator_example": {
+            "file_sha256": "8e73236d7f9333d9b86b6ee673d61e8f2af43b42c8ea8e090147d1f844238528",
+            "lines": [
+              57,
+              57
+            ],
+            "path": "control-center-0.99/control-center/callbacks.c"
+          },
+          "numerator": 12,
+          "rate": 1.4906832298136645
+        },
+        "identifiers_containing_underscore": {
+          "denominator": 258,
+          "first_positive_numerator_example": {
+            "file_sha256": "8e73236d7f9333d9b86b6ee673d61e8f2af43b42c8ea8e090147d1f844238528",
+            "lines": [
+              22,
+              22
+            ],
+            "path": "control-center-0.99/control-center/callbacks.c"
+          },
+          "numerator": 81,
+          "rate": 0.313953488372093
+        },
+        "identifiers_lower_camel": {
+          "denominator": 258,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "indent_starts_tab": {
+          "denominator": 125,
+          "first_positive_numerator_example": {
+            "file_sha256": "8e73236d7f9333d9b86b6ee673d61e8f2af43b42c8ea8e090147d1f844238528",
+            "lines": [
+              63,
+              63
+            ],
+            "path": "control-center-0.99/control-center/callbacks.c"
+          },
+          "numerator": 9,
+          "rate": 0.072
+        },
+        "line_comment_share": {
+          "denominator": 12,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "mean_words_per_comment": {
+          "denominator": 12,
+          "first_positive_numerator_example": {
+            "file_sha256": "8e73236d7f9333d9b86b6ee673d61e8f2af43b42c8ea8e090147d1f844238528",
+            "lines": [
+              57,
+              57
+            ],
+            "path": "control-center-0.99/control-center/callbacks.c"
+          },
+          "numerator": 72,
+          "rate": 6.0
+        },
+        "trailing_horizontal_space": {
+          "denominator": 125,
+          "first_positive_numerator_example": {
+            "file_sha256": "8e73236d7f9333d9b86b6ee673d61e8f2af43b42c8ea8e090147d1f844238528",
+            "lines": [
+              38,
+              38
+            ],
+            "path": "control-center-0.99/control-center/callbacks.c"
+          },
+          "numerator": 3,
+          "rate": 0.024
+        }
+      }
+    },
+    "gtest2009": {
+      "admitted_functions": 12,
+      "counts": {
+        "blank_lines": 10,
+        "code_tokens": 759,
+        "comment_words": 83,
+        "comments": 12,
+        "identifier_occurrences": 171,
+        "indented_lines": 105,
+        "interior_lines": 115,
+        "line_comments": 12,
+        "nonblank_lines": 105,
+        "nonempty_comments": 12,
+        "terminal_punctuation": 6,
+        "underscore_names": 36
+      },
+      "rates": {
+        "blank_interior_lines": {
+          "denominator": 115,
+          "first_positive_numerator_example": {
+            "file_sha256": "1dd8d2b4ef5dcff2a15710d2f570da395be0cf55becb9f38a36d2fa9d50b34ae",
+            "lines": [
+              4429,
+              4429
+            ],
+            "path": "gtest-1.4.0/src/gtest.cc"
+          },
+          "numerator": 10,
+          "rate": 0.08695652173913043
+        },
+        "comment_ends_sentence_punctuation": {
+          "denominator": 12,
+          "first_positive_numerator_example": {
+            "file_sha256": "1dd8d2b4ef5dcff2a15710d2f570da395be0cf55becb9f38a36d2fa9d50b34ae",
+            "lines": [
+              4428,
+              4428
+            ],
+            "path": "gtest-1.4.0/src/gtest.cc"
+          },
+          "numerator": 6,
+          "rate": 0.5
+        },
+        "comments_per_100_code_tokens": {
+          "denominator": 759,
+          "first_positive_numerator_example": {
+            "file_sha256": "1dd8d2b4ef5dcff2a15710d2f570da395be0cf55becb9f38a36d2fa9d50b34ae",
+            "lines": [
+              4428,
+              4428
+            ],
+            "path": "gtest-1.4.0/src/gtest.cc"
+          },
+          "numerator": 12,
+          "rate": 1.5810276679841897
+        },
+        "identifiers_containing_underscore": {
+          "denominator": 171,
+          "first_positive_numerator_example": {
+            "file_sha256": "1dd8d2b4ef5dcff2a15710d2f570da395be0cf55becb9f38a36d2fa9d50b34ae",
+            "lines": [
+              2088,
+              2088
+            ],
+            "path": "gtest-1.4.0/src/gtest.cc"
+          },
+          "numerator": 36,
+          "rate": 0.21052631578947367
+        },
+        "identifiers_lower_camel": {
+          "denominator": 171,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "indent_starts_tab": {
+          "denominator": 105,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "line_comment_share": {
+          "denominator": 12,
+          "first_positive_numerator_example": {
+            "file_sha256": "1dd8d2b4ef5dcff2a15710d2f570da395be0cf55becb9f38a36d2fa9d50b34ae",
+            "lines": [
+              4428,
+              4428
+            ],
+            "path": "gtest-1.4.0/src/gtest.cc"
+          },
+          "numerator": 12,
+          "rate": 1.0
+        },
+        "mean_words_per_comment": {
+          "denominator": 12,
+          "first_positive_numerator_example": {
+            "file_sha256": "1dd8d2b4ef5dcff2a15710d2f570da395be0cf55becb9f38a36d2fa9d50b34ae",
+            "lines": [
+              4428,
+              4428
+            ],
+            "path": "gtest-1.4.0/src/gtest.cc"
+          },
+          "numerator": 83,
+          "rate": 6.916666666666667
+        },
+        "trailing_horizontal_space": {
+          "denominator": 105,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      }
+    },
+    "haible-gperf": {
+      "admitted_functions": 1,
+      "counts": {
+        "code_tokens": 43,
+        "identifier_occurrences": 11,
+        "indented_lines": 7,
+        "interior_lines": 7,
+        "nonblank_lines": 7,
+        "underscore_names": 6
+      },
+      "rates": {
+        "blank_interior_lines": {
+          "denominator": 7,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "comment_ends_sentence_punctuation": {
+          "denominator": 0,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": null
+        },
+        "comments_per_100_code_tokens": {
+          "denominator": 43,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "identifiers_containing_underscore": {
+          "denominator": 11,
+          "first_positive_numerator_example": {
+            "file_sha256": "a2f3fe5bc552580f37c690ac4396a844399d83b02d0b8b93e11ef1e0efc15ab4",
+            "lines": [
+              479,
+              479
+            ],
+            "path": "gperf-3.0.4/src/output.cc"
+          },
+          "numerator": 6,
+          "rate": 0.5454545454545454
+        },
+        "identifiers_lower_camel": {
+          "denominator": 11,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "indent_starts_tab": {
+          "denominator": 7,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "line_comment_share": {
+          "denominator": 0,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": null
+        },
+        "mean_words_per_comment": {
+          "denominator": 0,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": null
+        },
+        "trailing_horizontal_space": {
+          "denominator": 7,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      }
+    },
+    "haible-libiconv": {
+      "admitted_functions": 1,
+      "counts": {
+        "code_tokens": 93,
+        "identifier_occurrences": 21,
+        "indented_lines": 15,
+        "interior_lines": 15,
+        "nonblank_lines": 15,
+        "underscore_names": 5
+      },
+      "rates": {
+        "blank_interior_lines": {
+          "denominator": 15,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "comment_ends_sentence_punctuation": {
+          "denominator": 0,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": null
+        },
+        "comments_per_100_code_tokens": {
+          "denominator": 93,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "identifiers_containing_underscore": {
+          "denominator": 21,
+          "first_positive_numerator_example": {
+            "file_sha256": "9280192d813102b1ba1e20eb0f1845f5a7b7b63f5716910eded78b8da2941cc3",
+            "lines": [
+              441,
+              441
+            ],
+            "path": "libiconv-1.4/src/iconv.c"
+          },
+          "numerator": 5,
+          "rate": 0.23809523809523808
+        },
+        "identifiers_lower_camel": {
+          "denominator": 21,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "indent_starts_tab": {
+          "denominator": 15,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "line_comment_share": {
+          "denominator": 0,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": null
+        },
+        "mean_words_per_comment": {
+          "denominator": 0,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": null
+        },
+        "trailing_horizontal_space": {
+          "denominator": 15,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      }
+    },
+    "janik-beast": {
+      "admitted_functions": 3,
+      "counts": {
+        "code_tokens": 71,
+        "comment_words": 5,
+        "comments": 2,
+        "identifier_occurrences": 19,
+        "indented_lines": 15,
+        "interior_lines": 15,
+        "nonblank_lines": 15,
+        "nonempty_comments": 2,
+        "underscore_names": 8
+      },
+      "rates": {
+        "blank_interior_lines": {
+          "denominator": 15,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "comment_ends_sentence_punctuation": {
+          "denominator": 2,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "comments_per_100_code_tokens": {
+          "denominator": 71,
+          "first_positive_numerator_example": {
+            "file_sha256": "227ee0770d4c143ab53230d562414db16ddcd4b842e33ecbc7f3f7174c26903a",
+            "lines": [
+              80,
+              80
+            ],
+            "path": "beast-0.7.1/plugins/bsequantizer.cc"
+          },
+          "numerator": 2,
+          "rate": 2.816901408450704
+        },
+        "identifiers_containing_underscore": {
+          "denominator": 19,
+          "first_positive_numerator_example": {
+            "file_sha256": "227ee0770d4c143ab53230d562414db16ddcd4b842e33ecbc7f3f7174c26903a",
+            "lines": [
+              74,
+              74
+            ],
+            "path": "beast-0.7.1/plugins/bsequantizer.cc"
+          },
+          "numerator": 8,
+          "rate": 0.42105263157894735
+        },
+        "identifiers_lower_camel": {
+          "denominator": 19,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "indent_starts_tab": {
+          "denominator": 15,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "line_comment_share": {
+          "denominator": 2,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "mean_words_per_comment": {
+          "denominator": 2,
+          "first_positive_numerator_example": {
+            "file_sha256": "227ee0770d4c143ab53230d562414db16ddcd4b842e33ecbc7f3f7174c26903a",
+            "lines": [
+              80,
+              80
+            ],
+            "path": "beast-0.7.1/plugins/bsequantizer.cc"
+          },
+          "numerator": 5,
+          "rate": 2.5
+        },
+        "trailing_horizontal_space": {
+          "denominator": 15,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      }
+    },
+    "janik-glib": {
+      "admitted_functions": 4,
+      "counts": {
+        "blank_lines": 8,
+        "code_tokens": 103,
+        "comment_words": 15,
+        "comments": 1,
+        "identifier_occurrences": 30,
+        "indented_lines": 19,
+        "interior_lines": 27,
+        "nonblank_lines": 19,
+        "nonempty_comments": 1,
+        "terminal_punctuation": 1,
+        "underscore_names": 13
+      },
+      "rates": {
+        "blank_interior_lines": {
+          "denominator": 27,
+          "first_positive_numerator_example": {
+            "file_sha256": "7bcd9d16c6c95e678b6dce079a46a50146b36f5d46d8e17204fe6a2c8d46d14f",
+            "lines": [
+              186,
+              186
+            ],
+            "path": "glib-1.1.12/gmodule/gmodule.c"
+          },
+          "numerator": 8,
+          "rate": 0.2962962962962963
+        },
+        "comment_ends_sentence_punctuation": {
+          "denominator": 1,
+          "first_positive_numerator_example": {
+            "file_sha256": "7af2809cac9c2900d1f2a1ab1d8c39d7aee208eb249cedef3110906310454988",
+            "lines": [
+              84,
+              86
+            ],
+            "path": "glib-1.1.12/gmodule/gmodule-dl.c"
+          },
+          "numerator": 1,
+          "rate": 1.0
+        },
+        "comments_per_100_code_tokens": {
+          "denominator": 103,
+          "first_positive_numerator_example": {
+            "file_sha256": "7af2809cac9c2900d1f2a1ab1d8c39d7aee208eb249cedef3110906310454988",
+            "lines": [
+              84,
+              86
+            ],
+            "path": "glib-1.1.12/gmodule/gmodule-dl.c"
+          },
+          "numerator": 1,
+          "rate": 0.970873786407767
+        },
+        "identifiers_containing_underscore": {
+          "denominator": 30,
+          "first_positive_numerator_example": {
+            "file_sha256": "7bcd9d16c6c95e678b6dce079a46a50146b36f5d46d8e17204fe6a2c8d46d14f",
+            "lines": [
+              185,
+              185
+            ],
+            "path": "glib-1.1.12/gmodule/gmodule.c"
+          },
+          "numerator": 13,
+          "rate": 0.43333333333333335
+        },
+        "identifiers_lower_camel": {
+          "denominator": 30,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "indent_starts_tab": {
+          "denominator": 19,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "line_comment_share": {
+          "denominator": 1,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "mean_words_per_comment": {
+          "denominator": 1,
+          "first_positive_numerator_example": {
+            "file_sha256": "7af2809cac9c2900d1f2a1ab1d8c39d7aee208eb249cedef3110906310454988",
+            "lines": [
+              84,
+              86
+            ],
+            "path": "glib-1.1.12/gmodule/gmodule-dl.c"
+          },
+          "numerator": 15,
+          "rate": 15.0
+        },
+        "trailing_horizontal_space": {
+          "denominator": 19,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      }
+    },
+    "lukyanov-lftp": {
+      "admitted_functions": 15,
+      "counts": {
+        "code_tokens": 1091,
+        "first_tab": 59,
+        "identifier_occurrences": 312,
+        "indented_lines": 178,
+        "interior_lines": 178,
+        "nonblank_lines": 178,
+        "underscore_names": 69
+      },
+      "rates": {
+        "blank_interior_lines": {
+          "denominator": 178,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "comment_ends_sentence_punctuation": {
+          "denominator": 0,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": null
+        },
+        "comments_per_100_code_tokens": {
+          "denominator": 1091,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "identifiers_containing_underscore": {
+          "denominator": 312,
+          "first_positive_numerator_example": {
+            "file_sha256": "74689023b8db491d76caba6dec7832f071cc7cc6ffef9cbad2d0d95816d4b55c",
+            "lines": [
+              37,
+              37
+            ],
+            "path": "lftp-4.0.6/src/Bencode.cc"
+          },
+          "numerator": 69,
+          "rate": 0.22115384615384615
+        },
+        "identifiers_lower_camel": {
+          "denominator": 312,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "indent_starts_tab": {
+          "denominator": 178,
+          "first_positive_numerator_example": {
+            "file_sha256": "74689023b8db491d76caba6dec7832f071cc7cc6ffef9cbad2d0d95816d4b55c",
+            "lines": [
+              57,
+              57
+            ],
+            "path": "lftp-4.0.6/src/Bencode.cc"
+          },
+          "numerator": 59,
+          "rate": 0.33146067415730335
+        },
+        "line_comment_share": {
+          "denominator": 0,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": null
+        },
+        "mean_words_per_comment": {
+          "denominator": 0,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": null
+        },
+        "trailing_horizontal_space": {
+          "denominator": 178,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      }
+    },
+    "lukyanov-xrus": {
+      "admitted_functions": 14,
+      "counts": {
+        "blank_lines": 5,
+        "code_tokens": 746,
+        "identifier_occurrences": 209,
+        "indented_lines": 129,
+        "interior_lines": 134,
+        "lower_camel_names": 7,
+        "nonblank_lines": 129,
+        "underscore_names": 17
+      },
+      "rates": {
+        "blank_interior_lines": {
+          "denominator": 134,
+          "first_positive_numerator_example": {
+            "file_sha256": "96bc4a3122a02bb2fb6030e4610338057907f1666750380a9eb8c9c562e05a27",
+            "lines": [
+              24,
+              24
+            ],
+            "path": "xruskb-1.10.0.orig/keycomb.c"
+          },
+          "numerator": 5,
+          "rate": 0.03731343283582089
+        },
+        "comment_ends_sentence_punctuation": {
+          "denominator": 0,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": null
+        },
+        "comments_per_100_code_tokens": {
+          "denominator": 746,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "identifiers_containing_underscore": {
+          "denominator": 209,
+          "first_positive_numerator_example": {
+            "file_sha256": "c1a148dad94953cb4789ea93faf24beec33d270f8631ac6e8d82db4111afb0b3",
+            "lines": [
+              23,
+              23
+            ],
+            "path": "xruskb-1.10.0.orig/kbdstate.c"
+          },
+          "numerator": 17,
+          "rate": 0.08133971291866028
+        },
+        "identifiers_lower_camel": {
+          "denominator": 209,
+          "first_positive_numerator_example": {
+            "file_sha256": "96bc4a3122a02bb2fb6030e4610338057907f1666750380a9eb8c9c562e05a27",
+            "lines": [
+              75,
+              75
+            ],
+            "path": "xruskb-1.10.0.orig/keycomb.c"
+          },
+          "numerator": 7,
+          "rate": 0.03349282296650718
+        },
+        "indent_starts_tab": {
+          "denominator": 129,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "line_comment_share": {
+          "denominator": 0,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": null
+        },
+        "mean_words_per_comment": {
+          "denominator": 0,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": null
+        },
+        "trailing_horizontal_space": {
+          "denominator": 129,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      }
+    },
+    "mc1996": {
+      "admitted_functions": 3,
+      "counts": {
+        "blank_lines": 5,
+        "code_tokens": 204,
+        "comment_words": 2,
+        "comments": 1,
+        "first_tab": 22,
+        "identifier_occurrences": 62,
+        "indented_lines": 38,
+        "interior_lines": 43,
+        "nonblank_lines": 38,
+        "nonempty_comments": 1,
+        "underscore_names": 22
+      },
+      "rates": {
+        "blank_interior_lines": {
+          "denominator": 43,
+          "first_positive_numerator_example": {
+            "file_sha256": "9c4b6755505d57719368a95f04262f2a59f90f4084969a7ac34e399fe8f4f53c",
+            "lines": [
+              393,
+              393
+            ],
+            "path": "mc-3.2.1/src/dlg.c"
+          },
+          "numerator": 5,
+          "rate": 0.11627906976744186
+        },
+        "comment_ends_sentence_punctuation": {
+          "denominator": 1,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "comments_per_100_code_tokens": {
+          "denominator": 204,
+          "first_positive_numerator_example": {
+            "file_sha256": "54fbe599de8e3ffaee8d905856375a488b56b139fb259c2133b4f5e4dc85b5fa",
+            "lines": [
+              603,
+              603
+            ],
+            "path": "mc-3.2.1/src/key.c"
+          },
+          "numerator": 1,
+          "rate": 0.49019607843137253
+        },
+        "identifiers_containing_underscore": {
+          "denominator": 62,
+          "first_positive_numerator_example": {
+            "file_sha256": "9c4b6755505d57719368a95f04262f2a59f90f4084969a7ac34e399fe8f4f53c",
+            "lines": [
+              391,
+              391
+            ],
+            "path": "mc-3.2.1/src/dlg.c"
+          },
+          "numerator": 22,
+          "rate": 0.3548387096774194
+        },
+        "identifiers_lower_camel": {
+          "denominator": 62,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "indent_starts_tab": {
+          "denominator": 38,
+          "first_positive_numerator_example": {
+            "file_sha256": "9c4b6755505d57719368a95f04262f2a59f90f4084969a7ac34e399fe8f4f53c",
+            "lines": [
+              395,
+              395
+            ],
+            "path": "mc-3.2.1/src/dlg.c"
+          },
+          "numerator": 22,
+          "rate": 0.5789473684210527
+        },
+        "line_comment_share": {
+          "denominator": 1,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "mean_words_per_comment": {
+          "denominator": 1,
+          "first_positive_numerator_example": {
+            "file_sha256": "54fbe599de8e3ffaee8d905856375a488b56b139fb259c2133b4f5e4dc85b5fa",
+            "lines": [
+              603,
+              603
+            ],
+            "path": "mc-3.2.1/src/key.c"
+          },
+          "numerator": 2,
+          "rate": 2.0
+        },
+        "trailing_horizontal_space": {
+          "denominator": 38,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      }
+    },
+    "miller-aegis": {
+      "admitted_functions": 4,
+      "counts": {
+        "blank_lines": 7,
+        "code_tokens": 531,
+        "comment_words": 36,
+        "comments": 1,
+        "first_tab": 94,
+        "identifier_occurrences": 92,
+        "indented_lines": 94,
+        "interior_lines": 101,
+        "nonblank_lines": 94,
+        "nonempty_comments": 1,
+        "terminal_punctuation": 1,
+        "trailing_space": 3,
+        "underscore_names": 18
+      },
+      "rates": {
+        "blank_interior_lines": {
+          "denominator": 101,
+          "first_positive_numerator_example": {
+            "file_sha256": "28c7c305cc5409966c34af39a8bc99918aeb2dfaa9b18c8e889a1a638347f7b7",
+            "lines": [
+              41,
+              41
+            ],
+            "path": "aegis-3.20/aedist/header.c"
+          },
+          "numerator": 7,
+          "rate": 0.06930693069306931
+        },
+        "comment_ends_sentence_punctuation": {
+          "denominator": 1,
+          "first_positive_numerator_example": {
+            "file_sha256": "28c7c305cc5409966c34af39a8bc99918aeb2dfaa9b18c8e889a1a638347f7b7",
+            "lines": [
+              129,
+              134
+            ],
+            "path": "aegis-3.20/aedist/header.c"
+          },
+          "numerator": 1,
+          "rate": 1.0
+        },
+        "comments_per_100_code_tokens": {
+          "denominator": 531,
+          "first_positive_numerator_example": {
+            "file_sha256": "28c7c305cc5409966c34af39a8bc99918aeb2dfaa9b18c8e889a1a638347f7b7",
+            "lines": [
+              129,
+              134
+            ],
+            "path": "aegis-3.20/aedist/header.c"
+          },
+          "numerator": 1,
+          "rate": 0.18832391713747645
+        },
+        "identifiers_containing_underscore": {
+          "denominator": 92,
+          "first_positive_numerator_example": {
+            "file_sha256": "28c7c305cc5409966c34af39a8bc99918aeb2dfaa9b18c8e889a1a638347f7b7",
+            "lines": [
+              40,
+              40
+            ],
+            "path": "aegis-3.20/aedist/header.c"
+          },
+          "numerator": 18,
+          "rate": 0.1956521739130435
+        },
+        "identifiers_lower_camel": {
+          "denominator": 92,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "indent_starts_tab": {
+          "denominator": 94,
+          "first_positive_numerator_example": {
+            "file_sha256": "28c7c305cc5409966c34af39a8bc99918aeb2dfaa9b18c8e889a1a638347f7b7",
+            "lines": [
+              40,
+              40
+            ],
+            "path": "aegis-3.20/aedist/header.c"
+          },
+          "numerator": 94,
+          "rate": 1.0
+        },
+        "line_comment_share": {
+          "denominator": 1,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "mean_words_per_comment": {
+          "denominator": 1,
+          "first_positive_numerator_example": {
+            "file_sha256": "28c7c305cc5409966c34af39a8bc99918aeb2dfaa9b18c8e889a1a638347f7b7",
+            "lines": [
+              129,
+              134
+            ],
+            "path": "aegis-3.20/aedist/header.c"
+          },
+          "numerator": 36,
+          "rate": 36.0
+        },
+        "trailing_horizontal_space": {
+          "denominator": 94,
+          "first_positive_numerator_example": {
+            "file_sha256": "28c7c305cc5409966c34af39a8bc99918aeb2dfaa9b18c8e889a1a638347f7b7",
+            "lines": [
+              73,
+              73
+            ],
+            "path": "aegis-3.20/aedist/header.c"
+          },
+          "numerator": 3,
+          "rate": 0.031914893617021274
+        }
+      }
+    },
+    "miller-srecord": {
+      "admitted_functions": 12,
+      "counts": {
+        "code_tokens": 109,
+        "comment_words": 2,
+        "comments": 1,
+        "identifier_occurrences": 22,
+        "indented_lines": 13,
+        "interior_lines": 13,
+        "line_comments": 1,
+        "nonblank_lines": 13,
+        "nonempty_comments": 1,
+        "underscore_names": 1
+      },
+      "rates": {
+        "blank_interior_lines": {
+          "denominator": 13,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "comment_ends_sentence_punctuation": {
+          "denominator": 1,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "comments_per_100_code_tokens": {
+          "denominator": 109,
+          "first_positive_numerator_example": {
+            "file_sha256": "919b53f996cda84148ed59e4d19a0c95b36051f15262098a5f75432c68725397",
+            "lines": [
+              36,
+              36
+            ],
+            "path": "srecord-1.39/lib/srec/input/generator/repeat.cc"
+          },
+          "numerator": 1,
+          "rate": 0.9174311926605505
+        },
+        "identifiers_containing_underscore": {
+          "denominator": 22,
+          "first_positive_numerator_example": {
+            "file_sha256": "919b53f996cda84148ed59e4d19a0c95b36051f15262098a5f75432c68725397",
+            "lines": [
+              39,
+              39
+            ],
+            "path": "srecord-1.39/lib/srec/input/generator/repeat.cc"
+          },
+          "numerator": 1,
+          "rate": 0.045454545454545456
+        },
+        "identifiers_lower_camel": {
+          "denominator": 22,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "indent_starts_tab": {
+          "denominator": 13,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "line_comment_share": {
+          "denominator": 1,
+          "first_positive_numerator_example": {
+            "file_sha256": "919b53f996cda84148ed59e4d19a0c95b36051f15262098a5f75432c68725397",
+            "lines": [
+              36,
+              36
+            ],
+            "path": "srecord-1.39/lib/srec/input/generator/repeat.cc"
+          },
+          "numerator": 1,
+          "rate": 1.0
+        },
+        "mean_words_per_comment": {
+          "denominator": 1,
+          "first_positive_numerator_example": {
+            "file_sha256": "919b53f996cda84148ed59e4d19a0c95b36051f15262098a5f75432c68725397",
+            "lines": [
+              36,
+              36
+            ],
+            "path": "srecord-1.39/lib/srec/input/generator/repeat.cc"
+          },
+          "numerator": 2,
+          "rate": 2.0
+        },
+        "trailing_horizontal_space": {
+          "denominator": 13,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      }
+    },
+    "moon2008": {
+      "admitted_functions": 11,
+      "counts": {
+        "blank_lines": 21,
+        "code_tokens": 464,
+        "comment_words": 12,
+        "comments": 2,
+        "first_tab": 66,
+        "identifier_occurrences": 137,
+        "indented_lines": 68,
+        "interior_lines": 89,
+        "line_comments": 2,
+        "lower_camel_names": 11,
+        "nonblank_lines": 68,
+        "nonempty_comments": 2,
+        "terminal_punctuation": 1,
+        "underscore_names": 39
+      },
+      "rates": {
+        "blank_interior_lines": {
+          "denominator": 89,
+          "first_positive_numerator_example": {
+            "file_sha256": "f12bad74b6b4c2ce44bbe95aa26ca9aaf0190a0b17e60b62f45aaaad7b068cf3",
+            "lines": [
+              32,
+              32
+            ],
+            "path": "moon-0.6/src/xap.cpp"
+          },
+          "numerator": 21,
+          "rate": 0.23595505617977527
+        },
+        "comment_ends_sentence_punctuation": {
+          "denominator": 2,
+          "first_positive_numerator_example": {
+            "file_sha256": "f12bad74b6b4c2ce44bbe95aa26ca9aaf0190a0b17e60b62f45aaaad7b068cf3",
+            "lines": [
+              124,
+              124
+            ],
+            "path": "moon-0.6/src/xap.cpp"
+          },
+          "numerator": 1,
+          "rate": 0.5
+        },
+        "comments_per_100_code_tokens": {
+          "denominator": 464,
+          "first_positive_numerator_example": {
+            "file_sha256": "f12bad74b6b4c2ce44bbe95aa26ca9aaf0190a0b17e60b62f45aaaad7b068cf3",
+            "lines": [
+              116,
+              116
+            ],
+            "path": "moon-0.6/src/xap.cpp"
+          },
+          "numerator": 2,
+          "rate": 0.43103448275862066
+        },
+        "identifiers_containing_underscore": {
+          "denominator": 137,
+          "first_positive_numerator_example": {
+            "file_sha256": "f12bad74b6b4c2ce44bbe95aa26ca9aaf0190a0b17e60b62f45aaaad7b068cf3",
+            "lines": [
+              31,
+              31
+            ],
+            "path": "moon-0.6/src/xap.cpp"
+          },
+          "numerator": 39,
+          "rate": 0.2846715328467153
+        },
+        "identifiers_lower_camel": {
+          "denominator": 137,
+          "first_positive_numerator_example": {
+            "file_sha256": "f12bad74b6b4c2ce44bbe95aa26ca9aaf0190a0b17e60b62f45aaaad7b068cf3",
+            "lines": [
+              37,
+              37
+            ],
+            "path": "moon-0.6/src/xap.cpp"
+          },
+          "numerator": 11,
+          "rate": 0.08029197080291971
+        },
+        "indent_starts_tab": {
+          "denominator": 68,
+          "first_positive_numerator_example": {
+            "file_sha256": "f12bad74b6b4c2ce44bbe95aa26ca9aaf0190a0b17e60b62f45aaaad7b068cf3",
+            "lines": [
+              31,
+              31
+            ],
+            "path": "moon-0.6/src/xap.cpp"
+          },
+          "numerator": 66,
+          "rate": 0.9705882352941176
+        },
+        "line_comment_share": {
+          "denominator": 2,
+          "first_positive_numerator_example": {
+            "file_sha256": "f12bad74b6b4c2ce44bbe95aa26ca9aaf0190a0b17e60b62f45aaaad7b068cf3",
+            "lines": [
+              116,
+              116
+            ],
+            "path": "moon-0.6/src/xap.cpp"
+          },
+          "numerator": 2,
+          "rate": 1.0
+        },
+        "mean_words_per_comment": {
+          "denominator": 2,
+          "first_positive_numerator_example": {
+            "file_sha256": "f12bad74b6b4c2ce44bbe95aa26ca9aaf0190a0b17e60b62f45aaaad7b068cf3",
+            "lines": [
+              116,
+              116
+            ],
+            "path": "moon-0.6/src/xap.cpp"
+          },
+          "numerator": 12,
+          "rate": 6.0
+        },
+        "trailing_horizontal_space": {
+          "denominator": 68,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      }
+    },
+    "net2kiss1999": {
+      "admitted_functions": 3,
+      "counts": {
+        "blank_lines": 7,
+        "code_tokens": 318,
+        "first_tab": 53,
+        "identifier_occurrences": 75,
+        "indented_lines": 53,
+        "interior_lines": 60,
+        "nonblank_lines": 53,
+        "trailing_space": 1,
+        "underscore_names": 10
+      },
+      "rates": {
+        "blank_interior_lines": {
+          "denominator": 60,
+          "first_positive_numerator_example": {
+            "file_sha256": "b052c1d0dfaf1adc14dfa936681aa4e694f8d26469e77f5a2b63e52a09d56652",
+            "lines": [
+              332,
+              332
+            ],
+            "path": "ax25-tools-0.0.5/kiss/net2kiss.c"
+          },
+          "numerator": 7,
+          "rate": 0.11666666666666667
+        },
+        "comment_ends_sentence_punctuation": {
+          "denominator": 0,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": null
+        },
+        "comments_per_100_code_tokens": {
+          "denominator": 318,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "identifiers_containing_underscore": {
+          "denominator": 75,
+          "first_positive_numerator_example": {
+            "file_sha256": "b052c1d0dfaf1adc14dfa936681aa4e694f8d26469e77f5a2b63e52a09d56652",
+            "lines": [
+              328,
+              328
+            ],
+            "path": "ax25-tools-0.0.5/kiss/net2kiss.c"
+          },
+          "numerator": 10,
+          "rate": 0.13333333333333333
+        },
+        "identifiers_lower_camel": {
+          "denominator": 75,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "indent_starts_tab": {
+          "denominator": 53,
+          "first_positive_numerator_example": {
+            "file_sha256": "b052c1d0dfaf1adc14dfa936681aa4e694f8d26469e77f5a2b63e52a09d56652",
+            "lines": [
+              283,
+              283
+            ],
+            "path": "ax25-tools-0.0.5/kiss/net2kiss.c"
+          },
+          "numerator": 53,
+          "rate": 1.0
+        },
+        "line_comment_share": {
+          "denominator": 0,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": null
+        },
+        "mean_words_per_comment": {
+          "denominator": 0,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": null
+        },
+        "trailing_horizontal_space": {
+          "denominator": 53,
+          "first_positive_numerator_example": {
+            "file_sha256": "b052c1d0dfaf1adc14dfa936681aa4e694f8d26469e77f5a2b63e52a09d56652",
+            "lines": [
+              325,
+              325
+            ],
+            "path": "ax25-tools-0.0.5/kiss/net2kiss.c"
+          },
+          "numerator": 1,
+          "rate": 0.018867924528301886
+        }
+      }
+    },
+    "ousterhout-ramcloud": {
+      "admitted_functions": 4,
+      "counts": {
+        "blank_lines": 4,
+        "code_tokens": 662,
+        "comment_words": 193,
+        "comments": 23,
+        "identifier_occurrences": 197,
+        "indented_lines": 123,
+        "interior_lines": 127,
+        "line_comments": 23,
+        "lower_camel_names": 23,
+        "nonblank_lines": 123,
+        "nonempty_comments": 23,
+        "terminal_punctuation": 9,
+        "underscore_names": 11
+      },
+      "rates": {
+        "blank_interior_lines": {
+          "denominator": 127,
+          "first_positive_numerator_example": {
+            "file_sha256": "3b0a9ff2d5a59341a1fa18523620e24a05d5beb1a5587a753deed146e6b1f790",
+            "lines": [
+              226,
+              226
+            ],
+            "path": "TcpTransport2.cc"
+          },
+          "numerator": 4,
+          "rate": 0.031496062992125984
+        },
+        "comment_ends_sentence_punctuation": {
+          "denominator": 23,
+          "first_positive_numerator_example": {
+            "file_sha256": "3b0a9ff2d5a59341a1fa18523620e24a05d5beb1a5587a753deed146e6b1f790",
+            "lines": [
+              240,
+              240
+            ],
+            "path": "TcpTransport2.cc"
+          },
+          "numerator": 9,
+          "rate": 0.391304347826087
+        },
+        "comments_per_100_code_tokens": {
+          "denominator": 662,
+          "first_positive_numerator_example": {
+            "file_sha256": "3b0a9ff2d5a59341a1fa18523620e24a05d5beb1a5587a753deed146e6b1f790",
+            "lines": [
+              236,
+              236
+            ],
+            "path": "TcpTransport2.cc"
+          },
+          "numerator": 23,
+          "rate": 3.474320241691843
+        },
+        "identifiers_containing_underscore": {
+          "denominator": 197,
+          "first_positive_numerator_example": {
+            "file_sha256": "3b0a9ff2d5a59341a1fa18523620e24a05d5beb1a5587a753deed146e6b1f790",
+            "lines": [
+              225,
+              225
+            ],
+            "path": "TcpTransport2.cc"
+          },
+          "numerator": 11,
+          "rate": 0.05583756345177665
+        },
+        "identifiers_lower_camel": {
+          "denominator": 197,
+          "first_positive_numerator_example": {
+            "file_sha256": "3b0a9ff2d5a59341a1fa18523620e24a05d5beb1a5587a753deed146e6b1f790",
+            "lines": [
+              231,
+              231
+            ],
+            "path": "TcpTransport2.cc"
+          },
+          "numerator": 23,
+          "rate": 0.116751269035533
+        },
+        "indent_starts_tab": {
+          "denominator": 123,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "line_comment_share": {
+          "denominator": 23,
+          "first_positive_numerator_example": {
+            "file_sha256": "3b0a9ff2d5a59341a1fa18523620e24a05d5beb1a5587a753deed146e6b1f790",
+            "lines": [
+              236,
+              236
+            ],
+            "path": "TcpTransport2.cc"
+          },
+          "numerator": 23,
+          "rate": 1.0
+        },
+        "mean_words_per_comment": {
+          "denominator": 23,
+          "first_positive_numerator_example": {
+            "file_sha256": "3b0a9ff2d5a59341a1fa18523620e24a05d5beb1a5587a753deed146e6b1f790",
+            "lines": [
+              236,
+              236
+            ],
+            "path": "TcpTransport2.cc"
+          },
+          "numerator": 193,
+          "rate": 8.391304347826088
+        },
+        "trailing_horizontal_space": {
+          "denominator": 123,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      }
+    },
+    "ousterhout-tcl": {
+      "admitted_functions": 1,
+      "counts": {
+        "blank_lines": 2,
+        "code_tokens": 149,
+        "comment_words": 30,
+        "comments": 1,
+        "first_tab": 15,
+        "identifier_occurrences": 44,
+        "indented_lines": 30,
+        "interior_lines": 32,
+        "lower_camel_names": 23,
+        "nonblank_lines": 30,
+        "nonempty_comments": 1,
+        "terminal_punctuation": 1,
+        "underscore_names": 2
+      },
+      "rates": {
+        "blank_interior_lines": {
+          "denominator": 32,
+          "first_positive_numerator_example": {
+            "file_sha256": "49fc598bd6e2b86ee4eab85bbe2282e1875ca66b1b19e4803e5ff54c55592ad3",
+            "lines": [
+              330,
+              330
+            ],
+            "path": "tcl8.0/generic/tclStringObj.c"
+          },
+          "numerator": 2,
+          "rate": 0.0625
+        },
+        "comment_ends_sentence_punctuation": {
+          "denominator": 1,
+          "first_positive_numerator_example": {
+            "file_sha256": "49fc598bd6e2b86ee4eab85bbe2282e1875ca66b1b19e4803e5ff54c55592ad3",
+            "lines": [
+              346,
+              351
+            ],
+            "path": "tcl8.0/generic/tclStringObj.c"
+          },
+          "numerator": 1,
+          "rate": 1.0
+        },
+        "comments_per_100_code_tokens": {
+          "denominator": 149,
+          "first_positive_numerator_example": {
+            "file_sha256": "49fc598bd6e2b86ee4eab85bbe2282e1875ca66b1b19e4803e5ff54c55592ad3",
+            "lines": [
+              346,
+              351
+            ],
+            "path": "tcl8.0/generic/tclStringObj.c"
+          },
+          "numerator": 1,
+          "rate": 0.6711409395973155
+        },
+        "identifiers_containing_underscore": {
+          "denominator": 44,
+          "first_positive_numerator_example": {
+            "file_sha256": "49fc598bd6e2b86ee4eab85bbe2282e1875ca66b1b19e4803e5ff54c55592ad3",
+            "lines": [
+              331,
+              331
+            ],
+            "path": "tcl8.0/generic/tclStringObj.c"
+          },
+          "numerator": 2,
+          "rate": 0.045454545454545456
+        },
+        "identifiers_lower_camel": {
+          "denominator": 44,
+          "first_positive_numerator_example": {
+            "file_sha256": "49fc598bd6e2b86ee4eab85bbe2282e1875ca66b1b19e4803e5ff54c55592ad3",
+            "lines": [
+              329,
+              329
+            ],
+            "path": "tcl8.0/generic/tclStringObj.c"
+          },
+          "numerator": 23,
+          "rate": 0.5227272727272727
+        },
+        "indent_starts_tab": {
+          "denominator": 30,
+          "first_positive_numerator_example": {
+            "file_sha256": "49fc598bd6e2b86ee4eab85bbe2282e1875ca66b1b19e4803e5ff54c55592ad3",
+            "lines": [
+              332,
+              332
+            ],
+            "path": "tcl8.0/generic/tclStringObj.c"
+          },
+          "numerator": 15,
+          "rate": 0.5
+        },
+        "line_comment_share": {
+          "denominator": 1,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "mean_words_per_comment": {
+          "denominator": 1,
+          "first_positive_numerator_example": {
+            "file_sha256": "49fc598bd6e2b86ee4eab85bbe2282e1875ca66b1b19e4803e5ff54c55592ad3",
+            "lines": [
+              346,
+              351
+            ],
+            "path": "tcl8.0/generic/tclStringObj.c"
+          },
+          "numerator": 30,
+          "rate": 30.0
+        },
+        "trailing_horizontal_space": {
+          "denominator": 30,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      }
+    },
+    "parmenter-balsa": {
+      "admitted_functions": 2,
+      "counts": {
+        "blank_lines": 8,
+        "code_tokens": 243,
+        "identifier_occurrences": 91,
+        "indented_lines": 34,
+        "interior_lines": 42,
+        "nonblank_lines": 34,
+        "underscore_names": 42
+      },
+      "rates": {
+        "blank_interior_lines": {
+          "denominator": 42,
+          "first_positive_numerator_example": {
+            "file_sha256": "2993fab770ce2d69899dd8af97d602af06703b4877c1aa177992bc379fa6219d",
+            "lines": [
+              87,
+              87
+            ],
+            "path": "balsa-0.6.0/src/balsa-icons.c"
+          },
+          "numerator": 8,
+          "rate": 0.19047619047619047
+        },
+        "comment_ends_sentence_punctuation": {
+          "denominator": 0,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": null
+        },
+        "comments_per_100_code_tokens": {
+          "denominator": 243,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "identifiers_containing_underscore": {
+          "denominator": 91,
+          "first_positive_numerator_example": {
+            "file_sha256": "2993fab770ce2d69899dd8af97d602af06703b4877c1aa177992bc379fa6219d",
+            "lines": [
+              84,
+              84
+            ],
+            "path": "balsa-0.6.0/src/balsa-icons.c"
+          },
+          "numerator": 42,
+          "rate": 0.46153846153846156
+        },
+        "identifiers_lower_camel": {
+          "denominator": 91,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "indent_starts_tab": {
+          "denominator": 34,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "line_comment_share": {
+          "denominator": 0,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": null
+        },
+        "mean_words_per_comment": {
+          "denominator": 0,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": null
+        },
+        "trailing_horizontal_space": {
+          "denominator": 34,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      }
+    },
+    "parmenter-gecko": {
+      "admitted_functions": 5,
+      "counts": {
+        "code_tokens": 112,
+        "identifier_occurrences": 37,
+        "indented_lines": 9,
+        "interior_lines": 9,
+        "lower_camel_names": 13,
+        "nonblank_lines": 9,
+        "underscore_names": 5
+      },
+      "rates": {
+        "blank_interior_lines": {
+          "denominator": 9,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "comment_ends_sentence_punctuation": {
+          "denominator": 0,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": null
+        },
+        "comments_per_100_code_tokens": {
+          "denominator": 112,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "identifiers_containing_underscore": {
+          "denominator": 37,
+          "first_positive_numerator_example": {
+            "file_sha256": "e758f0439bf7fe752c93f199da2e6ae583ecd9a41c33ced2ff4daea51e5eb3b0",
+            "lines": [
+              58,
+              58
+            ],
+            "path": "nsHTMLCanvasFrame.cpp"
+          },
+          "numerator": 5,
+          "rate": 0.13513513513513514
+        },
+        "identifiers_lower_camel": {
+          "denominator": 37,
+          "first_positive_numerator_example": {
+            "file_sha256": "e758f0439bf7fe752c93f199da2e6ae583ecd9a41c33ced2ff4daea51e5eb3b0",
+            "lines": [
+              58,
+              58
+            ],
+            "path": "nsHTMLCanvasFrame.cpp"
+          },
+          "numerator": 13,
+          "rate": 0.35135135135135137
+        },
+        "indent_starts_tab": {
+          "denominator": 9,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "line_comment_share": {
+          "denominator": 0,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": null
+        },
+        "mean_words_per_comment": {
+          "denominator": 0,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": null
+        },
+        "trailing_horizontal_space": {
+          "denominator": 9,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      }
+    },
+    "poppler2005": {
+      "admitted_functions": 4,
+      "counts": {
+        "blank_lines": 3,
+        "code_tokens": 98,
+        "first_tab": 15,
+        "identifier_occurrences": 29,
+        "indented_lines": 21,
+        "interior_lines": 24,
+        "lower_camel_names": 5,
+        "nonblank_lines": 21
+      },
+      "rates": {
+        "blank_interior_lines": {
+          "denominator": 24,
+          "first_positive_numerator_example": {
+            "file_sha256": "f77c071846a4de3d794a30738ccd714d30d48d4bd861dda00f2bce75d01b6890",
+            "lines": [
+              110,
+              110
+            ],
+            "path": "poppler-da3aac379f07ffedd6078707ec9923800fc0c0a5/poppler/OutputDev.cc"
+          },
+          "numerator": 3,
+          "rate": 0.125
+        },
+        "comment_ends_sentence_punctuation": {
+          "denominator": 0,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": null
+        },
+        "comments_per_100_code_tokens": {
+          "denominator": 98,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "identifiers_containing_underscore": {
+          "denominator": 29,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "identifiers_lower_camel": {
+          "denominator": 29,
+          "first_positive_numerator_example": {
+            "file_sha256": "f77c071846a4de3d794a30738ccd714d30d48d4bd861dda00f2bce75d01b6890",
+            "lines": [
+              108,
+              108
+            ],
+            "path": "poppler-da3aac379f07ffedd6078707ec9923800fc0c0a5/poppler/OutputDev.cc"
+          },
+          "numerator": 5,
+          "rate": 0.1724137931034483
+        },
+        "indent_starts_tab": {
+          "denominator": 21,
+          "first_positive_numerator_example": {
+            "file_sha256": "4ff53eb2bfbb54aff0d0086862f3ee82f71daf7ee38f49b4b9e1078d25134d01",
+            "lines": [
+              24,
+              24
+            ],
+            "path": "poppler-da3aac379f07ffedd6078707ec9923800fc0c0a5/poppler/ProfileData.cc"
+          },
+          "numerator": 15,
+          "rate": 0.7142857142857143
+        },
+        "line_comment_share": {
+          "denominator": 0,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": null
+        },
+        "mean_words_per_comment": {
+          "denominator": 0,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": null
+        },
+        "trailing_horizontal_space": {
+          "denominator": 21,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      }
+    },
+    "sharpen1999": {
+      "admitted_functions": 3,
+      "counts": {
+        "blank_lines": 57,
+        "code_tokens": 1481,
+        "comment_words": 173,
+        "comments": 42,
+        "first_tab": 40,
+        "identifier_occurrences": 427,
+        "indented_lines": 277,
+        "interior_lines": 334,
+        "nonblank_lines": 277,
+        "nonempty_comments": 42,
+        "terminal_punctuation": 19,
+        "underscore_names": 253
+      },
+      "rates": {
+        "blank_interior_lines": {
+          "denominator": 334,
+          "first_positive_numerator_example": {
+            "file_sha256": "d17ce35444341144d60c907e3f179dfb70655f844e0243a5996c3496cff07607",
+            "lines": [
+              406,
+              406
+            ],
+            "path": "gimp-1.0.4/plug-ins/sharpen/sharpen.c"
+          },
+          "numerator": 57,
+          "rate": 0.17065868263473055
+        },
+        "comment_ends_sentence_punctuation": {
+          "denominator": 42,
+          "first_positive_numerator_example": {
+            "file_sha256": "d17ce35444341144d60c907e3f179dfb70655f844e0243a5996c3496cff07607",
+            "lines": [
+              442,
+              444
+            ],
+            "path": "gimp-1.0.4/plug-ins/sharpen/sharpen.c"
+          },
+          "numerator": 19,
+          "rate": 0.4523809523809524
+        },
+        "comments_per_100_code_tokens": {
+          "denominator": 1481,
+          "first_positive_numerator_example": {
+            "file_sha256": "d17ce35444341144d60c907e3f179dfb70655f844e0243a5996c3496cff07607",
+            "lines": [
+              404,
+              404
+            ],
+            "path": "gimp-1.0.4/plug-ins/sharpen/sharpen.c"
+          },
+          "numerator": 42,
+          "rate": 2.835921674544227
+        },
+        "identifiers_containing_underscore": {
+          "denominator": 427,
+          "first_positive_numerator_example": {
+            "file_sha256": "d17ce35444341144d60c907e3f179dfb70655f844e0243a5996c3496cff07607",
+            "lines": [
+              408,
+              408
+            ],
+            "path": "gimp-1.0.4/plug-ins/sharpen/sharpen.c"
+          },
+          "numerator": 253,
+          "rate": 0.5925058548009368
+        },
+        "identifiers_lower_camel": {
+          "denominator": 427,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "indent_starts_tab": {
+          "denominator": 277,
+          "first_positive_numerator_example": {
+            "file_sha256": "d17ce35444341144d60c907e3f179dfb70655f844e0243a5996c3496cff07607",
+            "lines": [
+              405,
+              405
+            ],
+            "path": "gimp-1.0.4/plug-ins/sharpen/sharpen.c"
+          },
+          "numerator": 40,
+          "rate": 0.1444043321299639
+        },
+        "line_comment_share": {
+          "denominator": 42,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "mean_words_per_comment": {
+          "denominator": 42,
+          "first_positive_numerator_example": {
+            "file_sha256": "d17ce35444341144d60c907e3f179dfb70655f844e0243a5996c3496cff07607",
+            "lines": [
+              404,
+              404
+            ],
+            "path": "gimp-1.0.4/plug-ins/sharpen/sharpen.c"
+          },
+          "numerator": 173,
+          "rate": 4.119047619047619
+        },
+        "trailing_horizontal_space": {
+          "denominator": 277,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      }
+    },
+    "survex2000": {
+      "admitted_functions": 11,
+      "counts": {
+        "blank_lines": 21,
+        "code_tokens": 842,
+        "comment_words": 81,
+        "comments": 12,
+        "first_tab": 5,
+        "identifier_occurrences": 233,
+        "indented_lines": 131,
+        "interior_lines": 157,
+        "lower_camel_names": 2,
+        "nonblank_lines": 136,
+        "nonempty_comments": 12,
+        "underscore_names": 23
+      },
+      "rates": {
+        "blank_interior_lines": {
+          "denominator": 157,
+          "first_positive_numerator_example": {
+            "file_sha256": "15dd99189367797430224b3b956f2d6c4607daa4f76e610b5edc26797c2fd18d",
+            "lines": [
+              39,
+              39
+            ],
+            "path": "survex-0.95/src/filename.c"
+          },
+          "numerator": 21,
+          "rate": 0.1337579617834395
+        },
+        "comment_ends_sentence_punctuation": {
+          "denominator": 12,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "comments_per_100_code_tokens": {
+          "denominator": 842,
+          "first_positive_numerator_example": {
+            "file_sha256": "15dd99189367797430224b3b956f2d6c4607daa4f76e610b5edc26797c2fd18d",
+            "lines": [
+              38,
+              38
+            ],
+            "path": "survex-0.95/src/filename.c"
+          },
+          "numerator": 12,
+          "rate": 1.4251781472684086
+        },
+        "identifiers_containing_underscore": {
+          "denominator": 233,
+          "first_positive_numerator_example": {
+            "file_sha256": "15dd99189367797430224b3b956f2d6c4607daa4f76e610b5edc26797c2fd18d",
+            "lines": [
+              52,
+              52
+            ],
+            "path": "survex-0.95/src/filename.c"
+          },
+          "numerator": 23,
+          "rate": 0.09871244635193133
+        },
+        "identifiers_lower_camel": {
+          "denominator": 233,
+          "first_positive_numerator_example": {
+            "file_sha256": "15dd99189367797430224b3b956f2d6c4607daa4f76e610b5edc26797c2fd18d",
+            "lines": [
+              37,
+              37
+            ],
+            "path": "survex-0.95/src/filename.c"
+          },
+          "numerator": 2,
+          "rate": 0.008583690987124463
+        },
+        "indent_starts_tab": {
+          "denominator": 131,
+          "first_positive_numerator_example": {
+            "file_sha256": "15dd99189367797430224b3b956f2d6c4607daa4f76e610b5edc26797c2fd18d",
+            "lines": [
+              42,
+              42
+            ],
+            "path": "survex-0.95/src/filename.c"
+          },
+          "numerator": 5,
+          "rate": 0.03816793893129771
+        },
+        "line_comment_share": {
+          "denominator": 12,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "mean_words_per_comment": {
+          "denominator": 12,
+          "first_positive_numerator_example": {
+            "file_sha256": "15dd99189367797430224b3b956f2d6c4607daa4f76e610b5edc26797c2fd18d",
+            "lines": [
+              38,
+              38
+            ],
+            "path": "survex-0.95/src/filename.c"
+          },
+          "numerator": 81,
+          "rate": 6.75
+        },
+        "trailing_horizontal_space": {
+          "denominator": 136,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      }
+    },
+    "taylor-gold": {
+      "admitted_functions": 43,
+      "counts": {
+        "blank_lines": 69,
+        "code_tokens": 3677,
+        "comment_words": 356,
+        "comments": 39,
+        "first_tab": 68,
+        "identifier_occurrences": 1164,
+        "indented_lines": 475,
+        "interior_lines": 544,
+        "line_comments": 39,
+        "nonblank_lines": 475,
+        "nonempty_comments": 39,
+        "terminal_punctuation": 20,
+        "underscore_names": 398
+      },
+      "rates": {
+        "blank_interior_lines": {
+          "denominator": 544,
+          "first_positive_numerator_example": {
+            "file_sha256": "86f6f17ef38b52a1acd7a200ce5204a603e390c45cb1aa23e8db94308c7c9bd1",
+            "lines": [
+              125,
+              125
+            ],
+            "path": "binutils-2.19/gold/binary.cc"
+          },
+          "numerator": 69,
+          "rate": 0.12683823529411764
+        },
+        "comment_ends_sentence_punctuation": {
+          "denominator": 39,
+          "first_positive_numerator_example": {
+            "file_sha256": "86f6f17ef38b52a1acd7a200ce5204a603e390c45cb1aa23e8db94308c7c9bd1",
+            "lines": [
+              124,
+              124
+            ],
+            "path": "binutils-2.19/gold/binary.cc"
+          },
+          "numerator": 20,
+          "rate": 0.5128205128205128
+        },
+        "comments_per_100_code_tokens": {
+          "denominator": 3677,
+          "first_positive_numerator_example": {
+            "file_sha256": "86f6f17ef38b52a1acd7a200ce5204a603e390c45cb1aa23e8db94308c7c9bd1",
+            "lines": [
+              124,
+              124
+            ],
+            "path": "binutils-2.19/gold/binary.cc"
+          },
+          "numerator": 39,
+          "rate": 1.0606472667935818
+        },
+        "identifiers_containing_underscore": {
+          "denominator": 1164,
+          "first_positive_numerator_example": {
+            "file_sha256": "86f6f17ef38b52a1acd7a200ce5204a603e390c45cb1aa23e8db94308c7c9bd1",
+            "lines": [
+              58,
+              58
+            ],
+            "path": "binutils-2.19/gold/binary.cc"
+          },
+          "numerator": 398,
+          "rate": 0.34192439862542956
+        },
+        "identifiers_lower_camel": {
+          "denominator": 1164,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "indent_starts_tab": {
+          "denominator": 475,
+          "first_positive_numerator_example": {
+            "file_sha256": "86f6f17ef38b52a1acd7a200ce5204a603e390c45cb1aa23e8db94308c7c9bd1",
+            "lines": [
+              130,
+              130
+            ],
+            "path": "binutils-2.19/gold/binary.cc"
+          },
+          "numerator": 68,
+          "rate": 0.1431578947368421
+        },
+        "line_comment_share": {
+          "denominator": 39,
+          "first_positive_numerator_example": {
+            "file_sha256": "86f6f17ef38b52a1acd7a200ce5204a603e390c45cb1aa23e8db94308c7c9bd1",
+            "lines": [
+              124,
+              124
+            ],
+            "path": "binutils-2.19/gold/binary.cc"
+          },
+          "numerator": 39,
+          "rate": 1.0
+        },
+        "mean_words_per_comment": {
+          "denominator": 39,
+          "first_positive_numerator_example": {
+            "file_sha256": "86f6f17ef38b52a1acd7a200ce5204a603e390c45cb1aa23e8db94308c7c9bd1",
+            "lines": [
+              124,
+              124
+            ],
+            "path": "binutils-2.19/gold/binary.cc"
+          },
+          "numerator": 356,
+          "rate": 9.128205128205128
+        },
+        "trailing_horizontal_space": {
+          "denominator": 475,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      }
+    },
+    "taylor-uucp": {
+      "admitted_functions": 1,
+      "counts": {
+        "blank_lines": 1,
+        "code_tokens": 48,
+        "identifier_occurrences": 16,
+        "indented_lines": 7,
+        "interior_lines": 8,
+        "nonblank_lines": 7,
+        "underscore_names": 5
+      },
+      "rates": {
+        "blank_interior_lines": {
+          "denominator": 8,
+          "first_positive_numerator_example": {
+            "file_sha256": "f119d3d5ea7e5172ecdecab77471dcb91b76df29e3f9782db00476b07ba1ecd4",
+            "lines": [
+              43,
+              43
+            ],
+            "path": "uucp-1.06.1/uuconf/strip.c"
+          },
+          "numerator": 1,
+          "rate": 0.125
+        },
+        "comment_ends_sentence_punctuation": {
+          "denominator": 0,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": null
+        },
+        "comments_per_100_code_tokens": {
+          "denominator": 48,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "identifiers_containing_underscore": {
+          "denominator": 16,
+          "first_positive_numerator_example": {
+            "file_sha256": "f119d3d5ea7e5172ecdecab77471dcb91b76df29e3f9782db00476b07ba1ecd4",
+            "lines": [
+              45,
+              45
+            ],
+            "path": "uucp-1.06.1/uuconf/strip.c"
+          },
+          "numerator": 5,
+          "rate": 0.3125
+        },
+        "identifiers_lower_camel": {
+          "denominator": 16,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "indent_starts_tab": {
+          "denominator": 7,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "line_comment_share": {
+          "denominator": 0,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": null
+        },
+        "mean_words_per_comment": {
+          "denominator": 0,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": null
+        },
+        "trailing_horizontal_space": {
+          "denominator": 7,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      }
+    },
+    "tromey-gnome": {
+      "admitted_functions": 4,
+      "counts": {
+        "blank_lines": 10,
+        "code_tokens": 398,
+        "comment_words": 29,
+        "comments": 3,
+        "first_tab": 55,
+        "identifier_occurrences": 129,
+        "indented_lines": 55,
+        "interior_lines": 65,
+        "nonblank_lines": 55,
+        "nonempty_comments": 3,
+        "terminal_punctuation": 3,
+        "underscore_names": 23
+      },
+      "rates": {
+        "blank_interior_lines": {
+          "denominator": 65,
+          "first_positive_numerator_example": {
+            "file_sha256": "fa2c06167203ea7e00be348685b1315886a42df0025c7a20dddf2a63a8bfe8fd",
+            "lines": [
+              44,
+              44
+            ],
+            "path": "gnome-regex.c"
+          },
+          "numerator": 10,
+          "rate": 0.15384615384615385
+        },
+        "comment_ends_sentence_punctuation": {
+          "denominator": 3,
+          "first_positive_numerator_example": {
+            "file_sha256": "fa2c06167203ea7e00be348685b1315886a42df0025c7a20dddf2a63a8bfe8fd",
+            "lines": [
+              45,
+              47
+            ],
+            "path": "gnome-regex.c"
+          },
+          "numerator": 3,
+          "rate": 1.0
+        },
+        "comments_per_100_code_tokens": {
+          "denominator": 398,
+          "first_positive_numerator_example": {
+            "file_sha256": "fa2c06167203ea7e00be348685b1315886a42df0025c7a20dddf2a63a8bfe8fd",
+            "lines": [
+              45,
+              47
+            ],
+            "path": "gnome-regex.c"
+          },
+          "numerator": 3,
+          "rate": 0.7537688442211056
+        },
+        "identifiers_containing_underscore": {
+          "denominator": 129,
+          "first_positive_numerator_example": {
+            "file_sha256": "fa2c06167203ea7e00be348685b1315886a42df0025c7a20dddf2a63a8bfe8fd",
+            "lines": [
+              43,
+              43
+            ],
+            "path": "gnome-regex.c"
+          },
+          "numerator": 23,
+          "rate": 0.17829457364341086
+        },
+        "identifiers_lower_camel": {
+          "denominator": 129,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "indent_starts_tab": {
+          "denominator": 55,
+          "first_positive_numerator_example": {
+            "file_sha256": "fa2c06167203ea7e00be348685b1315886a42df0025c7a20dddf2a63a8bfe8fd",
+            "lines": [
+              42,
+              42
+            ],
+            "path": "gnome-regex.c"
+          },
+          "numerator": 55,
+          "rate": 1.0
+        },
+        "line_comment_share": {
+          "denominator": 3,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "mean_words_per_comment": {
+          "denominator": 3,
+          "first_positive_numerator_example": {
+            "file_sha256": "fa2c06167203ea7e00be348685b1315886a42df0025c7a20dddf2a63a8bfe8fd",
+            "lines": [
+              45,
+              47
+            ],
+            "path": "gnome-regex.c"
+          },
+          "numerator": 29,
+          "rate": 9.666666666666666
+        },
+        "trailing_horizontal_space": {
+          "denominator": 55,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      }
+    },
+    "tromey-libgcj": {
+      "admitted_functions": 2,
+      "counts": {
+        "code_tokens": 55,
+        "comment_words": 9,
+        "comments": 1,
+        "identifier_occurrences": 20,
+        "indented_lines": 7,
+        "interior_lines": 7,
+        "line_comments": 1,
+        "lower_camel_names": 2,
+        "nonblank_lines": 7,
+        "nonempty_comments": 1,
+        "terminal_punctuation": 1,
+        "underscore_names": 4
+      },
+      "rates": {
+        "blank_interior_lines": {
+          "denominator": 7,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "comment_ends_sentence_punctuation": {
+          "denominator": 1,
+          "first_positive_numerator_example": {
+            "file_sha256": "a461740fe6aebbd792847a8895b07bfbec66938332566e22ba1e067c0fbbd56e",
+            "lines": [
+              28,
+              28
+            ],
+            "path": "gcc-4.3.0/libjava/gnu/gcj/runtime/natSystemClassLoader.cc"
+          },
+          "numerator": 1,
+          "rate": 1.0
+        },
+        "comments_per_100_code_tokens": {
+          "denominator": 55,
+          "first_positive_numerator_example": {
+            "file_sha256": "a461740fe6aebbd792847a8895b07bfbec66938332566e22ba1e067c0fbbd56e",
+            "lines": [
+              28,
+              28
+            ],
+            "path": "gcc-4.3.0/libjava/gnu/gcj/runtime/natSystemClassLoader.cc"
+          },
+          "numerator": 1,
+          "rate": 1.8181818181818181
+        },
+        "identifiers_containing_underscore": {
+          "denominator": 20,
+          "first_positive_numerator_example": {
+            "file_sha256": "a461740fe6aebbd792847a8895b07bfbec66938332566e22ba1e067c0fbbd56e",
+            "lines": [
+              29,
+              29
+            ],
+            "path": "gcc-4.3.0/libjava/gnu/gcj/runtime/natSystemClassLoader.cc"
+          },
+          "numerator": 4,
+          "rate": 0.2
+        },
+        "identifiers_lower_camel": {
+          "denominator": 20,
+          "first_positive_numerator_example": {
+            "file_sha256": "a461740fe6aebbd792847a8895b07bfbec66938332566e22ba1e067c0fbbd56e",
+            "lines": [
+              25,
+              25
+            ],
+            "path": "gcc-4.3.0/libjava/gnu/gcj/runtime/natSystemClassLoader.cc"
+          },
+          "numerator": 2,
+          "rate": 0.1
+        },
+        "indent_starts_tab": {
+          "denominator": 7,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "line_comment_share": {
+          "denominator": 1,
+          "first_positive_numerator_example": {
+            "file_sha256": "a461740fe6aebbd792847a8895b07bfbec66938332566e22ba1e067c0fbbd56e",
+            "lines": [
+              28,
+              28
+            ],
+            "path": "gcc-4.3.0/libjava/gnu/gcj/runtime/natSystemClassLoader.cc"
+          },
+          "numerator": 1,
+          "rate": 1.0
+        },
+        "mean_words_per_comment": {
+          "denominator": 1,
+          "first_positive_numerator_example": {
+            "file_sha256": "a461740fe6aebbd792847a8895b07bfbec66938332566e22ba1e067c0fbbd56e",
+            "lines": [
+              28,
+              28
+            ],
+            "path": "gcc-4.3.0/libjava/gnu/gcj/runtime/natSystemClassLoader.cc"
+          },
+          "numerator": 9,
+          "rate": 9.0
+        },
+        "trailing_horizontal_space": {
+          "denominator": 7,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      }
+    },
+    "vepstas-gnucash": {
+      "admitted_functions": 2,
+      "counts": {
+        "blank_lines": 15,
+        "code_tokens": 429,
+        "comment_words": 60,
+        "comments": 9,
+        "identifier_occurrences": 123,
+        "indented_lines": 77,
+        "interior_lines": 92,
+        "lower_camel_names": 1,
+        "nonblank_lines": 77,
+        "nonempty_comments": 9,
+        "terminal_punctuation": 1,
+        "trailing_space": 1,
+        "underscore_names": 18
+      },
+      "rates": {
+        "blank_interior_lines": {
+          "denominator": 92,
+          "first_positive_numerator_example": {
+            "file_sha256": "0a9faab9eaffc65c9ede5bac748a1692a4dce8179308579dfa82b5ec22df7bde",
+            "lines": [
+              19,
+              19
+            ],
+            "path": "datecell.c"
+          },
+          "numerator": 15,
+          "rate": 0.16304347826086957
+        },
+        "comment_ends_sentence_punctuation": {
+          "denominator": 9,
+          "first_positive_numerator_example": {
+            "file_sha256": "0a9faab9eaffc65c9ede5bac748a1692a4dce8179308579dfa82b5ec22df7bde",
+            "lines": [
+              94,
+              94
+            ],
+            "path": "datecell.c"
+          },
+          "numerator": 1,
+          "rate": 0.1111111111111111
+        },
+        "comments_per_100_code_tokens": {
+          "denominator": 429,
+          "first_positive_numerator_example": {
+            "file_sha256": "0a9faab9eaffc65c9ede5bac748a1692a4dce8179308579dfa82b5ec22df7bde",
+            "lines": [
+              26,
+              26
+            ],
+            "path": "datecell.c"
+          },
+          "numerator": 9,
+          "rate": 2.097902097902098
+        },
+        "identifiers_containing_underscore": {
+          "denominator": 123,
+          "first_positive_numerator_example": {
+            "file_sha256": "0a9faab9eaffc65c9ede5bac748a1692a4dce8179308579dfa82b5ec22df7bde",
+            "lines": [
+              17,
+              17
+            ],
+            "path": "datecell.c"
+          },
+          "numerator": 18,
+          "rate": 0.14634146341463414
+        },
+        "identifiers_lower_camel": {
+          "denominator": 123,
+          "first_positive_numerator_example": {
+            "file_sha256": "0a9faab9eaffc65c9ede5bac748a1692a4dce8179308579dfa82b5ec22df7bde",
+            "lines": [
+              118,
+              118
+            ],
+            "path": "datecell.c"
+          },
+          "numerator": 1,
+          "rate": 0.008130081300813009
+        },
+        "indent_starts_tab": {
+          "denominator": 77,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "line_comment_share": {
+          "denominator": 9,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "mean_words_per_comment": {
+          "denominator": 9,
+          "first_positive_numerator_example": {
+            "file_sha256": "0a9faab9eaffc65c9ede5bac748a1692a4dce8179308579dfa82b5ec22df7bde",
+            "lines": [
+              26,
+              26
+            ],
+            "path": "datecell.c"
+          },
+          "numerator": 60,
+          "rate": 6.666666666666667
+        },
+        "trailing_horizontal_space": {
+          "denominator": 77,
+          "first_positive_numerator_example": {
+            "file_sha256": "0a9faab9eaffc65c9ede5bac748a1692a4dce8179308579dfa82b5ec22df7bde",
+            "lines": [
+              40,
+              40
+            ],
+            "path": "datecell.c"
+          },
+          "numerator": 1,
+          "rate": 0.012987012987012988
+        }
+      }
+    },
+    "vepstas-opencog": {
+      "admitted_functions": 3,
+      "counts": {
+        "code_tokens": 104,
+        "first_tab": 13,
+        "identifier_occurrences": 31,
+        "indented_lines": 13,
+        "interior_lines": 13,
+        "nonblank_lines": 13,
+        "trailing_space": 1,
+        "underscore_names": 7
+      },
+      "rates": {
+        "blank_interior_lines": {
+          "denominator": 13,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "comment_ends_sentence_punctuation": {
+          "denominator": 0,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": null
+        },
+        "comments_per_100_code_tokens": {
+          "denominator": 104,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "identifiers_containing_underscore": {
+          "denominator": 31,
+          "first_positive_numerator_example": {
+            "file_sha256": "e85612c781baf20c7e1e090f03aa36730d87cc9edb55905f029695f28dbf0970",
+            "lines": [
+              48,
+              48
+            ],
+            "path": "opencog-231075ca3ce37c88a3991b720e2132098db7093e/opencog/nlp/wsd/Sweep.cc"
+          },
+          "numerator": 7,
+          "rate": 0.22580645161290322
+        },
+        "identifiers_lower_camel": {
+          "denominator": 31,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "indent_starts_tab": {
+          "denominator": 13,
+          "first_positive_numerator_example": {
+            "file_sha256": "e85612c781baf20c7e1e090f03aa36730d87cc9edb55905f029695f28dbf0970",
+            "lines": [
+              46,
+              46
+            ],
+            "path": "opencog-231075ca3ce37c88a3991b720e2132098db7093e/opencog/nlp/wsd/Sweep.cc"
+          },
+          "numerator": 13,
+          "rate": 1.0
+        },
+        "line_comment_share": {
+          "denominator": 0,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": null
+        },
+        "mean_words_per_comment": {
+          "denominator": 0,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": null
+        },
+        "trailing_horizontal_space": {
+          "denominator": 13,
+          "first_positive_numerator_example": {
+            "file_sha256": "e85612c781baf20c7e1e090f03aa36730d87cc9edb55905f029695f28dbf0970",
+            "lines": [
+              58,
+              58
+            ],
+            "path": "opencog-231075ca3ce37c88a3991b720e2132098db7093e/opencog/nlp/wsd/Sweep.cc"
+          },
+          "numerator": 1,
+          "rate": 0.07692307692307693
+        }
+      }
+    },
+    "vfrnav2009": {
+      "admitted_functions": 3,
+      "counts": {
+        "code_tokens": 1653,
+        "comment_words": 6,
+        "comments": 1,
+        "identifier_occurrences": 464,
+        "indented_lines": 229,
+        "interior_lines": 229,
+        "line_comments": 1,
+        "lower_camel_names": 42,
+        "nonblank_lines": 229,
+        "nonempty_comments": 1,
+        "underscore_names": 67
+      },
+      "rates": {
+        "blank_interior_lines": {
+          "denominator": 229,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "comment_ends_sentence_punctuation": {
+          "denominator": 1,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "comments_per_100_code_tokens": {
+          "denominator": 1653,
+          "first_positive_numerator_example": {
+            "file_sha256": "d3f7e8e5b876deae34ae24b2cae4c1dac041ed531178f8b0175bd9d29aca990b",
+            "lines": [
+              84,
+              84
+            ],
+            "path": "vfrnav-0.3/utils/fplan.cc"
+          },
+          "numerator": 1,
+          "rate": 0.060496067755595885
+        },
+        "identifiers_containing_underscore": {
+          "denominator": 464,
+          "first_positive_numerator_example": {
+            "file_sha256": "d3f7e8e5b876deae34ae24b2cae4c1dac041ed531178f8b0175bd9d29aca990b",
+            "lines": [
+              77,
+              77
+            ],
+            "path": "vfrnav-0.3/utils/fplan.cc"
+          },
+          "numerator": 67,
+          "rate": 0.14439655172413793
+        },
+        "identifiers_lower_camel": {
+          "denominator": 464,
+          "first_positive_numerator_example": {
+            "file_sha256": "d3f7e8e5b876deae34ae24b2cae4c1dac041ed531178f8b0175bd9d29aca990b",
+            "lines": [
+              317,
+              317
+            ],
+            "path": "vfrnav-0.3/utils/fplan.cc"
+          },
+          "numerator": 42,
+          "rate": 0.09051724137931035
+        },
+        "indent_starts_tab": {
+          "denominator": 229,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "line_comment_share": {
+          "denominator": 1,
+          "first_positive_numerator_example": {
+            "file_sha256": "d3f7e8e5b876deae34ae24b2cae4c1dac041ed531178f8b0175bd9d29aca990b",
+            "lines": [
+              84,
+              84
+            ],
+            "path": "vfrnav-0.3/utils/fplan.cc"
+          },
+          "numerator": 1,
+          "rate": 1.0
+        },
+        "mean_words_per_comment": {
+          "denominator": 1,
+          "first_positive_numerator_example": {
+            "file_sha256": "d3f7e8e5b876deae34ae24b2cae4c1dac041ed531178f8b0175bd9d29aca990b",
+            "lines": [
+              84,
+              84
+            ],
+            "path": "vfrnav-0.3/utils/fplan.cc"
+          },
+          "numerator": 6,
+          "rate": 6.0
+        },
+        "trailing_horizontal_space": {
+          "denominator": 229,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      }
+    },
+    "weinberg-gcc": {
+      "admitted_functions": 2,
+      "counts": {
+        "blank_lines": 10,
+        "code_tokens": 615,
+        "comment_words": 76,
+        "comments": 6,
+        "first_tab": 40,
+        "identifier_occurrences": 193,
+        "indented_lines": 87,
+        "interior_lines": 97,
+        "nonblank_lines": 87,
+        "nonempty_comments": 6,
+        "terminal_punctuation": 5,
+        "underscore_names": 28
+      },
+      "rates": {
+        "blank_interior_lines": {
+          "denominator": 97,
+          "first_positive_numerator_example": {
+            "file_sha256": "ac18d9ce3d13b4d5236be30669eb8330a9d9faada299aa57b318e1a996600c99",
+            "lines": [
+              1649,
+              1649
+            ],
+            "path": "gcc-2.95.2/gcc/cpphash.c"
+          },
+          "numerator": 10,
+          "rate": 0.10309278350515463
+        },
+        "comment_ends_sentence_punctuation": {
+          "denominator": 6,
+          "first_positive_numerator_example": {
+            "file_sha256": "ac18d9ce3d13b4d5236be30669eb8330a9d9faada299aa57b318e1a996600c99",
+            "lines": [
+              1658,
+              1660
+            ],
+            "path": "gcc-2.95.2/gcc/cpphash.c"
+          },
+          "numerator": 5,
+          "rate": 0.8333333333333334
+        },
+        "comments_per_100_code_tokens": {
+          "denominator": 615,
+          "first_positive_numerator_example": {
+            "file_sha256": "ac18d9ce3d13b4d5236be30669eb8330a9d9faada299aa57b318e1a996600c99",
+            "lines": [
+              1658,
+              1660
+            ],
+            "path": "gcc-2.95.2/gcc/cpphash.c"
+          },
+          "numerator": 6,
+          "rate": 0.975609756097561
+        },
+        "identifiers_containing_underscore": {
+          "denominator": 193,
+          "first_positive_numerator_example": {
+            "file_sha256": "0c923a70b614fb9342293b5d06d28527cbd4127e919043f48f2b4a5d2e354025",
+            "lines": [
+              780,
+              780
+            ],
+            "path": "gcc-2.95.2/gcc/cppfiles.c"
+          },
+          "numerator": 28,
+          "rate": 0.14507772020725387
+        },
+        "identifiers_lower_camel": {
+          "denominator": 193,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "indent_starts_tab": {
+          "denominator": 87,
+          "first_positive_numerator_example": {
+            "file_sha256": "0c923a70b614fb9342293b5d06d28527cbd4127e919043f48f2b4a5d2e354025",
+            "lines": [
+              782,
+              782
+            ],
+            "path": "gcc-2.95.2/gcc/cppfiles.c"
+          },
+          "numerator": 40,
+          "rate": 0.45977011494252873
+        },
+        "line_comment_share": {
+          "denominator": 6,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "mean_words_per_comment": {
+          "denominator": 6,
+          "first_positive_numerator_example": {
+            "file_sha256": "ac18d9ce3d13b4d5236be30669eb8330a9d9faada299aa57b318e1a996600c99",
+            "lines": [
+              1658,
+              1660
+            ],
+            "path": "gcc-2.95.2/gcc/cpphash.c"
+          },
+          "numerator": 76,
+          "rate": 12.666666666666666
+        },
+        "trailing_horizontal_space": {
+          "denominator": 87,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      }
+    },
+    "weinberg-perf": {
+      "admitted_functions": 8,
+      "counts": {
+        "blank_lines": 3,
+        "code_tokens": 173,
+        "comment_words": 77,
+        "comments": 8,
+        "identifier_occurrences": 45,
+        "indented_lines": 29,
+        "interior_lines": 32,
+        "line_comments": 8,
+        "nonblank_lines": 29,
+        "nonempty_comments": 7,
+        "terminal_punctuation": 2,
+        "underscore_names": 11
+      },
+      "rates": {
+        "blank_interior_lines": {
+          "denominator": 32,
+          "first_positive_numerator_example": {
+            "file_sha256": "721d60b4433d1927f8db310d13d7ca47ccabaccf1b52b339a1623f3550146884",
+            "lines": [
+              223,
+              223
+            ],
+            "path": "pm_linux.cpp"
+          },
+          "numerator": 3,
+          "rate": 0.09375
+        },
+        "comment_ends_sentence_punctuation": {
+          "denominator": 7,
+          "first_positive_numerator_example": {
+            "file_sha256": "721d60b4433d1927f8db310d13d7ca47ccabaccf1b52b339a1623f3550146884",
+            "lines": [
+              321,
+              321
+            ],
+            "path": "pm_linux.cpp"
+          },
+          "numerator": 2,
+          "rate": 0.2857142857142857
+        },
+        "comments_per_100_code_tokens": {
+          "denominator": 173,
+          "first_positive_numerator_example": {
+            "file_sha256": "721d60b4433d1927f8db310d13d7ca47ccabaccf1b52b339a1623f3550146884",
+            "lines": [
+              319,
+              319
+            ],
+            "path": "pm_linux.cpp"
+          },
+          "numerator": 8,
+          "rate": 4.624277456647399
+        },
+        "identifiers_containing_underscore": {
+          "denominator": 45,
+          "first_positive_numerator_example": {
+            "file_sha256": "721d60b4433d1927f8db310d13d7ca47ccabaccf1b52b339a1623f3550146884",
+            "lines": [
+              63,
+              63
+            ],
+            "path": "pm_linux.cpp"
+          },
+          "numerator": 11,
+          "rate": 0.24444444444444444
+        },
+        "identifiers_lower_camel": {
+          "denominator": 45,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "indent_starts_tab": {
+          "denominator": 29,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "line_comment_share": {
+          "denominator": 8,
+          "first_positive_numerator_example": {
+            "file_sha256": "721d60b4433d1927f8db310d13d7ca47ccabaccf1b52b339a1623f3550146884",
+            "lines": [
+              319,
+              319
+            ],
+            "path": "pm_linux.cpp"
+          },
+          "numerator": 8,
+          "rate": 1.0
+        },
+        "mean_words_per_comment": {
+          "denominator": 8,
+          "first_positive_numerator_example": {
+            "file_sha256": "721d60b4433d1927f8db310d13d7ca47ccabaccf1b52b339a1623f3550146884",
+            "lines": [
+              319,
+              319
+            ],
+            "path": "pm_linux.cpp"
+          },
+          "numerator": 77,
+          "rate": 9.625
+        },
+        "trailing_horizontal_space": {
+          "denominator": 29,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      }
+    },
+    "xapian2008": {
+      "admitted_functions": 17,
+      "counts": {
+        "blank_lines": 3,
+        "code_tokens": 730,
+        "comment_words": 155,
+        "comments": 18,
+        "first_tab": 52,
+        "identifier_occurrences": 208,
+        "indented_lines": 99,
+        "interior_lines": 102,
+        "line_comments": 18,
+        "nonblank_lines": 99,
+        "nonempty_comments": 17,
+        "terminal_punctuation": 8,
+        "underscore_names": 57
+      },
+      "rates": {
+        "blank_interior_lines": {
+          "denominator": 102,
+          "first_positive_numerator_example": {
+            "file_sha256": "2319a47b3d3abe3367fb2325545efd1e8360082103064d63f6b177bdd6b7a74e",
+            "lines": [
+              38,
+              38
+            ],
+            "path": "xapian-core-1.0.7/api/sorter.cc"
+          },
+          "numerator": 3,
+          "rate": 0.029411764705882353
+        },
+        "comment_ends_sentence_punctuation": {
+          "denominator": 17,
+          "first_positive_numerator_example": {
+            "file_sha256": "c14a6b08dc39a63a3a71b68b5f74c1fcbe09ffd363b9ffe76618a2f28d664af3",
+            "lines": [
+              54,
+              54
+            ],
+            "path": "xapian-core-1.0.7/api/leafpostlist.cc"
+          },
+          "numerator": 8,
+          "rate": 0.47058823529411764
+        },
+        "comments_per_100_code_tokens": {
+          "denominator": 730,
+          "first_positive_numerator_example": {
+            "file_sha256": "c14a6b08dc39a63a3a71b68b5f74c1fcbe09ffd363b9ffe76618a2f28d664af3",
+            "lines": [
+              54,
+              54
+            ],
+            "path": "xapian-core-1.0.7/api/leafpostlist.cc"
+          },
+          "numerator": 18,
+          "rate": 2.4657534246575343
+        },
+        "identifiers_containing_underscore": {
+          "denominator": 208,
+          "first_positive_numerator_example": {
+            "file_sha256": "c14a6b08dc39a63a3a71b68b5f74c1fcbe09ffd363b9ffe76618a2f28d664af3",
+            "lines": [
+              36,
+              36
+            ],
+            "path": "xapian-core-1.0.7/api/leafpostlist.cc"
+          },
+          "numerator": 57,
+          "rate": 0.27403846153846156
+        },
+        "identifiers_lower_camel": {
+          "denominator": 208,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "indent_starts_tab": {
+          "denominator": 99,
+          "first_positive_numerator_example": {
+            "file_sha256": "2319a47b3d3abe3367fb2325545efd1e8360082103064d63f6b177bdd6b7a74e",
+            "lines": [
+              41,
+              41
+            ],
+            "path": "xapian-core-1.0.7/api/sorter.cc"
+          },
+          "numerator": 52,
+          "rate": 0.5252525252525253
+        },
+        "line_comment_share": {
+          "denominator": 18,
+          "first_positive_numerator_example": {
+            "file_sha256": "c14a6b08dc39a63a3a71b68b5f74c1fcbe09ffd363b9ffe76618a2f28d664af3",
+            "lines": [
+              54,
+              54
+            ],
+            "path": "xapian-core-1.0.7/api/leafpostlist.cc"
+          },
+          "numerator": 18,
+          "rate": 1.0
+        },
+        "mean_words_per_comment": {
+          "denominator": 18,
+          "first_positive_numerator_example": {
+            "file_sha256": "c14a6b08dc39a63a3a71b68b5f74c1fcbe09ffd363b9ffe76618a2f28d664af3",
+            "lines": [
+              54,
+              54
+            ],
+            "path": "xapian-core-1.0.7/api/leafpostlist.cc"
+          },
+          "numerator": 155,
+          "rate": 8.61111111111111
+        },
+        "trailing_horizontal_space": {
+          "denominator": 99,
+          "first_positive_numerator_example": null,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      }
+    }
+  },
+  "scope": "Exploratory control-only summaries. Raw bytes of the same admitted compound bodies; no score, classifier fit, threshold or gate inference. Positive and negative pairs use the structural study's metadata eligibility.",
+  "units": "Raw style rates count occurrences. Lines exclude both brace endpoints of every body. Indented means a nonblank interior line beginning with a space or tab. Lower camel means ASCII lower-leading alphanumeric identifier containing an uppercase letter. ASCII word runs comprise one or more A–Z/a–z. Comment punctuation is final period, question mark or exclamation mark after stripping delimiters and edge whitespace. Code tokens follow the exact-token audit including braces. Null means zero exposure."
+}

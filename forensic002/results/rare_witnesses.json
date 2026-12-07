@@ -1,0 +1,224 @@
+{
+  "coordinates": "Each witness spans two choices in one function. Lines are inclusive, one-based original member coordinates. Each contributing file supplies its first occurrence.",
+  "positive_matches": [
+    {
+      "author": "John Ousterhout",
+      "conjunction_jaccard": 0.3333333333333333,
+      "heldout_primary_prediction": false,
+      "matches": [
+        {
+          "event": "exit=return.absent.if.nonterminal&&decomposition=call.bare.1",
+          "sources": [
+            {
+              "artifact_sha256": "f273d09427915c91b68f8ba40509f393bd117c964160aa73d1a4bdab694b4b9e",
+              "files": [
+                {
+                  "lines": [
+                    331,
+                    341
+                  ],
+                  "member_sha256": "49fc598bd6e2b86ee4eab85bbe2282e1875ca66b1b19e4803e5ff54c55592ad3",
+                  "path": "tcl8.0/generic/tclStringObj.c"
+                }
+              ],
+              "id": "ousterhout-tcl",
+              "occurrences": 1
+            },
+            {
+              "artifact_sha256": "3b0a9ff2d5a59341a1fa18523620e24a05d5beb1a5587a753deed146e6b1f790",
+              "files": [
+                {
+                  "lines": [
+                    228,
+                    250
+                  ],
+                  "member_sha256": "3b0a9ff2d5a59341a1fa18523620e24a05d5beb1a5587a753deed146e6b1f790",
+                  "path": "TcpTransport2.cc"
+                }
+              ],
+              "id": "ousterhout-ramcloud",
+              "occurrences": 1
+            }
+          ],
+          "training_authors_with_event": 3
+        }
+      ],
+      "programs": [
+        "ousterhout-tcl",
+        "ousterhout-ramcloud"
+      ],
+      "training_authors": 23
+    },
+    {
+      "author": "Thomas Sailer",
+      "conjunction_jaccard": 0.3333333333333333,
+      "heldout_primary_prediction": true,
+      "matches": [
+        {
+          "event": "exit=return.absent.if.nonterminal&&guard=if.not.name.return",
+          "sources": [
+            {
+              "artifact_sha256": "744e153db3298199cdd85c2cfc95b7e3bcdb7dcc386e6a87edde44b4f6633e09",
+              "files": [
+                {
+                  "lines": [
+                    325,
+                    326
+                  ],
+                  "member_sha256": "b052c1d0dfaf1adc14dfa936681aa4e694f8d26469e77f5a2b63e52a09d56652",
+                  "path": "ax25-tools-0.0.5/kiss/net2kiss.c"
+                }
+              ],
+              "id": "net2kiss1999",
+              "occurrences": 1
+            },
+            {
+              "artifact_sha256": "24c804ae6f1653d60667b02e6845238ce30ded4ab8e4a3d33cb01aa56e6350db",
+              "files": [
+                {
+                  "lines": [
+                    239,
+                    240
+                  ],
+                  "member_sha256": "d3f7e8e5b876deae34ae24b2cae4c1dac041ed531178f8b0175bd9d29aca990b",
+                  "path": "vfrnav-0.3/utils/fplan.cc"
+                }
+              ],
+              "id": "vfrnav2009",
+              "occurrences": 1
+            }
+          ],
+          "training_authors_with_event": 2
+        }
+      ],
+      "programs": [
+        "net2kiss1999",
+        "vfrnav2009"
+      ],
+      "training_authors": 23
+    },
+    {
+      "author": "Olly Betts",
+      "conjunction_jaccard": 0.043478260869565216,
+      "heldout_primary_prediction": false,
+      "matches": [
+        {
+          "event": "exit=return.name.top.terminal&&conversion_buffer=int.unmarked.binary_expression",
+          "sources": [
+            {
+              "artifact_sha256": "8160a1fecc1ab81002401231c1cbebd93280ee64312a1f93600f164e8558c0ba",
+              "files": [
+                {
+                  "lines": [
+                    46,
+                    52
+                  ],
+                  "member_sha256": "844b956c68338946122b6f7febbc6359ef9bf64f859c655527948a4e430cd1cb",
+                  "path": "survex-0.95/src/ini.c"
+                }
+              ],
+              "id": "survex2000",
+              "occurrences": 1
+            },
+            {
+              "artifact_sha256": "75f2e805399ce61c423d7945f7f0d14aac53943538345425f6a1033b9fe59631",
+              "files": [
+                {
+                  "lines": [
+                    60,
+                    80
+                  ],
+                  "member_sha256": "2319a47b3d3abe3367fb2325545efd1e8360082103064d63f6b177bdd6b7a74e",
+                  "path": "xapian-core-1.0.7/api/sorter.cc"
+                }
+              ],
+              "id": "xapian2008",
+              "occurrences": 1
+            }
+          ],
+          "training_authors_with_event": 2
+        }
+      ],
+      "programs": [
+        "survex2000",
+        "xapian2008"
+      ],
+      "training_authors": 23
+    },
+    {
+      "author": "Zhanyong Wan",
+      "conjunction_jaccard": 0.07692307692307693,
+      "heldout_primary_prediction": false,
+      "matches": [
+        {
+          "event": "exit=return.absent.if.nonterminal&&decomposition=call.bare.2",
+          "sources": [
+            {
+              "artifact_sha256": "d5230282bf658290d63bb5f5d5b68e957c073a321b4b7177ed889391fc15381c",
+              "files": [
+                {
+                  "lines": [
+                    127,
+                    129
+                  ],
+                  "member_sha256": "eabc498c516991ac0cabbd1a88152cd73a4b977f65bf72d4526d817357097663",
+                  "path": "coda-4413c38deab2a5c3ba7f71f47abbc4c62d145c03/kernel-src/vfs/linux21/stats.c"
+                }
+              ],
+              "id": "coda1998",
+              "occurrences": 1
+            },
+            {
+              "artifact_sha256": "39b7c28524eea7db87b74107d7ddd3412e8cebd8fc31de666cc815fdb0caa9a0",
+              "files": [
+                {
+                  "lines": [
+                    4435,
+                    4438
+                  ],
+                  "member_sha256": "1dd8d2b4ef5dcff2a15710d2f570da395be0cf55becb9f38a36d2fa9d50b34ae",
+                  "path": "gtest-1.4.0/src/gtest.cc"
+                }
+              ],
+              "id": "gtest2009",
+              "occurrences": 1
+            }
+          ],
+          "training_authors_with_event": 2
+        }
+      ],
+      "programs": [
+        "coda1998",
+        "gtest2009"
+      ],
+      "training_authors": 23
+    }
+  ],
+  "positive_pairs": 24,
+  "positive_pairs_with_overlap": 4,
+  "scope": "Post-hoc source localization in controls. Enumerates every nonzero prefiltered conjunction overlap in the held-out same-author pairs. Counts describe this panel. The unrelated dyads reuse authors and programs. No identity inference.",
+  "training_rule": "Distinct training authors with event in any of their admitted programs. Eligible at 2 or more and at most one quarter of that fold's training authors.",
+  "unrelated_pair_support_by_event": {
+    "exit=return.absent.if.nonterminal&&decomposition=call.bare.1": {
+      "passes_own_training_filter": 495,
+      "present_in_both": 4,
+      "present_in_both_and_passes_own_filter": 4
+    },
+    "exit=return.absent.if.nonterminal&&decomposition=call.bare.2": {
+      "passes_own_training_filter": 489,
+      "present_in_both": 2,
+      "present_in_both_and_passes_own_filter": 0
+    },
+    "exit=return.absent.if.nonterminal&&guard=if.not.name.return": {
+      "passes_own_training_filter": 491,
+      "present_in_both": 2,
+      "present_in_both_and_passes_own_filter": 0
+    },
+    "exit=return.name.top.terminal&&conversion_buffer=int.unmarked.binary_expression": {
+      "passes_own_training_filter": 489,
+      "present_in_both": 2,
+      "present_in_both_and_passes_own_filter": 0
+    }
+  },
+  "unrelated_pairs": 495
+}
