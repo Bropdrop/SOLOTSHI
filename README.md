@@ -41,3 +41,7 @@ The freeze is preserved in Git history at `ebe2006` and `428b7dd`. The statistic
 ## FORENSIC-002 · Longitudinal validation
 
 Across 24 independent C-to-C++ author pairs separated by a median of ten publication years, the frozen instrument detected 1 of 24 same-author pairs and incorrectly matched 19 of 495 different-author pairs. Sensitivity was 4.17%, below the required 80%. The stopping rule barred a new E4M–Bitcoin score or rank. [FORENSIC-002 report](reports/FORENSIC-002.md) · [Source registers, published measurements and reproduction](forensic002/README.md) · [Independent historical corroboration](forensic002/corroboration/REPORT.md)
+
+## FORENSIC-003 · Historical corroboration
+
+The linguistic control test identified 4 of 24 known authors and incorrectly matched 12 of 314 unrelated pairs. The target pair remained unscored. The investigation established the recovered Bitcoin build's internal version, traced the earliest located public Solotshi/Satoshi comparison, and independently checked which transaction key authenticates a later signed claim. Evidence remains insufficient to distinguish the authorship hypotheses. [Historical report](reports/FORENSIC-003.md) · [Classified evidence ledger](forensic003/ledger.json) · [Reproduction and source custody](forensic003/README.md)

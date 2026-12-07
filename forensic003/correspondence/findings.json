@@ -1,0 +1,1861 @@
+[
+  {
+    "id": "C003-01",
+    "observation": "Eighteen pseudonym-bylined Cryptography messages and five P2P Research messages align with their catalog original-date fields. All five P2P normalized catalog timestamps are 420 seconds later than the preserved Date headers. Nineteen of the 23 messages contain quoted lines.",
+    "class": "primary evidence",
+    "sources": [
+      "correspondence-sni",
+      "correspondence-metz-2008-10",
+      "correspondence-metz-2008-11",
+      "correspondence-metz-2009-01",
+      "correspondence-p2p-2009-02",
+      "correspondence-mailarchive-first"
+    ],
+    "locator": "See archived_messages for each raw record hash, Message-ID, date, catalog ID and quote flags. The independent rendering of the paper announcement shares the subject and public byline.",
+    "limitations": "Cryptography files come from the list operator. Bryan Bishop preserved the P2P export. The catalog frequently cites the same publishing lineage. A pseudonymous byline does not authenticate the operator, and quoted prose is mixed into many messages.",
+    "reproduction": "python forensic003/correspondence/verify.py --offline",
+    "measurements": {
+      "catalog_by_channel": {
+        "cryptography": 18,
+        "bitcoin-list": 16,
+        "p2p-research": 5
+      },
+      "curated_all_rows_including_other_senders": 72,
+      "first_announcement_mirror_title_and_byline": true,
+      "archived_messages": [
+        {
+          "message_id": "<CHILKAT-MID-dd013ecc-8c7f-fc14-b1c5-cc9fd0181098@server123>",
+          "date_utc": "2008-10-31T18:10:00Z",
+          "subject": "Bitcoin P2P e-cash paper",
+          "channel": "cryptography",
+          "catalog_id": 1,
+          "catalog_utc_minus_header_seconds": 0,
+          "record_sha256": "e5a376f21de2d1e25dced6d093d9fe7ba9c723b48b6400ead7cd97b4b102f307",
+          "quoted_line_marker_present": false,
+          "signature_scope": "no signature armor observed"
+        },
+        {
+          "message_id": "<CHILKAT-MID-23799d7c-5a6d-a530-cab8-e3cadeb300e7@server123>",
+          "date_utc": "2008-11-03T01:37:43Z",
+          "subject": "Bitcoin P2P e-cash paper",
+          "channel": "cryptography",
+          "catalog_id": 2,
+          "catalog_utc_minus_header_seconds": 0,
+          "record_sha256": "b393c55868ff0c2d0239a7c274ea6c37d86dd29a12e90e1660be5bc1d164ef3e",
+          "quoted_line_marker_present": true,
+          "signature_scope": "no signature armor observed"
+        },
+        {
+          "message_id": "<CHILKAT-MID-aa3af037-eacf-dd6e-1db5-e692685eb166@server123>",
+          "date_utc": "2008-11-03T16:23:49Z",
+          "subject": "Bitcoin P2P e-cash paper",
+          "channel": "cryptography",
+          "catalog_id": 3,
+          "catalog_utc_minus_header_seconds": 0,
+          "record_sha256": "234e0091266691b23556a2f179c518ccbfc13cb4b3a76f557bdeb21156dd2d9c",
+          "quoted_line_marker_present": true,
+          "signature_scope": "no signature armor observed"
+        },
+        {
+          "message_id": "<CHILKAT-MID-8342fe26-f3e0-089a-237e-6fa56bec088c@server123>",
+          "date_utc": "2008-11-06T20:15:40Z",
+          "subject": "Bitcoin P2P e-cash paper",
+          "channel": "cryptography",
+          "catalog_id": 4,
+          "catalog_utc_minus_header_seconds": 0,
+          "record_sha256": "773e5c50ad3cb8c9237e8ae5112ad4b4721c1add4999d46b250bc07f50776c56",
+          "quoted_line_marker_present": true,
+          "signature_scope": "no signature armor observed"
+        },
+        {
+          "message_id": "<CHILKAT-MID-5d46339d-6ba0-f7f4-8383-78016ca7ca16@server123>",
+          "date_utc": "2008-11-08T18:54:38Z",
+          "subject": "Bitcoin P2P e-cash paper",
+          "channel": "cryptography",
+          "catalog_id": 5,
+          "catalog_utc_minus_header_seconds": 0,
+          "record_sha256": "dcf59dff2c7b93209b2f4d54ffd2725bc6963a4541ad31a3cf9776c3909f9b05",
+          "quoted_line_marker_present": true,
+          "signature_scope": "no signature armor observed"
+        },
+        {
+          "message_id": "<CHILKAT-MID-366da88a-b109-735d-95f9-c968f76ea6ed@server123>",
+          "date_utc": "2008-11-09T01:58:48Z",
+          "subject": "Bitcoin P2P e-cash paper",
+          "channel": "cryptography",
+          "catalog_id": 6,
+          "catalog_utc_minus_header_seconds": 0,
+          "record_sha256": "27f810108e4204b32263177fc2f76841b46affcdcaacb4ac25736b517ae25f06",
+          "quoted_line_marker_present": true,
+          "signature_scope": "no signature armor observed"
+        },
+        {
+          "message_id": "<CHILKAT-MID-5f8f9f20-db9d-36ee-c584-302e967cc244@server123>",
+          "date_utc": "2008-11-09T03:09:49Z",
+          "subject": "Bitcoin P2P e-cash paper",
+          "channel": "cryptography",
+          "catalog_id": 7,
+          "catalog_utc_minus_header_seconds": 0,
+          "record_sha256": "4cf0e8bb4b6cfef6407dcf69e7e6902fb5ba0f798cf2bce5baf8978923d2d75c",
+          "quoted_line_marker_present": true,
+          "signature_scope": "no signature armor observed"
+        },
+        {
+          "message_id": "<CHILKAT-MID-de81b8e4-4d72-7438-d1fc-d3d2c02148ea@server123>",
+          "date_utc": "2008-11-09T16:31:26Z",
+          "subject": "Bitcoin P2P e-cash paper",
+          "channel": "cryptography",
+          "catalog_id": 8,
+          "catalog_utc_minus_header_seconds": 0,
+          "record_sha256": "464f271cfcefb9736714dae44dd5b915ad376bd2cb3ea8145f304a7dfec0e0b6",
+          "quoted_line_marker_present": true,
+          "signature_scope": "no signature armor observed"
+        },
+        {
+          "message_id": "<CHILKAT-MID-41c54a12-e2ac-4042-255f-1fcda7a4a00b@server123>",
+          "date_utc": "2008-11-10T02:14:30Z",
+          "subject": "Bitcoin P2P e-cash paper",
+          "channel": "cryptography",
+          "catalog_id": 9,
+          "catalog_utc_minus_header_seconds": 0,
+          "record_sha256": "852eace013d79e335bc8c25ea6766ea1483f3092ec804d00a54017c34ddec36a",
+          "quoted_line_marker_present": true,
+          "signature_scope": "no signature armor observed"
+        },
+        {
+          "message_id": "<CHILKAT-MID-e7d495e7-8668-2fc6-0dc3-489b2b580e8d@server123>",
+          "date_utc": "2008-11-10T22:18:20Z",
+          "subject": "Bitcoin P2P e-cash paper",
+          "channel": "cryptography",
+          "catalog_id": 10,
+          "catalog_utc_minus_header_seconds": 0,
+          "record_sha256": "1d33c1588b9746300de2eb987a8b421d707ebe57c46f83c4aa01c13e32a5c3a4",
+          "quoted_line_marker_present": true,
+          "signature_scope": "no signature armor observed"
+        },
+        {
+          "message_id": "<CHILKAT-MID-4e1eec0c-baa7-6633-78e9-91fd9b7353c4@server123>",
+          "date_utc": "2008-11-13T22:56:55Z",
+          "subject": "Bitcoin P2P e-cash paper",
+          "channel": "cryptography",
+          "catalog_id": 11,
+          "catalog_utc_minus_header_seconds": 0,
+          "record_sha256": "c3e4050ed89b90718b5fc77f5aade899de249fcd5c033eede383891cc4bcc8e5",
+          "quoted_line_marker_present": true,
+          "signature_scope": "no signature armor observed"
+        },
+        {
+          "message_id": "<CHILKAT-MID-41a4bab8-9538-d1ea-d079-b843b2667bec@server123>",
+          "date_utc": "2008-11-14T18:55:35Z",
+          "subject": "Bitcoin P2P e-cash paper",
+          "channel": "cryptography",
+          "catalog_id": 12,
+          "catalog_utc_minus_header_seconds": 0,
+          "record_sha256": "cfe1e0d2fc7a0fe7762d9c6e1a1f1c21080f2b961c90f5317b14d215bfed1b88",
+          "quoted_line_marker_present": true,
+          "signature_scope": "no signature armor observed"
+        },
+        {
+          "message_id": "<CHILKAT-MID-fea97d6d-f5d2-df31-8894-e83751167c7a@server123>",
+          "date_utc": "2008-11-15T04:43:00Z",
+          "subject": "Bitcoin P2P e-cash paper",
+          "channel": "cryptography",
+          "catalog_id": 13,
+          "catalog_utc_minus_header_seconds": 0,
+          "record_sha256": "df48e0f3006aa8b4839b1dfd84597a142e4890eeba3f1fe3d84b14def8825172",
+          "quoted_line_marker_present": true,
+          "signature_scope": "no signature armor observed"
+        },
+        {
+          "message_id": "<CHILKAT-MID-4736d93c-c2b5-d001-f4a9-2dc24f0f983f@server123>",
+          "date_utc": "2008-11-15T18:02:00Z",
+          "subject": "Bitcoin P2P e-cash paper",
+          "channel": "cryptography",
+          "catalog_id": 14,
+          "catalog_utc_minus_header_seconds": 0,
+          "record_sha256": "16bb70aad42f74575672f9649aea0fc42ee845399ce97c78eed0c7f043d6b4b8",
+          "quoted_line_marker_present": true,
+          "signature_scope": "no signature armor observed"
+        },
+        {
+          "message_id": "<CHILKAT-MID-9478bb9b-47dd-9fa5-6f7c-500ac95fd377@server123>",
+          "date_utc": "2008-11-17T17:24:43Z",
+          "subject": "Bitcoin P2P e-cash paper",
+          "channel": "cryptography",
+          "catalog_id": 15,
+          "catalog_utc_minus_header_seconds": 0,
+          "record_sha256": "f1dbebfcaee9b93676b8fb93eb1e85764298d18c1ff758920e59ca22403dc139",
+          "quoted_line_marker_present": true,
+          "signature_scope": "no signature armor observed"
+        },
+        {
+          "message_id": "<CHILKAT-MID-3d087dc8-b531-1fd3-bebb-15dcffb225ce@server123>",
+          "date_utc": "2009-01-08T19:27:40Z",
+          "subject": "Bitcoin v0.1 released",
+          "channel": "cryptography",
+          "catalog_id": 16,
+          "catalog_utc_minus_header_seconds": 0,
+          "record_sha256": "c001b54157fb97dcd6b50037d8c041497fbd23b7c67b0f05df553d828c5c2ee8",
+          "quoted_line_marker_present": false,
+          "signature_scope": "no signature armor observed"
+        },
+        {
+          "message_id": "<CHILKAT-MID-30c0e5a0-3435-5411-3f7b-3fe798efbe86@server123>",
+          "date_utc": "2009-01-16T16:03:14Z",
+          "subject": "Bitcoin v0.1 released",
+          "channel": "cryptography",
+          "catalog_id": 17,
+          "catalog_utc_minus_header_seconds": 0,
+          "record_sha256": "d288359ee0986a4203274a8de8b2d39bc4353195a9d643d44760d0ac0b655e85",
+          "quoted_line_marker_present": true,
+          "signature_scope": "no signature armor observed"
+        },
+        {
+          "message_id": "<CHILKAT-MID-fe8337f6-2f9d-265e-4a2c-9535ff0028cb@server123>",
+          "date_utc": "2009-01-25T15:47:10Z",
+          "subject": "Bitcoin v0.1 released",
+          "channel": "cryptography",
+          "catalog_id": 18,
+          "catalog_utc_minus_header_seconds": 0,
+          "record_sha256": "1e3cde58e7b2c3d5605942bad4dca6d5e9d4a68b7be5dc56e0d50a655b352c99",
+          "quoted_line_marker_present": true,
+          "signature_scope": "no signature armor observed"
+        },
+        {
+          "message_id": "<4993519E.8080300@gmx.com>",
+          "date_utc": "2009-02-11T22:30:54Z",
+          "subject": "[p2p-research] Bitcoin open source implementation of P2P currency",
+          "channel": "p2p-research",
+          "catalog_id": 35,
+          "catalog_utc_minus_header_seconds": 420,
+          "record_sha256": "b97b3a4f012498a07ad5f67ec433933e1a315549384efecfa25985d38f3d00fb",
+          "quoted_line_marker_present": false,
+          "signature_scope": "no signature armor observed"
+        },
+        {
+          "message_id": "<49947204.1090202@gmx.com>",
+          "date_utc": "2009-02-12T19:01:24Z",
+          "subject": "[p2p-research] Bitcoin open source implementation of P2P currency",
+          "channel": "p2p-research",
+          "catalog_id": 36,
+          "catalog_utc_minus_header_seconds": 420,
+          "record_sha256": "a19d0cde43178a54589f98cebe7dc990446e2d803545bb88baa1fe0eaa8386dd",
+          "quoted_line_marker_present": true,
+          "signature_scope": "no signature armor observed"
+        },
+        {
+          "message_id": "<4994DB78.5080602@gmx.com>",
+          "date_utc": "2009-02-13T02:31:20Z",
+          "subject": "[p2p-research] Bitcoin open source implementation of P2P currency",
+          "channel": "p2p-research",
+          "catalog_id": 37,
+          "catalog_utc_minus_header_seconds": 420,
+          "record_sha256": "02886ebcdf1254617b258d311d94ff13d202bf0783e696cd8a2b15a1262c7ccb",
+          "quoted_line_marker_present": true,
+          "signature_scope": "no signature armor observed"
+        },
+        {
+          "message_id": "<4995BC19.80801@gmx.com>",
+          "date_utc": "2009-02-13T18:29:45Z",
+          "subject": "[p2p-research] Bitcoin open source implementation of P2P currency",
+          "channel": "p2p-research",
+          "catalog_id": 38,
+          "catalog_utc_minus_header_seconds": 420,
+          "record_sha256": "cc84dced141eb346fe2e10d35e345836a96133e32f6e538d6c1b3686eec3ff02",
+          "quoted_line_marker_present": true,
+          "signature_scope": "no signature armor observed"
+        },
+        {
+          "message_id": "<4995BFD5.5080007@gmx.com>",
+          "date_utc": "2009-02-13T18:45:41Z",
+          "subject": "[p2p-research] Bitcoin P2P e-currency v0.1 released",
+          "channel": "p2p-research",
+          "catalog_id": 39,
+          "catalog_utc_minus_header_seconds": 420,
+          "record_sha256": "5772c2f61d70127e1b2a6b0005eb727ad49686516670dd572559d6fc7e748e22",
+          "quoted_line_marker_present": false,
+          "signature_scope": "no signature armor observed"
+        }
+      ]
+    }
+  },
+  {
+    "id": "C003-02",
+    "observation": "Sixteen additional SNI Bitcoin-list catalog entries carry the Satoshi byline, including eleven in 2008–09. The original link tested for entry 19 currently serves a project download page. Each catalog-only entry remains identified separately.",
+    "class": "secondary reporting",
+    "sources": [
+      "correspondence-sni",
+      "correspondence-sf-primary-link"
+    ],
+    "locator": "Catalog satoshi_id 19–34. The response title for URL 19 is recorded independently of dynamic download statistics.",
+    "limitations": "The result bounds this acquisition. A live redirect or missing mirror is not proof that the message never existed. Later source copies may preserve additional primary records.",
+    "reproduction": "python forensic003/correspondence/verify.py --offline",
+    "measurements": {
+      "curated_only": [
+        {
+          "catalog_id": 19,
+          "catalog_date_utc": "2008-12-10T17:00:23Z",
+          "subject": "[bitcoin-list] Welcome",
+          "url": "https://sourceforge.net/p/bitcoin/mailman/message/21033408/"
+        },
+        {
+          "catalog_id": 20,
+          "catalog_date_utc": "2009-01-11T22:32:18Z",
+          "subject": "[bitcoin-list] Bitcoin v0.1.2 now available",
+          "url": "https://sourceforge.net/p/bitcoin/mailman/message/21303153/"
+        },
+        {
+          "catalog_id": 21,
+          "catalog_date_utc": "2009-01-12T20:20:47Z",
+          "subject": "[bitcoin-list] Bitcoin v0.1 Alpha release notes",
+          "url": "https://sourceforge.net/p/bitcoin/mailman/message/21312004/"
+        },
+        {
+          "catalog_id": 22,
+          "catalog_date_utc": "2009-01-12T22:48:23Z",
+          "subject": "[bitcoin-list] Bitcoin v0.1.3",
+          "url": "https://sourceforge.net/p/bitcoin/mailman/message/21313152/"
+        },
+        {
+          "catalog_id": 23,
+          "catalog_date_utc": "2009-01-16T18:35:32Z",
+          "subject": "Re: [bitcoin-list] Bitcoin v0.1 released",
+          "url": "https://sourceforge.net/p/bitcoin/mailman/message/21356305/"
+        },
+        {
+          "catalog_id": 24,
+          "catalog_date_utc": "2009-01-25T16:45:25Z",
+          "subject": "Re: [bitcoin-list] Problems",
+          "url": "https://sourceforge.net/p/bitcoin/mailman/message/21424626/"
+        },
+        {
+          "catalog_id": 25,
+          "catalog_date_utc": "2009-02-04T19:46:04Z",
+          "subject": "[bitcoin-list] Bitcoin v0.1.5 released",
+          "url": "https://sourceforge.net/p/bitcoin/mailman/message/21500063/"
+        },
+        {
+          "catalog_id": 26,
+          "catalog_date_utc": "2009-02-22T17:47:52Z",
+          "subject": "Re: [bitcoin-list] Bitcoin v0.1.5 released",
+          "url": "https://sourceforge.net/p/bitcoin/mailman/message/21646307/"
+        },
+        {
+          "catalog_id": 27,
+          "catalog_date_utc": "2009-03-04T16:59:12Z",
+          "subject": "Re: [bitcoin-list] Bitcoin v0.1.5 released",
+          "url": "https://sourceforge.net/p/bitcoin/mailman/message/21740046/"
+        },
+        {
+          "catalog_id": 28,
+          "catalog_date_utc": "2009-10-23T23:57:51Z",
+          "subject": "Re: [bitcoin-list] Does Bitcoin Crash in Windows?",
+          "url": "https://sourceforge.net/p/bitcoin/mailman/message/23824064/"
+        },
+        {
+          "catalog_id": 29,
+          "catalog_date_utc": "2009-12-17T06:52:09Z",
+          "subject": "[bitcoin-list] Bitcoin 0.2 released",
+          "url": "https://sourceforge.net/p/bitcoin/mailman/message/24205662/"
+        },
+        {
+          "catalog_id": 30,
+          "catalog_date_utc": "2010-07-06T21:53:53Z",
+          "subject": "[bitcoin-list] Bitcoin 0.3 released!",
+          "url": "https://sourceforge.net/p/bitcoin/mailman/message/25686730/"
+        },
+        {
+          "catalog_id": 31,
+          "catalog_date_utc": "2010-07-30T06:02:38Z",
+          "subject": "[bitcoin-list] Alert: upgrade to bitcoin 0.3.6",
+          "url": "https://sourceforge.net/p/bitcoin/mailman/message/25843947/"
+        },
+        {
+          "catalog_id": 32,
+          "catalog_date_utc": "2010-08-15T20:38:33Z",
+          "subject": "[bitcoin-list] ALERT - we are investigating a problem",
+          "url": "https://sourceforge.net/p/bitcoin/mailman/message/25954806/"
+        },
+        {
+          "catalog_id": 33,
+          "catalog_date_utc": "2010-12-08T23:11:55Z",
+          "subject": "[bitcoin-list] Bitcoin 0.3.18 is released",
+          "url": "https://sourceforge.net/p/bitcoin/mailman/message/26722835/"
+        },
+        {
+          "catalog_id": 34,
+          "catalog_date_utc": "2010-12-13T16:12:09Z",
+          "subject": "[bitcoin-list] Bitcoin 0.3.19 is released",
+          "url": "https://sourceforge.net/p/bitcoin/mailman/message/26744510/"
+        }
+      ],
+      "first_historical_link_current_download_page": true
+    }
+  },
+  {
+    "id": "C003-03",
+    "observation": "The Scramdisk exports preserve 109 distinct candidate Message-IDs. Of these, 105 combine the Le Roux display name and public E4M contact, two combine the name and vendor contact, one has the project contact alone and one uses an unconfirmed similar handle. All 107 name-and-contact records date from 2001–04. Every identified channel is Usenet.",
+    "class": "primary evidence",
+    "sources": [
+      "correspondence-scram-legacy",
+      "correspondence-scram-2014",
+      "correspondence-publisher-key",
+      "correspondence-vendor-site"
+    ],
+    "locator": "See archives.*.candidate_records for individual header dates, hash, Message-ID, Newsgroups, attribution tier and quote flag. Two 1999 records have only a date without a time or zone. Three Message-IDs repeat in the other export.",
+    "limitations": "Archived header and publisher-contact concordance support historical attribution. Spoofing and shared access remain possible. Unquoted text can also repeat other writers, signatures and code. Sender screening does not identify unused aliases.",
+    "reproduction": "python forensic003/correspondence/verify.py --offline",
+    "measurements": {
+      "archives": {
+        "scram-legacy": {
+          "records_scanned": 18449,
+          "visible_header_years": {
+            "1999": 1288,
+            "2000": 3962,
+            "2001": 3850,
+            "2002": 2960,
+            "2003": 1447,
+            "2004": 2957,
+            "2005": 640,
+            "2006": 193,
+            "2007": 299,
+            "2008": 368,
+            "2009": 220,
+            "2010": 220,
+            "2011": 39,
+            "2012": 4,
+            "2013": 2
+          },
+          "candidate_records": [
+            {
+              "message_id": "<7ocbi4$f9r$1@nnrp1.deja.com>",
+              "date_utc": null,
+              "subject": "Re: scramdisk weak ???",
+              "date_as_recorded": "1999/08/05",
+              "channel": "alt.security.scramdisk",
+              "tier": "unconfirmed similar handle",
+              "record_sha256": "9f0992f2f5f9ca1a8b4a1980c9c7dbe07b8ceb0665e752dc7eea6f2faa08fbec",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<7s2ggg$hu9$1@nnrp1.deja.com>#1/1",
+              "date_utc": null,
+              "subject": "Windows 95/98 version of Encryption for the Masses available now!",
+              "date_as_recorded": "1999/09/19",
+              "channel": "alt.security.scramdisk",
+              "tier": "publisher contact only",
+              "record_sha256": "1d140a204480b3e4e19e46d2bc9b3d7ef733fe6c84830f5a9f5100ece9bffa8a",
+              "quoted_line_marker_present": false,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<qmny7.12836$hK4.1584559@news1.cableinet.net>",
+              "date_utc": "2001-10-14T21:22:30Z",
+              "subject": "Voice encryption box (STU-III voice encryption for the masses)",
+              "date_as_recorded": "Sun, 14 Oct 2001 21:22:30 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "78a2f6fbf077600c930ab5c58d496973c8461b20c701dc327ffd6b12398a1852",
+              "quoted_line_marker_present": false,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<N3Cy7.15940$hK4.2128058@news1.cableinet.net>",
+              "date_utc": "2001-10-15T14:06:37Z",
+              "subject": "Re: Voice encryption box (STU-III voice encryption for the masses)",
+              "date_as_recorded": "Mon, 15 Oct 2001 14:06:37 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "676236c1d349f47cc0c23d9c0140be569ea3e03e18a6eef2eb2183d24ab4a107",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<_vpz7.7268$qq3.1041084@news1.cableinet.net>",
+              "date_utc": "2001-10-18T00:38:18Z",
+              "subject": "Re: Voice encryption box (STU-III voice encryption for the masses)",
+              "date_as_recorded": "Thu, 18 Oct 2001 00:38:18 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "26ca873f9efd23f305ddb464e5f73e6cb88593b0bafddb729ddd4a3d69a703f5",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<9s4j46$kau$1@reader06.wxs.nl>",
+              "date_utc": "2001-11-04T23:31:18Z",
+              "subject": "Re: Need help with Scramdisk & XP",
+              "date_as_recorded": "4 Nov 2001 23:31:18 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "11121f7de17bd17fe0fceeb0c989760f5a4050fcb99f7db7a1c5ae9156177550",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<9tc839$2bv$1@reader05.wxs.nl>",
+              "date_utc": "2001-11-20T00:28:25Z",
+              "subject": "Re: SURVEY: Did you fully check & compile Scramdisk source code ?",
+              "date_as_recorded": "20 Nov 2001 00:28:25 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "1db8cdd4e4bdd04b102846fe8f414ea921612eeea717dd6246a8c4877a5c1c30",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<9tjd0k$3kt$1@reader06.wxs.nl>",
+              "date_utc": "2001-11-22T17:35:16Z",
+              "subject": "Re: SURVEY: Did you fully check & compile Scramdisk source code ?",
+              "date_as_recorded": "22 Nov 2001 17:35:16 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "9813cc9a475521bdbd1223a09d33f6f43eb848e3a84337cc1994e3687b0f6155",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a1cfd1$qc0$1@reader08.wxs.nl>",
+              "date_utc": "2002-01-07T15:38:09Z",
+              "subject": "Re: I've just bought DriveCrypt and I'm very happy with it",
+              "date_as_recorded": "7 Jan 2002 15:38:09 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "49324b720cafd1656275af36d75380120f4046b56a8e002f0145a9f993530b90",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a1chib$cbo$1@reader07.wxs.nl>",
+              "date_utc": "2002-01-07T16:15:07Z",
+              "subject": "Re: I've just bought DriveCrypt and I'm very happy with it",
+              "date_as_recorded": "7 Jan 2002 16:15:07 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "6aad8725452dda78ad8cd53c9bb856ac4b1cc2529fcdce7f57f906cd2a99afa3",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a1d2td$370$1@reader07.wxs.nl>",
+              "date_utc": "2002-01-07T21:11:09Z",
+              "subject": "Re: I've just bought DriveCrypt and I'm very happy with it",
+              "date_as_recorded": "7 Jan 2002 21:11:09 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "032903fc979591522aae918a2f09a8794673d8c1e547d36ff5879827dd781132",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a1d7k4$icb$1@reader06.wxs.nl>",
+              "date_utc": "2002-01-07T22:31:32Z",
+              "subject": "Re: I've just bought DriveCrypt and I'm very happy with it",
+              "date_as_recorded": "7 Jan 2002 22:31:32 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "4bf94d2d472e3f032a9b5ae60e8e2f4bbefe56b56b0f3aa26a6f4a9c2806dfc5",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a1d85l$icb$2@reader06.wxs.nl>",
+              "date_utc": "2002-01-07T22:40:53Z",
+              "subject": "Re: I've just bought DriveCrypt and I'm very happy with it",
+              "date_as_recorded": "7 Jan 2002 22:40:53 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "a41157da90b5b466c084e823259d3b4b7adcf863a79629b73549a73bf697c551",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a1dslo$of5$1@reader07.wxs.nl>",
+              "date_utc": "2002-01-08T04:30:48Z",
+              "subject": "Re: I've just bought DriveCrypt and I'm very happy with it",
+              "date_as_recorded": "8 Jan 2002 04:30:48 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "cfa0d602b1625cd8ca29c89f9b015285732095a5e05da5ad7ab3416036c796f3",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a1fkkb$mr0$1@reader07.wxs.nl>",
+              "date_utc": "2002-01-08T20:25:47Z",
+              "subject": "Re: USB Keyboard does not work with Red Screen",
+              "date_as_recorded": "8 Jan 2002 20:25:47 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "ea1649893e67d40c5fb7e2ff54d6cd3988e6b99c7833014f1a22cbe417df7248",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a1fsad$dmu$1@reader08.wxs.nl>",
+              "date_utc": "2002-01-08T22:37:01Z",
+              "subject": "Re: USB Keyboard does not work with Red Screen",
+              "date_as_recorded": "8 Jan 2002 22:37:01 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "b29f81674eff401cd093f3afb511657b66e46271717d88fcbf2a5317be849c37",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a1h8p0$g0h$1@reader07.wxs.nl>",
+              "date_utc": "2002-01-09T11:15:44Z",
+              "subject": "Re: USB Keyboard does not work with Red Screen",
+              "date_as_recorded": "9 Jan 2002 11:15:44 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "77b95bba82a0830e150ecd324aae35df9a6848a84337b890bf89145e38dede44",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a8mkm2$gau$1@reader11.wxs.nl>",
+              "date_utc": "2002-04-06T11:03:30Z",
+              "subject": "Re: Using Bitmap Files in Scramdisk",
+              "date_as_recorded": "6 Apr 2002 11:03:30 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "11ecc1591175279567dd3deae10d4e5f453760c0c7460e531cc072138d75c104",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a8mlgi$jf$1@reader06.wxs.nl>",
+              "date_utc": "2002-04-06T11:17:38Z",
+              "subject": "Re: Drivecrypt PLUS PACK",
+              "date_as_recorded": "6 Apr 2002 11:17:38 GMT",
+              "channel": "alt.security.scramdisk,alt.security.pgp",
+              "tier": "name and publisher contact",
+              "record_sha256": "e7452248f01ba6858be19bb12dcff23afbf2d819fc91baffb017324b686e0a98",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a8mljk$jf$2@reader06.wxs.nl>",
+              "date_utc": "2002-04-06T11:19:16Z",
+              "subject": "Re: Drivecrypt PLUS PACK",
+              "date_as_recorded": "6 Apr 2002 11:19:16 GMT",
+              "channel": "alt.security.scramdisk,alt.security.pgp",
+              "tier": "name and publisher contact",
+              "record_sha256": "08472289a6a6f8197c372f9c9ef2db388b76784526f990affbe3d7c857c5e506",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a8mllg$jf$3@reader06.wxs.nl>",
+              "date_utc": "2002-04-06T11:20:16Z",
+              "subject": "Re: Drivecrypt PLUS PACK",
+              "date_as_recorded": "6 Apr 2002 11:20:16 GMT",
+              "channel": "alt.security.scramdisk,alt.security.pgp",
+              "tier": "name and publisher contact",
+              "record_sha256": "59e6c5d1c2cab0c00cad6b6ffd6111ff4b582d934f2bab33932211454aa4845b",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a8mlv4$jf$4@reader06.wxs.nl>",
+              "date_utc": "2002-04-06T11:25:24Z",
+              "subject": "Re: Drivecrypt PLUS PACK Hooray! Today is a great day!",
+              "date_as_recorded": "6 Apr 2002 11:25:24 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "a94387326a6a5502696976f7f51a759865cb68ec1017d81be72fd2a0f75daf54",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a8mm89$jf$5@reader06.wxs.nl>",
+              "date_utc": "2002-04-06T11:30:17Z",
+              "subject": "Re: Drivecrypt PLUS PACK",
+              "date_as_recorded": "6 Apr 2002 11:30:17 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "3c9631addd374c06872978a5e0b694a7cc7db078fd772b223b8bf0d3073f1a60",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a8mmdl$jf$6@reader06.wxs.nl>",
+              "date_utc": "2002-04-06T11:33:09Z",
+              "subject": "Re: Drivecrypt PLUS PACK",
+              "date_as_recorded": "6 Apr 2002 11:33:09 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "bff7ec8e9b49571a66380aa06ef47ee60bc54ff62ed05436c701b4df85947f1b",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a8mmob$jf$7@reader06.wxs.nl>",
+              "date_utc": "2002-04-06T11:38:51Z",
+              "subject": "Re: Drivecrypt PLUS PACK Hooray! Today is a great day!",
+              "date_as_recorded": "6 Apr 2002 11:38:51 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "d7947a60f4e0943fc6ebdafa387f267e4ce810dc38d2b8b1075d66bb0be74809",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a8mncj$jf$8@reader06.wxs.nl>",
+              "date_utc": "2002-04-06T11:49:39Z",
+              "subject": "Re: Drivecrypt PLUS PACK",
+              "date_as_recorded": "6 Apr 2002 11:49:39 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "f9bdc6a4fce72d0e3d421b7b8d481a9131f21bee3a2a99f2b05e87a75e151082",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a8molo$75s$1@reader10.wxs.nl>",
+              "date_utc": "2002-04-06T12:11:36Z",
+              "subject": "Re: Drivecrypt PLUS PACK",
+              "date_as_recorded": "6 Apr 2002 12:11:36 GMT",
+              "channel": "alt.security.scramdisk,alt.security.pgp",
+              "tier": "name and publisher contact",
+              "record_sha256": "ca98b76e8edac6e06fc441a743344cc5af43d36fa1d0c42558238e2e0c46f4e6",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a8moom$75s$2@reader10.wxs.nl>",
+              "date_utc": "2002-04-06T12:13:10Z",
+              "subject": "Re: Drivecrypt PLUS PACK",
+              "date_as_recorded": "6 Apr 2002 12:13:10 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "8ef14dd16dd515c1b0440bee4c8817817a130534b1fdd57e91bcb0f8fcd017f8",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a8mpnb$qr1$1@reader08.wxs.nl>",
+              "date_utc": "2002-04-06T12:29:31Z",
+              "subject": "Re: Drivecrypt PLUS PACK",
+              "date_as_recorded": "6 Apr 2002 12:29:31 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "f497e6fa82429448cdce28bd38a87127c76b52fd659bf4879659b564e6eb30ce",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a8q9hi$q0h$1@reader06.wxs.nl>",
+              "date_utc": "2002-04-07T20:17:54Z",
+              "subject": "Re: Drivecrypt PLUS PACK",
+              "date_as_recorded": "7 Apr 2002 20:17:54 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "398d6c938c3421941f7582570d203809cb0645ed4c20d888ee614e606effe21c",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a8qd2p$nh9$1@reader05.wxs.nl>",
+              "date_utc": "2002-04-07T21:18:17Z",
+              "subject": "Re: Drivecrypt PLUS PACK",
+              "date_as_recorded": "7 Apr 2002 21:18:17 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "d11404c8a6e55ada500695f733b415666fe0811bcad23e3d8dc2ce867fb45f46",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a8qdh2$nh9$2@reader05.wxs.nl>",
+              "date_utc": "2002-04-07T21:25:54Z",
+              "subject": "Re: Drivecrypt PLUS PACK Hooray! Today is a great day!",
+              "date_as_recorded": "7 Apr 2002 21:25:54 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "6e3c051dc6850233f16b7159ee4a8e8df6276575f28a3b2784e8a19d16a6531f",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a8rs81$su$1@reader08.wxs.nl>",
+              "date_utc": "2002-04-08T10:43:13Z",
+              "subject": "Re: Drivecrypt PLUS PACK Hooray! Today is a great day!",
+              "date_as_recorded": "8 Apr 2002 10:43:13 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "fd728872dc3e1984cf9ea17405d1db23492f185d7c0383effa5065e4b45ee566",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a8rsn7$73u$1@reader10.wxs.nl>",
+              "date_utc": "2002-04-08T10:51:19Z",
+              "subject": "Re: Drivecrypt PLUS PACK",
+              "date_as_recorded": "8 Apr 2002 10:51:19 GMT",
+              "channel": "alt.security.scramdisk,alt.security.pgp",
+              "tier": "name and publisher contact",
+              "record_sha256": "d364b097197c585ab3549288b96bb1dfc9ae5d7b74d57d902239c57f4e696135",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a8s1b2$bd6$1@reader07.wxs.nl>",
+              "date_utc": "2002-04-08T12:10:10Z",
+              "subject": "Re: Drivecrypt PLUS PACK Hooray! Today is a great day!",
+              "date_as_recorded": "8 Apr 2002 12:10:10 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "019e427ad5efaf225080f71f183f435bfca2e0db32086efe44273566b4db4808",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a8uhbs$6tr$1@reader11.wxs.nl>",
+              "date_utc": "2002-04-09T10:55:56Z",
+              "subject": "Re: Drivecrypt PLUS PACK",
+              "date_as_recorded": "9 Apr 2002 10:55:56 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "3b5dd5ab18c5c3a663d23b51577241ec222b0b1fbba7d817234e048f56152716",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a91f4s$fil$1@reader07.wxs.nl>",
+              "date_utc": "2002-04-10T13:36:28Z",
+              "subject": "Re: Source code debate?",
+              "date_as_recorded": "10 Apr 2002 13:36:28 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "f1d50c0e261f73574b3ea109e3d24e62b1ffe4b3bb791a628124e8f2d3eafacc",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a91fce$fil$2@reader07.wxs.nl>",
+              "date_utc": "2002-04-10T13:40:30Z",
+              "subject": "Re: Attn: Paul Le Roux",
+              "date_as_recorded": "10 Apr 2002 13:40:30 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "e0ad8a22767d5a77256886b7a5b51cd9d4d02b955cbe1ce1164c91fa6f9938f9",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a91g48$fil$3@reader07.wxs.nl>",
+              "date_utc": "2002-04-10T13:53:12Z",
+              "subject": "Re: Attn: Paul Le Roux",
+              "date_as_recorded": "10 Apr 2002 13:53:12 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "7652b7f3feaef39116158df70528b617e6d2dda26cca85b4cf7cba1f721de7e8",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a91gkl$64m$1@reader08.wxs.nl>",
+              "date_utc": "2002-04-10T14:01:57Z",
+              "subject": "Re: Attn: Paul Le Roux",
+              "date_as_recorded": "10 Apr 2002 14:01:57 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "63cda9f9829b1a6305aa4a9f411da49f905a94e86c240d968df880c00cc256c9",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a91i7s$gjc$1@reader07.wxs.nl>",
+              "date_utc": "2002-04-10T14:29:16Z",
+              "subject": "Re: A software feature for plausible deniability",
+              "date_as_recorded": "10 Apr 2002 14:29:16 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "42191dda0922bda57e1f81d6dc3a628cf18afa77ec92746a0ab577c6827bb94f",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a91j1e$gjc$2@reader07.wxs.nl>",
+              "date_utc": "2002-04-10T14:42:54Z",
+              "subject": "Re: Attn: Paul Le Roux",
+              "date_as_recorded": "10 Apr 2002 14:42:54 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "c71b5c5d4d67e7ac682406c32686ac0aa538b0c5d3e850589fbb2f3aec1e57f8",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a91j50$gjc$3@reader07.wxs.nl>",
+              "date_utc": "2002-04-10T14:44:48Z",
+              "subject": "Re: www.drivecrypt.com",
+              "date_as_recorded": "10 Apr 2002 14:44:48 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "e80369016db332fa6480b270962f58c38868a7d7685843a140f8beeddc951b4b",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a91l48$9bm$1@reader05.wxs.nl>",
+              "date_utc": "2002-04-10T15:18:32Z",
+              "subject": "Re: Source code debate?",
+              "date_as_recorded": "10 Apr 2002 15:18:32 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "83b59dff7e1477962d2152d4f05374f613b689b8333e6425daace0d15083dbf5",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a91l9v$9bm$2@reader05.wxs.nl>",
+              "date_utc": "2002-04-10T15:21:35Z",
+              "subject": "Re: A software feature for plausible deniability",
+              "date_as_recorded": "10 Apr 2002 15:21:35 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "b3c81290694cf5f7b0844c674f366e92d14b5635c145940901bd666806d168b3",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a91o6j$c5f$1@reader05.wxs.nl>",
+              "date_utc": "2002-04-10T16:10:59Z",
+              "subject": "Re: Attn: Paul Le Roux",
+              "date_as_recorded": "10 Apr 2002 16:10:59 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "417fbc31509c1dd6eea8169b01da2973b6a85d43156473b09073adbd1f3f0689",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a91rb1$m4r$1@reader10.wxs.nl>",
+              "date_utc": "2002-04-10T17:04:33Z",
+              "subject": "Re: A software feature for plausible deniability",
+              "date_as_recorded": "10 Apr 2002 17:04:33 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "4f406398cba5b230e4b8bc0d13afa47e58bed60a072ad90510704cb901d4faec",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a92g4i$gmo$1@reader11.wxs.nl>",
+              "date_utc": "2002-04-10T22:59:30Z",
+              "subject": "Re: Source code debate?",
+              "date_as_recorded": "10 Apr 2002 22:59:30 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "c0ae97dcc3acb207b97eaaf871e6872e4d55e68fd682cdd0db785a267028e9c3",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a92gue$gmo$2@reader11.wxs.nl>",
+              "date_utc": "2002-04-10T23:13:18Z",
+              "subject": "Re: Drivecrypt PLUS PACK Hooray! Today is a great day!",
+              "date_as_recorded": "10 Apr 2002 23:13:18 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "63e8b1a32f0b1d08f4b86f4412e2e0d4868024f44aec8cf1944e93a1868e50a8",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a92h3n$gmo$3@reader11.wxs.nl>",
+              "date_utc": "2002-04-10T23:16:07Z",
+              "subject": "Re: Drivecrypt Plus Pack",
+              "date_as_recorded": "10 Apr 2002 23:16:07 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "d650c16a590ac4883d355f16a294e99281a534f4561375566a9ede91115fd8c0",
+              "quoted_line_marker_present": true,
+              "signature_scope": "quoted signature"
+            },
+            {
+              "message_id": "<a92i1r$hqk$1@reader11.wxs.nl>",
+              "date_utc": "2002-04-10T23:32:11Z",
+              "subject": "Re: A software feature for plausible deniability",
+              "date_as_recorded": "10 Apr 2002 23:32:11 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "945d08980d9868758d00f4ca1e1a4f1d94962c685b9a57a1383b27c1a0029735",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a92il3$hqk$2@reader11.wxs.nl>",
+              "date_utc": "2002-04-10T23:42:27Z",
+              "subject": "Re: Drivecrypt PLUS PACK",
+              "date_as_recorded": "10 Apr 2002 23:42:27 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "7a3c9496d965905343db899d0cc8beddb98a047f52574bbc6e018bd2e5484862",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a93j1d$rp1$1@reader07.wxs.nl>",
+              "date_utc": "2002-04-11T08:55:09Z",
+              "subject": "Re: Source code debate?",
+              "date_as_recorded": "11 Apr 2002 08:55:09 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "10c8203af139a5a395e965d3aa2602b83afbeb7f7b23d3531fc2d78c5a3c74ca",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a93mgh$dq7$1@reader09.wxs.nl>",
+              "date_utc": "2002-04-11T09:54:25Z",
+              "subject": "Re: A software feature for plausible deniability",
+              "date_as_recorded": "11 Apr 2002 09:54:25 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "2115bdbcc0dcf2fe0865b7ada3b3f8a42235e1c3a5810401208c25d49c73bd38",
+              "quoted_line_marker_present": false,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a947lj$l9$1@reader08.wxs.nl>",
+              "date_utc": "2002-04-11T14:47:15Z",
+              "subject": "Re: Drivecrypt PLUS PACK",
+              "date_as_recorded": "11 Apr 2002 14:47:15 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "884be35c6bdf786b751b64bf5fcc47f4b0dc2d8c16851325de8d625148288b80",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a94kvu$t4k$1@reader09.wxs.nl>",
+              "date_utc": "2002-04-11T18:34:38Z",
+              "subject": "Re: A software feature for plausible deniability",
+              "date_as_recorded": "11 Apr 2002 18:34:38 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "d4b55afe6ede7db3f3539a4a865cb7553cd14ba0b9b7ca8a936d0333c8f93bbd",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a96v8s$53g$1@reader10.wxs.nl>",
+              "date_utc": "2002-04-12T15:42:20Z",
+              "subject": "Re: Another DCPP question",
+              "date_as_recorded": "12 Apr 2002 15:42:20 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "34d4e2449318731167fefe31cfd3798034e9ebb6abc1d7a5f8c603dbb041a16c",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a97mn6$i7o$1@reader05.wxs.nl>",
+              "date_utc": "2002-04-12T22:22:30Z",
+              "subject": "Re: Source code debate?",
+              "date_as_recorded": "12 Apr 2002 22:22:30 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "334e64299ff5dc35a97e3ec34f1f5144a45bea5015f5bc6131c8675ecaa13755",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a98tef$4hd$1@reader05.wxs.nl>",
+              "date_utc": "2002-04-13T09:23:27Z",
+              "subject": "Re: Source code debate?",
+              "date_as_recorded": "13 Apr 2002 09:23:27 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "f813d66e4dcaf909b8435189d260dfaa62ed6dd64361e1465a354aa71ed58b17",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a99avr$452$1@reader09.wxs.nl>",
+              "date_utc": "2002-04-13T13:14:35Z",
+              "subject": "Re: Hacker Contest: Break DriveCrypt and Win 50.000 Euro",
+              "date_as_recorded": "13 Apr 2002 13:14:35 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "e6182b2eb08ecad58cddeb8aa5056ee5a2abfde11af6d7660000309616b97be2",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a9a29e$o48$1@reader05.wxs.nl>",
+              "date_utc": "2002-04-13T19:52:14Z",
+              "subject": "Re: Hacker Contest: Break DriveCrypt and Win 50.000 Euro",
+              "date_as_recorded": "13 Apr 2002 19:52:14 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "8a20c4eeeb3f329917726f5aed910caa92cc370b21ac4300b91540ca2720b3cc",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a9acv9$f96$1@reader11.wxs.nl>",
+              "date_utc": "2002-04-13T22:54:33Z",
+              "subject": "Re: Yet Another DCPP question",
+              "date_as_recorded": "13 Apr 2002 22:54:33 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "d33e2639af568c87ab544fc93ae77c774888ba4cd59297d996a88968c3479b08",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a9bjnt$c2q$1@reader05.wxs.nl>",
+              "date_utc": "2002-04-14T09:56:13Z",
+              "subject": "Re: Hacker Contest: Break DriveCrypt and Win 50.000 Euro",
+              "date_as_recorded": "14 Apr 2002 09:56:13 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "bb15043d1a31a58d50fb3fc3f6efd3e6d00019e59f4dcfc380e2460678364c63",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a9bjte$c2q$2@reader05.wxs.nl>",
+              "date_utc": "2002-04-14T09:59:10Z",
+              "subject": "Re: Source code debate?",
+              "date_as_recorded": "14 Apr 2002 09:59:10 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "66003ef963619b1b81fa21b1ab5704f6bd45c425819c35fb71a094e0709f7a8d",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a9c0cj$7gi$1@reader09.wxs.nl>",
+              "date_utc": "2002-04-14T13:32:03Z",
+              "subject": "Re: Yet Another DCPP question",
+              "date_as_recorded": "14 Apr 2002 13:32:03 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "b729e87adf87bfaf9cb373ba07f1e211d621f2ae3c0cf6922991cdfc764a0349",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a9c3jg$n9b$1@reader07.wxs.nl>",
+              "date_utc": "2002-04-14T14:26:56Z",
+              "subject": "Re: DriveCrypt (and others) diable my keyboard and touchpad",
+              "date_as_recorded": "14 Apr 2002 14:26:56 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "93a544ce546b28361c49c50603743537132307f05c9f578090d34c605d44dcd8",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a9c60v$34t$1@reader08.wxs.nl>",
+              "date_utc": "2002-04-14T15:08:15Z",
+              "subject": "Re: Hacker Contest: Break DriveCrypt and Win 50.000 Euro",
+              "date_as_recorded": "14 Apr 2002 15:08:15 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "d5c452ef0e4a8d914f0bd5ee7883d22c247a8a9bcb52f3d8b27d2af0c94f7af2",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a9d1mn$loe$1@reader08.wxs.nl>",
+              "date_utc": "2002-04-14T23:00:39Z",
+              "subject": "Re: Hacker Contest: Break DriveCrypt and Win 50.000 Euro",
+              "date_as_recorded": "14 Apr 2002 23:00:39 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "98a825ea006f9ba63d6b3aa6a2e7bc8a41f98254197e3df8513d669b2c89e8ef",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a9d2a2$loe$2@reader08.wxs.nl>",
+              "date_utc": "2002-04-14T23:10:58Z",
+              "subject": "Re: Hacker Contest: Break DriveCrypt and Win 50.000 Euro",
+              "date_as_recorded": "14 Apr 2002 23:10:58 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "975f1c39a48bc6b5d3fcc4e941e47bc25362821492828f1f5f6fb3b9638f033f",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a9d3fp$bh6$1@reader11.wxs.nl>",
+              "date_utc": "2002-04-14T23:31:05Z",
+              "subject": "Re: Source code debate?",
+              "date_as_recorded": "14 Apr 2002 23:31:05 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "6940e1137ba26eaedaacb75775907db4d2f64792451a203932b34d908e9f3cd9",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a9d5ig$5e$1@reader05.wxs.nl>",
+              "date_utc": "2002-04-15T00:06:40Z",
+              "subject": "Re: Hacker Contest: Break DriveCrypt and Win 50.000 Euro",
+              "date_as_recorded": "15 Apr 2002 00:06:40 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "79758a9821650eccb46db37855a6f72b9750f8744502678c9dc2bff00bc0085b",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a9d7m9$crj$1@reader11.wxs.nl>",
+              "date_utc": "2002-04-15T00:42:49Z",
+              "subject": "Re: Yet Another DCPP question",
+              "date_as_recorded": "15 Apr 2002 00:42:49 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "ca91a1334157e80ebd3ec79eebfadb57e2d9de82669ef415a77f4282cda5ed0b",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a9jn23$jsi$1@reader07.wxs.nl>",
+              "date_utc": "2002-04-17T11:41:55Z",
+              "subject": "Re: Drive Crypt Plus Pack",
+              "date_as_recorded": "17 Apr 2002 11:41:55 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "e9bfab48627a340d8657faa6e90eacb823bf6302b08d62ba11ea84f1241842c9",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a9jn56$jsi$2@reader07.wxs.nl>",
+              "date_utc": "2002-04-17T11:43:34Z",
+              "subject": "Re: DriveCypt Plus Pack",
+              "date_as_recorded": "17 Apr 2002 11:43:34 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "91401729b449e5746074e008668c3bd605b0d39d621ce8219cda128236727dab",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a9jn7n$jsi$3@reader07.wxs.nl>",
+              "date_utc": "2002-04-17T11:44:55Z",
+              "subject": "Re: DCPP Problems",
+              "date_as_recorded": "17 Apr 2002 11:44:55 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "131dc7d8ae9fa2b2e96baf145846f2dea923a474d9ebd913b5ea0f10336ba876",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a9k3bj$f3g$1@reader09.wxs.nl>",
+              "date_utc": "2002-04-17T15:11:47Z",
+              "subject": "Re: DCPP/dual boot question",
+              "date_as_recorded": "17 Apr 2002 15:11:47 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "f30905bf98de5b560c2f8b713fc08516891d5f16f39f4fa4cb53e5ce6799618a",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a9k3gh$f3g$2@reader09.wxs.nl>",
+              "date_utc": "2002-04-17T15:14:25Z",
+              "subject": "Re: \"Standard\" vs \"PlusPack\"",
+              "date_as_recorded": "17 Apr 2002 15:14:25 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "7cb6d4de325461d4b5cf2c6f0c10a1ee2ba1a340be970f1d6d23c556d365c9a9",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a9k9nt$54k$1@reader10.wxs.nl>",
+              "date_utc": "2002-04-17T17:00:45Z",
+              "subject": "Re: Drivecrypt ...lol!",
+              "date_as_recorded": "17 Apr 2002 17:00:45 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "84a31dd4d1ab2c1757acdca2ec4b8f9841411ef7c441bed4dd5fe9f956139b79",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a9ka79$54k$2@reader10.wxs.nl>",
+              "date_utc": "2002-04-17T17:08:57Z",
+              "subject": "Re: Drivecrypt ...lol!",
+              "date_as_recorded": "17 Apr 2002 17:08:57 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "e48816d0298b786a196c7b1e9dc7debc795d10c7c0696d8b558b27c8aeb7f9c1",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a9kag6$54k$3@reader10.wxs.nl>",
+              "date_utc": "2002-04-17T17:13:42Z",
+              "subject": "Re: DCPP - The Ides of April...",
+              "date_as_recorded": "17 Apr 2002 17:13:42 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "1c1845b29c24472ec89d1c1d8aa8c2327cf4f118cbdee8b0af97a3441cc08d97",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a9kb2h$54k$4@reader10.wxs.nl>",
+              "date_utc": "2002-04-17T17:23:29Z",
+              "subject": "Re: DCPP/dual boot question",
+              "date_as_recorded": "17 Apr 2002 17:23:29 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "43736d07b030794ba8a26d8d59c3836c7bfe6ce86190852b36a028a5206a6923",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a9kgdc$oi6$1@reader05.wxs.nl>",
+              "date_utc": "2002-04-17T18:54:36Z",
+              "subject": "Re: Hacker Contest: Break DriveCrypt and Win 50.000 Euro",
+              "date_as_recorded": "17 Apr 2002 18:54:36 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "21c5b3a64daf215cc4f510f8e9fd72d97b3a9e3b0ede6d0943c3e412030dfbbd",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a9kn38$1hh$1@reader05.wxs.nl>",
+              "date_utc": "2002-04-17T20:48:40Z",
+              "subject": "Re: \"Standard\" vs \"PlusPack\"",
+              "date_as_recorded": "17 Apr 2002 20:48:40 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "2c88cf8419e71419d3fad2fa7dda626fb3721b59d6094ef9b51b713c8717898e",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a9l6km$iau$1@reader07.wxs.nl>",
+              "date_utc": "2002-04-18T01:13:58Z",
+              "subject": "Re: Drivecrypt ...lol!",
+              "date_as_recorded": "18 Apr 2002 01:13:58 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "2ddf806817cecfe3d91e0c6b0438ad33e46f9888f63d838756f70068ca5520f6",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a9l6pp$iau$2@reader07.wxs.nl>",
+              "date_utc": "2002-04-18T01:16:41Z",
+              "subject": "Re: Hacker Contest: Break DriveCrypt and Win 50.000 Euro",
+              "date_as_recorded": "18 Apr 2002 01:16:41 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "46b8f5838f47ac4652793c5c417ae54629002c98c78aa1e80c5d865cc176d733",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a9mjvh$mll$1@reader10.wxs.nl>",
+              "date_utc": "2002-04-18T14:07:45Z",
+              "subject": "Re: \"Standard\" vs \"PlusPack\"",
+              "date_as_recorded": "18 Apr 2002 14:07:45 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "d859482d6abad32a2a96b8fae9687e3c1a01d0f1680bccaa1f1e2f83b64b8aac",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a9mkda$mll$2@reader10.wxs.nl>",
+              "date_utc": "2002-04-18T14:15:06Z",
+              "subject": "Re: Drive Crypt Plus Pack Bugs and questions",
+              "date_as_recorded": "18 Apr 2002 14:15:06 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "35f405492debeb1b222eb5932f4ec75ddd736660f669865582b7e1706e3dfd68",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a9qg6o$npr$1@reader08.wxs.nl>",
+              "date_utc": "2002-04-20T01:27:52Z",
+              "subject": "Re: \"Standard\" vs \"PlusPack\"",
+              "date_as_recorded": "20 Apr 2002 01:27:52 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "0090f61b6649c9b3b8434a08ddf6a6b0d3ba4e368d791d60a5ba0946b1a82e96",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a9qggv$npr$2@reader08.wxs.nl>",
+              "date_utc": "2002-04-20T01:33:19Z",
+              "subject": "Re: DCPP Question",
+              "date_as_recorded": "20 Apr 2002 01:33:19 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "cb82781fb7bc18e5e57019cf180487fe2a1173d6297f4b64496e25fb80a769d7",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a9rj8l$1di$1@reader07.wxs.nl>",
+              "date_utc": "2002-04-20T11:26:13Z",
+              "subject": "Re: \"Standard\" vs \"PlusPack\"",
+              "date_as_recorded": "20 Apr 2002 11:26:13 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "b0d2c3a8d8e2f07752745264fdf55feb2f65661a585f84f04b6759d7125ec9e2",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<a9sllb$4cd$1@reader11.wxs.nl>",
+              "date_utc": "2002-04-20T21:13:15Z",
+              "subject": "Re: Forgive...I'm a little looped...",
+              "date_as_recorded": "20 Apr 2002 21:13:15 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "5ebdc7e67ba31be62f9da489c3b80ebd9b5c03ef34c4ffb0e8c4bb9358e9b872",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<acdode$lah$1@reader05.wxs.nl>",
+              "date_utc": "2002-05-21T15:17:02Z",
+              "subject": "Re: safeboot vs. drivecrypt plus pack on xp",
+              "date_as_recorded": "21 May 2002 15:17:02 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "af6265c2452a7a345a79bbb7f17106d26379b909e239c61f800b28d240a87880",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<acr5t3$bit$1@feeder04.wxs.nl>",
+              "date_utc": "2002-05-26T17:26:59Z",
+              "subject": "Re: DCPP Installation Problem - for Paul Le Roux or Shaun Hollingworth",
+              "date_as_recorded": "26 May 2002 17:26:59 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "8d65db5bfeb6deb696dac99425ae4c3ccf6e68332413d55abeb19c66930361a9",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<ad2u6h$bb4$1@feeder04.wxs.nl>",
+              "date_utc": "2002-05-29T16:04:33Z",
+              "subject": "re: Utimaco Safeguard Easy v3.10.1",
+              "date_as_recorded": "29 May 2002 16:04:33 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "5ff01843f58e1cd90243d0d96757b9ab4022b1cbce879dcf7b79079f8c080701",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<adnjf6$dem$1@reader12.wxs.nl>",
+              "date_utc": "2002-06-06T12:10:14Z",
+              "subject": "Re: DriveCrypt V3.02b Soon-Update?",
+              "date_as_recorded": "6 Jun 2002 12:10:14 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "bf03f2687c5941e4be811824a9648aad9b2be37e024cda134037f7b8f59c0aca",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<adobkc$ahp$1@reader06.wxs.nl>",
+              "date_utc": "2002-06-06T19:02:36Z",
+              "subject": "Re: Unable to encrypt drive with DCPP",
+              "date_as_recorded": "6 Jun 2002 19:02:36 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "8ed2ce6416d9455e4109de0e6bc289e11f979d4d2dd139ee546f6fd46453b148",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<adq1fp$1jn$1@reader06.wxs.nl>",
+              "date_utc": "2002-06-07T10:21:45Z",
+              "subject": "Re: DCPP 1.0b",
+              "date_as_recorded": "7 Jun 2002 10:21:45 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "dbb512a92ce08e27914316ba558fc506d77e4446a62aa4d7182908642f5248c7",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<ankdjl$3qe$1@reader11.wxs.nl>",
+              "date_utc": "2002-10-04T15:54:29Z",
+              "subject": "Paul Le Roux looking for work",
+              "date_as_recorded": "4 Oct 2002 15:54:29 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "dff3891b107c6ca7909d0d43afaf13bcd1f41cc08ee9a6267e66c1816cb786c6",
+              "quoted_line_marker_present": false,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<ankdso$3qe$2@reader11.wxs.nl>",
+              "date_utc": "2002-10-04T15:59:20Z",
+              "subject": "Re: Editing boot-up logo with eXeScope. (DCPP1.0)",
+              "date_as_recorded": "4 Oct 2002 15:59:20 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "41ab549760fcaa58eb108eadf4aa74d6bb33bdf64abb2488ff714731b7dd331d",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<ao6h5p$jgi$1@ctb-nnrp2.saix.net>",
+              "date_utc": "2002-10-11T12:45:45Z",
+              "subject": "Re: DCPP backdoor?",
+              "date_as_recorded": "11 Oct 2002 12:45:45 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "88aebb3d47c940cb558241fc69dd30fb34f095e36b957e88213c85f9d1892260",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<arr24o$50u$1@reader13.wxs.nl>",
+              "date_utc": "2002-11-24T17:26:48Z",
+              "subject": "Re: Maddening issue with DCPP/emergency repair disk et. al.",
+              "date_as_recorded": "24 Nov 2002 17:26:48 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "2c844f6a2e44c3c3d34324ff691c3b99b3077206d4e3a088acf44839306007ed",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<as572d$9l1$1@reader12.wxs.nl>",
+              "date_utc": "2002-11-28T13:52:14Z",
+              "subject": "Re: DCPP rescue disk etc",
+              "date_as_recorded": "Thu, 28 Nov 2002 13:52:14 +0000 (UTC)",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "aaecba0bdd87f448893bbbd44e0fdcb12230ace088895ce6a8827d4abd2306cf",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<b06dv4$gad$1@ctb-nnrp2.saix.net>",
+              "date_utc": "2003-01-16T14:01:08Z",
+              "subject": "Re: Windows 2000 Hibernation + DCPP",
+              "date_as_recorded": "16 Jan 2003 14:01:08 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "e167f03cbe6c31ab7138562646c386c14890f78b14e04e98cf5cf2cd87b26523",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<b0gpsd$srj$1@reader08.wxs.nl>",
+              "date_utc": "2003-01-20T12:25:49Z",
+              "subject": "Re: Windows 2000 Hibernation + DCPP",
+              "date_as_recorded": "20 Jan 2003 12:25:49 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "bc8ffb5fbf7da429088e37cee87d312a9c0095bea2e9a6a062ea0af0430dad6f",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<batbol$ql7$1@reader11.wxs.nl>",
+              "date_utc": "2003-05-26T15:27:17Z",
+              "subject": "Re: Boot GUI changes",
+              "date_as_recorded": "26 May 2003 15:27:17 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "c61dbe784f2c75c501558ec46f52326ec9d9b704b247b52ca49e6dfbef01d033",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<bcqq7a$r9r$1@reader08.wxs.nl>",
+              "date_utc": "2003-06-18T22:48:10Z",
+              "subject": "Hardware/Software Keylogger Defense",
+              "date_as_recorded": "18 Jun 2003 22:48:10 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "1478711c187f93d30d318fb7ae2154f5fc0921be2b8c020b3f1da7d35ead1291",
+              "quoted_line_marker_present": false,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<bnlhpv$o3u$1@reader10.wxs.nl>",
+              "date_utc": "2003-10-28T10:52:47Z",
+              "subject": "Re: E4M and Windows XP",
+              "date_as_recorded": "28 Oct 2003 10:52:47 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and vendor contact",
+              "record_sha256": "a7fc4c81d32154a142e8d8d3a3fc0fe8fa326ba710f28a96470ef883d9ae8349",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<bnri47$rns$1@reader08.wxs.nl>",
+              "date_utc": "2003-10-30T17:35:03Z",
+              "subject": "Re: E4M and Windows XP",
+              "date_as_recorded": "30 Oct 2003 17:35:03 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and vendor contact",
+              "record_sha256": "c028c679a314ae0a105693a38982f7370fcec9d2296f844be25c5f8f15c408fd",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<cn0Ac.2573$h9.848@amsnews05.chello.com>",
+              "date_utc": "2004-06-16T18:32:40Z",
+              "subject": "Public statement by Paul Le Roux",
+              "date_as_recorded": "Wed, 16 Jun 2004 18:32:40 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "493cb435cbbeb7547fb651d491e0389b8ca4856565161946740047f41bf8b09a",
+              "quoted_line_marker_present": false,
+              "signature_scope": "no signature armor observed"
+            }
+          ]
+        },
+        "scram-2014": {
+          "records_scanned": 6371,
+          "visible_header_years": {
+            "2003": 712,
+            "2004": 3551,
+            "2005": 793,
+            "2006": 223,
+            "2007": 299,
+            "2008": 328,
+            "2009": 249,
+            "2010": 161,
+            "2011": 38,
+            "2012": 4,
+            "2013": 8,
+            "2014": 3
+          },
+          "candidate_records": [
+            {
+              "message_id": "<bnlhpv$o3u$1@reader10.wxs.nl>",
+              "date_utc": "2003-10-28T10:52:47Z",
+              "subject": "Re: E4M and Windows XP",
+              "date_as_recorded": "28 Oct 2003 10:52:47 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and vendor contact",
+              "record_sha256": "a9b9001cc23158a0a7fda29ef82cffa2101dd7507f69410df980ccf4f81cd0dc",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<bnri47$rns$1@reader08.wxs.nl>",
+              "date_utc": "2003-10-30T17:35:03Z",
+              "subject": "Re: E4M and Windows XP",
+              "date_as_recorded": "30 Oct 2003 17:35:03 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and vendor contact",
+              "record_sha256": "f08dc25c5a05d9244b307cb26f5e965ec915f75d273d5dd4958a9bd72b22511e",
+              "quoted_line_marker_present": true,
+              "signature_scope": "no signature armor observed"
+            },
+            {
+              "message_id": "<cn0Ac.2573$h9.848@amsnews05.chello.com>",
+              "date_utc": "2004-06-16T18:32:40Z",
+              "subject": "Public statement by Paul Le Roux",
+              "date_as_recorded": "Wed, 16 Jun 2004 18:32:40 GMT",
+              "channel": "alt.security.scramdisk",
+              "tier": "name and publisher contact",
+              "record_sha256": "aa7b0e4594305569667ebe8655a6e3c697d46e7dc4cb0c6090dfe44d78bd41d3",
+              "quoted_line_marker_present": false,
+              "signature_scope": "no signature armor observed"
+            }
+          ]
+        }
+      },
+      "unique_candidate_ids": 109,
+      "same_ids_in_both_exports": 3,
+      "tier_counts": {
+        "name and vendor contact": 2,
+        "name and publisher contact": 105,
+        "unconfirmed similar handle": 1,
+        "publisher contact only": 1
+      },
+      "publisher_contact_checks": {
+        "publisher-key": true,
+        "vendor-site": true
+      }
+    }
+  },
+  {
+    "id": "C003-04",
+    "observation": "The bounded sender search yielded zero candidate matches across 4,680 Cryptography-at-C2.net message index rows, four annual Cypherpunks text copies and the mail.cypherpunks gateway. The associated result is an acquisition limit on period mailing-list evidence.",
+    "class": "inference",
+    "sources": [
+      "correspondence-c2-01",
+      "correspondence-c2-02",
+      "correspondence-c2-03",
+      "correspondence-c2-04",
+      "correspondence-c2-05",
+      "correspondence-c2-06",
+      "correspondence-c2-07",
+      "correspondence-c2-08",
+      "correspondence-c2-09",
+      "correspondence-c2-10",
+      "correspondence-c2-11",
+      "correspondence-c2-12",
+      "correspondence-c2-13",
+      "correspondence-c2-14",
+      "correspondence-c2-15",
+      "correspondence-c2-16",
+      "correspondence-c2-17",
+      "correspondence-c2-18",
+      "correspondence-c2-19",
+      "correspondence-c2-20",
+      "correspondence-c2-21",
+      "correspondence-c2-22",
+      "correspondence-c2-23",
+      "correspondence-c2-24",
+      "correspondence-cypher-1995",
+      "correspondence-cypher-1996",
+      "correspondence-cypher-1997",
+      "correspondence-cypher-1998",
+      "correspondence-cypher-gateway"
+    ],
+    "locator": "C2 dated row IDs 00000–04679. Annual literal From fields include the possibility of nested correspondence. Gateway counts and year-by-year coverage are in measurements.",
+    "limitations": "The sources have different dates and substantial coverage limitations. The gateway and annual exports can carry the same transmissions. Aliases, missing archives or private mail would evade this screen. Modern name-search results are excluded from this finding.",
+    "reproduction": "python forensic003/correspondence/verify.py --offline",
+    "measurements": {
+      "c2_distinct_indexed_messages": 4680,
+      "c2_visible_start": "1998/11/03",
+      "c2_visible_end": "2001/04/02",
+      "c2_matching_senders": [],
+      "cypherpunks_annual_texts": {
+        "1995": {
+          "from_lines_examined": 13625,
+          "matching_from_lines": 0
+        },
+        "1996": {
+          "from_lines_examined": 28933,
+          "matching_from_lines": 0
+        },
+        "1997": {
+          "from_lines_examined": 23726,
+          "matching_from_lines": 0
+        },
+        "1998": {
+          "from_lines_examined": 11645,
+          "matching_from_lines": 0
+        }
+      },
+      "mail_cypherpunks_gateway": {
+        "records_scanned": 10534,
+        "visible_header_years": {
+          "1995": 1330,
+          "1996": 7441,
+          "1997": 1543,
+          "1998": 129,
+          "1999": 18,
+          "2000": 23,
+          "2001": 9,
+          "2002": 2,
+          "2003": 1,
+          "2004": 9,
+          "2005": 8,
+          "2006": 3,
+          "2007": 1,
+          "2008": 2,
+          "2010": 1,
+          "2011": 1,
+          "2012": 4,
+          "2013": 2
+        },
+        "candidate_records": []
+      }
+    }
+  },
+  {
+    "id": "C003-05",
+    "observation": "Cryptography-Digest redistributed two 1999 first-person E4M product announcements. The June item closes with the unquoted name Paul Le Roux and has a redacted inner From address. The September item names Paul Le Roux in its inner From header and shares its subject and day with the project-contact Scramdisk post. A June reply quotes the first announcement.",
+    "class": "primary evidence",
+    "sources": [
+      "correspondence-digest-273",
+      "correspondence-digest-786",
+      "correspondence-digest-788",
+      "correspondence-scram-legacy",
+      "correspondence-sci-legacy"
+    ],
+    "locator": "June 27, issues #786 and #788. September 19, issue #273. See embedded_records for inner dates/subjects, separate from outer Digestifier byline. The older Google-format sci.crypt export has visible original years beginning in 2007.",
+    "limitations": "Digest publication establishes an automated redistribution path. It cannot establish a separate direct submission to a mailing list or an independent conversation for each reproduction. These announcements differ in genre from an individually dispatched technical-list thread.",
+    "reproduction": "python forensic003/correspondence/verify.py --offline",
+    "measurements": {
+      "embedded_records": {
+        "digest-273": [
+          {
+            "embedded_subject": "Windows 95/98 version of Encryption for the Masses available now!",
+            "embedded_date_utc": "1999-09-19T11:19:14Z",
+            "attribution_scope": "named inner From header"
+          }
+        ],
+        "digest-786": [
+          {
+            "embedded_subject": "New version of free disk encryption product for NT (with Scramdisk support)",
+            "embedded_date_utc": "1999-06-27T15:59:00Z",
+            "attribution_scope": "first-person announcement with unquoted name sign-off, redacted inner From"
+          }
+        ],
+        "digest-788": [
+          {
+            "embedded_subject": "Re: New version of free disk encryption product for NT (with Scramdisk support)",
+            "embedded_date_utc": "1999-06-27T21:58:26Z",
+            "attribution_scope": "other poster quoting the signed-off announcement"
+          }
+        ]
+      },
+      "sci_crypt_archive": {
+        "records_scanned": 275849,
+        "visible_header_years": {
+          "2007": 220521,
+          "2008": 30570,
+          "2009": 7001,
+          "2010": 7273,
+          "2011": 5697,
+          "2012": 3892,
+          "2013": 895
+        },
+        "candidate_records": []
+      }
+    }
+  },
+  {
+    "id": "C003-06",
+    "observation": "The scan found one Scramdisk reply containing someone else’s quoted PGP armor and no unquoted signature candidate. None of the 23 selected Satoshi list records exposed a PGP signature under the same inspection. The E4M key authenticates released software under FORENSIC-001.",
+    "class": "primary evidence",
+    "sources": [
+      "correspondence-scram-legacy",
+      "correspondence-scram-2014",
+      "correspondence-publisher-key",
+      "correspondence-metz-2008-10",
+      "correspondence-metz-2008-11",
+      "correspondence-metz-2009-01",
+      "correspondence-p2p-2009-02"
+    ],
+    "locator": "Quoted signature marker in original reply <a92h3n$gmo$3@reader11.wxs.nl>. See C003-01 and C003-03 per-message signature scope. E4M release verification is PROV-001 in evidence/provenance-findings.json.",
+    "limitations": "The inspected artifacts are archive renderings. A detached or stripped signature could exist in another archive. A key associated with a distribution or alias cannot authenticate an unsigned message or establish a common civil identity.",
+    "reproduction": "python forensic003/correspondence/verify.py --offline",
+    "measurements": {
+      "quote_only_signature_ids": [
+        "<a92h3n$gmo$3@reader11.wxs.nl>"
+      ],
+      "scram_unquoted_signature_candidates": []
+    }
+  }
+]

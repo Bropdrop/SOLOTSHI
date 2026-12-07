@@ -1,0 +1,43 @@
+[
+  {
+    "id": "C003-S01",
+    "observation": "The 15 preserved monthly Coderpunks author indexes from February 1998 through April 1999 contain 3,702 numbered message links counted within month. The candidate-name and public project-handle scan found no matching labels or subjects. Hal Finney appears as a positive sender control.",
+    "class": "primary evidence",
+    "sources": [
+      "correspondence-index-coderpunks-1998-02",
+      "correspondence-index-coderpunks-1998-03",
+      "correspondence-index-coderpunks-1998-04",
+      "correspondence-index-coderpunks-1998-05",
+      "correspondence-index-coderpunks-1998-06",
+      "correspondence-index-coderpunks-1998-07",
+      "correspondence-index-coderpunks-1998-08",
+      "correspondence-index-coderpunks-1998-09",
+      "correspondence-index-coderpunks-1998-10",
+      "correspondence-index-coderpunks-1998-11",
+      "correspondence-index-coderpunks-1998-12",
+      "correspondence-index-coderpunks-1999-01",
+      "correspondence-index-coderpunks-1999-02",
+      "correspondence-index-coderpunks-1999-03",
+      "correspondence-index-coderpunks-1999-04"
+    ],
+    "locator": "Monthly hypermail author index titles, visible labels and subjects, and locally numbered message hyperlinks.",
+    "limitations": "This mirror ends before the June 1999 E4M release. An unindexed or differently named sender may be absent from the published labels. These are observations of a published index, not a conclusion about legal identity or correspondence elsewhere.",
+    "reproduction": "python forensic003/correspondence/verify_supplement.py --offline"
+  },
+  {
+    "id": "C003-S02",
+    "observation": "Six sampled Linux kernel-list week indexes contain 8,657 numbered message links counted within index. No displayed sender label or subject matched the tested surname variants or project handles. Linus Torvalds appears as a positive sender control.",
+    "class": "primary evidence",
+    "sources": [
+      "correspondence-index-lkml-0007.0",
+      "correspondence-index-lkml-0010.3",
+      "correspondence-index-lkml-0011.2",
+      "correspondence-index-lkml-0402.0",
+      "correspondence-index-lkml-9906.2",
+      "correspondence-index-lkml-9906.3"
+    ],
+    "locator": "Indiana University Linux-Kernel archive weeks 9906.2, 9906.3, 0007.0, 0010.3, 0011.2 and 0402.0. Only author-index HTML inspected.",
+    "limitations": "The week-level sample covers portions of 1999, 2000 and 2004. Numerically distinct links within each index do not establish distinct authors or corpus-wide message identity. This search cannot resolve unrecognized aliases.",
+    "reproduction": "python forensic003/correspondence/verify_supplement.py --offline"
+  }
+]

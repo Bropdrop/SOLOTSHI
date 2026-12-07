@@ -27,5 +27,11 @@ def acquire_channel(channel, offline=False, cache=None):
             raise ValueError(f"invalid/duplicate source id {key}")
         if not re.fullmatch("[0-9a-f]{64}", record["sha256"]):
             raise ValueError(f"invalid digest for {key}")
-        out[key] = acquire(record, Path(cache) if cache is not None else CACHE / channel, offline)
+        directory = Path(cache) if cache is not None else CACHE / channel
+        if channel == "correspondence" and record.get("representation"):
+            from forensic003.correspondence.representation import verified_representation
+            if not record.get("optional_discovery"):
+                out[key] = verified_representation(record, directory, offline)
+        else:
+            out[key] = acquire(record, directory, offline)
     return out
