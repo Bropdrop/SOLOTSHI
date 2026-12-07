@@ -1,0 +1,250 @@
+{
+  "byte_different_downloads": [
+    {
+      "second_download_sha256": "35947f4c79049784c4b73cf92f5f6fdf6f8756f3fade7a250182a4db953fb721",
+      "second_payload_sha256": "b46aa2201c70236fc409d3b252aa0d748cf4fd6bedc6e57d4d47074b79fe60d1",
+      "source": "python-dev-1999-04"
+    },
+    {
+      "second_download_sha256": "978dc9369fdd52c0c6473230891a5998f16f191889166f116e63719347d97ce2",
+      "second_payload_sha256": "1b879af0782a8e67e15c1c57a0368a154f798cf8f3d4f938574d804e1cc5e705",
+      "source": "python-dev-1999-05"
+    },
+    {
+      "second_download_sha256": "2263f8f321e23bd37db77ec4ed9b5cffb1949095bab45daef195070c6695ecc5",
+      "second_payload_sha256": "020a5205f25ea295a89ef81e45a977c7de6670e720c444fbe636b3efeb63ee2b",
+      "source": "python-dev-1999-06"
+    },
+    {
+      "second_download_sha256": "89cca9f5ca9ba7be9fe8bc6e05bf04233114f2e944fb6055365f8f29f0f804dd",
+      "second_payload_sha256": "0155a7fd4965a6ba41cafc46ef13c881f39dbe6640131b8cc026ec462c692864",
+      "source": "python-dev-1999-07"
+    },
+    {
+      "second_download_sha256": "4d0f49b63354d483e3a08ab2d8c9629f4373b2f1a35ac003d95bf74317c7e2f9",
+      "second_payload_sha256": "aab0329633e426afb6fc46e31b111aee432998c561e52fb910bbd0b13553542b",
+      "source": "python-dev-1999-08"
+    },
+    {
+      "second_download_sha256": "3415ed02343e4b46b6fbb3b02c376b74443ac6990b8d0a6bfa362498a8ccb0c6",
+      "second_payload_sha256": "0d07a42f63f06534cef12d0c29c12a59040ccc6265b2ba7363196c765c295e33",
+      "source": "python-dev-1999-09"
+    },
+    {
+      "second_download_sha256": "aca0a764b621f780e6cca5f4df32693786b2c62a5719c2c1af2cfe038cf0a267",
+      "second_payload_sha256": "9cbf0442017404a8ed43b78688c1b3a6918b4775330e6853a4d6e3a4670a1ac8",
+      "source": "python-dev-1999-10"
+    },
+    {
+      "second_download_sha256": "39548b8c362b1e6977d34ac573aec9a1f646373a9f0fa2acc9b1b4a218bd61a1",
+      "second_payload_sha256": "799e6d86dbecbc6ea7f1484f94c72bfd7102c9a667178ec9d9275cd8d001cc24",
+      "source": "python-dev-1999-11"
+    },
+    {
+      "second_download_sha256": "892094b35b0ebce77276c7ae33a7fa9354e15ce63ccc5e1f3be4ab66a36f755c",
+      "second_payload_sha256": "9a259e7b22b165f289640220deae155eebb963c4c0b38c24c90b98527553bfeb",
+      "source": "python-dev-1999-12"
+    },
+    {
+      "second_download_sha256": "03b50552da973ebbe474185e091366c5b9aede16957c1ec6aca719ee7fd7e02d",
+      "second_payload_sha256": "1fe9391a86ad0f6346765c333a205b51b4d3948f2a74c4d468c74fb8bc44822f",
+      "source": "python-dev-2000-01"
+    },
+    {
+      "second_download_sha256": "a6c868eef0622256d1333ea0f14b89bce78eb59cbfd1e5d5f705f2e0cd4d048b",
+      "second_payload_sha256": "4c3a58149ac228165fea4e9fe6232ced80070750730be0c7f741c73e1d518836",
+      "source": "python-dev-2000-02"
+    },
+    {
+      "second_download_sha256": "5eac49bb29443dff3d4bbceff32f8b03899fd000ae76d9bc82e5e38b05eac5f9",
+      "second_payload_sha256": "aa115f8d89846188dc920f3aae559bc24b27b92377c61053505dcd08dc7b9d90",
+      "source": "python-dev-2000-03"
+    },
+    {
+      "second_download_sha256": "db5528c9853305d1193976b8ad262ac8e859e64ff825b6a58d078cb33fa01e38",
+      "second_payload_sha256": "7f1c8a60ee67c89c3e78cc6a607c48a9389d493c399b5bca86096abf5a7ec604",
+      "source": "python-dev-2000-04"
+    },
+    {
+      "second_download_sha256": "8ed19432f876129ea30b1d6a71215d513424437a83328b4c7d78f694714afd9e",
+      "second_payload_sha256": "a7c50ea9be055948276fce4c3c7f07a12c87ecf6b41ecbb38b598b037602f2fb",
+      "source": "python-dev-2000-05"
+    },
+    {
+      "second_download_sha256": "6e5e37d88367d18c8f8dd0fdbc92fd02a651860159cecfdad8a1e819b600fa93",
+      "second_payload_sha256": "f803aa98de33b5a899bdacfffd6bca8d015ebc3bd2db770e925d4e9ea162c14a",
+      "source": "python-dev-2000-06"
+    },
+    {
+      "second_download_sha256": "3fb9414bc63d61bbf0928832535b4d1be9d1290a97bc7ef36727f36a5255a11c",
+      "second_payload_sha256": "a61a07abaec32ef7ab332ad91e313a4932f4bc2a97017b3ee296dd3bc0927d13",
+      "source": "python-dev-2000-07-01"
+    },
+    {
+      "second_download_sha256": "58e9efe1c0b9bf96835456e946dee714510205c889393e0e11d85f5600b26469",
+      "second_payload_sha256": "8b04d499b348997c62157f572608390b2b556c0cb7557c0c61c08e808e0a482b",
+      "source": "python-dev-2000-07-09"
+    },
+    {
+      "second_download_sha256": "699349868d3b8e2946ab5916f439426af8bec22f11813196f36d13f9f436c046",
+      "second_payload_sha256": "6a1fdec6e0a34acafb21d1febb75348315400d22ce579b768e59fc201aef6d2a",
+      "source": "python-dev-2000-07-17"
+    },
+    {
+      "second_download_sha256": "8bc7558fb88efe4945218d307838d6dd7f229e6d0ca08887045d6dc5879083a3",
+      "second_payload_sha256": "73f5dea7d539c104100c291caca64f221e9911f118830c2f0714ef2b634959cd",
+      "source": "python-dev-2000-07-25"
+    },
+    {
+      "second_download_sha256": "7bf24ab0f3c7f8cda96fbd5a8679fbf3a24c96f28a4fe3d78aaf032343b97a5b",
+      "second_payload_sha256": "a4c06dbc801b2a1c3050e13f6c620dd71e66e674c5eef063a8d32dd5204505e9",
+      "source": "python-dev-2000-08"
+    },
+    {
+      "second_download_sha256": "2cea14263881dca0a542616741620c09eb5cbdd8278e0aa8c17d4f3744d76ab3",
+      "second_payload_sha256": "a17ff3a9f136ab88cb59e2d6ca933f4f61e42791da91057e58133a27489d637e",
+      "source": "python-dev-2000-09"
+    },
+    {
+      "second_download_sha256": "453f3b779371a82d1d6d936749386d35abe570c91bdc3590caf715a0aa46be47",
+      "second_payload_sha256": "54e026c4fa1f6f54e91853ca2415a8c802d222ad9752c169ec5c14ae90fe3af9",
+      "source": "python-dev-2000-10"
+    },
+    {
+      "second_download_sha256": "5d5f6f08e47413ae45f2924efdec55f5d4d2db30b4fb0d40cf80359513a524ce",
+      "second_payload_sha256": "4f406e9d1924811884a79fb7876bb5aa356271bd314ac6787e3bdbee6a116100",
+      "source": "python-dev-2000-11"
+    },
+    {
+      "second_download_sha256": "4b127197246853c6559826a255b3ad16ad75a34ed25006d2bd3f61da55edab3b",
+      "second_payload_sha256": "90d73343cdc308617a254d5ac1eda8fb6e7a311a74eda9e0da83f4f7fb408dab",
+      "source": "python-dev-2000-12"
+    },
+    {
+      "second_download_sha256": "e58134a7cd386008c0b801d0f785501787544afa68d20e01d8fd3750d4185b19",
+      "second_payload_sha256": "db215a4837c204b09dd0c7547b436c2db29cf74e024a64cccd368086d3b256eb",
+      "source": "python-dev-2008-01"
+    },
+    {
+      "second_download_sha256": "be142f5a8d6acd41e1320ed658c954f88c66a6de1da95622cc266bb249c729ac",
+      "second_payload_sha256": "3bf056ca65dce42865a43620185d771039efc714d0fd6bec8b2c112cd2b13382",
+      "source": "python-dev-2008-02"
+    },
+    {
+      "second_download_sha256": "66b4b4737c73b1925dfc905042a8e5ea2b51cc928d31b10250be062494e1a1c8",
+      "second_payload_sha256": "37ab498ae41f8cb51e99514b19326d376a648b4644bfc17f4d5f6aec39b8a309",
+      "source": "python-dev-2008-03"
+    },
+    {
+      "second_download_sha256": "975dcfecef20ac8ba1c7cd3efc0eae9dff164ae0aef7620f6f1c82b05667b9d1",
+      "second_payload_sha256": "3c565080a8641c611256e5b0498bdc759f92969df542b5680918c5e7823398f5",
+      "source": "python-dev-2008-04"
+    },
+    {
+      "second_download_sha256": "23785538bbea6d7d8f712b21237fcf6b37c4fa65bd34652c71d34f4a90fff990",
+      "second_payload_sha256": "37c592c9062d3e8969c04a8117e85f6bdc170c2fca72549d58520f9b70857777",
+      "source": "python-dev-2008-05"
+    },
+    {
+      "second_download_sha256": "4f44ac93e8124381dc407538c694ca26f406ea1cd22104fb04d6aaf8eff927fe",
+      "second_payload_sha256": "a023e8c69b1ab4a7f4db026b35a1a136e929c1fad5519064d4b05c30e0eea65d",
+      "source": "python-dev-2008-06"
+    },
+    {
+      "second_download_sha256": "1322a155b3d74431afc250de6dc9500391806aaf628b2afc5cebedfd418ce56b",
+      "second_payload_sha256": "7683d81935bcf0c4591c2ee3117b99de9f9e42c57172960971ef5a46d3eac793",
+      "source": "python-dev-2008-07"
+    },
+    {
+      "second_download_sha256": "f7fb3a13a6861724d69cd53ea3eb46ee1acf7c8bbb3bc41b6d6f29aa0ab0c158",
+      "second_payload_sha256": "d09aa355bbbb1566b9fb62b817e2492ca4ce8298055a210b2999888d2c23a598",
+      "source": "python-dev-2008-08"
+    },
+    {
+      "second_download_sha256": "bcd6e56e5f9f0c69341cfb43df4a1aa2083e70a85998f06d452d49ed0e7c46a2",
+      "second_payload_sha256": "34cbd9457dab190526d66831fbc2c8d83eabfea56513525bbb65db1f66a5dae2",
+      "source": "python-dev-2008-09"
+    },
+    {
+      "second_download_sha256": "f21d412b1f58bc832ff440a0f85216f75bd88bfd5bf3fbbc951e7b18f77e1f70",
+      "second_payload_sha256": "9bda3526a714667333ab9af1ee110c502830a7bdc529cfc4eb1801e641218600",
+      "source": "python-dev-2008-10"
+    },
+    {
+      "second_download_sha256": "35d2c5759a5e27ec2bc47b0bcaf876709047f5687be12526ddda4b8168f4b467",
+      "second_payload_sha256": "5e139fcda8278050e8ccedce35bb86fe0cd34dd451646feee7c10be37a507a10",
+      "source": "python-dev-2008-11"
+    },
+    {
+      "second_download_sha256": "ebd63a4ae8cf0dc6cbda625ff39818a819e780853f61d718838a1899161e7eef",
+      "second_payload_sha256": "8a5e55dc3b367ee905ce5a731e88a08929bf503d6b0c9aa888eab8f8eeccac08",
+      "source": "python-dev-2008-12"
+    },
+    {
+      "second_download_sha256": "dc9592c26affb34b293a30fb75085b1dd07163e9e841f586e9635767d15f031f",
+      "second_payload_sha256": "e753776f0e5edff1d01c094300fb08c784e7c27c00b28aa665c95675fe7056a8",
+      "source": "python-dev-2009-01"
+    },
+    {
+      "second_download_sha256": "1782370040783535aa5838f9ff327f02487c261a9094e3c746275785887ae957",
+      "second_payload_sha256": "3ac6dd74e38230aa177ca4a2b6dad25de92dd558ff44fe0529194515f9456dd7",
+      "source": "python-dev-2009-02"
+    },
+    {
+      "second_download_sha256": "92f7f743159b55e4e5f4922e65855ebfbb362c56cf971585b6f1ab70ba099493",
+      "second_payload_sha256": "742eb34005d03e41752eb408b299683c1f1f3387036cfd271f014a588a158251",
+      "source": "python-dev-2009-03"
+    },
+    {
+      "second_download_sha256": "d6ae74e1df792e974aae3cc5b2eea62a7ac5fa8b2a096d862d0a732deb68f35d",
+      "second_payload_sha256": "9039274d99107dcb7a78b78c0aba5f1ac8499507f922b1228aaeecbd81bf1dde",
+      "source": "python-dev-2009-04"
+    },
+    {
+      "second_download_sha256": "859cdca1ccd46ab32512042c3d3db32bcda2cf64e066ca67bc11816a9f6286fc",
+      "second_payload_sha256": "0a0db5a6ba60f000e3bd830f6b87997b09dffe5827ead35a760c1fbdb3bbcafb",
+      "source": "python-dev-2009-05"
+    },
+    {
+      "second_download_sha256": "51b0b03de97390e178e1b969482ae77c9f1ae2709671bfb9e1585af5f371df26",
+      "second_payload_sha256": "5e12057898a1f3eae655e537a0e259c81d1a01dc8309085ac953567f81f59c93",
+      "source": "python-dev-2009-06"
+    },
+    {
+      "second_download_sha256": "e67529228b6cff3488094903b82a865f79ee2a7780c79359f83357ab279a3be5",
+      "second_payload_sha256": "62406bcb685e6152327d080a716e3bf6b0fcd88d701e7523fa1741e2a26161ef",
+      "source": "python-dev-2009-07"
+    },
+    {
+      "second_download_sha256": "22fd7a36b5b37b934410fc43ab8392712dad66d29a71282eed6650aff1b0217d",
+      "second_payload_sha256": "ffe946803349a2b62d50f8a9a7635e52ae29f17a4f45fa46b81bb6e80976b50b",
+      "source": "python-dev-2009-08"
+    },
+    {
+      "second_download_sha256": "8556b0df25d52e44162e71c47862d4a5451ac2de324b58f9f9ad3c30e3058d55",
+      "second_payload_sha256": "9d10793ebdebe0859cae99f918d49ed41d6d658a5e406b7451d0ea3ba2e8ba8e",
+      "source": "python-dev-2009-09"
+    },
+    {
+      "second_download_sha256": "fcf364d06cab59aa5b17d27659551afebc45a907bbea73ef3ac18dad99de950c",
+      "second_payload_sha256": "489c3b0c9246ceb7e263dac4866241b4239afb8bce345c979c4625adbee56730",
+      "source": "python-dev-2009-10"
+    },
+    {
+      "second_download_sha256": "bc8ae0606ce3b547a2a5a36a980c8c91d588eb79adc7341719f263962e25f4f6",
+      "second_payload_sha256": "b1ed84fe143117ed8b62a3ecc86d464379860173f0aac855763dc5453cc10a75",
+      "source": "python-dev-2009-11"
+    },
+    {
+      "second_download_sha256": "a25b857c2e33b91369eea045901ca883e3337d3493500b81a5790a7e34bb8d35",
+      "second_payload_sha256": "1ba343d358b2a2ad021e2abd01d2bdf24d39e42f014984975757ff607173c33b",
+      "source": "python-dev-2009-12"
+    }
+  ],
+  "description": "Digests from the supplied replay cache compared with the initial acquisition. Source IDs refer to sources.json. Unlisted downloads matched the original raw digest.",
+  "matches": {
+    "byte_different_payloads": 48,
+    "canonical_matches": 113
+  },
+  "register_sha256": "980b78463647fc9b3c8ad1c10ad46e75083ce4e8be8d05fb1e94b6c520623e67"
+}

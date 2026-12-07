@@ -1,0 +1,135 @@
+{
+  "ablations": {
+    "without_function": {
+      "counts": {
+        "fn": 21,
+        "fp": 14,
+        "tn": 300,
+        "tp": 3
+      },
+      "rates": {
+        "false_negative": 0.875,
+        "false_positive": 0.044585987261146494,
+        "sensitivity": 0.125
+      }
+    },
+    "without_length": {
+      "counts": {
+        "fn": 20,
+        "fp": 11,
+        "tn": 303,
+        "tp": 4
+      },
+      "rates": {
+        "false_negative": 0.8333333333333334,
+        "false_positive": 0.03503184713375796,
+        "sensitivity": 0.16666666666666666
+      }
+    },
+    "without_punctuation": {
+      "counts": {
+        "fn": 20,
+        "fp": 15,
+        "tn": 299,
+        "tp": 4
+      },
+      "rates": {
+        "false_negative": 0.8333333333333334,
+        "false_positive": 0.04777070063694268,
+        "sensitivity": 0.16666666666666666
+      }
+    }
+  },
+  "bootstrap_clustered_by_author_stratified_by_list": {
+    "false_negative": {
+      "ci95": [
+        0.6666666666666666,
+        0.9583333333333334
+      ],
+      "usable_draws": 1999
+    },
+    "false_positive": {
+      "ci95": [
+        0.01020408163265306,
+        0.08389379077298541
+      ],
+      "usable_draws": 1999
+    },
+    "sensitivity": {
+      "ci95": [
+        0.041666666666666664,
+        0.3333333333333333
+      ],
+      "usable_draws": 1999
+    }
+  },
+  "bootstrap_draws": 1999,
+  "by_list": {
+    "gcc": {
+      "counts": {
+        "fn": 14,
+        "fp": 12,
+        "tn": 260,
+        "tp": 3
+      },
+      "eligible_dyads": 289,
+      "rates": {
+        "false_negative": 0.8235294117647058,
+        "false_positive": 0.04411764705882353,
+        "sensitivity": 0.17647058823529413
+      }
+    },
+    "python-dev": {
+      "counts": {
+        "fn": 6,
+        "fp": 0,
+        "tn": 42,
+        "tp": 1
+      },
+      "eligible_dyads": 49,
+      "rates": {
+        "false_negative": 0.8571428571428571,
+        "false_positive": 0.0,
+        "sensitivity": 0.14285714285714285
+      }
+    }
+  },
+  "checks": {
+    "all_eligible_dyads_scored": true,
+    "false_positive_point": true,
+    "false_positive_upper_limits": true,
+    "one_hundred_negatives": true,
+    "sensitivity_lower_limits": false,
+    "sensitivity_point": false,
+    "sufficient_bootstraps": true,
+    "twenty_positive_authors": true
+  },
+  "counts": {
+    "fn": 20,
+    "fp": 12,
+    "tn": 302,
+    "tp": 4
+  },
+  "eligible_dyads": 338,
+  "gate_passed": false,
+  "rates": {
+    "false_negative": 0.8333333333333334,
+    "false_positive": 0.03821656050955414,
+    "sensitivity": 0.16666666666666666
+  },
+  "scope": "Public developer-list controls only",
+  "wilson95": {
+    "false_negative": [
+      0.6414692935030095,
+      0.9332132367136705
+    ],
+    "false_positive": [
+      0.02199436422296205,
+      0.06560106440361149
+    ],
+    "sensitivity": [
+      0.06678676328632951,
+      0.3585307064969906
+    ]
+  }
+}

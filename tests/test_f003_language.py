@@ -15,11 +15,14 @@ class LanguageControls(unittest.TestCase):
 
     def test_regenerated_mime_boundaries_only(self):
         a = b'Content-Type: multipart/mixed; boundary="===============123456789=="\n\n--===============123456789==\nBody tokens unchanged.\n--===============123456789==--'
-        b = a.replace(b'123456789', b'998877665')
-        kind = {"kind":"mbox","list":"python-dev"}
-        self.assertEqual(acquire.canonical(kind,a),acquire.canonical(kind,b))
-        self.assertNotEqual(acquire.canonical(kind,a.replace(b"unchanged",b"changed")),acquire.canonical(kind,b))
-        self.assertEqual(acquire.canonical({"kind":"mbox","list":"gcc"},a),a)
+        b = a.replace(b"123456789", b"998877665")
+        kind = {"kind": "mbox", "list": "python-dev"}
+        self.assertEqual(acquire.canonical(kind, a), acquire.canonical(kind, b))
+        self.assertNotEqual(
+            acquire.canonical(kind, a.replace(b"unchanged", b"changed")),
+            acquire.canonical(kind, b),
+        )
+        self.assertEqual(acquire.canonical({"kind": "mbox", "list": "gcc"}, a), a)
 
     def test_attached_message_must_not_be_treated_as_authored_text(self):
         msg = message_from_bytes(
