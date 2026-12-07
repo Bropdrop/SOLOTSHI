@@ -1,0 +1,2738 @@
+{
+  "classification_counts": {
+    "contradicting common authorship": 2,
+    "inconclusive": 15,
+    "invalid or contaminated evidence": 11,
+    "shared historical programming convention": 17
+  },
+  "findings": [
+    {
+      "alternative_explanations": [
+        "Project purpose, file selection and language covary with author; five positive pairs provide limited precision."
+      ],
+      "classification": "inconclusive",
+      "control_frequency": "33/86 different-author pairs classified same; 1/5 same-author pairs classified different. 9 control authors.",
+      "derived_inputs": [
+        "reports/control_validation.json"
+      ],
+      "id": "VAL-001",
+      "observation": "The frozen control gate returned False. AUC 0.769767; Holm-adjusted p 0.070.",
+      "rank": 1,
+      "reproduce": "python scripts/validate_controls.py",
+      "source_scope": "For aggregate results the listed source lines are examples. All admitted source files, original hashes, masks and lines are covered by evidence/source-inventory.json and the cited measured reports.",
+      "sources": [
+        {
+          "artifact": "bsdiff",
+          "artifact_sha256": "18821588b2dc5bf159aa37d3bcb7b885d85ffd1e19f23a0c57a58723fea85f48",
+          "file_sha256": "fc0a6e634ef77dcf14bf36c7b6d1e57ba1ac5c4809073dfaacb3b5f7ab277eb7",
+          "lines": [
+            1,
+            404
+          ],
+          "path": "bsdiff-4.3/bsdiff.c"
+        },
+        {
+          "artifact": "scrypt",
+          "artifact_sha256": "dfd0d1a544439265bbb9b58043ad3c8ce50a3987b44a61b1d39fd7a3ed5b7fb8",
+          "file_sha256": "aacffaca7b2566cd8b6e8d555d0c88411c0c9399d8f74aef87362987f8231ecb",
+          "lines": [
+            1,
+            606
+          ],
+          "path": "scrypt-1.1.6/lib/scryptenc/scryptenc.c"
+        },
+        {
+          "artifact": "qmail",
+          "artifact_sha256": "21ed6c562cbb55092a66197c35c8222b84115d1acab0854fdb1ad1f301626f88",
+          "file_sha256": "23aa200d3e24e3b4bed5c8a4cdad1fa4ed0822953256f912e9cae20ff216c0d0",
+          "lines": [
+            1,
+            698
+          ],
+          "path": "qmail-1.03/qmail-local.c"
+        },
+        {
+          "artifact": "djbdns",
+          "artifact_sha256": "e5242a593599fc7b0ec931249e71e8362e029fcbbf9dbe995ff8458a75b5d067",
+          "file_sha256": "d31c169100fcb73c88a78b7b16a6a76eddc8fe4aac5920e3e1d609da334d721f",
+          "lines": [
+            1,
+            207
+          ],
+          "path": "djbdns-1.05/cache.c"
+        }
+      ],
+      "strength": "decisive limit on identity inference"
+    },
+    {
+      "alternative_explanations": [
+        "The key and signatures were published by the same project. Mirrors can share a common ancestor, MD5 has collision weaknesses, and a release signature covers contributions by all authors in the archive."
+      ],
+      "classification": "inconclusive",
+      "control_frequency": "Not applicable to archive custody and release identification.",
+      "documentary_artifacts": [
+        {
+          "artifact": "e4m200-wayback",
+          "artifact_sha256": "5d8c124010f97556636fa68da8abb566264a5a8371bccd0f308137d214f80aaa",
+          "url": "https://web.archive.org/web/20000925062822id_/http://www.e4m.net/E4M200s.zip"
+        },
+        {
+          "artifact": "e4m201-wayback",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "url": "https://web.archive.org/web/20010612041648id_/http://www.e4m.net/E4M201s.zip"
+        },
+        {
+          "artifact": "e4m200-github",
+          "artifact_sha256": "5d8c124010f97556636fa68da8abb566264a5a8371bccd0f308137d214f80aaa",
+          "url": "https://raw.githubusercontent.com/SophiaAtkinson/E4M/e7c4942e07a7945776ad1d31667258c0b82e239d/E4M200s.zip"
+        },
+        {
+          "artifact": "e4m201-github",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "url": "https://raw.githubusercontent.com/SophiaAtkinson/E4M/e7c4942e07a7945776ad1d31667258c0b82e239d/E4M201s.zip"
+        },
+        {
+          "artifact": "e4m200-sig",
+          "artifact_sha256": "37eedf829648c614eaa6bf4c44f61837c2b2f474dbd96dbf02750752e3fc0824",
+          "url": "https://web.archive.org/web/20000925062826id_/http://www.e4m.net/E4M200S.ASC"
+        },
+        {
+          "artifact": "e4m201-sig",
+          "artifact_sha256": "1242b8d2e45585b0f6de88d0668c495dd124b39be65db4171333898e34a597bf",
+          "url": "https://web.archive.org/web/20000925062226id_/http://www.e4m.net/E4M201S.ASC"
+        },
+        {
+          "artifact": "e4m-news-page",
+          "artifact_sha256": "d00e4a17475cef61bbd907a754531975fd71085227e22cf139108f2b293fbdc2",
+          "url": "https://web.archive.org/web/20000619153513id_/http://www.e4m.net/news.html"
+        },
+        {
+          "artifact": "e4m-key-page",
+          "artifact_sha256": "1a9db3754c4ea51bb1d9213aa9e25b571c07253549bed2a50e087ee8c58b7d8e",
+          "url": "https://web.archive.org/web/20000619021040id_/http://www.e4m.net/download.html"
+        }
+      ],
+      "id": "PROV-001",
+      "observation": "Each E4M source ZIP matches two separately acquired copies, including the archived publisher download. Both RSA/MD5 signatures verify with the archived project key B37DC8649437CD4DC3139DC960E973E4. News page lines 43\u201352 give 19 June 1999 for 2.00 and 19 September 1999 for 2.01, matching the UTC dates encoded in the signatures.",
+      "rank": 2,
+      "reproduce": "python scripts/verify_targets.py",
+      "sources": [
+        {
+          "artifact": "e4m200",
+          "artifact_sha256": "5d8c124010f97556636fa68da8abb566264a5a8371bccd0f308137d214f80aaa",
+          "file_sha256": "c0f9ae44bd2a244c9c2364b5ff9800be077e5c43996b31069a64f09130fff910",
+          "lines": [
+            689,
+            694
+          ],
+          "path": "doc/manual.sdf"
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "262ec731c09bfe995a5feacff7f634dbf8530cc75ccc6bc735d5c21b97bb8f4d",
+          "lines": [
+            672,
+            690
+          ],
+          "path": "e4m201/doc/manual.sdf"
+        }
+      ],
+      "strength": "high for archive custody; no identity weight"
+    },
+    {
+      "alternative_explanations": [
+        "Both containers and the pasted code may descend from the same recipient. The dates November 15 and 16 have different documentary sources."
+      ],
+      "classification": "inconclusive",
+      "control_frequency": "Not applicable to archive custody and release identification.",
+      "documentary_artifacts": [
+        {
+          "artifact": "btc-nov08-rar",
+          "artifact_sha256": "f0327ebbea17f7d6e14be5f5534c6ff16c7648f588cbb096fc8fdfcb7e071abf",
+          "url": "https://cdn.nakamotoinstitute.org/code/bitcoin-nov08.rar"
+        },
+        {
+          "artifact": "nov-forum",
+          "artifact_sha256": "4ed4a72e8377390496d3b6d3c9dc483af3f1cda8e1d024737aa86715f842861c",
+          "url": "https://bitcoin-takeover.com/satoshi/mirror/files/stylometry/raw/nakamoto-archive/src/bitcoin-forum-cryddit-nov08-source-code.html"
+        },
+        {
+          "artifact": "btc-nov17-email",
+          "artifact_sha256": "bc8630317b911d6297a8f8490f5d68f2cac2837c82f8e0f981bce2f0d9055599",
+          "url": "https://www.metzdowd.com/pipermail/cryptography/2008-November/014863.html"
+        }
+      ],
+      "id": "PROV-002",
+      "observation": "All five November SNI RAR members equal the TGZ members byte for byte. Four code files also match the December 2013 recipient transcription after HTML and whitespace handling. Three match exactly after newline conversion. The package itself describes the partial preview.",
+      "rank": 3,
+      "reproduce": "python scripts/verify_targets.py",
+      "sources": [
+        {
+          "artifact": "btc-nov08",
+          "artifact_sha256": "ababfeb72cf82ede27fd86a0eb330f3738afd7c5c9595e44a43570f32fcba5d7",
+          "file_sha256": "b248c1b8e1eb8d6a69f2f43d2f8c46a856749d40e3049d8dea890d5f23077285",
+          "lines": [
+            1,
+            6
+          ],
+          "path": "readme.txt"
+        },
+        {
+          "artifact": "btc-nov08",
+          "artifact_sha256": "ababfeb72cf82ede27fd86a0eb330f3738afd7c5c9595e44a43570f32fcba5d7",
+          "file_sha256": "b15744d2478999fd3fd646f505a72e28752a9a0a9fb87e5d9dd3e379250dd498",
+          "lines": [
+            1,
+            18
+          ],
+          "path": "main.cpp"
+        }
+      ],
+      "strength": "high for textual correspondence; no identity weight"
+    },
+    {
+      "alternative_explanations": [
+        "The source was originally pasted in segments, and an early reconstruction could easily omit a segment or a file."
+      ],
+      "classification": "invalid or contaminated evidence",
+      "control_frequency": "Not applicable to archive custody and release identification.",
+      "documentary_artifacts": [
+        {
+          "artifact": "nov-incomplete",
+          "artifact_sha256": "4920c1e66d617b7caa3c964d549c76c016cc0b3e6689b485ce130f07334cb8a9",
+          "url": "https://bitcoin-takeover.com/satoshi/mirror/files/stylometry/raw/nakamoto-archive/src/bitcoin-nov08.tgz"
+        },
+        {
+          "artifact": "btc-nov08-rar",
+          "artifact_sha256": "f0327ebbea17f7d6e14be5f5534c6ff16c7648f588cbb096fc8fdfcb7e071abf",
+          "url": "https://cdn.nakamotoinstitute.org/code/bitcoin-nov08.rar"
+        },
+        {
+          "artifact": "nov-forum",
+          "artifact_sha256": "4ed4a72e8377390496d3b6d3c9dc483af3f1cda8e1d024737aa86715f842861c",
+          "url": "https://bitcoin-takeover.com/satoshi/mirror/files/stylometry/raw/nakamoto-archive/src/bitcoin-forum-cryddit-nov08-source-code.html"
+        }
+      ],
+      "id": "PROV-003",
+      "observation": "The earlier nested TGZ on Bitcoin Takeover contains 1,307 of 2,261 main.cpp lines, an exact prefix after CRLF conversion. It omits all 746 lines of node.h and the readme. Its other two members are complete. These differences concern a particular archived package, independently of any study author\u2019s selection of files.",
+      "rank": 4,
+      "reproduce": "python scripts/verify_targets.py",
+      "sources": [
+        {
+          "artifact": "btc-nov08",
+          "artifact_sha256": "ababfeb72cf82ede27fd86a0eb330f3738afd7c5c9595e44a43570f32fcba5d7",
+          "file_sha256": "b15744d2478999fd3fd646f505a72e28752a9a0a9fb87e5d9dd3e379250dd498",
+          "lines": [
+            1305,
+            1311
+          ],
+          "path": "main.cpp"
+        },
+        {
+          "artifact": "btc-nov08",
+          "artifact_sha256": "ababfeb72cf82ede27fd86a0eb330f3738afd7c5c9595e44a43570f32fcba5d7",
+          "file_sha256": "b15744d2478999fd3fd646f505a72e28752a9a0a9fb87e5d9dd3e379250dd498",
+          "lines": [
+            2256,
+            2261
+          ],
+          "path": "main.cpp"
+        },
+        {
+          "artifact": "btc-nov08",
+          "artifact_sha256": "ababfeb72cf82ede27fd86a0eb330f3738afd7c5c9595e44a43570f32fcba5d7",
+          "file_sha256": "ce5102021cb0f9ad63a154d8fb86e07c117762f2bd5b550f52fe47e833335649",
+          "lines": [
+            741,
+            746
+          ],
+          "path": "node.h"
+        },
+        {
+          "artifact": "btc-nov08",
+          "artifact_sha256": "ababfeb72cf82ede27fd86a0eb330f3738afd7c5c9595e44a43570f32fcba5d7",
+          "file_sha256": "b248c1b8e1eb8d6a69f2f43d2f8c46a856749d40e3049d8dea890d5f23077285",
+          "lines": [
+            1,
+            6
+          ],
+          "path": "readme.txt"
+        }
+      ],
+      "strength": "high for excluding the incomplete witness from the target corpus"
+    },
+    {
+      "alternative_explanations": [
+        "The repository describes itself as historical original Bitcoin without selecting an exact release in its README. A casual version label can therefore be ambiguous."
+      ],
+      "classification": "invalid or contaminated evidence",
+      "control_frequency": "Not applicable to archive custody and release identification.",
+      "documentary_artifacts": [
+        {
+          "artifact": "trottier",
+          "artifact_sha256": "3f06730e49ae5be8b56dc3921a0372616072b97e903767f09e77b86be7b16bf9",
+          "url": "https://codeload.github.com/trottier/original-bitcoin/tar.gz/92ee8d9a994391d148733da77e2bbc2f4acc43cd"
+        },
+        {
+          "artifact": "trottier-010",
+          "artifact_sha256": "d0b855a08533dd8ad3de34e2b8341c8d329542f5c31fa976b18b723add96b38c",
+          "url": "https://codeload.github.com/trottier/original-bitcoin/tar.gz/4184ab26345d19e87045ce7d9291e60e7d36e096"
+        },
+        {
+          "artifact": "btc010-rar",
+          "artifact_sha256": "8b17eb9a5707f2519defda4cdf8d14fa1b8dee630e11e6ef85ff9f5547555b56",
+          "url": "https://cdn.nakamotoinstitute.org/code/bitcoin-0.1.0.rar"
+        },
+        {
+          "artifact": "btc-jan31-site",
+          "artifact_sha256": "525f977a385d0783064d8a762bba5e75dee1fdd83617a7ab66244037f6e0dc8a",
+          "url": "https://web.archive.org/web/20090131115053id_/http://bitcoin.org/"
+        },
+        {
+          "artifact": "btc-release-email",
+          "artifact_sha256": "dc44592910e2d8e04556227a225167f2c0149b6a6bb956205cfa5adb6bd00bb4",
+          "url": "https://www.metzdowd.com/pipermail/cryptography/2009-January/014994.html"
+        }
+      ],
+      "id": "PROV-004",
+      "observation": "The trottier Git snapshot contains every one of the 48 regular 0.1.3 release members unchanged, plus README.md and .gitignore. Eleven of the corresponding 0.1.0 members differ, eight of them C/C++ files. Both 0.1.0 archive containers recovered by Finney contain the same 48 regular members.",
+      "rank": 5,
+      "reproduce": "python scripts/verify_targets.py",
+      "sources": [
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "9a735646db7a90f423f5f96c03af43afe2b1a836eb143f620dc7b21d09dc654d",
+          "lines": [
+            1,
+            8
+          ],
+          "path": "bitcoin/src/readme.txt"
+        },
+        {
+          "artifact": "btc013",
+          "artifact_sha256": "3d73b1a80ce775e0cec7f9476644a6bf9b361e99567fd143807ad1d1c81b1756",
+          "file_sha256": "dc0b70534e186d74e268c5fc21c050d565139b6dc79e39a2d220a23c8e48af1c",
+          "lines": [
+            1,
+            8
+          ],
+          "path": "src/readme.txt"
+        },
+        {
+          "artifact": "btc013",
+          "artifact_sha256": "3d73b1a80ce775e0cec7f9476644a6bf9b361e99567fd143807ad1d1c81b1756",
+          "file_sha256": "c7357a9bece0a9efc19de966f6a2c1c6a708918359b27a9c992a7a2873b2057a",
+          "lines": [
+            1,
+            6
+          ],
+          "path": "src/main.cpp"
+        }
+      ],
+      "strength": "high for version identification; no identity weight"
+    },
+    {
+      "alternative_explanations": [
+        "Several individual changes might be attributable with an independently substantiated upstream baseline. Whole-program measurements confound the contributors."
+      ],
+      "classification": "invalid or contaminated evidence",
+      "control_frequency": "Not applicable to archive custody and release identification.",
+      "documentary_artifacts": [
+        {
+          "artifact": "mkproto-sig",
+          "artifact_sha256": "57e914e0887f43332218d2fdfbb6f6c3acb9c4d4cc5ec50ef920c34d84b4d2d3",
+          "url": "https://web.archive.org/web/20000925062749id_/http://www.e4m.net/mkproto.asc"
+        },
+        {
+          "artifact": "e4m-key-page",
+          "artifact_sha256": "1a9db3754c4ea51bb1d9213aa9e25b571c07253549bed2a50e087ee8c58b7d8e",
+          "url": "https://web.archive.org/web/20000619021040id_/http://www.e4m.net/download.html"
+        }
+      ],
+      "id": "PROV-005",
+      "observation": "The publisher key also verifies the mkproto ZIP. Its single C source credits Eric R. Smith with the program, Jwahar R. Bammi with fixes, and Paul Le Roux with several enhancements. Its distribution and a project signature supply no line-level allocation of enhancements.",
+      "rank": 6,
+      "reproduce": "python scripts/verify_targets.py",
+      "sources": [
+        {
+          "artifact": "mkproto",
+          "artifact_sha256": "8b3232f7bf6a36d99f35671d2a9e0dad65f58a95b2dfb5fadb9810a0e5500e4b",
+          "file_sha256": "740b3a15d78c415be1f171193a8e360435b0f496b1e0de0c5cd27b469aae8b0a",
+          "lines": [
+            1,
+            7
+          ],
+          "path": "mkproto/mkproto.c"
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "408479d5bf27678138fd43098e998c07f1cb9bb368fa07f642850bb86511fc5e",
+          "lines": [
+            126,
+            138
+          ],
+          "path": "e4m201/readme.txt"
+        }
+      ],
+      "strength": "high for excluding the undifferentiated program from the Le Roux corpus"
+    },
+    {
+      "alternative_explanations": [
+        "An original attachment digest is absent. A mistyped size, an ancestral build with the same edits or a renaming during distribution or recovery remain possible. The date of a private executable is distinct from the date of public publication of an entire source release."
+      ],
+      "classification": "inconclusive",
+      "control_frequency": "Not applicable to archive custody and release identification.",
+      "documentary_artifacts": [
+        {
+          "artifact": "finney-correspondence",
+          "artifact_sha256": "41b4fc834cb2ebf6eb87f6042f3d0d108c51f1801df8ad8d1abae660102655d2",
+          "url": "https://web.archive.org/web/20140912004017id_/http://online.wsj.com/public/resources/documents/finneynakamotoemails.pdf"
+        },
+        {
+          "artifact": "btc010-rar",
+          "artifact_sha256": "8b17eb9a5707f2519defda4cdf8d14fa1b8dee630e11e6ef85ff9f5547555b56",
+          "url": "https://cdn.nakamotoinstitute.org/code/bitcoin-0.1.0.rar"
+        },
+        {
+          "artifact": "trottier-010",
+          "artifact_sha256": "d0b855a08533dd8ad3de34e2b8341c8d329542f5c31fa976b18b723add96b38c",
+          "url": "https://codeload.github.com/trottier/original-bitcoin/tar.gz/4184ab26345d19e87045ce7d9291e60e7d36e096"
+        },
+        {
+          "artifact": "btc-release-email",
+          "artifact_sha256": "dc44592910e2d8e04556227a225167f2c0149b6a6bb956205cfa5adb6bd00bb4",
+          "url": "https://www.metzdowd.com/pipermail/cryptography/2009-January/014994.html"
+        },
+        {
+          "artifact": "btc-jan31-site",
+          "artifact_sha256": "525f977a385d0783064d8a762bba5e75dee1fdd83617a7ab66244037f6e0dc8a",
+          "url": "https://web.archive.org/web/20090131115053id_/http://bitcoin.org/"
+        }
+      ],
+      "id": "PROV-006",
+      "observation": "The Finney-supplied correspondence published by the Wall Street Journal (PDF pp. 3\u20134) dates to 10 January 2009 a sender description of a 2,132,686-byte 0.1.1 RAR and a removed mapAddresses.count occurrence. The recovered RAR labeled 0.1.0 is exactly 2,132,686 bytes. Its C++ files and headers contain zero occurrences, including src/irc.cpp. The recovered 0.1.3 contains one comment and one call in src/db.cpp. The PDF also describes a private transmission of a 0.1.3 executable on January 11 (p. 7).",
+      "rank": 7,
+      "reproduce": "python scripts/verify_targets.py",
+      "sources": [
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "1713317ea55c88d5a0a61e2b72845d273eb8ca9a409b6a567fd5090eb2d5a2ff",
+          "lines": [
+            216,
+            235
+          ],
+          "path": "bitcoin/src/irc.cpp"
+        },
+        {
+          "artifact": "btc013",
+          "artifact_sha256": "3d73b1a80ce775e0cec7f9476644a6bf9b361e99567fd143807ad1d1c81b1756",
+          "file_sha256": "d30fa51dedf951e2a36abf7a2096be87c8e0b16bc82fb710de776b754ecd9bf5",
+          "lines": [
+            454,
+            462
+          ],
+          "path": "src/db.cpp"
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "9a735646db7a90f423f5f96c03af43afe2b1a836eb143f620dc7b21d09dc654d",
+          "lines": [
+            1,
+            5
+          ],
+          "path": "bitcoin/src/readme.txt"
+        }
+      ],
+      "strength": "moderate for a release-label ambiguity; no identity weight"
+    },
+    {
+      "alternative_explanations": [
+        "Distinct adaptations may share algorithms and arbitrary code decisions inherited from the same predecessor."
+      ],
+      "classification": "invalid or contaminated evidence",
+      "control_frequency": "Not applicable to documentary provenance or within-release reachability; no identity frequency is estimated.",
+      "id": "BOUND-001",
+      "observation": "Bitcoin 0.1.0 SHA implementation identifies Crypto++ 5.5.2 and Steve Reid as the SHA-1 source. E4M credits Steve Reid in its SHA-1 implementation. This establishes an external lineage on both sides without assigning the routines to either target.",
+      "rank": 8,
+      "reproduce": "python scripts/inspect_poker.py --verify",
+      "sources": [
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "e99fec6d660bf7b06f7455f41567c5454b04c63e0ad0ee16b51ef421110cd0b5",
+          "lines": [
+            1,
+            21
+          ],
+          "path": "bitcoin/src/sha.cpp"
+        },
+        {
+          "artifact": "e4m200",
+          "artifact_sha256": "5d8c124010f97556636fa68da8abb566264a5a8371bccd0f308137d214f80aaa",
+          "file_sha256": "5233aa299b7bac9d04b971090ea7cd1c876ceded2662355167cd1f118c5ba5a9",
+          "lines": [
+            1,
+            9
+          ],
+          "path": "crypto/sha1.c"
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "77e87f3a9029b5a8830ebc52b6b89758a36a1f5ef8aa732fa131cc0c85e2d7e2",
+          "lines": [
+            1,
+            9
+          ],
+          "path": "e4m201/crypto/Sha1.c"
+        }
+      ],
+      "strength": "high for exclusion"
+    },
+    {
+      "alternative_explanations": [
+        "Local modifications and caller code may still be first-party; the manual provides no per-line allocation."
+      ],
+      "classification": "invalid or contaminated evidence",
+      "control_frequency": "Not applicable to documentary provenance or within-release reachability; no identity frequency is estimated.",
+      "id": "BOUND-002",
+      "observation": "The E4M manuals credit Gutmann for SFS sector-scrambler source and say cryptlib supplied some RNG code. They credit Andy Neville for file-hosting code and Eric Young for crypto. Version 2.01 adds Aman for Win9x and E4m9x.c also credits Walter Oney.",
+      "rank": 9,
+      "reproduce": "python scripts/inspect_poker.py --verify",
+      "sources": [
+        {
+          "artifact": "e4m200",
+          "artifact_sha256": "5d8c124010f97556636fa68da8abb566264a5a8371bccd0f308137d214f80aaa",
+          "file_sha256": "c0f9ae44bd2a244c9c2364b5ff9800be077e5c43996b31069a64f09130fff910",
+          "lines": [
+            704,
+            714
+          ],
+          "path": "doc/manual.sdf"
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "262ec731c09bfe995a5feacff7f634dbf8530cc75ccc6bc735d5c21b97bb8f4d",
+          "lines": [
+            828,
+            841
+          ],
+          "path": "e4m201/doc/manual.sdf"
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "b258c8d00ec47f75e7025fa9cd5a9e2ab903c7378e29ec6ab63023fa64516f1d",
+          "lines": [
+            1,
+            5
+          ],
+          "path": "e4m201/windriver/E4m9x.c"
+        }
+      ],
+      "strength": "high for exclusion"
+    },
+    {
+      "alternative_explanations": [
+        "The developer could have selected tool settings, but the resulting layout reflects automated production; exact 2.00 formatter usage was not verified."
+      ],
+      "classification": "invalid or contaminated evidence",
+      "control_frequency": "Not applicable to documentary provenance or within-release reachability; no identity frequency is estimated.",
+      "id": "BOUND-003",
+      "observation": "The 2.01 build guide states that mkproto generates non-crypto prototypes, and that the distributed code was processed with GNU Indent 1.2 using specified flags. Layout and prototype regularity cannot be independently attributed to Le Roux.",
+      "rank": 10,
+      "reproduce": "python scripts/inspect_poker.py --verify",
+      "sources": [
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "408479d5bf27678138fd43098e998c07f1cb9bb368fa07f642850bb86511fc5e",
+          "lines": [
+            126,
+            150
+          ],
+          "path": "e4m201/readme.txt"
+        },
+        {
+          "artifact": "e4m200",
+          "artifact_sha256": "5d8c124010f97556636fa68da8abb566264a5a8371bccd0f308137d214f80aaa",
+          "file_sha256": "740b3a15d78c415be1f171193a8e360435b0f496b1e0de0c5cd27b469aae8b0a",
+          "lines": [
+            1,
+            8
+          ],
+          "path": "tools/mkproto/mkproto.c"
+        }
+      ],
+      "strength": "high for exclusion"
+    },
+    {
+      "alternative_explanations": [
+        "A human specified or reused a form design; the source does not identify its designer. The January snapshots are revisions of one program."
+      ],
+      "classification": "invalid or contaminated evidence",
+      "control_frequency": {
+        "authors_searched": 9,
+        "authors_with_term": 0,
+        "observed_authors": [],
+        "pattern": "\\bCPoker(?:Lobby)?DialogBase\\b",
+        "scope": "Case-insensitive matched text in admitted control files after line exclusions. This measures term incidence, not program purpose."
+      },
+      "id": "PK-001",
+      "observation": "Both January snapshots contain two poker window classes generated by wxFormBuilder. In each, the two class bodies have 32 event connections, 32 disconnections, and 20 virtual handler defaults containing only event.Skip(). The form project includes corresponding names, actions and layout choices.",
+      "rank": 11,
+      "reproduce": "python scripts/inspect_poker.py --verify && python scripts/inspect_poker.py --control-frequency",
+      "sources": [
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "a6270e7d73012541cd086a5ca1d9b06ad8ec3422e2e3ce1c9ce0a064f0c350da",
+          "lines": [
+            1,
+            10
+          ],
+          "path": "bitcoin/src/uibase.cpp"
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "a6270e7d73012541cd086a5ca1d9b06ad8ec3422e2e3ce1c9ce0a064f0c350da",
+          "lines": [
+            1573,
+            1614
+          ],
+          "path": "bitcoin/src/uibase.cpp"
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "a6270e7d73012541cd086a5ca1d9b06ad8ec3422e2e3ce1c9ce0a064f0c350da",
+          "lines": [
+            1616,
+            1731
+          ],
+          "path": "bitcoin/src/uibase.cpp"
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "945c2abf4280518a6d1ede7319e835fb3df82674e8a907ec4a2d1e8c74674eab",
+          "lines": [
+            618,
+            685
+          ],
+          "path": "bitcoin/src/uibase.h"
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "60a494786f42edd610c7cf23c6a6427f2897cf78fc99604a5d0a471859ae2305",
+          "lines": [
+            10417,
+            10422
+          ],
+          "path": "bitcoin/src/uiproject.fbp"
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "60a494786f42edd610c7cf23c6a6427f2897cf78fc99604a5d0a471859ae2305",
+          "lines": [
+            10678,
+            10683
+          ],
+          "path": "bitcoin/src/uiproject.fbp"
+        },
+        {
+          "artifact": "btc013",
+          "artifact_sha256": "3d73b1a80ce775e0cec7f9476644a6bf9b361e99567fd143807ad1d1c81b1756",
+          "file_sha256": "945c2abf4280518a6d1ede7319e835fb3df82674e8a907ec4a2d1e8c74674eab",
+          "lines": [
+            657,
+            673
+          ],
+          "path": "src/uibase.h"
+        }
+      ],
+      "strength": "high for generator identification"
+    },
+    {
+      "alternative_explanations": [
+        "The broadcast system could support planned table discovery. Another module may once have supplied a game object. The term table alone does not establish the rules of any game."
+      ],
+      "classification": "inconclusive",
+      "control_frequency": {
+        "authors_searched": 9,
+        "authors_with_term": 0,
+        "observed_authors": [],
+        "pattern": "\\b(?:MSG_TABLE|mapTables|CTable)\\b",
+        "scope": "Case-insensitive matched text in admitted control files after line exclusions. This measures term incidence, not program purpose."
+      },
+      "id": "PK-002",
+      "observation": "In the four-file November preview, table inventory is enumerated and named. AlreadyHave tests mapTables for a hash. Disconnect iterates those tables and removes the peer as a publication source, immediately repeating the same operation for products. The surviving sources do not define CTable.",
+      "rank": 12,
+      "reproduce": "python scripts/inspect_poker.py --verify && python scripts/inspect_poker.py --control-frequency",
+      "sources": [
+        {
+          "artifact": "btc-nov08",
+          "artifact_sha256": "ababfeb72cf82ede27fd86a0eb330f3738afd7c5c9595e44a43570f32fcba5d7",
+          "file_sha256": "ce5102021cb0f9ad63a154d8fb86e07c117762f2bd5b550f52fe47e833335649",
+          "lines": [
+            268,
+            287
+          ],
+          "path": "node.h"
+        },
+        {
+          "artifact": "btc-nov08",
+          "artifact_sha256": "ababfeb72cf82ede27fd86a0eb330f3738afd7c5c9595e44a43570f32fcba5d7",
+          "file_sha256": "b15744d2478999fd3fd646f505a72e28752a9a0a9fb87e5d9dd3e379250dd498",
+          "lines": [
+            1328,
+            1339
+          ],
+          "path": "main.cpp"
+        },
+        {
+          "artifact": "btc-nov08",
+          "artifact_sha256": "ababfeb72cf82ede27fd86a0eb330f3738afd7c5c9595e44a43570f32fcba5d7",
+          "file_sha256": "f2f3ec5440b6832fe4a23b8e8898d336e77af54b17d384c738e0cbe68050cf62",
+          "lines": [
+            201,
+            216
+          ],
+          "path": "node.cpp"
+        },
+        {
+          "artifact": "btc-nov08",
+          "artifact_sha256": "ababfeb72cf82ede27fd86a0eb330f3738afd7c5c9595e44a43570f32fcba5d7",
+          "file_sha256": "b248c1b8e1eb8d6a69f2f43d2f8c46a856749d40e3049d8dea890d5f23077285",
+          "lines": [
+            1,
+            6
+          ],
+          "path": "readme.txt"
+        }
+      ],
+      "strength": "high for November networking remnant; weak for authorship"
+    },
+    {
+      "alternative_explanations": [
+        "Names and comments may survive feature removal. Generic broadcast machinery could serve other application objects."
+      ],
+      "classification": "inconclusive",
+      "control_frequency": {
+        "authors_searched": 9,
+        "authors_with_term": 0,
+        "observed_authors": [],
+        "pattern": "\\bwxEVT_TABLE(?:ADDED|UPDATED|DELETED)\\b",
+        "scope": "Case-insensitive matched text in admitted control files after line exclusions. This measures term incidence, not program purpose."
+      },
+      "id": "PK-003",
+      "observation": "In January the table inventory tag and name survive. The generic publication template comments mention CTable and CProduct, and there are three table-event declarations and three definitions. AlreadyHave has branches for transactions, blocks, reviews and products and falls through for the table tag. No table type definition, poker-window derivation, or table event producer/consumer was identified in these releases.",
+      "rank": 13,
+      "reproduce": "python scripts/inspect_poker.py --verify && python scripts/inspect_poker.py --control-frequency",
+      "sources": [
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "500a513e1bf5503241a800fbd501646886d68334ab5cc29669b3496ea7b49442",
+          "lines": [
+            301,
+            318
+          ],
+          "path": "bitcoin/src/net.h"
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "500a513e1bf5503241a800fbd501646886d68334ab5cc29669b3496ea7b49442",
+          "lines": [
+            810,
+            831
+          ],
+          "path": "bitcoin/src/net.h"
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "fbaf9b912f7fedd87c8a1f1e232cb04dd567e41007abe900772579cf1e29dcbe",
+          "lines": [
+            254,
+            265
+          ],
+          "path": "bitcoin/src/net.cpp"
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "33db8e6b87a6a5427661acf894f006dd112f2c339daaedc454c9aaf4de67cf8a",
+          "lines": [
+            12,
+            14
+          ],
+          "path": "bitcoin/src/ui.h"
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "bec80418526c9fe45f3b83c99c0a708363942df271d3f048c18fec6ebff8fa63",
+          "lines": [
+            16,
+            18
+          ],
+          "path": "bitcoin/src/ui.cpp"
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "c89f44185df7ff5d68342e5f533ae1282d5cf1259306d14c1c79315e973e0e1c",
+          "lines": [
+            1592,
+            1603
+          ],
+          "path": "bitcoin/src/main.cpp"
+        }
+      ],
+      "strength": "high for January remnants; weak for authorship"
+    },
+    {
+      "alternative_explanations": [
+        "Search vocabulary and static tracing can miss generic, private, deleted, or separately distributed code. The November readme describes an incomplete preview. An unexecuted GUI cannot demonstrate service availability."
+      ],
+      "classification": "inconclusive",
+      "control_frequency": {
+        "authors_searched": 9,
+        "authors_with_term": 0,
+        "observed_authors": [],
+        "pattern": "poker|hold.?em|\\b(?:ante|wager|flop|showdown|buy.?in|hole cards|side pot)\\b|dealhand|ditchplayer",
+        "scope": "Case-insensitive matched text in admitted control files after line exclusions. This measures term incidence, not program purpose."
+      },
+      "id": "PK-004",
+      "observation": "All 20 poker/lobby default handlers only propagate their events. A scan across 24 other C/C++ source files per January release and the four November files located no poker-specific game term from the registered search, poker-window instantiation/derivation, or CTable definition. The inspected send workflow issues checkorder and submitorder wallet requests. No path was found from table events or poker controls to card dealing, hand ranking, bet accounting, settlement, or wallet submission.",
+      "rank": 14,
+      "reproduce": "python scripts/inspect_poker.py --verify && python scripts/inspect_poker.py --control-frequency",
+      "sources": [
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "945c2abf4280518a6d1ede7319e835fb3df82674e8a907ec4a2d1e8c74674eab",
+          "lines": [
+            629,
+            633
+          ],
+          "path": "bitcoin/src/uibase.h"
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "945c2abf4280518a6d1ede7319e835fb3df82674e8a907ec4a2d1e8c74674eab",
+          "lines": [
+            657,
+            673
+          ],
+          "path": "bitcoin/src/uibase.h"
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "bec80418526c9fe45f3b83c99c0a708363942df271d3f048c18fec6ebff8fa63",
+          "lines": [
+            1590,
+            1598
+          ],
+          "path": "bitcoin/src/ui.cpp"
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "bec80418526c9fe45f3b83c99c0a708363942df271d3f048c18fec6ebff8fa63",
+          "lines": [
+            1684,
+            1692
+          ],
+          "path": "bitcoin/src/ui.cpp"
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "c89f44185df7ff5d68342e5f533ae1282d5cf1259306d14c1c79315e973e0e1c",
+          "lines": [
+            1974,
+            2014
+          ],
+          "path": "bitcoin/src/main.cpp"
+        },
+        {
+          "artifact": "btc013",
+          "artifact_sha256": "3d73b1a80ce775e0cec7f9476644a6bf9b361e99567fd143807ad1d1c81b1756",
+          "file_sha256": "a6270e7d73012541cd086a5ca1d9b06ad8ec3422e2e3ce1c9ce0a064f0c350da",
+          "lines": [
+            1684,
+            1697
+          ],
+          "path": "src/uibase.cpp"
+        },
+        {
+          "artifact": "btc-nov08",
+          "artifact_sha256": "ababfeb72cf82ede27fd86a0eb330f3738afd7c5c9595e44a43570f32fcba5d7",
+          "file_sha256": "b248c1b8e1eb8d6a69f2f43d2f8c46a856749d40e3049d8dea890d5f23077285",
+          "lines": [
+            1,
+            6
+          ],
+          "path": "readme.txt"
+        }
+      ],
+      "strength": "moderate for absence in these snapshots; none for personal identity"
+    },
+    {
+      "alternative_explanations": [
+        "Language, compiler, domain and module mix can produce these distributions.",
+        "The control classifier did not meet its operating requirements."
+      ],
+      "classification": "inconclusive",
+      "control_frequency": "Median of 86 different-author pairs 0.465621.",
+      "derived_inputs": [
+        "reports/comparisons.json"
+      ],
+      "id": "SIM-001",
+      "observation": "Mean of four cosine similarities 0.533967534. Rank 28/87 pooled, 3/6 against nearest controls. 0 strict matches.",
+      "rank": 15,
+      "reproduce": "python scripts/compare_authors.py",
+      "source_scope": "For aggregate results the listed source lines are examples. All admitted source files, original hashes, masks and lines are covered by evidence/source-inventory.json and the cited measured reports.",
+      "sources": [
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "cc626238c940002e6c3f705f63b7abfa2788274a1b902a5ecae92684ffcf9bc9",
+          "lines": [
+            87,
+            88
+          ],
+          "path": "e4m201/common/Dismount.c"
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "f74d61273812f0966968f4bdf5e42ff8cc28837f0df463fe09980065e84209eb",
+          "lines": [
+            80,
+            81
+          ],
+          "path": "bitcoin/src/base58.h"
+        }
+      ],
+      "strength": "descriptive normalized comparison"
+    },
+    {
+      "alternative_explanations": [
+        "Scope changes control rank. The cross-language positive distribution is unknown."
+      ],
+      "classification": "inconclusive",
+      "control_frequency": "24 cross-language negative pairs; all five cross-project positive pairs are C/C.",
+      "derived_inputs": [
+        "reports/confounding.json",
+        "reports/comparisons.json"
+      ],
+      "id": "SIM-002",
+      "observation": "Target ranks 3/25 among language-matched C/C++ comparisons. Restricting both sides to implementation files yields primary score 0.517671.",
+      "rank": 16,
+      "reproduce": "python scripts/confounding.py",
+      "source_scope": "For aggregate results the listed source lines are examples. All admitted source files, original hashes, masks and lines are covered by evidence/source-inventory.json and the cited measured reports.",
+      "sources": [
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "cc626238c940002e6c3f705f63b7abfa2788274a1b902a5ecae92684ffcf9bc9",
+          "lines": [
+            87,
+            88
+          ],
+          "path": "e4m201/common/Dismount.c"
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "f74d61273812f0966968f4bdf5e42ff8cc28837f0df463fe09980065e84209eb",
+          "lines": [
+            80,
+            81
+          ],
+          "path": "bitcoin/src/base58.h"
+        }
+      ],
+      "strength": "weak directional observation; exploratory stratum"
+    },
+    {
+      "alternative_explanations": [
+        "Repeated templates, platform idioms and ordinary expression fragments can be absent from a small panel."
+      ],
+      "classification": "inconclusive",
+      "control_frequency": "Candidate filter requires 0/9 control authors. Overlapping token windows, expressions and subtrees are dependent.",
+      "derived_inputs": [
+        "reports/comparisons.json",
+        "docs/rare-review.md"
+      ],
+      "id": "STR-001",
+      "observation": "2178 distinct normalized features shared. 15 meet the two-file and unseen-in-controls screen.",
+      "rank": 17,
+      "reproduce": "python scripts/compare_authors.py",
+      "source_scope": "For aggregate results the listed source lines are examples. All admitted source files, original hashes, masks and lines are covered by evidence/source-inventory.json and the cited measured reports.",
+      "sources": [
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "cc626238c940002e6c3f705f63b7abfa2788274a1b902a5ecae92684ffcf9bc9",
+          "lines": [
+            87,
+            88
+          ],
+          "path": "e4m201/common/Dismount.c"
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "f74d61273812f0966968f4bdf5e42ff8cc28837f0df463fe09980065e84209eb",
+          "lines": [
+            80,
+            81
+          ],
+          "path": "bitcoin/src/base58.h"
+        }
+      ],
+      "strength": "shared local structures with individually reviewed candidates"
+    },
+    {
+      "alternative_explanations": [
+        "Windows exposes the same data through this API. The entropy sources and interfaces are task-constrained. The study cannot assign the transfer path of the Bitcoin implementation."
+      ],
+      "classification": "invalid or contaminated evidence",
+      "control_frequency": "0/9 control authors have the literal API/key query in any admitted project. A separately acquired 2005 cryptlib-derived source supplies a direct third-party counterexample.",
+      "documentary_sources": [
+        {
+          "artifact": "ratliff-wired",
+          "artifact_sha256": "1c1126e3b36d0c911e4db89be4658b67d613d2b2b00cf9c71823374350176fc5",
+          "locator": "Article paragraph beginning \u201cStill, he volunteered\u201d, and following paragraph.",
+          "url": "https://www.wired.com/story/was-bitcoin-created-by-this-international-drug-dealer-maybe/"
+        },
+        {
+          "artifact": "takeover-top-five",
+          "artifact_sha256": "20366686e5d1a7bece847f078926ca1f91beca6fa0ae4dbedf7880c3607bbf46",
+          "locator": "Sections on layout, dialect and the Windows trick.",
+          "url": "https://bitcoin-takeover.com/satoshi-top-5-suspects/"
+        }
+      ],
+      "id": "REP-001",
+      "observation": "E4M and Bitcoin query the Windows Global performance registry data. E4M grows a buffer, checks PERF and submits to its pool; Bitcoin hashes the result from a fixed buffer and credits OpenSSL. The E4M manual acknowledges cryptlib RNG code. Libgcrypt 1.2.1 independently documents cryptlib ancestry, shares a disk-counter comment with E4M and uses the same registry query by 2005.",
+      "rank": 18,
+      "reproduce": "python scripts/replicate_research.py",
+      "sources": [
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "e1a99fb7bd0e1d5f17b7fa60c381620dcbddc742b54eebd1321e9dba47a2abf4",
+          "lines": [
+            474,
+            507
+          ],
+          "path": "e4m201/common/Random.c"
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "08c445327efc7b127a70897da559114b5eb0ae1576018d5a3ba7b3b998a84365",
+          "lines": [
+            57,
+            86
+          ],
+          "path": "bitcoin/src/util.cpp"
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "262ec731c09bfe995a5feacff7f634dbf8530cc75ccc6bc735d5c21b97bb8f4d",
+          "lines": [
+            828,
+            834
+          ],
+          "path": "e4m201/doc/manual.sdf"
+        },
+        {
+          "artifact": "libgcrypt121",
+          "artifact_sha256": "13786a26a4201fc09f88faa24830d16319c92ab28f94921c2aef090eaf17a7b2",
+          "file_sha256": "501997de2d39e51ce26a1e5407f969c0c24b9f964488e466507146b9a784c1e4",
+          "lines": [
+            3,
+            23
+          ],
+          "path": "libgcrypt-1.2.1/cipher/rndw32.c"
+        },
+        {
+          "artifact": "libgcrypt121",
+          "artifact_sha256": "13786a26a4201fc09f88faa24830d16319c92ab28f94921c2aef090eaf17a7b2",
+          "file_sha256": "501997de2d39e51ce26a1e5407f969c0c24b9f964488e466507146b9a784c1e4",
+          "lines": [
+            394,
+            401
+          ],
+          "path": "libgcrypt-1.2.1/cipher/rndw32.c"
+        },
+        {
+          "artifact": "libgcrypt121",
+          "artifact_sha256": "13786a26a4201fc09f88faa24830d16319c92ab28f94921c2aef090eaf17a7b2",
+          "file_sha256": "501997de2d39e51ce26a1e5407f969c0c24b9f964488e466507146b9a784c1e4",
+          "lines": [
+            462,
+            495
+          ],
+          "path": "libgcrypt-1.2.1/cipher/rndw32.c"
+        }
+      ],
+      "strength": "high for shared public precedent"
+    },
+    {
+      "alternative_explanations": [
+        "Tool settings, module mix, language and support for target compilers differ. Indent and return layout are correlated."
+      ],
+      "classification": "invalid or contaminated evidence",
+      "control_frequency": "6/9 control authors have a majority-tab project; 1/9 have a pure-space project. These tests operate on admitted files, and authors can have more than one project.",
+      "documentary_sources": [
+        {
+          "artifact": "ratliff-wired",
+          "artifact_sha256": "1c1126e3b36d0c911e4db89be4658b67d613d2b2b00cf9c71823374350176fc5",
+          "locator": "Article paragraph beginning \u201cStill, he volunteered\u201d, and following paragraph.",
+          "url": "https://www.wired.com/story/was-bitcoin-created-by-this-international-drug-dealer-maybe/"
+        },
+        {
+          "artifact": "takeover-top-five",
+          "artifact_sha256": "20366686e5d1a7bece847f078926ca1f91beca6fa0ae4dbedf7880c3607bbf46",
+          "locator": "Sections on layout, dialect and the Windows trick.",
+          "url": "https://bitcoin-takeover.com/satoshi-top-5-suspects/"
+        }
+      ],
+      "id": "REP-002",
+      "observation": "On the published Takeover rosters the scanner counts 9,746 tab vs 47 space E4M indents, 0 tabs vs 10,083 spaces in BTC, and split return headers 245/246 vs 0/350. E4M says GNU Indent 1.2 formatted its distribution.",
+      "rank": 19,
+      "reproduce": "python scripts/replicate_research.py",
+      "sources": [
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "408479d5bf27678138fd43098e998c07f1cb9bb368fa07f642850bb86511fc5e",
+          "lines": [
+            140,
+            150
+          ],
+          "path": "e4m201/readme.txt"
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "6881f959f825cb290de4049f93296dc0ff346ec86f24fd7daf89f9ad3dc6c6bb",
+          "lines": [
+            124,
+            143
+          ],
+          "path": "e4m201/common/Dlgcode.c"
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "08c445327efc7b127a70897da559114b5eb0ae1576018d5a3ba7b3b998a84365",
+          "lines": [
+            57,
+            86
+          ],
+          "path": "bitcoin/src/util.cpp"
+        }
+      ],
+      "strength": "high for the archive layout difference; weak for personal attribution"
+    },
+    {
+      "alternative_explanations": [
+        "Different raw file rosters admit externally authored explanatory material. Block and line delimiters also split prose differently."
+      ],
+      "classification": "inconclusive",
+      "control_frequency": "5/9 control authors use at least one of the four reason markers in a retained program. Strict target counts are 2 vs 5; the markers measure only these word choices.",
+      "documentary_sources": [
+        {
+          "artifact": "ratliff-wired",
+          "artifact_sha256": "1c1126e3b36d0c911e4db89be4658b67d613d2b2b00cf9c71823374350176fc5",
+          "locator": "Article paragraph beginning \u201cStill, he volunteered\u201d, and following paragraph.",
+          "url": "https://www.wired.com/story/was-bitcoin-created-by-this-international-drug-dealer-maybe/"
+        },
+        {
+          "artifact": "takeover-top-five",
+          "artifact_sha256": "20366686e5d1a7bece847f078926ca1f91beca6fa0ae4dbedf7880c3607bbf46",
+          "locator": "Sections on layout, dialect and the Windows trick.",
+          "url": "https://bitcoin-takeover.com/satoshi-top-5-suspects/"
+        }
+      ],
+      "id": "REP-003",
+      "observation": "Comment word tokens per thousand code lines switch from 686 E4M vs 498 Bitcoin on the published Takeover rosters to 241 vs 486 on the strict file and line roster. Strict counts are 1,229 words on 5,105 code lines vs 5,318 on 10,936. Explanatory intent has no ground truth.",
+      "rank": 20,
+      "reproduce": "python scripts/replicate_research.py",
+      "sources": [
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "e1a99fb7bd0e1d5f17b7fa60c381620dcbddc742b54eebd1321e9dba47a2abf4",
+          "lines": [
+            474,
+            507
+          ],
+          "path": "e4m201/common/Random.c"
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "c89f44185df7ff5d68342e5f533ae1282d5cf1259306d14c1c79315e973e0e1c",
+          "lines": [
+            346,
+            353
+          ],
+          "path": "bitcoin/src/main.cpp"
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "262ec731c09bfe995a5feacff7f634dbf8530cc75ccc6bc735d5c21b97bb8f4d",
+          "lines": [
+            828,
+            834
+          ],
+          "path": "e4m201/doc/manual.sdf"
+        }
+      ],
+      "strength": "moderate for sensitivity to corpus definition"
+    },
+    {
+      "alternative_explanations": [
+        "Win32 BOOL conventions and C cleanup versus C++ affect which expressions are available. Controls poorly represent matched Windows C and C++ environments. Repeated declarations are not independent preferences."
+      ],
+      "classification": "contradicting common authorship",
+      "control_frequency": "8/9 control authors have a retained project using goto. 0/9 have an admitted project with b-count > f-count. 0/9 have a project with f positive and b zero under the exact BOOL/bool regex; this can miss alternative datatypes.",
+      "documentary_sources": [
+        {
+          "artifact": "takeover-top-five",
+          "artifact_sha256": "20366686e5d1a7bece847f078926ca1f91beca6fa0ae4dbedf7880c3607bbf46",
+          "locator": "Sections on layout, dialect and the Windows trick.",
+          "url": "https://bitcoin-takeover.com/satoshi-top-5-suspects/"
+        }
+      ],
+      "id": "REP-004",
+      "observation": "The Takeover scanner finds b/f Boolean-prefix occurrence counts 90/3 vs 0/139, 129 vs 0 goto occurrences. Under strict exclusions counts are 66/2 vs 0/133 and 74 vs 0. These archive-level differences survive the stricter file and line audit.",
+      "rank": 21,
+      "reproduce": "python scripts/replicate_research.py",
+      "sources": [
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "6881f959f825cb290de4049f93296dc0ff346ec86f24fd7daf89f9ad3dc6c6bb",
+          "lines": [
+            124,
+            143
+          ],
+          "path": "e4m201/common/Dlgcode.c"
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "6881f959f825cb290de4049f93296dc0ff346ec86f24fd7daf89f9ad3dc6c6bb",
+          "lines": [
+            694,
+            705
+          ],
+          "path": "e4m201/common/Dlgcode.c"
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "08c445327efc7b127a70897da559114b5eb0ae1576018d5a3ba7b3b998a84365",
+          "lines": [
+            57,
+            86
+          ],
+          "path": "bitcoin/src/util.cpp"
+        }
+      ],
+      "strength": "weak and conditional on language and domain"
+    },
+    {
+      "alternative_explanations": [
+        "The metric contains correlated layout and naming coordinates, and its scale includes the target and an earlier Bitcoin version. The full candidate ranking was not independently regenerated."
+      ],
+      "classification": "inconclusive",
+      "control_frequency": "The distance belongs to one target pair. Six other published calibration rows provide its scale; these are not six independent author-validation tests. The separate blinded control validation uses a different score.",
+      "documentary_sources": [
+        {
+          "artifact": "takeover-top-five",
+          "artifact_sha256": "20366686e5d1a7bece847f078926ca1f91beca6fa0ae4dbedf7880c3607bbf46",
+          "locator": "Sections on layout, dialect and the Windows trick.",
+          "url": "https://bitcoin-takeover.com/satoshi-top-5-suspects/"
+        },
+        {
+          "artifact": "takeover-metrics-csv",
+          "artifact_sha256": "8c6fb91a1309303b5b8ba1659ba47e0cb9024cca85d2941dbe3ac6997fe95a06",
+          "locator": "rows leroux_e4m_2.01 and satoshi_v0.1.0 plus six other scaling rows",
+          "url": "https://bitcoin-takeover.com/satoshi/mirror/files/scripts/metrics.csv"
+        },
+        {
+          "artifact": "takeover-code-odds",
+          "artifact_sha256": "c240ea93324356a41adf285788d16fb6ebdde66147f9ffa2c3ac47bd3613c408",
+          "locator": "odds method and the three cross-project calibration pairs",
+          "url": "https://bitcoin-takeover.com/who-is-satoshi-nakamoto/code-odds/"
+        }
+      ],
+      "id": "REP-005",
+      "observation": "Both 29-feature Takeover target profiles and four Boolean declaration-prefix counts match the published values. The calculated distance is 1.328434 (published 1.328) using two freshly calculated target vectors and the remaining six published calibration rows.",
+      "rank": 22,
+      "reproduce": "python scripts/replicate_research.py",
+      "sources": [
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "6881f959f825cb290de4049f93296dc0ff346ec86f24fd7daf89f9ad3dc6c6bb",
+          "lines": [
+            124,
+            143
+          ],
+          "path": "e4m201/common/Dlgcode.c"
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "08c445327efc7b127a70897da559114b5eb0ae1576018d5a3ba7b3b998a84365",
+          "lines": [
+            57,
+            86
+          ],
+          "path": "bitcoin/src/util.cpp"
+        }
+      ],
+      "strength": "high for arithmetic replication; no validated authorship likelihood"
+    },
+    {
+      "alternative_explanations": [
+        "The C[A-Z] feature includes type and macro occurrences. Raw E4M includes external crypto and misses uppercase .C files. The selected axes were chosen for target separation. A derivative TrueCrypt version cannot independently validate Le Roux attribution."
+      ],
+      "classification": "invalid or contaminated evidence",
+      "control_frequency": "Four target rows recomputed, six or eight other published rows reused depending on the scaling pool. Control-author detection error is not measured by this statistic.",
+      "documentary_sources": [
+        {
+          "artifact": "mato-stylometry",
+          "artifact_sha256": "3518d7c8582bf5e024ed09d47138e4468ae6a47c9fb6b5111d2addef51b21ca0",
+          "locator": "src/code_style.py lines 242\u2013257, results/code-style-features.json",
+          "url": "https://codeload.github.com/MatoTeziTanka/satoshi-stylometry/tar.gz/2aeb37146c1dd2bcbb087748bb0059a914220f65"
+        }
+      ],
+      "id": "REP-006",
+      "observation": "All seven matching criteria reproduce on all four Mato source rosters. On the ten-row scale E4M has a composite of \u22122.516, the trottier Bitcoin import +3.666, and function-word Delta 0.944. The twelve-row scale gives \u22123.030, +2.968 and 0.941. Three related Bitcoin snapshots enter both scales.",
+      "rank": 23,
+      "reproduce": "python scripts/replicate_research.py",
+      "sources": [
+        {
+          "artifact": "mato-stylometry",
+          "artifact_sha256": "3518d7c8582bf5e024ed09d47138e4468ae6a47c9fb6b5111d2addef51b21ca0",
+          "file_sha256": "1ccbc2ec25593c035e4652ebab1a86de8c4212bbdced1412318eab34a529902e",
+          "lines": [
+            40,
+            55
+          ],
+          "path": "satoshi-stylometry-2aeb37146c1dd2bcbb087748bb0059a914220f65/forensics/e4m-mfc-test.md"
+        },
+        {
+          "artifact": "mato-stylometry",
+          "artifact_sha256": "3518d7c8582bf5e024ed09d47138e4468ae6a47c9fb6b5111d2addef51b21ca0",
+          "file_sha256": "1ccbc2ec25593c035e4652ebab1a86de8c4212bbdced1412318eab34a529902e",
+          "lines": [
+            129,
+            143
+          ],
+          "path": "satoshi-stylometry-2aeb37146c1dd2bcbb087748bb0059a914220f65/forensics/e4m-mfc-test.md"
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "77e87f3a9029b5a8830ebc52b6b89758a36a1f5ef8aa732fa131cc0c85e2d7e2",
+          "lines": [
+            1,
+            9
+          ],
+          "path": "e4m201/crypto/Sha1.c"
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "408479d5bf27678138fd43098e998c07f1cb9bb368fa07f642850bb86511fc5e",
+          "lines": [
+            140,
+            150
+          ],
+          "path": "e4m201/readme.txt"
+        }
+      ],
+      "strength": "high for raw counts; poor author calibration"
+    },
+    {
+      "alternative_explanations": [
+        "A repack or repository import date can postdate release. The three-file repack and differently sized main.cpp change the mix of declarations."
+      ],
+      "classification": "invalid or contaminated evidence",
+      "control_frequency": "Not a cross-author feature; release identities and the observation window are documentary properties.",
+      "documentary_sources": [
+        {
+          "artifact": "btc-jan31-site",
+          "artifact_sha256": "525f977a385d0783064d8a762bba5e75dee1fdd83617a7ab66244037f6e0dc8a",
+          "locator": "line 19",
+          "url": "https://web.archive.org/web/20090131115053id_/http://bitcoin.org/"
+        },
+        {
+          "artifact": "nov-incomplete",
+          "artifact_sha256": "4920c1e66d617b7caa3c964d549c76c016cc0b3e6689b485ce130f07334cb8a9",
+          "locator": "three archived source files",
+          "url": "https://bitcoin-takeover.com/satoshi/mirror/files/stylometry/raw/nakamoto-archive/src/bitcoin-nov08.tgz"
+        }
+      ],
+      "id": "REP-007",
+      "observation": "The trottier import contains January 0.1.3. Mato describes it as a December 2009 release and elsewhere calls 0.1.0 binary-only despite using 0.1.0 source. A Jan 31 project-site capture already offered 0.1.3. The four-file November count is 8.845% C-prefix tokens vs 9.582% in the truncated three-file roster.",
+      "rank": 24,
+      "reproduce": "python scripts/replicate_research.py",
+      "sources": [
+        {
+          "artifact": "mato-stylometry",
+          "artifact_sha256": "3518d7c8582bf5e024ed09d47138e4468ae6a47c9fb6b5111d2addef51b21ca0",
+          "file_sha256": "36e5509ea06ade35f3ab536c48120857a28881acb4356913c76b2a8d45116e90",
+          "lines": [
+            3,
+            12
+          ],
+          "path": "satoshi-stylometry-2aeb37146c1dd2bcbb087748bb0059a914220f65/code-corpus/satoshi/SOURCE.md"
+        },
+        {
+          "artifact": "mato-stylometry",
+          "artifact_sha256": "3518d7c8582bf5e024ed09d47138e4468ae6a47c9fb6b5111d2addef51b21ca0",
+          "file_sha256": "540261f31fb20b14b9a5cb734718d73e14f77f6a9a06f4b02395a78beb824c19",
+          "lines": [
+            13,
+            20
+          ],
+          "path": "satoshi-stylometry-2aeb37146c1dd2bcbb087748bb0059a914220f65/code-corpus/satoshi-v0.1.0/SOURCE.md"
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "db5528d95fb71b2102a09ff7b58de1e4b0a68358feaf3986c22893288bddb3bc",
+          "lines": [
+            1,
+            8
+          ],
+          "path": "bitcoin/readme.txt"
+        },
+        {
+          "artifact": "btc013",
+          "artifact_sha256": "3d73b1a80ce775e0cec7f9476644a6bf9b361e99567fd143807ad1d1c81b1756",
+          "file_sha256": "8e20b611f302f536db97bcd5153a3fd1dc3fe10fee432db875a03e395a0908dd",
+          "lines": [
+            1,
+            8
+          ],
+          "path": "readme.txt"
+        },
+        {
+          "artifact": "btc-nov08",
+          "artifact_sha256": "ababfeb72cf82ede27fd86a0eb330f3738afd7c5c9595e44a43570f32fcba5d7",
+          "file_sha256": "b248c1b8e1eb8d6a69f2f43d2f8c46a856749d40e3049d8dea890d5f23077285",
+          "lines": [
+            1,
+            6
+          ],
+          "path": "readme.txt"
+        }
+      ],
+      "strength": "high for chronology and incomplete roster"
+    },
+    {
+      "alternative_explanations": [
+        "Either catalog can omit historical private, uncredited, differently named or unindexed material. Catalogs change. The presence of Bitcoin lobby UI does not identify its designer."
+      ],
+      "classification": "inconclusive",
+      "control_frequency": "Not applicable; these are catalog searches for the proposed comparison artifact, independent of the control author corpus.",
+      "documentary_sources": [
+        {
+          "artifact": "gambling-gh",
+          "artifact_sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+          "locator": "JSON total_count",
+          "url": "https://api.github.com/search/repositories?q=%22Paul+Le+Roux%22+poker+in%3Aname%2Cdescription%2Creadme&per_page=25"
+        },
+        {
+          "artifact": "gambling-ia",
+          "artifact_sha256": "50d5a74d84753fe3364f54b5f14f9a255524f315affc6d274290812597e59090",
+          "locator": "JSON response.numFound",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Asoftware+AND+%28creator%3A%28%22Paul+Le+Roux%22%29+OR+creator%3A%28%22Paul+Calder+Le+Roux%22%29+OR+creator%3A%28%22Paul+LeRoux%22%29%29&output=json&fl%5B%5D=identifier&rows=30"
+        },
+        {
+          "artifact": "ratliff-wired",
+          "artifact_sha256": "1c1126e3b36d0c911e4db89be4658b67d613d2b2b00cf9c71823374350176fc5",
+          "locator": "article paragraph beginning \u201cThere was, too, a Satoshi forum post\u201d",
+          "url": "https://www.wired.com/story/was-bitcoin-created-by-this-international-drug-dealer-maybe/"
+        }
+      ],
+      "id": "REP-008",
+      "observation": "WIRED reports that Le Roux built casino software but provides no attributable source artifact. A GitHub repository metadata/readme phrase search and an Internet Archive software/creator search returned zero items. The reviewed Le Roux mirror lists E4M artifacts. No authenticated gambling comparator was located.",
+      "rank": 25,
+      "reproduce": "python scripts/replicate_research.py --check-catalogs",
+      "sources": [
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "945c2abf4280518a6d1ede7319e835fb3df82674e8a907ec4a2d1e8c74674eab",
+          "lines": [
+            618,
+            633
+          ],
+          "path": "bitcoin/src/uibase.h"
+        }
+      ],
+      "strength": "bounded negative search result"
+    },
+    {
+      "alternative_explanations": [
+        "Coarse statement labels omit identifiers and data types; equivalent behavior may have different source trees."
+      ],
+      "classification": "shared historical programming convention",
+      "control_frequency": "Motif in 4/9 control authors.",
+      "derived_inputs": [
+        "reports/descriptive.json"
+      ],
+      "id": "STR-002",
+      "observation": "Shared straight-line expression-statement to expression-statement def-use motif occurs 1 and 3 times. 0 exact normalized whole-body shape digests in common.",
+      "rank": 26,
+      "reproduce": "python scripts/describe_corpus.py",
+      "source_scope": "For aggregate results the listed source lines are examples. All admitted source files, original hashes, masks and lines are covered by evidence/source-inventory.json and the cited measured reports.",
+      "sources": [
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "cc626238c940002e6c3f705f63b7abfa2788274a1b902a5ecae92684ffcf9bc9",
+          "lines": [
+            360,
+            361
+          ],
+          "path": "e4m201/common/Dismount.c"
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "c89f44185df7ff5d68342e5f533ae1282d5cf1259306d14c1c79315e973e0e1c",
+          "lines": [
+            716,
+            717
+          ],
+          "path": "bitcoin/src/main.cpp"
+        }
+      ],
+      "strength": "weak local dependence agreement"
+    },
+    {
+      "alternative_explanations": [
+        "C lacks C++ exceptions. E4M and Bitcoin allocate resources and handle errors under different APIs; individual stability was not established."
+      ],
+      "classification": "contradicting common authorship",
+      "control_frequency": "6/9 with parsed gotos, 1/9 with parsed catches.",
+      "derived_inputs": [
+        "reports/descriptive.json"
+      ],
+      "id": "DIF-001",
+      "observation": "Eligible E4M bodies contain 55 goto statements, Bitcoin 0; catch clauses run 0 versus 13.",
+      "rank": 27,
+      "reproduce": "python scripts/describe_corpus.py",
+      "source_scope": "For aggregate results the listed source lines are examples. All admitted source files, original hashes, masks and lines are covered by evidence/source-inventory.json and the cited measured reports.",
+      "sources": [
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "f61d37d861d01c8f44d158f4e9926e164b4c9569a883acf981d7abe86801ce6d",
+          "lines": [
+            139,
+            139
+          ],
+          "path": "e4m201/common/Password.c"
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "500a513e1bf5503241a800fbd501646886d68334ab5cc29669b3496ea7b49442",
+          "lines": [
+            639,
+            643
+          ],
+          "path": "bitcoin/src/net.h"
+        }
+      ],
+      "strength": "weak and conditional on stable preferences across languages"
+    },
+    {
+      "alternative_explanations": [
+        "Short comments, masked material, lexical variants and other kinds of implementation mistakes escape these screens."
+      ],
+      "classification": "inconclusive",
+      "control_frequency": "The primary targets have no shared candidate to test against the 9 control authors; per-project event counts are preserved.",
+      "derived_inputs": [
+        "reports/idioms.json"
+      ],
+      "id": "NEG-001",
+      "observation": "0 shared review leads from recurring five-word comment windows, duplicate function words or binary tests with identical bare operands. The published text supports no confirmed repeated shared mistake in this screen.",
+      "rank": 28,
+      "reproduce": "python scripts/check_idioms.py",
+      "source_scope": "For aggregate results the listed source lines are examples. All admitted source files, original hashes, masks and lines are covered by evidence/source-inventory.json and the cited measured reports.",
+      "sources": [
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "cc626238c940002e6c3f705f63b7abfa2788274a1b902a5ecae92684ffcf9bc9",
+          "lines": [
+            87,
+            88
+          ],
+          "path": "e4m201/common/Dismount.c"
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "f74d61273812f0966968f4bdf5e42ff8cc28837f0df463fe09980065e84209eb",
+          "lines": [
+            80,
+            81
+          ],
+          "path": "bitcoin/src/base58.h"
+        }
+      ],
+      "strength": "bounded negative result"
+    },
+    {
+      "alternative_explanations": [
+        "Expression, parameter, control-flow and type restrictions remove real functions."
+      ],
+      "classification": "inconclusive",
+      "control_frequency": "No eligible primary-target pair; absence of semantic clones is untested outside the supported domain.",
+      "derived_inputs": [
+        "reports/semantic.json"
+      ],
+      "id": "SEM-001",
+      "observation": "Across all release snapshots and controls, 0 of 2726 candidate definitions met the pure-predicate eligibility conditions.",
+      "rank": 29,
+      "reproduce": "python scripts/semantic_clones.py",
+      "source_scope": "For aggregate results the listed source lines are examples. All admitted source files, original hashes, masks and lines are covered by evidence/source-inventory.json and the cited measured reports.",
+      "sources": [
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "cc626238c940002e6c3f705f63b7abfa2788274a1b902a5ecae92684ffcf9bc9",
+          "lines": [
+            87,
+            88
+          ],
+          "path": "e4m201/common/Dismount.c"
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "f74d61273812f0966968f4bdf5e42ff8cc28837f0df463fe09980065e84209eb",
+          "lines": [
+            80,
+            81
+          ],
+          "path": "bitcoin/src/base58.h"
+        }
+      ],
+      "strength": "no coverage for the exact whole-function predicate test"
+    },
+    {
+      "alternative_explanations": [
+        "The associated actions and meanings of the parameters differ; zero checks are routine control flow."
+      ],
+      "classification": "shared historical programming convention",
+      "control_frequency": "Zero-test signature in 2/9 control authors; nonzero test in 6/9.",
+      "derived_inputs": [
+        "reports/semantic_fragments.json"
+      ],
+      "id": "SEM-002",
+      "observation": "After the zero-coverage whole-function test, seven candidate functions per target supplied eligible fragments. Two shared predicate truth tables test zero and nonzero. One Bitcoin constant leaf has no target counterpart.",
+      "rank": 30,
+      "reproduce": "python scripts/semantic_fragments.py",
+      "source_scope": "For aggregate results the listed source lines are examples. All admitted source files, original hashes, masks and lines are covered by evidence/source-inventory.json and the cited measured reports.",
+      "sources": [
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "cc626238c940002e6c3f705f63b7abfa2788274a1b902a5ecae92684ffcf9bc9",
+          "lines": [
+            307,
+            307
+          ],
+          "path": "e4m201/common/Dismount.c"
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "81c15691f9ca4c0a0d66b4a4a95e631caf3f31af26575e5ab49f8db838fa6e39",
+          "lines": [
+            124,
+            124
+          ],
+          "path": "bitcoin/src/market.cpp"
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "cc626238c940002e6c3f705f63b7abfa2788274a1b902a5ecae92684ffcf9bc9",
+          "lines": [
+            407,
+            407
+          ],
+          "path": "e4m201/common/Dismount.c"
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "c89f44185df7ff5d68342e5f533ae1282d5cf1259306d14c1c79315e973e0e1c",
+          "lines": [
+            1435,
+            1435
+          ],
+          "path": "bitcoin/src/main.cpp"
+        }
+      ],
+      "strength": "exact conditional agreement on a narrow supported domain"
+    },
+    {
+      "alternative_explanations": [
+        "The grammar of a cast supplies the five-token window.",
+        "The control panel samples selected source from nine authors. Zero counts do not establish historical population rarity."
+      ],
+      "classification": "shared historical programming convention",
+      "control_frequency": {
+        "authors_searched": 9,
+        "authors_with_feature": 0
+      },
+      "family": "token",
+      "fingerprint": "3a4f8d1fa6e4cf3e576021df",
+      "id": "RARE-001",
+      "observation": "Assignment beginning with a C-style cast to a named type. E4M converts an allocation result or a Windows I/O function pointer. Bitcoin converts a script opcode or a GUI address.",
+      "rank": 31,
+      "reproduce": "python scripts/extract_fingerprints.py --artifact e4m201 --artifact btc010 --explain token 3a4f8d1fa6e4cf3e576021df",
+      "sources": [
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "f905858b5d6d4593a3051b593c45fb5a8dd4cd38b5636c5e4456060b034fa218",
+          "lines": [
+            530,
+            530
+          ],
+          "path": "bitcoin/src/script.h"
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "bec80418526c9fe45f3b83c99c0a708363942df271d3f048c18fec6ebff8fa63",
+          "lines": [
+            905,
+            905
+          ],
+          "path": "bitcoin/src/ui.cpp"
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "6881f959f825cb290de4049f93296dc0ff346ec86f24fd7daf89f9ad3dc6c6bb",
+          "lines": [
+            360,
+            360
+          ],
+          "path": "e4m201/common/Dlgcode.c"
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "35d605fb6baa1425185e24785aa49883aa87bccf6f04f67073b1a4e10dd9a107",
+          "lines": [
+            35,
+            35
+          ],
+          "path": "e4m201/common/Format.c"
+        }
+      ],
+      "strength": "weak for authorship; direct syntactic observation",
+      "target_file_counts": {
+        "btc010": 2,
+        "e4m201": 5
+      },
+      "target_occurrences": {
+        "btc010": 12,
+        "e4m201": 10
+      }
+    },
+    {
+      "alternative_explanations": [
+        "Normalizing callee names removes the operations that distinguish these expressions.",
+        "The control panel samples selected source from nine authors. Zero counts do not establish historical population rarity."
+      ],
+      "classification": "shared historical programming convention",
+      "control_frequency": {
+        "authors_searched": 9,
+        "authors_with_feature": 0
+      },
+      "family": "ast",
+      "fingerprint": "ce4b95b9ad2b78ba5f38da78",
+      "id": "RARE-002",
+      "observation": "Two calls used as arguments to a third. E4M combines handle/resource or text lookup calls. Bitcoin passes hash endpoints or stack accesses to another operation.",
+      "rank": 32,
+      "reproduce": "python scripts/extract_fingerprints.py --artifact e4m201 --artifact btc010 --explain ast ce4b95b9ad2b78ba5f38da78",
+      "sources": [
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "f134c66c90c9ee054573a4f3199a0231b95c9e7a26e1ee45a73748ff4ac3511e",
+          "lines": [
+            864,
+            864
+          ],
+          "path": "bitcoin/src/main.h"
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "347c7526932d42a4d10ae487150b709e2ead737aa4b05f50aa9e2eefeb05a5b5",
+          "lines": [
+            262,
+            262
+          ],
+          "path": "bitcoin/src/script.cpp"
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "d13807fa8efbf86fdcc9e7d8e971c565b7ae859e771568e6ee059d87c0f131fd",
+          "lines": [
+            141,
+            141
+          ],
+          "path": "e4m201/volformat/volformat.c"
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "2c9d4989aef7179ae33c5e5d4b0a4c395d0b7564a39a1b4b9a0f9b6c634aad82",
+          "lines": [
+            446,
+            446
+          ],
+          "path": "e4m201/volmount/Volmount.c"
+        }
+      ],
+      "strength": "weak for authorship; direct syntactic observation",
+      "target_file_counts": {
+        "btc010": 4,
+        "e4m201": 2
+      },
+      "target_occurrences": {
+        "btc010": 8,
+        "e4m201": 8
+      }
+    },
+    {
+      "alternative_explanations": [
+        "Taking an address for a pointer API has few natural spellings. The indexed offsets can differ.",
+        "The control panel samples selected source from nine authors. Zero counts do not establish historical population rarity."
+      ],
+      "classification": "shared historical programming convention",
+      "control_frequency": {
+        "authors_searched": 9,
+        "authors_with_feature": 0
+      },
+      "family": "token",
+      "fingerprint": "6ddcbaecedb8a16cdc8779cd",
+      "id": "RARE-003",
+      "observation": "Cast followed by the address of an indexed element. E4M passes a filename to a Windows message or extracts key-check data. Bitcoin takes contiguous-buffer addresses for serialization or hashing.",
+      "rank": 33,
+      "reproduce": "python scripts/extract_fingerprints.py --artifact e4m201 --artifact btc010 --explain token 6ddcbaecedb8a16cdc8779cd",
+      "sources": [
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "797ab9b03e7abaf78a614ec2dde76365f1ef29cdc493fa86addc51cf936c678a",
+          "lines": [
+            387,
+            387
+          ],
+          "path": "bitcoin/src/serialize.h"
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "1411b8f3ff7c712ea80f98587e3b8a9cf05b81a1dc8c45021bbf491de6292534",
+          "lines": [
+            200,
+            200
+          ],
+          "path": "bitcoin/src/util.h"
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "a048e7d410f0ab5c7ec99eb2633cb25f342096b0ca6689f8375b1e9f1972807f",
+          "lines": [
+            17,
+            17
+          ],
+          "path": "e4m201/common/Combo.c"
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "f61d37d861d01c8f44d158f4e9926e164b4c9569a883acf981d7abe86801ce6d",
+          "lines": [
+            205,
+            205
+          ],
+          "path": "e4m201/common/Password.c"
+        }
+      ],
+      "strength": "weak for authorship; direct syntactic observation",
+      "target_file_counts": {
+        "btc010": 2,
+        "e4m201": 3
+      },
+      "target_occurrences": {
+        "btc010": 14,
+        "e4m201": 7
+      }
+    },
+    {
+      "alternative_explanations": [
+        "Parameter arity and literal class survive normalization. Function semantics and Boolean polarity can differ.",
+        "The control panel samples selected source from nine authors. Zero counts do not establish historical population rarity."
+      ],
+      "classification": "shared historical programming convention",
+      "control_frequency": {
+        "authors_searched": 9,
+        "authors_with_feature": 0
+      },
+      "family": "ast",
+      "fingerprint": "9ae39ae8df6015b0c11076de",
+      "id": "RARE-004",
+      "observation": "Call with an identifier and Boolean literal. E4M calls a Windows system-menu or directory function. Bitcoin uses flags in transaction validation and UI insertion.",
+      "rank": 34,
+      "reproduce": "python scripts/extract_fingerprints.py --artifact e4m201 --artifact btc010 --explain ast 9ae39ae8df6015b0c11076de",
+      "sources": [
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "c89f44185df7ff5d68342e5f533ae1282d5cf1259306d14c1c79315e973e0e1c",
+          "lines": [
+            554,
+            554
+          ],
+          "path": "bitcoin/src/main.cpp"
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "bec80418526c9fe45f3b83c99c0a708363942df271d3f048c18fec6ebff8fa63",
+          "lines": [
+            728,
+            728
+          ],
+          "path": "bitcoin/src/ui.cpp"
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "6881f959f825cb290de4049f93296dc0ff346ec86f24fd7daf89f9ad3dc6c6bb",
+          "lines": [
+            436,
+            436
+          ],
+          "path": "e4m201/common/Dlgcode.c"
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "d98b9889a90b8068c5d465551b58d1afe1d10ad7022466cc4b368ee2b5ee6b86",
+          "lines": [
+            862,
+            862
+          ],
+          "path": "e4m201/setup/Setup.c"
+        }
+      ],
+      "strength": "weak for authorship; direct syntactic observation",
+      "target_file_counts": {
+        "btc010": 2,
+        "e4m201": 3
+      },
+      "target_occurrences": {
+        "btc010": 5,
+        "e4m201": 5
+      }
+    },
+    {
+      "alternative_explanations": [
+        "The AST and expression encodings do not provide independent observations.",
+        "The control panel samples selected source from nine authors. Zero counts do not establish historical population rarity."
+      ],
+      "classification": "shared historical programming convention",
+      "control_frequency": {
+        "authors_searched": 9,
+        "authors_with_feature": 0
+      },
+      "family": "expr",
+      "fingerprint": "bb5d0fc99ff8ecbacbd8ffe6",
+      "id": "RARE-005",
+      "observation": "Call with an identifier and Boolean literal. The expression fingerprint re-encodes the same argument and call pattern as RARE-004 at the same four source locations.",
+      "rank": 35,
+      "reproduce": "python scripts/extract_fingerprints.py --artifact e4m201 --artifact btc010 --explain expr bb5d0fc99ff8ecbacbd8ffe6",
+      "sources": [
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "c89f44185df7ff5d68342e5f533ae1282d5cf1259306d14c1c79315e973e0e1c",
+          "lines": [
+            554,
+            554
+          ],
+          "path": "bitcoin/src/main.cpp"
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "bec80418526c9fe45f3b83c99c0a708363942df271d3f048c18fec6ebff8fa63",
+          "lines": [
+            728,
+            728
+          ],
+          "path": "bitcoin/src/ui.cpp"
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "6881f959f825cb290de4049f93296dc0ff346ec86f24fd7daf89f9ad3dc6c6bb",
+          "lines": [
+            436,
+            436
+          ],
+          "path": "e4m201/common/Dlgcode.c"
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "d98b9889a90b8068c5d465551b58d1afe1d10ad7022466cc4b368ee2b5ee6b86",
+          "lines": [
+            862,
+            862
+          ],
+          "path": "e4m201/setup/Setup.c"
+        }
+      ],
+      "strength": "weak for authorship; direct syntactic observation",
+      "target_file_counts": {
+        "btc010": 2,
+        "e4m201": 3
+      },
+      "target_occurrences": {
+        "btc010": 5,
+        "e4m201": 5
+      }
+    },
+    {
+      "alternative_explanations": [
+        "Erasing string contents equates file API and UI conventions.",
+        "The control panel samples selected source from nine authors. Zero counts do not establish historical population rarity."
+      ],
+      "classification": "shared historical programming convention",
+      "control_frequency": {
+        "authors_searched": 9,
+        "authors_with_feature": 0
+      },
+      "family": "token",
+      "fingerprint": "0921189dba3a3e8af6cbc926",
+      "id": "RARE-006",
+      "observation": "Two adjacent string literals at the end of a call. E4M opens a text file or retrieves configuration entries. Bitcoin supplies message and caption arguments to a GUI dialog.",
+      "rank": 36,
+      "reproduce": "python scripts/extract_fingerprints.py --artifact e4m201 --artifact btc010 --explain token 0921189dba3a3e8af6cbc926",
+      "sources": [
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "c89f44185df7ff5d68342e5f533ae1282d5cf1259306d14c1c79315e973e0e1c",
+          "lines": [
+            2642,
+            2642
+          ],
+          "path": "bitcoin/src/main.cpp"
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "bec80418526c9fe45f3b83c99c0a708363942df271d3f048c18fec6ebff8fa63",
+          "lines": [
+            1373,
+            1373
+          ],
+          "path": "bitcoin/src/ui.cpp"
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "d98b9889a90b8068c5d465551b58d1afe1d10ad7022466cc4b368ee2b5ee6b86",
+          "lines": [
+            208,
+            208
+          ],
+          "path": "e4m201/setup/Setup.c"
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "d13807fa8efbf86fdcc9e7d8e971c565b7ae859e771568e6ee059d87c0f131fd",
+          "lines": [
+            92,
+            93
+          ],
+          "path": "e4m201/volformat/volformat.c"
+        }
+      ],
+      "strength": "weak for authorship; direct syntactic observation",
+      "target_file_counts": {
+        "btc010": 2,
+        "e4m201": 3
+      },
+      "target_occurrences": {
+        "btc010": 5,
+        "e4m201": 5
+      }
+    },
+    {
+      "alternative_explanations": [
+        "E4M repeats the same driver-adapter statements across two files, and transferring fields is ordinary application code.",
+        "The control panel samples selected source from nine authors. Zero counts do not establish historical population rarity."
+      ],
+      "classification": "shared historical programming convention",
+      "control_frequency": {
+        "authors_searched": 9,
+        "authors_with_feature": 0
+      },
+      "family": "ast",
+      "fingerprint": "b83fc63e043e55dc03942dac",
+      "id": "RARE-007",
+      "observation": "Assignment from one dot-selected field to another. E4M copies disk driver fields in two modules. Bitcoin copies network address fields or wallet block information.",
+      "rank": 37,
+      "reproduce": "python scripts/extract_fingerprints.py --artifact e4m201 --artifact btc010 --explain ast b83fc63e043e55dc03942dac",
+      "sources": [
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "1713317ea55c88d5a0a61e2b72845d273eb8ca9a409b6a567fd5090eb2d5a2ff",
+          "lines": [
+            20,
+            20
+          ],
+          "path": "bitcoin/src/irc.cpp"
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "c89f44185df7ff5d68342e5f533ae1282d5cf1259306d14c1c79315e973e0e1c",
+          "lines": [
+            113,
+            113
+          ],
+          "path": "bitcoin/src/main.cpp"
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "35d605fb6baa1425185e24785aa49883aa87bccf6f04f67073b1a4e10dd9a107",
+          "lines": [
+            62,
+            62
+          ],
+          "path": "e4m201/common/Format.c"
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "f61d37d861d01c8f44d158f4e9926e164b4c9569a883acf981d7abe86801ce6d",
+          "lines": [
+            118,
+            118
+          ],
+          "path": "e4m201/common/Password.c"
+        }
+      ],
+      "strength": "weak for authorship; direct syntactic observation",
+      "target_file_counts": {
+        "btc010": 3,
+        "e4m201": 2
+      },
+      "target_occurrences": {
+        "btc010": 8,
+        "e4m201": 4
+      }
+    },
+    {
+      "alternative_explanations": [
+        "A second feature family repeats the same assignments. E4M's within-project repetition also inflates file support.",
+        "The control panel samples selected source from nine authors. Zero counts do not establish historical population rarity."
+      ],
+      "classification": "shared historical programming convention",
+      "control_frequency": {
+        "authors_searched": 9,
+        "authors_with_feature": 0
+      },
+      "family": "expr",
+      "fingerprint": "2d478cb44113fecdc0611fa9",
+      "id": "RARE-008",
+      "observation": "Assignment from one dot-selected field to another. This expression re-encodes RARE-007 at the same four source locations.",
+      "rank": 38,
+      "reproduce": "python scripts/extract_fingerprints.py --artifact e4m201 --artifact btc010 --explain expr 2d478cb44113fecdc0611fa9",
+      "sources": [
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "1713317ea55c88d5a0a61e2b72845d273eb8ca9a409b6a567fd5090eb2d5a2ff",
+          "lines": [
+            20,
+            20
+          ],
+          "path": "bitcoin/src/irc.cpp"
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "c89f44185df7ff5d68342e5f533ae1282d5cf1259306d14c1c79315e973e0e1c",
+          "lines": [
+            113,
+            113
+          ],
+          "path": "bitcoin/src/main.cpp"
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "35d605fb6baa1425185e24785aa49883aa87bccf6f04f67073b1a4e10dd9a107",
+          "lines": [
+            62,
+            62
+          ],
+          "path": "e4m201/common/Format.c"
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "f61d37d861d01c8f44d158f4e9926e164b4c9569a883acf981d7abe86801ce6d",
+          "lines": [
+            118,
+            118
+          ],
+          "path": "e4m201/common/Password.c"
+        }
+      ],
+      "strength": "weak for authorship; direct syntactic observation",
+      "target_file_counts": {
+        "btc010": 3,
+        "e4m201": 2
+      },
+      "target_occurrences": {
+        "btc010": 8,
+        "e4m201": 4
+      }
+    },
+    {
+      "alternative_explanations": [
+        "Boolean polarity and skipped conditions can differ. Two closing scopes add no algorithm-level specificity.",
+        "The control panel samples selected source from nine authors. Zero counts do not establish historical population rarity."
+      ],
+      "classification": "shared historical programming convention",
+      "control_frequency": {
+        "authors_searched": 9,
+        "authors_with_feature": 0
+      },
+      "family": "token",
+      "fingerprint": "fb3c3c428ade4efb4fd6390b",
+      "id": "RARE-009",
+      "observation": "Boolean return followed by two closing braces. E4M returns from nested error checks. Bitcoin returns from ownership or network-address checks.",
+      "rank": 39,
+      "reproduce": "python scripts/extract_fingerprints.py --artifact e4m201 --artifact btc010 --explain token fb3c3c428ade4efb4fd6390b",
+      "sources": [
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "c89f44185df7ff5d68342e5f533ae1282d5cf1259306d14c1c79315e973e0e1c",
+          "lines": [
+            241,
+            243
+          ],
+          "path": "bitcoin/src/main.cpp"
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "fbaf9b912f7fedd87c8a1f1e232cb04dd567e41007abe900772579cf1e29dcbe",
+          "lines": [
+            124,
+            126
+          ],
+          "path": "bitcoin/src/net.cpp"
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "cc626238c940002e6c3f705f63b7abfa2788274a1b902a5ecae92684ffcf9bc9",
+          "lines": [
+            108,
+            110
+          ],
+          "path": "e4m201/common/Dismount.c"
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "6881f959f825cb290de4049f93296dc0ff346ec86f24fd7daf89f9ad3dc6c6bb",
+          "lines": [
+            840,
+            842
+          ],
+          "path": "e4m201/common/Dlgcode.c"
+        }
+      ],
+      "strength": "weak for authorship; direct syntactic observation",
+      "target_file_counts": {
+        "btc010": 3,
+        "e4m201": 5
+      },
+      "target_occurrences": {
+        "btc010": 4,
+        "e4m201": 12
+      }
+    },
+    {
+      "alternative_explanations": [
+        "Sliding windows cross statement boundaries and can match different syntactic operations.",
+        "The control panel samples selected source from nine authors. Zero counts do not establish historical population rarity."
+      ],
+      "classification": "shared historical programming convention",
+      "control_frequency": {
+        "authors_searched": 9,
+        "authors_with_feature": 0
+      },
+      "family": "token",
+      "fingerprint": "2b78e724d689d010a5a61658",
+      "id": "RARE-010",
+      "observation": "Boolean literal at a statement boundary before a declaration. In E4M a local initializer ends before the next declaration. In Bitcoin a return ends before the next declaration.",
+      "rank": 40,
+      "reproduce": "python scripts/extract_fingerprints.py --artifact e4m201 --artifact btc010 --explain token 2b78e724d689d010a5a61658",
+      "sources": [
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "f134c66c90c9ee054573a4f3199a0231b95c9e7a26e1ee45a73748ff4ac3511e",
+          "lines": [
+            1074,
+            1077
+          ],
+          "path": "bitcoin/src/main.h"
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "81c15691f9ca4c0a0d66b4a4a95e631caf3f31af26575e5ab49f8db838fa6e39",
+          "lines": [
+            204,
+            206
+          ],
+          "path": "bitcoin/src/market.cpp"
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "d98b9889a90b8068c5d465551b58d1afe1d10ad7022466cc4b368ee2b5ee6b86",
+          "lines": [
+            385,
+            386
+          ],
+          "path": "e4m201/setup/Setup.c"
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "2c9d4989aef7179ae33c5e5d4b0a4c395d0b7564a39a1b4b9a0f9b6c634aad82",
+          "lines": [
+            71,
+            72
+          ],
+          "path": "e4m201/volmount/Volmount.c"
+        }
+      ],
+      "strength": "weak for authorship; direct syntactic observation",
+      "target_file_counts": {
+        "btc010": 2,
+        "e4m201": 2
+      },
+      "target_occurrences": {
+        "btc010": 3,
+        "e4m201": 3
+      }
+    },
+    {
+      "alternative_explanations": [
+        "Many C and C++ branches introduce a local variable. The erased types and uses differ.",
+        "The control panel samples selected source from nine authors. Zero counts do not establish historical population rarity."
+      ],
+      "classification": "shared historical programming convention",
+      "control_frequency": {
+        "authors_searched": 9,
+        "authors_with_feature": 0
+      },
+      "family": "token",
+      "fingerprint": "e08298e4157c15bbd30cc5f9",
+      "id": "RARE-011",
+      "observation": "Local declaration at the beginning of an else block. E4M declares a mount structure or disk-size value. Bitcoin declares a temporary block or a size value.",
+      "rank": 41,
+      "reproduce": "python scripts/extract_fingerprints.py --artifact e4m201 --artifact btc010 --explain token e08298e4157c15bbd30cc5f9",
+      "sources": [
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "c89f44185df7ff5d68342e5f533ae1282d5cf1259306d14c1c79315e973e0e1c",
+          "lines": [
+            293,
+            295
+          ],
+          "path": "bitcoin/src/main.cpp"
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "797ab9b03e7abaf78a614ec2dde76365f1ef29cdc493fa86addc51cf936c678a",
+          "lines": [
+            212,
+            214
+          ],
+          "path": "bitcoin/src/serialize.h"
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "d98b9889a90b8068c5d465551b58d1afe1d10ad7022466cc4b368ee2b5ee6b86",
+          "lines": [
+            711,
+            714
+          ],
+          "path": "e4m201/setup/Setup.c"
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "d13807fa8efbf86fdcc9e7d8e971c565b7ae859e771568e6ee059d87c0f131fd",
+          "lines": [
+            583,
+            585
+          ],
+          "path": "e4m201/volformat/volformat.c"
+        }
+      ],
+      "strength": "weak for authorship; direct syntactic observation",
+      "target_file_counts": {
+        "btc010": 3,
+        "e4m201": 2
+      },
+      "target_occurrences": {
+        "btc010": 3,
+        "e4m201": 4
+      }
+    },
+    {
+      "alternative_explanations": [
+        "Address-taking is necessary for this pointer representation. E4M repeats the same local source sequence.",
+        "The control panel samples selected source from nine authors. Zero counts do not establish historical population rarity."
+      ],
+      "classification": "shared historical programming convention",
+      "control_frequency": {
+        "authors_searched": 9,
+        "authors_with_feature": 0
+      },
+      "family": "ast",
+      "fingerprint": "13fd208da6782de0a370260f",
+      "id": "RARE-012",
+      "observation": "Assignment of the address of a named object. E4M points to the same Windows driver structure in two modules. Bitcoin points to a temporary block or critical section.",
+      "rank": 42,
+      "reproduce": "python scripts/extract_fingerprints.py --artifact e4m201 --artifact btc010 --explain ast 13fd208da6782de0a370260f",
+      "sources": [
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "c89f44185df7ff5d68342e5f533ae1282d5cf1259306d14c1c79315e973e0e1c",
+          "lines": [
+            304,
+            304
+          ],
+          "path": "bitcoin/src/main.cpp"
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "1411b8f3ff7c712ea80f98587e3b8a9cf05b81a1dc8c45021bbf491de6292534",
+          "lines": [
+            120,
+            120
+          ],
+          "path": "bitcoin/src/util.h"
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "35d605fb6baa1425185e24785aa49883aa87bccf6f04f67073b1a4e10dd9a107",
+          "lines": [
+            66,
+            66
+          ],
+          "path": "e4m201/common/Format.c"
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "f61d37d861d01c8f44d158f4e9926e164b4c9569a883acf981d7abe86801ce6d",
+          "lines": [
+            121,
+            121
+          ],
+          "path": "e4m201/common/Password.c"
+        }
+      ],
+      "strength": "weak for authorship; direct syntactic observation",
+      "target_file_counts": {
+        "btc010": 2,
+        "e4m201": 2
+      },
+      "target_occurrences": {
+        "btc010": 3,
+        "e4m201": 2
+      }
+    },
+    {
+      "alternative_explanations": [
+        "Two feature families describe one address assignment. They do not establish independent preference evidence.",
+        "The control panel samples selected source from nine authors. Zero counts do not establish historical population rarity."
+      ],
+      "classification": "shared historical programming convention",
+      "control_frequency": {
+        "authors_searched": 9,
+        "authors_with_feature": 0
+      },
+      "family": "expr",
+      "fingerprint": "166c39f585bcb852d69d72d1",
+      "id": "RARE-013",
+      "observation": "Assignment of the address of a named object. The expression fingerprint re-encodes RARE-012 at the same four locations.",
+      "rank": 43,
+      "reproduce": "python scripts/extract_fingerprints.py --artifact e4m201 --artifact btc010 --explain expr 166c39f585bcb852d69d72d1",
+      "sources": [
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "c89f44185df7ff5d68342e5f533ae1282d5cf1259306d14c1c79315e973e0e1c",
+          "lines": [
+            304,
+            304
+          ],
+          "path": "bitcoin/src/main.cpp"
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "1411b8f3ff7c712ea80f98587e3b8a9cf05b81a1dc8c45021bbf491de6292534",
+          "lines": [
+            120,
+            120
+          ],
+          "path": "bitcoin/src/util.h"
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "35d605fb6baa1425185e24785aa49883aa87bccf6f04f67073b1a4e10dd9a107",
+          "lines": [
+            66,
+            66
+          ],
+          "path": "e4m201/common/Format.c"
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "f61d37d861d01c8f44d158f4e9926e164b4c9569a883acf981d7abe86801ce6d",
+          "lines": [
+            121,
+            121
+          ],
+          "path": "e4m201/common/Password.c"
+        }
+      ],
+      "strength": "weak for authorship; direct syntactic observation",
+      "target_file_counts": {
+        "btc010": 2,
+        "e4m201": 2
+      },
+      "target_occurrences": {
+        "btc010": 3,
+        "e4m201": 2
+      }
+    },
+    {
+      "alternative_explanations": [
+        "The short window drops the cast destination and member identity.",
+        "The control panel samples selected source from nine authors. Zero counts do not establish historical population rarity."
+      ],
+      "classification": "shared historical programming convention",
+      "control_frequency": {
+        "authors_searched": 9,
+        "authors_with_feature": 0
+      },
+      "family": "token",
+      "fingerprint": "4d83e653d2fda9a3cdb9e324",
+      "id": "RARE-014",
+      "observation": "End of a pointer cast before dot-member access. E4M casts to read a character or compare a volume label. Bitcoin casts a database buffer or a GUI event object.",
+      "rank": 44,
+      "reproduce": "python scripts/extract_fingerprints.py --artifact e4m201 --artifact btc010 --explain token 4d83e653d2fda9a3cdb9e324",
+      "sources": [
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "6f0abeb8ae108f9823783a71ef214824e9f6ab72e93990bc70838cd55a433eda",
+          "lines": [
+            63,
+            63
+          ],
+          "path": "bitcoin/src/db.h"
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "bec80418526c9fe45f3b83c99c0a708363942df271d3f048c18fec6ebff8fa63",
+          "lines": [
+            42,
+            42
+          ],
+          "path": "bitcoin/src/ui.cpp"
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "cc626238c940002e6c3f705f63b7abfa2788274a1b902a5ecae92684ffcf9bc9",
+          "lines": [
+            254,
+            254
+          ],
+          "path": "e4m201/common/Dismount.c"
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "d13807fa8efbf86fdcc9e7d8e971c565b7ae859e771568e6ee059d87c0f131fd",
+          "lines": [
+            364,
+            364
+          ],
+          "path": "e4m201/volformat/volformat.c"
+        }
+      ],
+      "strength": "weak for authorship; direct syntactic observation",
+      "target_file_counts": {
+        "btc010": 2,
+        "e4m201": 2
+      },
+      "target_occurrences": {
+        "btc010": 8,
+        "e4m201": 2
+      }
+    },
+    {
+      "alternative_explanations": [
+        "Sequential guard clauses are ordinary. Opposite outcomes produce the same normalized Boolean token.",
+        "The control panel samples selected source from nine authors. Zero counts do not establish historical population rarity."
+      ],
+      "classification": "shared historical programming convention",
+      "control_frequency": {
+        "authors_searched": 9,
+        "authors_with_feature": 0
+      },
+      "family": "token",
+      "fingerprint": "8d01a8f44de9b8bdaf445934",
+      "id": "RARE-015",
+      "observation": "Boolean return at block end before another conditional. E4M checks successive device/dismount conditions. Bitcoin checks successive wallet update or socket conditions.",
+      "rank": 45,
+      "reproduce": "python scripts/extract_fingerprints.py --artifact e4m201 --artifact btc010 --explain token 8d01a8f44de9b8bdaf445934",
+      "sources": [
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "c89f44185df7ff5d68342e5f533ae1282d5cf1259306d14c1c79315e973e0e1c",
+          "lines": [
+            133,
+            137
+          ],
+          "path": "bitcoin/src/main.cpp"
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "file_sha256": "fbaf9b912f7fedd87c8a1f1e232cb04dd567e41007abe900772579cf1e29dcbe",
+          "lines": [
+            55,
+            58
+          ],
+          "path": "bitcoin/src/net.cpp"
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "cc626238c940002e6c3f705f63b7abfa2788274a1b902a5ecae92684ffcf9bc9",
+          "lines": [
+            97,
+            100
+          ],
+          "path": "e4m201/common/Dismount.c"
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "file_sha256": "d13807fa8efbf86fdcc9e7d8e971c565b7ae859e771568e6ee059d87c0f131fd",
+          "lines": [
+            636,
+            639
+          ],
+          "path": "e4m201/volformat/volformat.c"
+        }
+      ],
+      "strength": "weak for authorship; direct syntactic observation",
+      "target_file_counts": {
+        "btc010": 4,
+        "e4m201": 2
+      },
+      "target_occurrences": {
+        "btc010": 8,
+        "e4m201": 2
+      }
+    }
+  ],
+  "ordering": "Validation limit, authenticated corpus and exclusions, primary and matched comparisons, published replications, structural observations and individually reviewed exploratory leads. Rank expresses audit priority and interpretive weight, not statistical independence."
+}

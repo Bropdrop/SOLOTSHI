@@ -1,0 +1,4682 @@
+{
+  "control_gate_passed": false,
+  "control_input_sha256": "1f05d35724586ca3d7422c15843fda21c5f78b61b69195236394234be7ab0080",
+  "omitted": {},
+  "primary_artifacts": [
+    "e4m201",
+    "btc010"
+  ],
+  "primary_pattern_screen": {
+    "control_authors": 9,
+    "counts": {
+      "distinct_shared": 2178,
+      "shared_at_least_twice": 1284,
+      "shared_in_two_files_per_target": 978,
+      "two_files_and_unseen": 15
+    },
+    "counts_by_family": {
+      "ast": {
+        "distinct_shared": 306,
+        "shared_at_least_twice": 175,
+        "shared_in_two_files_per_target": 136,
+        "two_files_and_unseen": 4
+      },
+      "expr": {
+        "distinct_shared": 104,
+        "shared_at_least_twice": 61,
+        "shared_in_two_files_per_target": 48,
+        "two_files_and_unseen": 3
+      },
+      "flow": {
+        "distinct_shared": 310,
+        "shared_at_least_twice": 225,
+        "shared_in_two_files_per_target": 209,
+        "two_files_and_unseen": 0
+      },
+      "token": {
+        "distinct_shared": 1458,
+        "shared_at_least_twice": 823,
+        "shared_in_two_files_per_target": 585,
+        "two_files_and_unseen": 8
+      }
+    },
+    "exploratory_top_ten": [
+      {
+        "control_authors_present": 0,
+        "family": "token",
+        "id": "3a4f8d1fa6e4cf3e576021df",
+        "locations": {
+          "btc010": [
+            {
+              "lines": [
+                530,
+                530
+              ],
+              "path": "bitcoin/src/script.h",
+              "sha256": "f905858b5d6d4593a3051b593c45fb5a8dd4cd38b5636c5e4456060b034fa218"
+            },
+            {
+              "lines": [
+                905,
+                905
+              ],
+              "path": "bitcoin/src/ui.cpp",
+              "sha256": "bec80418526c9fe45f3b83c99c0a708363942df271d3f048c18fec6ebff8fa63"
+            }
+          ],
+          "e4m201": [
+            {
+              "lines": [
+                360,
+                360
+              ],
+              "path": "e4m201/common/Dlgcode.c",
+              "sha256": "6881f959f825cb290de4049f93296dc0ff346ec86f24fd7daf89f9ad3dc6c6bb"
+            },
+            {
+              "lines": [
+                35,
+                35
+              ],
+              "path": "e4m201/common/Format.c",
+              "sha256": "35d605fb6baa1425185e24785aa49883aa87bccf6f04f67073b1a4e10dd9a107"
+            }
+          ]
+        },
+        "target_counts": [
+          10,
+          12
+        ],
+        "target_file_counts": [
+          5,
+          2
+        ]
+      },
+      {
+        "control_authors_present": 0,
+        "family": "ast",
+        "id": "ce4b95b9ad2b78ba5f38da78",
+        "locations": {
+          "btc010": [
+            {
+              "lines": [
+                864,
+                864
+              ],
+              "path": "bitcoin/src/main.h",
+              "sha256": "f134c66c90c9ee054573a4f3199a0231b95c9e7a26e1ee45a73748ff4ac3511e"
+            },
+            {
+              "lines": [
+                262,
+                262
+              ],
+              "path": "bitcoin/src/script.cpp",
+              "sha256": "347c7526932d42a4d10ae487150b709e2ead737aa4b05f50aa9e2eefeb05a5b5"
+            }
+          ],
+          "e4m201": [
+            {
+              "lines": [
+                141,
+                141
+              ],
+              "path": "e4m201/volformat/volformat.c",
+              "sha256": "d13807fa8efbf86fdcc9e7d8e971c565b7ae859e771568e6ee059d87c0f131fd"
+            },
+            {
+              "lines": [
+                446,
+                446
+              ],
+              "path": "e4m201/volmount/Volmount.c",
+              "sha256": "2c9d4989aef7179ae33c5e5d4b0a4c395d0b7564a39a1b4b9a0f9b6c634aad82"
+            }
+          ]
+        },
+        "target_counts": [
+          8,
+          8
+        ],
+        "target_file_counts": [
+          2,
+          4
+        ]
+      },
+      {
+        "control_authors_present": 0,
+        "family": "token",
+        "id": "6ddcbaecedb8a16cdc8779cd",
+        "locations": {
+          "btc010": [
+            {
+              "lines": [
+                387,
+                387
+              ],
+              "path": "bitcoin/src/serialize.h",
+              "sha256": "797ab9b03e7abaf78a614ec2dde76365f1ef29cdc493fa86addc51cf936c678a"
+            },
+            {
+              "lines": [
+                200,
+                200
+              ],
+              "path": "bitcoin/src/util.h",
+              "sha256": "1411b8f3ff7c712ea80f98587e3b8a9cf05b81a1dc8c45021bbf491de6292534"
+            }
+          ],
+          "e4m201": [
+            {
+              "lines": [
+                17,
+                17
+              ],
+              "path": "e4m201/common/Combo.c",
+              "sha256": "a048e7d410f0ab5c7ec99eb2633cb25f342096b0ca6689f8375b1e9f1972807f"
+            },
+            {
+              "lines": [
+                205,
+                205
+              ],
+              "path": "e4m201/common/Password.c",
+              "sha256": "f61d37d861d01c8f44d158f4e9926e164b4c9569a883acf981d7abe86801ce6d"
+            }
+          ]
+        },
+        "target_counts": [
+          7,
+          14
+        ],
+        "target_file_counts": [
+          3,
+          2
+        ]
+      },
+      {
+        "control_authors_present": 0,
+        "family": "token",
+        "id": "a1c4e0846ec67a615c15055e",
+        "locations": {
+          "btc010": [
+            {
+              "lines": [
+                1805,
+                1805
+              ],
+              "path": "bitcoin/src/ui.cpp",
+              "sha256": "bec80418526c9fe45f3b83c99c0a708363942df271d3f048c18fec6ebff8fa63"
+            }
+          ],
+          "e4m201": [
+            {
+              "lines": [
+                251,
+                251
+              ],
+              "path": "e4m201/setup/Setup.c",
+              "sha256": "d98b9889a90b8068c5d465551b58d1afe1d10ad7022466cc4b368ee2b5ee6b86"
+            },
+            {
+              "lines": [
+                92,
+                92
+              ],
+              "path": "e4m201/volformat/volformat.c",
+              "sha256": "d13807fa8efbf86fdcc9e7d8e971c565b7ae859e771568e6ee059d87c0f131fd"
+            }
+          ]
+        },
+        "target_counts": [
+          37,
+          6
+        ],
+        "target_file_counts": [
+          3,
+          1
+        ]
+      },
+      {
+        "control_authors_present": 0,
+        "family": "ast",
+        "id": "9ae39ae8df6015b0c11076de",
+        "locations": {
+          "btc010": [
+            {
+              "lines": [
+                554,
+                554
+              ],
+              "path": "bitcoin/src/main.cpp",
+              "sha256": "c89f44185df7ff5d68342e5f533ae1282d5cf1259306d14c1c79315e973e0e1c"
+            },
+            {
+              "lines": [
+                728,
+                728
+              ],
+              "path": "bitcoin/src/ui.cpp",
+              "sha256": "bec80418526c9fe45f3b83c99c0a708363942df271d3f048c18fec6ebff8fa63"
+            }
+          ],
+          "e4m201": [
+            {
+              "lines": [
+                436,
+                436
+              ],
+              "path": "e4m201/common/Dlgcode.c",
+              "sha256": "6881f959f825cb290de4049f93296dc0ff346ec86f24fd7daf89f9ad3dc6c6bb"
+            },
+            {
+              "lines": [
+                862,
+                862
+              ],
+              "path": "e4m201/setup/Setup.c",
+              "sha256": "d98b9889a90b8068c5d465551b58d1afe1d10ad7022466cc4b368ee2b5ee6b86"
+            }
+          ]
+        },
+        "target_counts": [
+          5,
+          5
+        ],
+        "target_file_counts": [
+          3,
+          2
+        ]
+      },
+      {
+        "control_authors_present": 0,
+        "family": "expr",
+        "id": "bb5d0fc99ff8ecbacbd8ffe6",
+        "locations": {
+          "btc010": [
+            {
+              "lines": [
+                554,
+                554
+              ],
+              "path": "bitcoin/src/main.cpp",
+              "sha256": "c89f44185df7ff5d68342e5f533ae1282d5cf1259306d14c1c79315e973e0e1c"
+            },
+            {
+              "lines": [
+                728,
+                728
+              ],
+              "path": "bitcoin/src/ui.cpp",
+              "sha256": "bec80418526c9fe45f3b83c99c0a708363942df271d3f048c18fec6ebff8fa63"
+            }
+          ],
+          "e4m201": [
+            {
+              "lines": [
+                436,
+                436
+              ],
+              "path": "e4m201/common/Dlgcode.c",
+              "sha256": "6881f959f825cb290de4049f93296dc0ff346ec86f24fd7daf89f9ad3dc6c6bb"
+            },
+            {
+              "lines": [
+                862,
+                862
+              ],
+              "path": "e4m201/setup/Setup.c",
+              "sha256": "d98b9889a90b8068c5d465551b58d1afe1d10ad7022466cc4b368ee2b5ee6b86"
+            }
+          ]
+        },
+        "target_counts": [
+          5,
+          5
+        ],
+        "target_file_counts": [
+          3,
+          2
+        ]
+      },
+      {
+        "control_authors_present": 0,
+        "family": "token",
+        "id": "0921189dba3a3e8af6cbc926",
+        "locations": {
+          "btc010": [
+            {
+              "lines": [
+                2642,
+                2642
+              ],
+              "path": "bitcoin/src/main.cpp",
+              "sha256": "c89f44185df7ff5d68342e5f533ae1282d5cf1259306d14c1c79315e973e0e1c"
+            },
+            {
+              "lines": [
+                1373,
+                1373
+              ],
+              "path": "bitcoin/src/ui.cpp",
+              "sha256": "bec80418526c9fe45f3b83c99c0a708363942df271d3f048c18fec6ebff8fa63"
+            }
+          ],
+          "e4m201": [
+            {
+              "lines": [
+                208,
+                208
+              ],
+              "path": "e4m201/setup/Setup.c",
+              "sha256": "d98b9889a90b8068c5d465551b58d1afe1d10ad7022466cc4b368ee2b5ee6b86"
+            },
+            {
+              "lines": [
+                92,
+                93
+              ],
+              "path": "e4m201/volformat/volformat.c",
+              "sha256": "d13807fa8efbf86fdcc9e7d8e971c565b7ae859e771568e6ee059d87c0f131fd"
+            }
+          ]
+        },
+        "target_counts": [
+          5,
+          5
+        ],
+        "target_file_counts": [
+          3,
+          2
+        ]
+      },
+      {
+        "control_authors_present": 0,
+        "family": "ast",
+        "id": "b83fc63e043e55dc03942dac",
+        "locations": {
+          "btc010": [
+            {
+              "lines": [
+                20,
+                20
+              ],
+              "path": "bitcoin/src/irc.cpp",
+              "sha256": "1713317ea55c88d5a0a61e2b72845d273eb8ca9a409b6a567fd5090eb2d5a2ff"
+            },
+            {
+              "lines": [
+                113,
+                113
+              ],
+              "path": "bitcoin/src/main.cpp",
+              "sha256": "c89f44185df7ff5d68342e5f533ae1282d5cf1259306d14c1c79315e973e0e1c"
+            }
+          ],
+          "e4m201": [
+            {
+              "lines": [
+                62,
+                62
+              ],
+              "path": "e4m201/common/Format.c",
+              "sha256": "35d605fb6baa1425185e24785aa49883aa87bccf6f04f67073b1a4e10dd9a107"
+            },
+            {
+              "lines": [
+                118,
+                118
+              ],
+              "path": "e4m201/common/Password.c",
+              "sha256": "f61d37d861d01c8f44d158f4e9926e164b4c9569a883acf981d7abe86801ce6d"
+            }
+          ]
+        },
+        "target_counts": [
+          4,
+          8
+        ],
+        "target_file_counts": [
+          2,
+          3
+        ]
+      },
+      {
+        "control_authors_present": 0,
+        "family": "expr",
+        "id": "2d478cb44113fecdc0611fa9",
+        "locations": {
+          "btc010": [
+            {
+              "lines": [
+                20,
+                20
+              ],
+              "path": "bitcoin/src/irc.cpp",
+              "sha256": "1713317ea55c88d5a0a61e2b72845d273eb8ca9a409b6a567fd5090eb2d5a2ff"
+            },
+            {
+              "lines": [
+                113,
+                113
+              ],
+              "path": "bitcoin/src/main.cpp",
+              "sha256": "c89f44185df7ff5d68342e5f533ae1282d5cf1259306d14c1c79315e973e0e1c"
+            }
+          ],
+          "e4m201": [
+            {
+              "lines": [
+                62,
+                62
+              ],
+              "path": "e4m201/common/Format.c",
+              "sha256": "35d605fb6baa1425185e24785aa49883aa87bccf6f04f67073b1a4e10dd9a107"
+            },
+            {
+              "lines": [
+                118,
+                118
+              ],
+              "path": "e4m201/common/Password.c",
+              "sha256": "f61d37d861d01c8f44d158f4e9926e164b4c9569a883acf981d7abe86801ce6d"
+            }
+          ]
+        },
+        "target_counts": [
+          4,
+          8
+        ],
+        "target_file_counts": [
+          2,
+          3
+        ]
+      },
+      {
+        "control_authors_present": 0,
+        "family": "token",
+        "id": "f8a835b2438eda777caeb72b",
+        "locations": {
+          "btc010": [
+            {
+              "lines": [
+                1819,
+                1819
+              ],
+              "path": "bitcoin/src/ui.cpp",
+              "sha256": "bec80418526c9fe45f3b83c99c0a708363942df271d3f048c18fec6ebff8fa63"
+            }
+          ],
+          "e4m201": [
+            {
+              "lines": [
+                251,
+                251
+              ],
+              "path": "e4m201/setup/Setup.c",
+              "sha256": "d98b9889a90b8068c5d465551b58d1afe1d10ad7022466cc4b368ee2b5ee6b86"
+            },
+            {
+              "lines": [
+                92,
+                93
+              ],
+              "path": "e4m201/volformat/volformat.c",
+              "sha256": "d13807fa8efbf86fdcc9e7d8e971c565b7ae859e771568e6ee059d87c0f131fd"
+            }
+          ]
+        },
+        "target_counts": [
+          38,
+          4
+        ],
+        "target_file_counts": [
+          3,
+          1
+        ]
+      }
+    ],
+    "two_file_unseen_candidates": [
+      {
+        "control_authors_present": 0,
+        "family": "token",
+        "id": "3a4f8d1fa6e4cf3e576021df",
+        "locations": {
+          "btc010": [
+            {
+              "lines": [
+                530,
+                530
+              ],
+              "path": "bitcoin/src/script.h",
+              "sha256": "f905858b5d6d4593a3051b593c45fb5a8dd4cd38b5636c5e4456060b034fa218"
+            },
+            {
+              "lines": [
+                905,
+                905
+              ],
+              "path": "bitcoin/src/ui.cpp",
+              "sha256": "bec80418526c9fe45f3b83c99c0a708363942df271d3f048c18fec6ebff8fa63"
+            }
+          ],
+          "e4m201": [
+            {
+              "lines": [
+                360,
+                360
+              ],
+              "path": "e4m201/common/Dlgcode.c",
+              "sha256": "6881f959f825cb290de4049f93296dc0ff346ec86f24fd7daf89f9ad3dc6c6bb"
+            },
+            {
+              "lines": [
+                35,
+                35
+              ],
+              "path": "e4m201/common/Format.c",
+              "sha256": "35d605fb6baa1425185e24785aa49883aa87bccf6f04f67073b1a4e10dd9a107"
+            }
+          ]
+        },
+        "target_counts": [
+          10,
+          12
+        ],
+        "target_file_counts": [
+          5,
+          2
+        ]
+      },
+      {
+        "control_authors_present": 0,
+        "family": "ast",
+        "id": "ce4b95b9ad2b78ba5f38da78",
+        "locations": {
+          "btc010": [
+            {
+              "lines": [
+                864,
+                864
+              ],
+              "path": "bitcoin/src/main.h",
+              "sha256": "f134c66c90c9ee054573a4f3199a0231b95c9e7a26e1ee45a73748ff4ac3511e"
+            },
+            {
+              "lines": [
+                262,
+                262
+              ],
+              "path": "bitcoin/src/script.cpp",
+              "sha256": "347c7526932d42a4d10ae487150b709e2ead737aa4b05f50aa9e2eefeb05a5b5"
+            }
+          ],
+          "e4m201": [
+            {
+              "lines": [
+                141,
+                141
+              ],
+              "path": "e4m201/volformat/volformat.c",
+              "sha256": "d13807fa8efbf86fdcc9e7d8e971c565b7ae859e771568e6ee059d87c0f131fd"
+            },
+            {
+              "lines": [
+                446,
+                446
+              ],
+              "path": "e4m201/volmount/Volmount.c",
+              "sha256": "2c9d4989aef7179ae33c5e5d4b0a4c395d0b7564a39a1b4b9a0f9b6c634aad82"
+            }
+          ]
+        },
+        "target_counts": [
+          8,
+          8
+        ],
+        "target_file_counts": [
+          2,
+          4
+        ]
+      },
+      {
+        "control_authors_present": 0,
+        "family": "token",
+        "id": "6ddcbaecedb8a16cdc8779cd",
+        "locations": {
+          "btc010": [
+            {
+              "lines": [
+                387,
+                387
+              ],
+              "path": "bitcoin/src/serialize.h",
+              "sha256": "797ab9b03e7abaf78a614ec2dde76365f1ef29cdc493fa86addc51cf936c678a"
+            },
+            {
+              "lines": [
+                200,
+                200
+              ],
+              "path": "bitcoin/src/util.h",
+              "sha256": "1411b8f3ff7c712ea80f98587e3b8a9cf05b81a1dc8c45021bbf491de6292534"
+            }
+          ],
+          "e4m201": [
+            {
+              "lines": [
+                17,
+                17
+              ],
+              "path": "e4m201/common/Combo.c",
+              "sha256": "a048e7d410f0ab5c7ec99eb2633cb25f342096b0ca6689f8375b1e9f1972807f"
+            },
+            {
+              "lines": [
+                205,
+                205
+              ],
+              "path": "e4m201/common/Password.c",
+              "sha256": "f61d37d861d01c8f44d158f4e9926e164b4c9569a883acf981d7abe86801ce6d"
+            }
+          ]
+        },
+        "target_counts": [
+          7,
+          14
+        ],
+        "target_file_counts": [
+          3,
+          2
+        ]
+      },
+      {
+        "control_authors_present": 0,
+        "family": "ast",
+        "id": "9ae39ae8df6015b0c11076de",
+        "locations": {
+          "btc010": [
+            {
+              "lines": [
+                554,
+                554
+              ],
+              "path": "bitcoin/src/main.cpp",
+              "sha256": "c89f44185df7ff5d68342e5f533ae1282d5cf1259306d14c1c79315e973e0e1c"
+            },
+            {
+              "lines": [
+                728,
+                728
+              ],
+              "path": "bitcoin/src/ui.cpp",
+              "sha256": "bec80418526c9fe45f3b83c99c0a708363942df271d3f048c18fec6ebff8fa63"
+            }
+          ],
+          "e4m201": [
+            {
+              "lines": [
+                436,
+                436
+              ],
+              "path": "e4m201/common/Dlgcode.c",
+              "sha256": "6881f959f825cb290de4049f93296dc0ff346ec86f24fd7daf89f9ad3dc6c6bb"
+            },
+            {
+              "lines": [
+                862,
+                862
+              ],
+              "path": "e4m201/setup/Setup.c",
+              "sha256": "d98b9889a90b8068c5d465551b58d1afe1d10ad7022466cc4b368ee2b5ee6b86"
+            }
+          ]
+        },
+        "target_counts": [
+          5,
+          5
+        ],
+        "target_file_counts": [
+          3,
+          2
+        ]
+      },
+      {
+        "control_authors_present": 0,
+        "family": "expr",
+        "id": "bb5d0fc99ff8ecbacbd8ffe6",
+        "locations": {
+          "btc010": [
+            {
+              "lines": [
+                554,
+                554
+              ],
+              "path": "bitcoin/src/main.cpp",
+              "sha256": "c89f44185df7ff5d68342e5f533ae1282d5cf1259306d14c1c79315e973e0e1c"
+            },
+            {
+              "lines": [
+                728,
+                728
+              ],
+              "path": "bitcoin/src/ui.cpp",
+              "sha256": "bec80418526c9fe45f3b83c99c0a708363942df271d3f048c18fec6ebff8fa63"
+            }
+          ],
+          "e4m201": [
+            {
+              "lines": [
+                436,
+                436
+              ],
+              "path": "e4m201/common/Dlgcode.c",
+              "sha256": "6881f959f825cb290de4049f93296dc0ff346ec86f24fd7daf89f9ad3dc6c6bb"
+            },
+            {
+              "lines": [
+                862,
+                862
+              ],
+              "path": "e4m201/setup/Setup.c",
+              "sha256": "d98b9889a90b8068c5d465551b58d1afe1d10ad7022466cc4b368ee2b5ee6b86"
+            }
+          ]
+        },
+        "target_counts": [
+          5,
+          5
+        ],
+        "target_file_counts": [
+          3,
+          2
+        ]
+      },
+      {
+        "control_authors_present": 0,
+        "family": "token",
+        "id": "0921189dba3a3e8af6cbc926",
+        "locations": {
+          "btc010": [
+            {
+              "lines": [
+                2642,
+                2642
+              ],
+              "path": "bitcoin/src/main.cpp",
+              "sha256": "c89f44185df7ff5d68342e5f533ae1282d5cf1259306d14c1c79315e973e0e1c"
+            },
+            {
+              "lines": [
+                1373,
+                1373
+              ],
+              "path": "bitcoin/src/ui.cpp",
+              "sha256": "bec80418526c9fe45f3b83c99c0a708363942df271d3f048c18fec6ebff8fa63"
+            }
+          ],
+          "e4m201": [
+            {
+              "lines": [
+                208,
+                208
+              ],
+              "path": "e4m201/setup/Setup.c",
+              "sha256": "d98b9889a90b8068c5d465551b58d1afe1d10ad7022466cc4b368ee2b5ee6b86"
+            },
+            {
+              "lines": [
+                92,
+                93
+              ],
+              "path": "e4m201/volformat/volformat.c",
+              "sha256": "d13807fa8efbf86fdcc9e7d8e971c565b7ae859e771568e6ee059d87c0f131fd"
+            }
+          ]
+        },
+        "target_counts": [
+          5,
+          5
+        ],
+        "target_file_counts": [
+          3,
+          2
+        ]
+      },
+      {
+        "control_authors_present": 0,
+        "family": "ast",
+        "id": "b83fc63e043e55dc03942dac",
+        "locations": {
+          "btc010": [
+            {
+              "lines": [
+                20,
+                20
+              ],
+              "path": "bitcoin/src/irc.cpp",
+              "sha256": "1713317ea55c88d5a0a61e2b72845d273eb8ca9a409b6a567fd5090eb2d5a2ff"
+            },
+            {
+              "lines": [
+                113,
+                113
+              ],
+              "path": "bitcoin/src/main.cpp",
+              "sha256": "c89f44185df7ff5d68342e5f533ae1282d5cf1259306d14c1c79315e973e0e1c"
+            }
+          ],
+          "e4m201": [
+            {
+              "lines": [
+                62,
+                62
+              ],
+              "path": "e4m201/common/Format.c",
+              "sha256": "35d605fb6baa1425185e24785aa49883aa87bccf6f04f67073b1a4e10dd9a107"
+            },
+            {
+              "lines": [
+                118,
+                118
+              ],
+              "path": "e4m201/common/Password.c",
+              "sha256": "f61d37d861d01c8f44d158f4e9926e164b4c9569a883acf981d7abe86801ce6d"
+            }
+          ]
+        },
+        "target_counts": [
+          4,
+          8
+        ],
+        "target_file_counts": [
+          2,
+          3
+        ]
+      },
+      {
+        "control_authors_present": 0,
+        "family": "expr",
+        "id": "2d478cb44113fecdc0611fa9",
+        "locations": {
+          "btc010": [
+            {
+              "lines": [
+                20,
+                20
+              ],
+              "path": "bitcoin/src/irc.cpp",
+              "sha256": "1713317ea55c88d5a0a61e2b72845d273eb8ca9a409b6a567fd5090eb2d5a2ff"
+            },
+            {
+              "lines": [
+                113,
+                113
+              ],
+              "path": "bitcoin/src/main.cpp",
+              "sha256": "c89f44185df7ff5d68342e5f533ae1282d5cf1259306d14c1c79315e973e0e1c"
+            }
+          ],
+          "e4m201": [
+            {
+              "lines": [
+                62,
+                62
+              ],
+              "path": "e4m201/common/Format.c",
+              "sha256": "35d605fb6baa1425185e24785aa49883aa87bccf6f04f67073b1a4e10dd9a107"
+            },
+            {
+              "lines": [
+                118,
+                118
+              ],
+              "path": "e4m201/common/Password.c",
+              "sha256": "f61d37d861d01c8f44d158f4e9926e164b4c9569a883acf981d7abe86801ce6d"
+            }
+          ]
+        },
+        "target_counts": [
+          4,
+          8
+        ],
+        "target_file_counts": [
+          2,
+          3
+        ]
+      },
+      {
+        "control_authors_present": 0,
+        "family": "token",
+        "id": "fb3c3c428ade4efb4fd6390b",
+        "locations": {
+          "btc010": [
+            {
+              "lines": [
+                241,
+                243
+              ],
+              "path": "bitcoin/src/main.cpp",
+              "sha256": "c89f44185df7ff5d68342e5f533ae1282d5cf1259306d14c1c79315e973e0e1c"
+            },
+            {
+              "lines": [
+                124,
+                126
+              ],
+              "path": "bitcoin/src/net.cpp",
+              "sha256": "fbaf9b912f7fedd87c8a1f1e232cb04dd567e41007abe900772579cf1e29dcbe"
+            }
+          ],
+          "e4m201": [
+            {
+              "lines": [
+                108,
+                110
+              ],
+              "path": "e4m201/common/Dismount.c",
+              "sha256": "cc626238c940002e6c3f705f63b7abfa2788274a1b902a5ecae92684ffcf9bc9"
+            },
+            {
+              "lines": [
+                840,
+                842
+              ],
+              "path": "e4m201/common/Dlgcode.c",
+              "sha256": "6881f959f825cb290de4049f93296dc0ff346ec86f24fd7daf89f9ad3dc6c6bb"
+            }
+          ]
+        },
+        "target_counts": [
+          12,
+          4
+        ],
+        "target_file_counts": [
+          5,
+          3
+        ]
+      },
+      {
+        "control_authors_present": 0,
+        "family": "token",
+        "id": "2b78e724d689d010a5a61658",
+        "locations": {
+          "btc010": [
+            {
+              "lines": [
+                1074,
+                1077
+              ],
+              "path": "bitcoin/src/main.h",
+              "sha256": "f134c66c90c9ee054573a4f3199a0231b95c9e7a26e1ee45a73748ff4ac3511e"
+            },
+            {
+              "lines": [
+                204,
+                206
+              ],
+              "path": "bitcoin/src/market.cpp",
+              "sha256": "81c15691f9ca4c0a0d66b4a4a95e631caf3f31af26575e5ab49f8db838fa6e39"
+            }
+          ],
+          "e4m201": [
+            {
+              "lines": [
+                385,
+                386
+              ],
+              "path": "e4m201/setup/Setup.c",
+              "sha256": "d98b9889a90b8068c5d465551b58d1afe1d10ad7022466cc4b368ee2b5ee6b86"
+            },
+            {
+              "lines": [
+                71,
+                72
+              ],
+              "path": "e4m201/volmount/Volmount.c",
+              "sha256": "2c9d4989aef7179ae33c5e5d4b0a4c395d0b7564a39a1b4b9a0f9b6c634aad82"
+            }
+          ]
+        },
+        "target_counts": [
+          3,
+          3
+        ],
+        "target_file_counts": [
+          2,
+          2
+        ]
+      },
+      {
+        "control_authors_present": 0,
+        "family": "token",
+        "id": "e08298e4157c15bbd30cc5f9",
+        "locations": {
+          "btc010": [
+            {
+              "lines": [
+                293,
+                295
+              ],
+              "path": "bitcoin/src/main.cpp",
+              "sha256": "c89f44185df7ff5d68342e5f533ae1282d5cf1259306d14c1c79315e973e0e1c"
+            },
+            {
+              "lines": [
+                212,
+                214
+              ],
+              "path": "bitcoin/src/serialize.h",
+              "sha256": "797ab9b03e7abaf78a614ec2dde76365f1ef29cdc493fa86addc51cf936c678a"
+            }
+          ],
+          "e4m201": [
+            {
+              "lines": [
+                711,
+                714
+              ],
+              "path": "e4m201/setup/Setup.c",
+              "sha256": "d98b9889a90b8068c5d465551b58d1afe1d10ad7022466cc4b368ee2b5ee6b86"
+            },
+            {
+              "lines": [
+                583,
+                585
+              ],
+              "path": "e4m201/volformat/volformat.c",
+              "sha256": "d13807fa8efbf86fdcc9e7d8e971c565b7ae859e771568e6ee059d87c0f131fd"
+            }
+          ]
+        },
+        "target_counts": [
+          4,
+          3
+        ],
+        "target_file_counts": [
+          2,
+          3
+        ]
+      },
+      {
+        "control_authors_present": 0,
+        "family": "ast",
+        "id": "13fd208da6782de0a370260f",
+        "locations": {
+          "btc010": [
+            {
+              "lines": [
+                304,
+                304
+              ],
+              "path": "bitcoin/src/main.cpp",
+              "sha256": "c89f44185df7ff5d68342e5f533ae1282d5cf1259306d14c1c79315e973e0e1c"
+            },
+            {
+              "lines": [
+                120,
+                120
+              ],
+              "path": "bitcoin/src/util.h",
+              "sha256": "1411b8f3ff7c712ea80f98587e3b8a9cf05b81a1dc8c45021bbf491de6292534"
+            }
+          ],
+          "e4m201": [
+            {
+              "lines": [
+                66,
+                66
+              ],
+              "path": "e4m201/common/Format.c",
+              "sha256": "35d605fb6baa1425185e24785aa49883aa87bccf6f04f67073b1a4e10dd9a107"
+            },
+            {
+              "lines": [
+                121,
+                121
+              ],
+              "path": "e4m201/common/Password.c",
+              "sha256": "f61d37d861d01c8f44d158f4e9926e164b4c9569a883acf981d7abe86801ce6d"
+            }
+          ]
+        },
+        "target_counts": [
+          2,
+          3
+        ],
+        "target_file_counts": [
+          2,
+          2
+        ]
+      },
+      {
+        "control_authors_present": 0,
+        "family": "expr",
+        "id": "166c39f585bcb852d69d72d1",
+        "locations": {
+          "btc010": [
+            {
+              "lines": [
+                304,
+                304
+              ],
+              "path": "bitcoin/src/main.cpp",
+              "sha256": "c89f44185df7ff5d68342e5f533ae1282d5cf1259306d14c1c79315e973e0e1c"
+            },
+            {
+              "lines": [
+                120,
+                120
+              ],
+              "path": "bitcoin/src/util.h",
+              "sha256": "1411b8f3ff7c712ea80f98587e3b8a9cf05b81a1dc8c45021bbf491de6292534"
+            }
+          ],
+          "e4m201": [
+            {
+              "lines": [
+                66,
+                66
+              ],
+              "path": "e4m201/common/Format.c",
+              "sha256": "35d605fb6baa1425185e24785aa49883aa87bccf6f04f67073b1a4e10dd9a107"
+            },
+            {
+              "lines": [
+                121,
+                121
+              ],
+              "path": "e4m201/common/Password.c",
+              "sha256": "f61d37d861d01c8f44d158f4e9926e164b4c9569a883acf981d7abe86801ce6d"
+            }
+          ]
+        },
+        "target_counts": [
+          2,
+          3
+        ],
+        "target_file_counts": [
+          2,
+          2
+        ]
+      },
+      {
+        "control_authors_present": 0,
+        "family": "token",
+        "id": "4d83e653d2fda9a3cdb9e324",
+        "locations": {
+          "btc010": [
+            {
+              "lines": [
+                63,
+                63
+              ],
+              "path": "bitcoin/src/db.h",
+              "sha256": "6f0abeb8ae108f9823783a71ef214824e9f6ab72e93990bc70838cd55a433eda"
+            },
+            {
+              "lines": [
+                42,
+                42
+              ],
+              "path": "bitcoin/src/ui.cpp",
+              "sha256": "bec80418526c9fe45f3b83c99c0a708363942df271d3f048c18fec6ebff8fa63"
+            }
+          ],
+          "e4m201": [
+            {
+              "lines": [
+                254,
+                254
+              ],
+              "path": "e4m201/common/Dismount.c",
+              "sha256": "cc626238c940002e6c3f705f63b7abfa2788274a1b902a5ecae92684ffcf9bc9"
+            },
+            {
+              "lines": [
+                364,
+                364
+              ],
+              "path": "e4m201/volformat/volformat.c",
+              "sha256": "d13807fa8efbf86fdcc9e7d8e971c565b7ae859e771568e6ee059d87c0f131fd"
+            }
+          ]
+        },
+        "target_counts": [
+          2,
+          8
+        ],
+        "target_file_counts": [
+          2,
+          2
+        ]
+      },
+      {
+        "control_authors_present": 0,
+        "family": "token",
+        "id": "8d01a8f44de9b8bdaf445934",
+        "locations": {
+          "btc010": [
+            {
+              "lines": [
+                133,
+                137
+              ],
+              "path": "bitcoin/src/main.cpp",
+              "sha256": "c89f44185df7ff5d68342e5f533ae1282d5cf1259306d14c1c79315e973e0e1c"
+            },
+            {
+              "lines": [
+                55,
+                58
+              ],
+              "path": "bitcoin/src/net.cpp",
+              "sha256": "fbaf9b912f7fedd87c8a1f1e232cb04dd567e41007abe900772579cf1e29dcbe"
+            }
+          ],
+          "e4m201": [
+            {
+              "lines": [
+                97,
+                100
+              ],
+              "path": "e4m201/common/Dismount.c",
+              "sha256": "cc626238c940002e6c3f705f63b7abfa2788274a1b902a5ecae92684ffcf9bc9"
+            },
+            {
+              "lines": [
+                636,
+                639
+              ],
+              "path": "e4m201/volformat/volformat.c",
+              "sha256": "d13807fa8efbf86fdcc9e7d8e971c565b7ae859e771568e6ee059d87c0f131fd"
+            }
+          ]
+        },
+        "target_counts": [
+          2,
+          8
+        ],
+        "target_file_counts": [
+          2,
+          4
+        ]
+      }
+    ]
+  },
+  "project_metadata": {
+    "bsdiff": {
+      "body_bytes": 10702,
+      "bytes": 11607,
+      "compiler": [
+        "gcc"
+      ],
+      "domain": "binary patching",
+      "error_nodes": 0,
+      "files": 2,
+      "flow_functions": 6,
+      "function_candidates": 6,
+      "functions": 6,
+      "language": "c",
+      "language_bytes": {
+        "c": 11607
+      },
+      "lines": 608,
+      "missing_nodes": 0,
+      "original_bytes": 16103,
+      "os": [
+        "unix"
+      ],
+      "year": 2005
+    },
+    "btc-nov08": {
+      "body_bytes": 45314,
+      "bytes": 136125,
+      "compiler": [],
+      "domain": "peer-to-peer payment",
+      "error_nodes": 142,
+      "files": 4,
+      "flow_functions": 159,
+      "function_candidates": 248,
+      "functions": 169,
+      "language": "cpp",
+      "language_bytes": {
+        "cpp": 136125
+      },
+      "lines": 5005,
+      "missing_nodes": 51,
+      "original_bytes": 141996,
+      "os": [
+        "windows"
+      ],
+      "year": 2008
+    },
+    "btc010": {
+      "body_bytes": 194314,
+      "bytes": 435391,
+      "compiler": [
+        "gcc",
+        "msvc"
+      ],
+      "domain": "peer-to-peer payment",
+      "error_nodes": 223,
+      "files": 17,
+      "flow_functions": 689,
+      "function_candidates": 892,
+      "functions": 717,
+      "language": "cpp",
+      "language_bytes": {
+        "cpp": 435391
+      },
+      "lines": 15081,
+      "missing_nodes": 110,
+      "original_bytes": 441887,
+      "os": [
+        "windows"
+      ],
+      "year": 2009
+    },
+    "btc013": {
+      "body_bytes": 121281,
+      "bytes": 220465,
+      "compiler": [
+        "gcc",
+        "msvc"
+      ],
+      "domain": "peer-to-peer payment",
+      "error_nodes": 98,
+      "files": 9,
+      "flow_functions": 393,
+      "function_candidates": 470,
+      "functions": 402,
+      "language": "cpp",
+      "language_bytes": {
+        "cpp": 220465
+      },
+      "lines": 7735,
+      "missing_nodes": 42,
+      "original_bytes": 222166,
+      "os": [
+        "windows"
+      ],
+      "year": 2009
+    },
+    "bzip2": {
+      "body_bytes": 48312,
+      "bytes": 110451,
+      "compiler": [
+        "gcc",
+        "msvc"
+      ],
+      "domain": "compression",
+      "error_nodes": 10,
+      "files": 4,
+      "flow_functions": 59,
+      "function_candidates": 69,
+      "functions": 59,
+      "language": "c",
+      "language_bytes": {
+        "c": 110451
+      },
+      "lines": 3846,
+      "missing_nodes": 3,
+      "original_bytes": 114071,
+      "os": [
+        "windows",
+        "unix"
+      ],
+      "year": 2007
+    },
+    "cryptopp": {
+      "body_bytes": 43308,
+      "bytes": 62822,
+      "compiler": [
+        "gcc",
+        "msvc"
+      ],
+      "domain": "cryptography",
+      "error_nodes": 2,
+      "files": 8,
+      "flow_functions": 148,
+      "function_candidates": 176,
+      "functions": 174,
+      "language": "cpp",
+      "language_bytes": {
+        "cpp": 62822
+      },
+      "lines": 2532,
+      "missing_nodes": 15,
+      "original_bytes": 62822,
+      "os": [
+        "windows",
+        "unix"
+      ],
+      "year": 2007
+    },
+    "djbdns": {
+      "body_bytes": 41752,
+      "bytes": 48175,
+      "compiler": [
+        "gcc"
+      ],
+      "domain": "dns networking",
+      "error_nodes": 0,
+      "files": 4,
+      "flow_functions": 48,
+      "function_candidates": 48,
+      "functions": 48,
+      "language": "c",
+      "language_bytes": {
+        "c": 48175
+      },
+      "lines": 1961,
+      "missing_nodes": 0,
+      "original_bytes": 48175,
+      "os": [
+        "unix"
+      ],
+      "year": 2001
+    },
+    "e4m200": {
+      "body_bytes": 51481,
+      "bytes": 98175,
+      "compiler": [
+        "msvc"
+      ],
+      "domain": "disk encryption",
+      "error_nodes": 12,
+      "files": 5,
+      "flow_functions": 73,
+      "function_candidates": 87,
+      "functions": 73,
+      "language": "c",
+      "language_bytes": {
+        "c": 98175
+      },
+      "lines": 3941,
+      "missing_nodes": 0,
+      "original_bytes": 98915,
+      "os": [
+        "windows"
+      ],
+      "year": 1999
+    },
+    "e4m201": {
+      "body_bytes": 85420,
+      "bytes": 149196,
+      "compiler": [
+        "msvc"
+      ],
+      "domain": "disk encryption",
+      "error_nodes": 16,
+      "files": 13,
+      "flow_functions": 114,
+      "function_candidates": 135,
+      "functions": 114,
+      "language": "c",
+      "language_bytes": {
+        "c": 149196
+      },
+      "lines": 6503,
+      "missing_nodes": 1,
+      "original_bytes": 151120,
+      "os": [
+        "windows"
+      ],
+      "year": 1999
+    },
+    "hashcash": {
+      "body_bytes": 13643,
+      "bytes": 43797,
+      "compiler": [
+        "gcc"
+      ],
+      "domain": "proof of work",
+      "error_nodes": 0,
+      "files": 1,
+      "flow_functions": 24,
+      "function_candidates": 25,
+      "functions": 24,
+      "language": "c",
+      "language_bytes": {
+        "c": 43797
+      },
+      "lines": 1434,
+      "missing_nodes": 0,
+      "original_bytes": 43797,
+      "os": [
+        "windows",
+        "unix"
+      ],
+      "year": 2005
+    },
+    "keepassx": {
+      "body_bytes": 23569,
+      "bytes": 47803,
+      "compiler": [
+        "gcc"
+      ],
+      "domain": "cryptography GUI",
+      "error_nodes": 26,
+      "files": 7,
+      "flow_functions": 82,
+      "function_candidates": 87,
+      "functions": 82,
+      "language": "cpp",
+      "language_bytes": {
+        "cpp": 47803
+      },
+      "lines": 1707,
+      "missing_nodes": 0,
+      "original_bytes": 57517,
+      "os": [
+        "windows",
+        "unix"
+      ],
+      "year": 2008
+    },
+    "putty": {
+      "body_bytes": 23588,
+      "bytes": 25591,
+      "compiler": [
+        "gcc",
+        "msvc"
+      ],
+      "domain": "secure networking",
+      "error_nodes": 0,
+      "files": 1,
+      "flow_functions": 16,
+      "function_candidates": 16,
+      "functions": 16,
+      "language": "c",
+      "language_bytes": {
+        "c": 25591
+      },
+      "lines": 1478,
+      "missing_nodes": 0,
+      "original_bytes": 39775,
+      "os": [
+        "windows",
+        "unix"
+      ],
+      "year": 2005
+    },
+    "puzzles": {
+      "body_bytes": 36764,
+      "bytes": 148568,
+      "compiler": [
+        "gcc",
+        "msvc"
+      ],
+      "domain": "games",
+      "error_nodes": 49,
+      "files": 3,
+      "flow_functions": 88,
+      "function_candidates": 121,
+      "functions": 88,
+      "language": "c",
+      "language_bytes": {
+        "c": 148568
+      },
+      "lines": 5552,
+      "missing_nodes": 4,
+      "original_bytes": 152341,
+      "os": [
+        "windows",
+        "unix"
+      ],
+      "year": 2008
+    },
+    "qemu": {
+      "body_bytes": 7708,
+      "bytes": 36269,
+      "compiler": [
+        "gcc"
+      ],
+      "domain": "emulator",
+      "error_nodes": 9,
+      "files": 4,
+      "flow_functions": 26,
+      "function_candidates": 47,
+      "functions": 26,
+      "language": "c",
+      "language_bytes": {
+        "c": 36269
+      },
+      "lines": 1793,
+      "missing_nodes": 1,
+      "original_bytes": 49685,
+      "os": [
+        "windows",
+        "unix"
+      ],
+      "year": 2008
+    },
+    "qmail": {
+      "body_bytes": 54975,
+      "bytes": 68390,
+      "compiler": [
+        "gcc"
+      ],
+      "domain": "mail networking",
+      "error_nodes": 2,
+      "files": 3,
+      "flow_functions": 116,
+      "function_candidates": 117,
+      "functions": 116,
+      "language": "c",
+      "language_bytes": {
+        "c": 68390
+      },
+      "lines": 2731,
+      "missing_nodes": 2,
+      "original_bytes": 68390,
+      "os": [
+        "unix"
+      ],
+      "year": 1998
+    },
+    "rpow": {
+      "body_bytes": 47422,
+      "bytes": 63061,
+      "compiler": [
+        "gcc"
+      ],
+      "domain": "proof of work",
+      "error_nodes": 0,
+      "files": 5,
+      "flow_functions": 60,
+      "function_candidates": 64,
+      "functions": 60,
+      "language": "c",
+      "language_bytes": {
+        "c": 63061
+      },
+      "lines": 2951,
+      "missing_nodes": 0,
+      "original_bytes": 70705,
+      "os": [
+        "windows",
+        "unix"
+      ],
+      "year": 2005
+    },
+    "scrypt": {
+      "body_bytes": 12459,
+      "bytes": 29104,
+      "compiler": [
+        "gcc"
+      ],
+      "domain": "cryptography",
+      "error_nodes": 2,
+      "files": 5,
+      "flow_functions": 14,
+      "function_candidates": 23,
+      "functions": 14,
+      "language": "c",
+      "language_bytes": {
+        "c": 29104
+      },
+      "lines": 1417,
+      "missing_nodes": 0,
+      "original_bytes": 36179,
+      "os": [
+        "unix"
+      ],
+      "year": 2010
+    },
+    "tinycc": {
+      "body_bytes": 48492,
+      "bytes": 89158,
+      "compiler": [
+        "gcc"
+      ],
+      "domain": "compiler",
+      "error_nodes": 2,
+      "files": 2,
+      "flow_functions": 57,
+      "function_candidates": 63,
+      "functions": 57,
+      "language": "c",
+      "language_bytes": {
+        "c": 89158
+      },
+      "lines": 2916,
+      "missing_nodes": 0,
+      "original_bytes": 90790,
+      "os": [
+        "unix"
+      ],
+      "year": 2003
+    },
+    "valgrind": {
+      "body_bytes": 4630,
+      "bytes": 71057,
+      "compiler": [
+        "gcc"
+      ],
+      "domain": "instrumentation",
+      "error_nodes": 38,
+      "files": 4,
+      "flow_functions": 19,
+      "function_candidates": 32,
+      "functions": 19,
+      "language": "c",
+      "language_bytes": {
+        "c": 71057
+      },
+      "lines": 3607,
+      "missing_nodes": 5,
+      "original_bytes": 117908,
+      "os": [
+        "unix"
+      ],
+      "year": 2003
+    }
+  },
+  "schema": 1,
+  "target_pairs": [
+    {
+      "artifacts": [
+        "e4m200",
+        "btc-nov08"
+      ],
+      "comparisons": {
+        "drop_ast": {
+          "all_negative": {
+            "max": 0.798485356818496,
+            "median": 0.46187846073035915,
+            "min": 0.13024739820089673,
+            "negative_pairs": 86,
+            "rank_denominator": 87,
+            "rank_descending": 25
+          },
+          "nearest_five": {
+            "max": 0.6096097943971936,
+            "median": 0.48067888786949337,
+            "min": 0.3920331649852267,
+            "negative_pairs": 5,
+            "rank_denominator": 6,
+            "rank_descending": 3
+          },
+          "score": 0.5219094564999924,
+          "strict": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "negative_pairs": 0,
+            "rank_denominator": null,
+            "rank_descending": null
+          }
+        },
+        "drop_expr": {
+          "all_negative": {
+            "max": 0.8215606648999737,
+            "median": 0.47151902678387847,
+            "min": 0.13872266998043986,
+            "negative_pairs": 86,
+            "rank_denominator": 87,
+            "rank_descending": 29
+          },
+          "nearest_five": {
+            "max": 0.5863829644094155,
+            "median": 0.5029969918933617,
+            "min": 0.3651902023210311,
+            "negative_pairs": 5,
+            "rank_denominator": 6,
+            "rank_descending": 3
+          },
+          "score": 0.5243587901806194,
+          "strict": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "negative_pairs": 0,
+            "rank_denominator": null,
+            "rank_descending": null
+          }
+        },
+        "drop_flow": {
+          "all_negative": {
+            "max": 0.8111749737997718,
+            "median": 0.40338314325759084,
+            "min": 0.046217970441730954,
+            "negative_pairs": 86,
+            "rank_denominator": 87,
+            "rank_descending": 31
+          },
+          "nearest_five": {
+            "max": 0.6266312860611084,
+            "median": 0.4373826748025251,
+            "min": 0.3651813581002758,
+            "negative_pairs": 5,
+            "rank_denominator": 6,
+            "rank_descending": 2
+          },
+          "score": 0.49676359207314835,
+          "strict": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "negative_pairs": 0,
+            "rank_denominator": null,
+            "rank_descending": null
+          }
+        },
+        "drop_token": {
+          "all_negative": {
+            "max": 0.8554768265074882,
+            "median": 0.5240670454600029,
+            "min": 0.14163771369251557,
+            "negative_pairs": 86,
+            "rank_denominator": 87,
+            "rank_descending": 33
+          },
+          "nearest_five": {
+            "max": 0.6664685913090841,
+            "median": 0.5584457345845345,
+            "min": 0.4742418949631224,
+            "negative_pairs": 5,
+            "rank_denominator": 6,
+            "rank_descending": 2
+          },
+          "score": 0.5719407508167792,
+          "strict": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "negative_pairs": 0,
+            "rank_denominator": null,
+            "rank_descending": null
+          }
+        },
+        "primary_score": {
+          "all_negative": {
+            "max": 0.8216744555064324,
+            "median": 0.46562096935763864,
+            "min": 0.1204106237809091,
+            "negative_pairs": 86,
+            "rank_denominator": 87,
+            "rank_descending": 29
+          },
+          "nearest_five": {
+            "max": 0.6222731590442004,
+            "median": 0.46345426014138896,
+            "min": 0.42873711239694334,
+            "negative_pairs": 5,
+            "rank_denominator": 6,
+            "rank_descending": 3
+          },
+          "score": 0.5287431473926348,
+          "strict": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "negative_pairs": 0,
+            "rank_denominator": null,
+            "rank_descending": null
+          }
+        }
+      },
+      "families": {
+        "ast": 0.5492442200705621,
+        "expr": 0.5418962190286812,
+        "flow": 0.6246818133510943,
+        "token": 0.3991503371202017
+      },
+      "matching_coverage": {
+        "any_orientation_marginal": {
+          "compiler": 0,
+          "domain": 0,
+          "gap": 18,
+          "language": 24,
+          "os": 27,
+          "size": 73
+        },
+        "negative_total": 86,
+        "ordered_criteria": [
+          "language",
+          "gap",
+          "size",
+          "os",
+          "compiler",
+          "domain"
+        ],
+        "single_orientation_cumulative": {
+          "compiler": 0,
+          "domain": 0,
+          "gap": 4,
+          "language": 24,
+          "os": 0,
+          "size": 4
+        }
+      },
+      "nearest_five": [
+        {
+          "components": {
+            "end_1": {
+              "compiler": 0,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 0.0849894413019307,
+              "year": 0.8
+            },
+            "end_2": {
+              "compiler": 1,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 0.7548794913754656,
+              "year": 0.0
+            },
+            "gap": 0.8
+          },
+          "distance": 5.439868932677396,
+          "oriented_controls": [
+            "bzip2",
+            "keepassx"
+          ],
+          "score": 0.46345426014138896,
+          "strict": false
+        },
+        {
+          "components": {
+            "end_1": {
+              "compiler": 0,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 0.0849894413019307,
+              "year": 0.8
+            },
+            "end_2": {
+              "compiler": 1,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 0.5577951352482984,
+              "year": 0.1
+            },
+            "gap": 0.9
+          },
+          "distance": 5.442784576550229,
+          "oriented_controls": [
+            "bzip2",
+            "cryptopp"
+          ],
+          "score": 0.45616970282539415,
+          "strict": false
+        },
+        {
+          "components": {
+            "end_1": {
+              "compiler": 0,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 0.29884790492258917,
+              "year": 0.9
+            },
+            "end_2": {
+              "compiler": 1,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 0.5577951352482984,
+              "year": 0.1
+            },
+            "gap": 0.8
+          },
+          "distance": 5.656643040170888,
+          "oriented_controls": [
+            "puzzles",
+            "cryptopp"
+          ],
+          "score": 0.537328903141018,
+          "strict": false
+        },
+        {
+          "components": {
+            "end_1": {
+              "compiler": 0,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 0.0849894413019307,
+              "year": 0.8
+            },
+            "end_2": {
+              "compiler": 1,
+              "domain": 1,
+              "language": 1,
+              "os": 0,
+              "size": 0.063095679453653,
+              "year": 0.0
+            },
+            "gap": 0.8
+          },
+          "distance": 5.748085120755584,
+          "oriented_controls": [
+            "bzip2",
+            "puzzles"
+          ],
+          "score": 0.6222731590442004,
+          "strict": false
+        },
+        {
+          "components": {
+            "end_1": {
+              "compiler": 0,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 0.29884790492258917,
+              "year": 0.9
+            },
+            "end_2": {
+              "compiler": 1,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 0.7548794913754656,
+              "year": 0.0
+            },
+            "gap": 0.9
+          },
+          "distance": 5.853727396298055,
+          "oriented_controls": [
+            "puzzles",
+            "keepassx"
+          ],
+          "score": 0.42873711239694334,
+          "strict": false
+        }
+      ],
+      "score": 0.5287431473926348,
+      "strict_pairs": [],
+      "year_gap": 9
+    },
+    {
+      "artifacts": [
+        "e4m200",
+        "btc010"
+      ],
+      "comparisons": {
+        "drop_ast": {
+          "all_negative": {
+            "max": 0.798485356818496,
+            "median": 0.46187846073035915,
+            "min": 0.13024739820089673,
+            "negative_pairs": 86,
+            "rank_denominator": 87,
+            "rank_descending": 23
+          },
+          "nearest_five": {
+            "max": 0.6096097943971936,
+            "median": 0.48067888786949337,
+            "min": 0.3920331649852267,
+            "negative_pairs": 5,
+            "rank_denominator": 6,
+            "rank_descending": 3
+          },
+          "score": 0.5363974448920724,
+          "strict": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "negative_pairs": 0,
+            "rank_denominator": null,
+            "rank_descending": null
+          }
+        },
+        "drop_expr": {
+          "all_negative": {
+            "max": 0.8215606648999737,
+            "median": 0.47151902678387847,
+            "min": 0.13872266998043986,
+            "negative_pairs": 86,
+            "rank_denominator": 87,
+            "rank_descending": 24
+          },
+          "nearest_five": {
+            "max": 0.5863829644094155,
+            "median": 0.5029969918933617,
+            "min": 0.3651902023210311,
+            "negative_pairs": 5,
+            "rank_denominator": 6,
+            "rank_descending": 3
+          },
+          "score": 0.5474020350466885,
+          "strict": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "negative_pairs": 0,
+            "rank_denominator": null,
+            "rank_descending": null
+          }
+        },
+        "drop_flow": {
+          "all_negative": {
+            "max": 0.8111749737997718,
+            "median": 0.40338314325759084,
+            "min": 0.046217970441730954,
+            "negative_pairs": 86,
+            "rank_denominator": 87,
+            "rank_descending": 28
+          },
+          "nearest_five": {
+            "max": 0.6266312860611084,
+            "median": 0.4373826748025251,
+            "min": 0.3651813581002758,
+            "negative_pairs": 5,
+            "rank_denominator": 6,
+            "rank_descending": 2
+          },
+          "score": 0.5004453252123239,
+          "strict": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "negative_pairs": 0,
+            "rank_denominator": null,
+            "rank_descending": null
+          }
+        },
+        "drop_token": {
+          "all_negative": {
+            "max": 0.8554768265074882,
+            "median": 0.5240670454600029,
+            "min": 0.14163771369251557,
+            "negative_pairs": 86,
+            "rank_denominator": 87,
+            "rank_descending": 29
+          },
+          "nearest_five": {
+            "max": 0.6664685913090841,
+            "median": 0.5584457345845345,
+            "min": 0.4742418949631224,
+            "negative_pairs": 5,
+            "rank_denominator": 6,
+            "rank_descending": 2
+          },
+          "score": 0.5876375105360503,
+          "strict": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "negative_pairs": 0,
+            "rank_denominator": null,
+            "rank_descending": null
+          }
+        },
+        "primary_score": {
+          "all_negative": {
+            "max": 0.8216744555064324,
+            "median": 0.46562096935763864,
+            "min": 0.1204106237809091,
+            "negative_pairs": 86,
+            "rank_denominator": 87,
+            "rank_descending": 26
+          },
+          "nearest_five": {
+            "max": 0.6222731590442004,
+            "median": 0.46345426014138896,
+            "min": 0.42873711239694334,
+            "negative_pairs": 5,
+            "rank_denominator": 6,
+            "rank_descending": 2
+          },
+          "score": 0.5429705789217838,
+          "strict": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "negative_pairs": 0,
+            "rank_denominator": null,
+            "rank_descending": null
+          }
+        }
+      },
+      "families": {
+        "ast": 0.5626899810109177,
+        "expr": 0.5296762105470698,
+        "flow": 0.6705463400501632,
+        "token": 0.4089697840789843
+      },
+      "matching_coverage": {
+        "any_orientation_marginal": {
+          "compiler": 44,
+          "domain": 0,
+          "gap": 16,
+          "language": 24,
+          "os": 27,
+          "size": 21
+        },
+        "negative_total": 86,
+        "ordered_criteria": [
+          "language",
+          "gap",
+          "size",
+          "os",
+          "compiler",
+          "domain"
+        ],
+        "single_orientation_cumulative": {
+          "compiler": 0,
+          "domain": 0,
+          "gap": 3,
+          "language": 24,
+          "os": 0,
+          "size": 0
+        }
+      },
+      "nearest_five": [
+        {
+          "components": {
+            "end_1": {
+              "compiler": 0,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 0.0849894413019307,
+              "year": 0.8
+            },
+            "end_2": {
+              "compiler": 0,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 1.5935692597928748,
+              "year": 0.1
+            },
+            "gap": 0.9
+          },
+          "distance": 5.478558701094806,
+          "oriented_controls": [
+            "bzip2",
+            "keepassx"
+          ],
+          "score": 0.46345426014138896,
+          "strict": false
+        },
+        {
+          "components": {
+            "end_1": {
+              "compiler": 0,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 0.0849894413019307,
+              "year": 0.8
+            },
+            "end_2": {
+              "compiler": 0,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 1.3964849036657077,
+              "year": 0.2
+            },
+            "gap": 1.0
+          },
+          "distance": 5.481474344967639,
+          "oriented_controls": [
+            "bzip2",
+            "cryptopp"
+          ],
+          "score": 0.45616970282539415,
+          "strict": false
+        },
+        {
+          "components": {
+            "end_1": {
+              "compiler": 0,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 0.0849894413019307,
+              "year": 0.8
+            },
+            "end_2": {
+              "compiler": 0,
+              "domain": 1,
+              "language": 1,
+              "os": 0,
+              "size": 0.7755940889637563,
+              "year": 0.1
+            },
+            "gap": 0.9
+          },
+          "distance": 5.660583530265687,
+          "oriented_controls": [
+            "bzip2",
+            "puzzles"
+          ],
+          "score": 0.6222731590442004,
+          "strict": false
+        },
+        {
+          "components": {
+            "end_1": {
+              "compiler": 0,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 0.29884790492258917,
+              "year": 0.9
+            },
+            "end_2": {
+              "compiler": 0,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 1.3964849036657077,
+              "year": 0.2
+            },
+            "gap": 0.9
+          },
+          "distance": 5.695332808588297,
+          "oriented_controls": [
+            "puzzles",
+            "cryptopp"
+          ],
+          "score": 0.537328903141018,
+          "strict": false
+        },
+        {
+          "components": {
+            "end_1": {
+              "compiler": 0,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 0.29884790492258917,
+              "year": 0.9
+            },
+            "end_2": {
+              "compiler": 0,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 1.5935692597928748,
+              "year": 0.1
+            },
+            "gap": 1.0
+          },
+          "distance": 5.892417164715464,
+          "oriented_controls": [
+            "puzzles",
+            "keepassx"
+          ],
+          "score": 0.42873711239694334,
+          "strict": false
+        }
+      ],
+      "score": 0.5429705789217838,
+      "strict_pairs": [],
+      "year_gap": 10
+    },
+    {
+      "artifacts": [
+        "e4m200",
+        "btc013"
+      ],
+      "comparisons": {
+        "drop_ast": {
+          "all_negative": {
+            "max": 0.798485356818496,
+            "median": 0.46187846073035915,
+            "min": 0.13024739820089673,
+            "negative_pairs": 86,
+            "rank_denominator": 87,
+            "rank_descending": 32
+          },
+          "nearest_five": {
+            "max": 0.6096097943971936,
+            "median": 0.48067888786949337,
+            "min": 0.3920331649852267,
+            "negative_pairs": 5,
+            "rank_denominator": 6,
+            "rank_descending": 3
+          },
+          "score": 0.49849500206888187,
+          "strict": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "negative_pairs": 0,
+            "rank_denominator": null,
+            "rank_descending": null
+          }
+        },
+        "drop_expr": {
+          "all_negative": {
+            "max": 0.8215606648999737,
+            "median": 0.47151902678387847,
+            "min": 0.13872266998043986,
+            "negative_pairs": 86,
+            "rank_denominator": 87,
+            "rank_descending": 40
+          },
+          "nearest_five": {
+            "max": 0.5863829644094155,
+            "median": 0.5029969918933617,
+            "min": 0.3651902023210311,
+            "negative_pairs": 5,
+            "rank_denominator": 6,
+            "rank_descending": 4
+          },
+          "score": 0.5007870958002039,
+          "strict": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "negative_pairs": 0,
+            "rank_denominator": null,
+            "rank_descending": null
+          }
+        },
+        "drop_flow": {
+          "all_negative": {
+            "max": 0.8111749737997718,
+            "median": 0.40338314325759084,
+            "min": 0.046217970441730954,
+            "negative_pairs": 86,
+            "rank_denominator": 87,
+            "rank_descending": 38
+          },
+          "nearest_five": {
+            "max": 0.6266312860611084,
+            "median": 0.4373826748025251,
+            "min": 0.3651813581002758,
+            "negative_pairs": 5,
+            "rank_denominator": 6,
+            "rank_descending": 3
+          },
+          "score": 0.44331013494379895,
+          "strict": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "negative_pairs": 0,
+            "rank_denominator": null,
+            "rank_descending": null
+          }
+        },
+        "drop_token": {
+          "all_negative": {
+            "max": 0.8554768265074882,
+            "median": 0.5240670454600029,
+            "min": 0.14163771369251557,
+            "negative_pairs": 86,
+            "rank_denominator": 87,
+            "rank_descending": 36
+          },
+          "nearest_five": {
+            "max": 0.6664685913090841,
+            "median": 0.5584457345845345,
+            "min": 0.4742418949631224,
+            "negative_pairs": 5,
+            "rank_denominator": 6,
+            "rank_descending": 3
+          },
+          "score": 0.5617473387429525,
+          "strict": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "negative_pairs": 0,
+            "rank_denominator": null,
+            "rank_descending": null
+          }
+        },
+        "primary_score": {
+          "all_negative": {
+            "max": 0.8216744555064324,
+            "median": 0.46562096935763864,
+            "min": 0.1204106237809091,
+            "negative_pairs": 86,
+            "rank_denominator": 87,
+            "rank_descending": 37
+          },
+          "nearest_five": {
+            "max": 0.6222731590442004,
+            "median": 0.46345426014138896,
+            "min": 0.42873711239694334,
+            "negative_pairs": 5,
+            "rank_denominator": 6,
+            "rank_descending": 3
+          },
+          "score": 0.5010848928889593,
+          "strict": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "negative_pairs": 0,
+            "rank_denominator": null,
+            "rank_descending": null
+          }
+        }
+      },
+      "families": {
+        "ast": 0.5088545653491916,
+        "expr": 0.5019782841552256,
+        "flow": 0.6744091667244403,
+        "token": 0.31909755532697964
+      },
+      "matching_coverage": {
+        "any_orientation_marginal": {
+          "compiler": 44,
+          "domain": 0,
+          "gap": 16,
+          "language": 24,
+          "os": 27,
+          "size": 59
+        },
+        "negative_total": 86,
+        "ordered_criteria": [
+          "language",
+          "gap",
+          "size",
+          "os",
+          "compiler",
+          "domain"
+        ],
+        "single_orientation_cumulative": {
+          "compiler": 0,
+          "domain": 0,
+          "gap": 3,
+          "language": 24,
+          "os": 0,
+          "size": 1
+        }
+      },
+      "nearest_five": [
+        {
+          "components": {
+            "end_1": {
+              "compiler": 0,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 0.0849894413019307,
+              "year": 0.8
+            },
+            "end_2": {
+              "compiler": 0,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 1.1026882861011205,
+              "year": 0.1
+            },
+            "gap": 0.9
+          },
+          "distance": 4.987677727403051,
+          "oriented_controls": [
+            "bzip2",
+            "keepassx"
+          ],
+          "score": 0.46345426014138896,
+          "strict": false
+        },
+        {
+          "components": {
+            "end_1": {
+              "compiler": 0,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 0.0849894413019307,
+              "year": 0.8
+            },
+            "end_2": {
+              "compiler": 0,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 0.9056039299739533,
+              "year": 0.2
+            },
+            "gap": 1.0
+          },
+          "distance": 4.990593371275884,
+          "oriented_controls": [
+            "bzip2",
+            "cryptopp"
+          ],
+          "score": 0.45616970282539415,
+          "strict": false
+        },
+        {
+          "components": {
+            "end_1": {
+              "compiler": 0,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 0.0849894413019307,
+              "year": 0.8
+            },
+            "end_2": {
+              "compiler": 0,
+              "domain": 1,
+              "language": 1,
+              "os": 0,
+              "size": 0.284713115272002,
+              "year": 0.1
+            },
+            "gap": 0.9
+          },
+          "distance": 5.169702556573933,
+          "oriented_controls": [
+            "bzip2",
+            "puzzles"
+          ],
+          "score": 0.6222731590442004,
+          "strict": false
+        },
+        {
+          "components": {
+            "end_1": {
+              "compiler": 0,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 0.29884790492258917,
+              "year": 0.9
+            },
+            "end_2": {
+              "compiler": 0,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 0.9056039299739533,
+              "year": 0.2
+            },
+            "gap": 0.9
+          },
+          "distance": 5.204451834896543,
+          "oriented_controls": [
+            "puzzles",
+            "cryptopp"
+          ],
+          "score": 0.537328903141018,
+          "strict": false
+        },
+        {
+          "components": {
+            "end_1": {
+              "compiler": 0,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 0.29884790492258917,
+              "year": 0.9
+            },
+            "end_2": {
+              "compiler": 0,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 1.1026882861011205,
+              "year": 0.1
+            },
+            "gap": 1.0
+          },
+          "distance": 5.401536191023709,
+          "oriented_controls": [
+            "puzzles",
+            "keepassx"
+          ],
+          "score": 0.42873711239694334,
+          "strict": false
+        }
+      ],
+      "score": 0.5010848928889593,
+      "strict_pairs": [],
+      "year_gap": 10
+    },
+    {
+      "artifacts": [
+        "e4m201",
+        "btc-nov08"
+      ],
+      "comparisons": {
+        "drop_ast": {
+          "all_negative": {
+            "max": 0.798485356818496,
+            "median": 0.46187846073035915,
+            "min": 0.13024739820089673,
+            "negative_pairs": 86,
+            "rank_denominator": 87,
+            "rank_descending": 25
+          },
+          "nearest_five": {
+            "max": 0.6096097943971936,
+            "median": 0.48067888786949337,
+            "min": 0.3920331649852267,
+            "negative_pairs": 5,
+            "rank_denominator": 6,
+            "rank_descending": 3
+          },
+          "score": 0.5247555415181341,
+          "strict": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "negative_pairs": 0,
+            "rank_denominator": null,
+            "rank_descending": null
+          }
+        },
+        "drop_expr": {
+          "all_negative": {
+            "max": 0.8215606648999737,
+            "median": 0.47151902678387847,
+            "min": 0.13872266998043986,
+            "negative_pairs": 86,
+            "rank_denominator": 87,
+            "rank_descending": 27
+          },
+          "nearest_five": {
+            "max": 0.5863829644094155,
+            "median": 0.5029969918933617,
+            "min": 0.3651902023210311,
+            "negative_pairs": 5,
+            "rank_denominator": 6,
+            "rank_descending": 3
+          },
+          "score": 0.5298184556727403,
+          "strict": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "negative_pairs": 0,
+            "rank_denominator": null,
+            "rank_descending": null
+          }
+        },
+        "drop_flow": {
+          "all_negative": {
+            "max": 0.8111749737997718,
+            "median": 0.40338314325759084,
+            "min": 0.046217970441730954,
+            "negative_pairs": 86,
+            "rank_denominator": 87,
+            "rank_descending": 31
+          },
+          "nearest_five": {
+            "max": 0.6266312860611084,
+            "median": 0.4373826748025251,
+            "min": 0.3651813581002758,
+            "negative_pairs": 5,
+            "rank_denominator": 6,
+            "rank_descending": 2
+          },
+          "score": 0.49077200579983166,
+          "strict": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "negative_pairs": 0,
+            "rank_denominator": null,
+            "rank_descending": null
+          }
+        },
+        "drop_token": {
+          "all_negative": {
+            "max": 0.8554768265074882,
+            "median": 0.5240670454600029,
+            "min": 0.14163771369251557,
+            "negative_pairs": 86,
+            "rank_denominator": 87,
+            "rank_descending": 33
+          },
+          "nearest_five": {
+            "max": 0.6664685913090841,
+            "median": 0.5584457345845345,
+            "min": 0.4742418949631224,
+            "negative_pairs": 5,
+            "rank_denominator": 6,
+            "rank_descending": 2
+          },
+          "score": 0.5735156188759294,
+          "strict": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "negative_pairs": 0,
+            "rank_denominator": null,
+            "rank_descending": null
+          }
+        },
+        "primary_score": {
+          "all_negative": {
+            "max": 0.8216744555064324,
+            "median": 0.46562096935763864,
+            "min": 0.1204106237809091,
+            "negative_pairs": 86,
+            "rank_denominator": 87,
+            "rank_descending": 28
+          },
+          "nearest_five": {
+            "max": 0.6222731590442004,
+            "median": 0.46345426014138896,
+            "min": 0.42873711239694334,
+            "negative_pairs": 5,
+            "rank_denominator": 6,
+            "rank_descending": 3
+          },
+          "score": 0.5297154054666589,
+          "strict": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "negative_pairs": 0,
+            "rank_denominator": null,
+            "rank_descending": null
+          }
+        }
+      },
+      "families": {
+        "ast": 0.5445949973122332,
+        "expr": 0.5294062548484144,
+        "flow": 0.6465456044671406,
+        "token": 0.3983147652388473
+      },
+      "matching_coverage": {
+        "any_orientation_marginal": {
+          "compiler": 0,
+          "domain": 0,
+          "gap": 18,
+          "language": 24,
+          "os": 27,
+          "size": 52
+        },
+        "negative_total": 86,
+        "ordered_criteria": [
+          "language",
+          "gap",
+          "size",
+          "os",
+          "compiler",
+          "domain"
+        ],
+        "single_orientation_cumulative": {
+          "compiler": 0,
+          "domain": 0,
+          "gap": 4,
+          "language": 24,
+          "os": 0,
+          "size": 4
+        }
+      },
+      "nearest_five": [
+        {
+          "components": {
+            "end_1": {
+              "compiler": 0,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 0.00304272453697457,
+              "year": 0.9
+            },
+            "end_2": {
+              "compiler": 1,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 0.5577951352482984,
+              "year": 0.1
+            },
+            "gap": 0.8
+          },
+          "distance": 5.360837859785273,
+          "oriented_controls": [
+            "puzzles",
+            "cryptopp"
+          ],
+          "score": 0.537328903141018,
+          "strict": false
+        },
+        {
+          "components": {
+            "end_1": {
+              "compiler": 0,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 0.00304272453697457,
+              "year": 0.9
+            },
+            "end_2": {
+              "compiler": 1,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 0.7548794913754656,
+              "year": 0.0
+            },
+            "gap": 0.9
+          },
+          "distance": 5.55792221591244,
+          "oriented_controls": [
+            "puzzles",
+            "keepassx"
+          ],
+          "score": 0.42873711239694334,
+          "strict": false
+        },
+        {
+          "components": {
+            "end_1": {
+              "compiler": 0,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 0.216901188157633,
+              "year": 0.8
+            },
+            "end_2": {
+              "compiler": 1,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 0.7548794913754656,
+              "year": 0.0
+            },
+            "gap": 0.8
+          },
+          "distance": 5.571780679533099,
+          "oriented_controls": [
+            "bzip2",
+            "keepassx"
+          ],
+          "score": 0.46345426014138896,
+          "strict": false
+        },
+        {
+          "components": {
+            "end_1": {
+              "compiler": 0,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 0.216901188157633,
+              "year": 0.8
+            },
+            "end_2": {
+              "compiler": 1,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 0.5577951352482984,
+              "year": 0.1
+            },
+            "gap": 0.9
+          },
+          "distance": 5.574696323405932,
+          "oriented_controls": [
+            "bzip2",
+            "cryptopp"
+          ],
+          "score": 0.45616970282539415,
+          "strict": false
+        },
+        {
+          "components": {
+            "end_1": {
+              "compiler": 0,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 0.216901188157633,
+              "year": 0.8
+            },
+            "end_2": {
+              "compiler": 1,
+              "domain": 1,
+              "language": 1,
+              "os": 0,
+              "size": 0.063095679453653,
+              "year": 0.0
+            },
+            "gap": 0.8
+          },
+          "distance": 5.879996867611286,
+          "oriented_controls": [
+            "bzip2",
+            "puzzles"
+          ],
+          "score": 0.6222731590442004,
+          "strict": false
+        }
+      ],
+      "score": 0.5297154054666589,
+      "strict_pairs": [],
+      "year_gap": 9
+    },
+    {
+      "artifacts": [
+        "e4m201",
+        "btc010"
+      ],
+      "comparisons": {
+        "drop_ast": {
+          "all_negative": {
+            "max": 0.798485356818496,
+            "median": 0.46187846073035915,
+            "min": 0.13024739820089673,
+            "negative_pairs": 86,
+            "rank_denominator": 87,
+            "rank_descending": 23
+          },
+          "nearest_five": {
+            "max": 0.6096097943971936,
+            "median": 0.48067888786949337,
+            "min": 0.3920331649852267,
+            "negative_pairs": 5,
+            "rank_denominator": 6,
+            "rank_descending": 3
+          },
+          "score": 0.5275796046986811,
+          "strict": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "negative_pairs": 0,
+            "rank_denominator": null,
+            "rank_descending": null
+          }
+        },
+        "drop_expr": {
+          "all_negative": {
+            "max": 0.8215606648999737,
+            "median": 0.47151902678387847,
+            "min": 0.13872266998043986,
+            "negative_pairs": 86,
+            "rank_denominator": 87,
+            "rank_descending": 25
+          },
+          "nearest_five": {
+            "max": 0.5863829644094155,
+            "median": 0.5029969918933617,
+            "min": 0.3651902023210311,
+            "negative_pairs": 5,
+            "rank_denominator": 6,
+            "rank_descending": 3
+          },
+          "score": 0.5395560073855233,
+          "strict": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "negative_pairs": 0,
+            "rank_denominator": null,
+            "rank_descending": null
+          }
+        },
+        "drop_flow": {
+          "all_negative": {
+            "max": 0.8111749737997718,
+            "median": 0.40338314325759084,
+            "min": 0.046217970441730954,
+            "negative_pairs": 86,
+            "rank_denominator": 87,
+            "rank_descending": 31
+          },
+          "nearest_five": {
+            "max": 0.6266312860611084,
+            "median": 0.4373826748025251,
+            "min": 0.3651813581002758,
+            "negative_pairs": 5,
+            "rank_denominator": 6,
+            "rank_descending": 2
+          },
+          "score": 0.4892325572908876,
+          "strict": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "negative_pairs": 0,
+            "rank_denominator": null,
+            "rank_descending": null
+          }
+        },
+        "drop_token": {
+          "all_negative": {
+            "max": 0.8554768265074882,
+            "median": 0.5240670454600029,
+            "min": 0.14163771369251557,
+            "negative_pairs": 86,
+            "rank_denominator": 87,
+            "rank_descending": 32
+          },
+          "nearest_five": {
+            "max": 0.6664685913090841,
+            "median": 0.5584457345845345,
+            "min": 0.4742418949631224,
+            "negative_pairs": 5,
+            "rank_denominator": 6,
+            "rank_descending": 2
+          },
+          "score": 0.5795019666642672,
+          "strict": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "negative_pairs": 0,
+            "rank_denominator": null,
+            "rank_descending": null
+          }
+        },
+        "primary_score": {
+          "all_negative": {
+            "max": 0.8216744555064324,
+            "median": 0.46562096935763864,
+            "min": 0.1204106237809091,
+            "negative_pairs": 86,
+            "rank_denominator": 87,
+            "rank_descending": 28
+          },
+          "nearest_five": {
+            "max": 0.6222731590442004,
+            "median": 0.46345426014138896,
+            "min": 0.42873711239694334,
+            "negative_pairs": 5,
+            "rank_denominator": 6,
+            "rank_descending": 3
+          },
+          "score": 0.5339675340098398,
+          "strict": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "negative_pairs": 0,
+            "rank_denominator": null,
+            "rank_descending": null
+          }
+        }
+      },
+      "families": {
+        "ast": 0.5531313219433158,
+        "expr": 0.5172021138827894,
+        "flow": 0.6681724641666963,
+        "token": 0.3973642360465577
+      },
+      "matching_coverage": {
+        "any_orientation_marginal": {
+          "compiler": 44,
+          "domain": 0,
+          "gap": 16,
+          "language": 24,
+          "os": 27,
+          "size": 16
+        },
+        "negative_total": 86,
+        "ordered_criteria": [
+          "language",
+          "gap",
+          "size",
+          "os",
+          "compiler",
+          "domain"
+        ],
+        "single_orientation_cumulative": {
+          "compiler": 0,
+          "domain": 0,
+          "gap": 3,
+          "language": 24,
+          "os": 0,
+          "size": 0
+        }
+      },
+      "nearest_five": [
+        {
+          "components": {
+            "end_1": {
+              "compiler": 0,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 0.00304272453697457,
+              "year": 0.9
+            },
+            "end_2": {
+              "compiler": 0,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 1.3964849036657077,
+              "year": 0.2
+            },
+            "gap": 0.9
+          },
+          "distance": 5.399527628202683,
+          "oriented_controls": [
+            "puzzles",
+            "cryptopp"
+          ],
+          "score": 0.537328903141018,
+          "strict": false
+        },
+        {
+          "components": {
+            "end_1": {
+              "compiler": 0,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 0.00304272453697457,
+              "year": 0.9
+            },
+            "end_2": {
+              "compiler": 0,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 1.5935692597928748,
+              "year": 0.1
+            },
+            "gap": 1.0
+          },
+          "distance": 5.596611984329849,
+          "oriented_controls": [
+            "puzzles",
+            "keepassx"
+          ],
+          "score": 0.42873711239694334,
+          "strict": false
+        },
+        {
+          "components": {
+            "end_1": {
+              "compiler": 0,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 0.216901188157633,
+              "year": 0.8
+            },
+            "end_2": {
+              "compiler": 0,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 1.5935692597928748,
+              "year": 0.1
+            },
+            "gap": 0.9
+          },
+          "distance": 5.610470447950508,
+          "oriented_controls": [
+            "bzip2",
+            "keepassx"
+          ],
+          "score": 0.46345426014138896,
+          "strict": false
+        },
+        {
+          "components": {
+            "end_1": {
+              "compiler": 0,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 0.216901188157633,
+              "year": 0.8
+            },
+            "end_2": {
+              "compiler": 0,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 1.3964849036657077,
+              "year": 0.2
+            },
+            "gap": 1.0
+          },
+          "distance": 5.61338609182334,
+          "oriented_controls": [
+            "bzip2",
+            "cryptopp"
+          ],
+          "score": 0.45616970282539415,
+          "strict": false
+        },
+        {
+          "components": {
+            "end_1": {
+              "compiler": 0,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 0.216901188157633,
+              "year": 0.8
+            },
+            "end_2": {
+              "compiler": 0,
+              "domain": 1,
+              "language": 1,
+              "os": 0,
+              "size": 0.7755940889637563,
+              "year": 0.1
+            },
+            "gap": 0.9
+          },
+          "distance": 5.79249527712139,
+          "oriented_controls": [
+            "bzip2",
+            "puzzles"
+          ],
+          "score": 0.6222731590442004,
+          "strict": false
+        }
+      ],
+      "score": 0.5339675340098398,
+      "strict_pairs": [],
+      "year_gap": 10
+    },
+    {
+      "artifacts": [
+        "e4m201",
+        "btc013"
+      ],
+      "comparisons": {
+        "drop_ast": {
+          "all_negative": {
+            "max": 0.798485356818496,
+            "median": 0.46187846073035915,
+            "min": 0.13024739820089673,
+            "negative_pairs": 86,
+            "rank_denominator": 87,
+            "rank_descending": 37
+          },
+          "nearest_five": {
+            "max": 0.6096097943971936,
+            "median": 0.48067888786949337,
+            "min": 0.3920331649852267,
+            "negative_pairs": 5,
+            "rank_denominator": 6,
+            "rank_descending": 3
+          },
+          "score": 0.4846849510383662,
+          "strict": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "negative_pairs": 0,
+            "rank_denominator": null,
+            "rank_descending": null
+          }
+        },
+        "drop_expr": {
+          "all_negative": {
+            "max": 0.8215606648999737,
+            "median": 0.47151902678387847,
+            "min": 0.13872266998043986,
+            "negative_pairs": 86,
+            "rank_denominator": 87,
+            "rank_descending": 41
+          },
+          "nearest_five": {
+            "max": 0.5863829644094155,
+            "median": 0.5029969918933617,
+            "min": 0.3651902023210311,
+            "negative_pairs": 5,
+            "rank_denominator": 6,
+            "rank_descending": 4
+          },
+          "score": 0.4875943551042967,
+          "strict": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "negative_pairs": 0,
+            "rank_denominator": null,
+            "rank_descending": null
+          }
+        },
+        "drop_flow": {
+          "all_negative": {
+            "max": 0.8111749737997718,
+            "median": 0.40338314325759084,
+            "min": 0.046217970441730954,
+            "negative_pairs": 86,
+            "rank_denominator": 87,
+            "rank_descending": 40
+          },
+          "nearest_five": {
+            "max": 0.6266312860611084,
+            "median": 0.4373826748025251,
+            "min": 0.3651813581002758,
+            "negative_pairs": 5,
+            "rank_denominator": 6,
+            "rank_descending": 4
+          },
+          "score": 0.43275651333212767,
+          "strict": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "negative_pairs": 0,
+            "rank_denominator": null,
+            "rank_descending": null
+          }
+        },
+        "drop_token": {
+          "all_negative": {
+            "max": 0.8554768265074882,
+            "median": 0.5240670454600029,
+            "min": 0.14163771369251557,
+            "negative_pairs": 86,
+            "rank_denominator": 87,
+            "rank_descending": 40
+          },
+          "nearest_five": {
+            "max": 0.6664685913090841,
+            "median": 0.5584457345845345,
+            "min": 0.4742418949631224,
+            "negative_pairs": 5,
+            "rank_denominator": 6,
+            "rank_descending": 4
+          },
+          "score": 0.5508402240024487,
+          "strict": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "negative_pairs": 0,
+            "rank_denominator": null,
+            "rank_descending": null
+          }
+        },
+        "primary_score": {
+          "all_negative": {
+            "max": 0.8216744555064324,
+            "median": 0.46562096935763864,
+            "min": 0.1204106237809091,
+            "negative_pairs": 86,
+            "rank_denominator": 87,
+            "rank_descending": 38
+          },
+          "nearest_five": {
+            "max": 0.6222731590442004,
+            "median": 0.46345426014138896,
+            "min": 0.42873711239694334,
+            "negative_pairs": 5,
+            "rank_denominator": 6,
+            "rank_descending": 3
+          },
+          "score": 0.48896901086930983,
+          "strict": {
+            "max": null,
+            "median": null,
+            "min": null,
+            "negative_pairs": 0,
+            "rank_denominator": null,
+            "rank_descending": null
+          }
+        }
+      },
+      "families": {
+        "ast": 0.5018211903621407,
+        "expr": 0.49309297816434916,
+        "flow": 0.6576065034808563,
+        "token": 0.30335537146989316
+      },
+      "matching_coverage": {
+        "any_orientation_marginal": {
+          "compiler": 44,
+          "domain": 0,
+          "gap": 16,
+          "language": 24,
+          "os": 27,
+          "size": 40
+        },
+        "negative_total": 86,
+        "ordered_criteria": [
+          "language",
+          "gap",
+          "size",
+          "os",
+          "compiler",
+          "domain"
+        ],
+        "single_orientation_cumulative": {
+          "compiler": 0,
+          "domain": 0,
+          "gap": 3,
+          "language": 24,
+          "os": 0,
+          "size": 1
+        }
+      },
+      "nearest_five": [
+        {
+          "components": {
+            "end_1": {
+              "compiler": 0,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 0.00304272453697457,
+              "year": 0.9
+            },
+            "end_2": {
+              "compiler": 0,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 0.9056039299739533,
+              "year": 0.2
+            },
+            "gap": 0.9
+          },
+          "distance": 4.908646654510928,
+          "oriented_controls": [
+            "puzzles",
+            "cryptopp"
+          ],
+          "score": 0.537328903141018,
+          "strict": false
+        },
+        {
+          "components": {
+            "end_1": {
+              "compiler": 0,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 0.00304272453697457,
+              "year": 0.9
+            },
+            "end_2": {
+              "compiler": 0,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 1.1026882861011205,
+              "year": 0.1
+            },
+            "gap": 1.0
+          },
+          "distance": 5.105731010638095,
+          "oriented_controls": [
+            "puzzles",
+            "keepassx"
+          ],
+          "score": 0.42873711239694334,
+          "strict": false
+        },
+        {
+          "components": {
+            "end_1": {
+              "compiler": 0,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 0.216901188157633,
+              "year": 0.8
+            },
+            "end_2": {
+              "compiler": 0,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 1.1026882861011205,
+              "year": 0.1
+            },
+            "gap": 0.9
+          },
+          "distance": 5.1195894742587535,
+          "oriented_controls": [
+            "bzip2",
+            "keepassx"
+          ],
+          "score": 0.46345426014138896,
+          "strict": false
+        },
+        {
+          "components": {
+            "end_1": {
+              "compiler": 0,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 0.216901188157633,
+              "year": 0.8
+            },
+            "end_2": {
+              "compiler": 0,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 0.9056039299739533,
+              "year": 0.2
+            },
+            "gap": 1.0
+          },
+          "distance": 5.122505118131587,
+          "oriented_controls": [
+            "bzip2",
+            "cryptopp"
+          ],
+          "score": 0.45616970282539415,
+          "strict": false
+        },
+        {
+          "components": {
+            "end_1": {
+              "compiler": 0,
+              "domain": 1,
+              "language": 0,
+              "os": 0,
+              "size": 0.216901188157633,
+              "year": 0.8
+            },
+            "end_2": {
+              "compiler": 0,
+              "domain": 1,
+              "language": 1,
+              "os": 0,
+              "size": 0.284713115272002,
+              "year": 0.1
+            },
+            "gap": 0.9
+          },
+          "distance": 5.301614303429635,
+          "oriented_controls": [
+            "bzip2",
+            "puzzles"
+          ],
+          "score": 0.6222731590442004,
+          "strict": false
+        }
+      ],
+      "score": 0.48896901086930983,
+      "strict_pairs": [],
+      "year_gap": 10
+    }
+  ],
+  "target_to_control": {
+    "btc-nov08": [
+      {
+        "artifacts": [
+          "btc-nov08",
+          "cryptopp"
+        ],
+        "families": {
+          "ast": 0.8792435397078198,
+          "expr": 0.9290118317651282,
+          "flow": 0.8451646403215062,
+          "token": 0.6707006245425288
+        },
+        "score": 0.8310301590842457
+      },
+      {
+        "artifacts": [
+          "btc-nov08",
+          "qmail"
+        ],
+        "families": {
+          "ast": 0.570940378809728,
+          "expr": 0.5935825951224775,
+          "flow": 0.556985274874353,
+          "token": 0.33686347169275743
+        },
+        "score": 0.514592930124829
+      },
+      {
+        "artifacts": [
+          "btc-nov08",
+          "puzzles"
+        ],
+        "families": {
+          "ast": 0.4734430868543365,
+          "expr": 0.4150616893331228,
+          "flow": 0.6778074788641606,
+          "token": 0.32851975501116526
+        },
+        "score": 0.4737080025156963
+      },
+      {
+        "artifacts": [
+          "btc-nov08",
+          "keepassx"
+        ],
+        "families": {
+          "ast": 0.5022500785852549,
+          "expr": 0.4548051305757611,
+          "flow": 0.5307605071070225,
+          "token": 0.3687275726538905
+        },
+        "score": 0.4641358222304823
+      },
+      {
+        "artifacts": [
+          "btc-nov08",
+          "rpow"
+        ],
+        "families": {
+          "ast": 0.4113529237701045,
+          "expr": 0.29385065237154656,
+          "flow": 0.5970495415572941,
+          "token": 0.31788645511057045
+        },
+        "score": 0.4050348932023789
+      },
+      {
+        "artifacts": [
+          "btc-nov08",
+          "djbdns"
+        ],
+        "families": {
+          "ast": 0.39839944574654473,
+          "expr": 0.2866474138884148,
+          "flow": 0.5062495274738996,
+          "token": 0.3637702169713791
+        },
+        "score": 0.3887666510200596
+      },
+      {
+        "artifacts": [
+          "btc-nov08",
+          "bzip2"
+        ],
+        "families": {
+          "ast": 0.40480550974109397,
+          "expr": 0.26691456586995777,
+          "flow": 0.5489995349931093,
+          "token": 0.2893551649026858
+        },
+        "score": 0.3775186938767117
+      },
+      {
+        "artifacts": [
+          "btc-nov08",
+          "tinycc"
+        ],
+        "families": {
+          "ast": 0.38051228799628395,
+          "expr": 0.280871882903134,
+          "flow": 0.5277423439776727,
+          "token": 0.3194107756536171
+        },
+        "score": 0.37713432263267693
+      },
+      {
+        "artifacts": [
+          "btc-nov08",
+          "hashcash"
+        ],
+        "families": {
+          "ast": 0.3600252216584988,
+          "expr": 0.23433631579480443,
+          "flow": 0.5686049594297776,
+          "token": 0.20296025009893626
+        },
+        "score": 0.3414816867455043
+      },
+      {
+        "artifacts": [
+          "btc-nov08",
+          "qemu"
+        ],
+        "families": {
+          "ast": 0.2519386239277693,
+          "expr": 0.18256060123034987,
+          "flow": 0.5991687033803522,
+          "token": 0.2282756097387272
+        },
+        "score": 0.31548588456929966
+      },
+      {
+        "artifacts": [
+          "btc-nov08",
+          "scrypt"
+        ],
+        "families": {
+          "ast": 0.29049954494033575,
+          "expr": 0.16551468966613977,
+          "flow": 0.617587772219826,
+          "token": 0.17469192567814193
+        },
+        "score": 0.31207348312611083
+      },
+      {
+        "artifacts": [
+          "btc-nov08",
+          "valgrind"
+        ],
+        "families": {
+          "ast": 0.27551682577118136,
+          "expr": 0.1753752680128744,
+          "flow": 0.5342521536794412,
+          "token": 0.20775780477069888
+        },
+        "score": 0.29822551305854894
+      },
+      {
+        "artifacts": [
+          "btc-nov08",
+          "bsdiff"
+        ],
+        "families": {
+          "ast": 0.25690861642173696,
+          "expr": 0.08617861448571773,
+          "flow": 0.4179352574280662,
+          "token": 0.17942190603210337
+        },
+        "score": 0.23511109859190607
+      },
+      {
+        "artifacts": [
+          "btc-nov08",
+          "putty"
+        ],
+        "families": {
+          "ast": 0.15453444853307707,
+          "expr": 0.1406721483124604,
+          "flow": 0.5179084827867394,
+          "token": 0.05088827684518873
+        },
+        "score": 0.2160008391193664
+      }
+    ],
+    "btc010": [
+      {
+        "artifacts": [
+          "btc010",
+          "cryptopp"
+        ],
+        "families": {
+          "ast": 0.8985062427966493,
+          "expr": 0.9296734752975931,
+          "flow": 0.8347338701220017,
+          "token": 0.7101352688969581
+        },
+        "score": 0.8432622142783006
+      },
+      {
+        "artifacts": [
+          "btc010",
+          "keepassx"
+        ],
+        "families": {
+          "ast": 0.581292775436764,
+          "expr": 0.49346984567284075,
+          "flow": 0.652440533399651,
+          "token": 0.46564579661695416
+        },
+        "score": 0.5482122377815525
+      },
+      {
+        "artifacts": [
+          "btc010",
+          "qmail"
+        ],
+        "families": {
+          "ast": 0.5746186449075603,
+          "expr": 0.5724001489886525,
+          "flow": 0.5925115564130325,
+          "token": 0.28351790118370906
+        },
+        "score": 0.5057620628732387
+      },
+      {
+        "artifacts": [
+          "btc010",
+          "puzzles"
+        ],
+        "families": {
+          "ast": 0.4721842492030871,
+          "expr": 0.42099392430178123,
+          "flow": 0.6246366086493992,
+          "token": 0.30868855215490837
+        },
+        "score": 0.45662583357729397
+      },
+      {
+        "artifacts": [
+          "btc010",
+          "rpow"
+        ],
+        "families": {
+          "ast": 0.4488656135769584,
+          "expr": 0.32575424650268936,
+          "flow": 0.6633487980888816,
+          "token": 0.32044484584451005
+        },
+        "score": 0.4396033760032598
+      },
+      {
+        "artifacts": [
+          "btc010",
+          "bzip2"
+        ],
+        "families": {
+          "ast": 0.44228033971916925,
+          "expr": 0.28347504982396954,
+          "flow": 0.6215079308017591,
+          "token": 0.3181518313440086
+        },
+        "score": 0.41635378792222666
+      },
+      {
+        "artifacts": [
+          "btc010",
+          "djbdns"
+        ],
+        "families": {
+          "ast": 0.42544884082996,
+          "expr": 0.30580454904959736,
+          "flow": 0.5301281814682844,
+          "token": 0.3425588927193558
+        },
+        "score": 0.4009851160167994
+      },
+      {
+        "artifacts": [
+          "btc010",
+          "tinycc"
+        ],
+        "families": {
+          "ast": 0.40901612496926143,
+          "expr": 0.31050965140735154,
+          "flow": 0.5187179040968269,
+          "token": 0.3141248844396556
+        },
+        "score": 0.38809214122827385
+      },
+      {
+        "artifacts": [
+          "btc010",
+          "hashcash"
+        ],
+        "families": {
+          "ast": 0.39056840945353427,
+          "expr": 0.2564082520283616,
+          "flow": 0.6467969939609667,
+          "token": 0.21796114289045918
+        },
+        "score": 0.37793369958333045
+      },
+      {
+        "artifacts": [
+          "btc010",
+          "scrypt"
+        ],
+        "families": {
+          "ast": 0.31633112757349263,
+          "expr": 0.19037168149704603,
+          "flow": 0.6572414522060926,
+          "token": 0.20031423596969583
+        },
+        "score": 0.3410646243115818
+      },
+      {
+        "artifacts": [
+          "btc010",
+          "qemu"
+        ],
+        "families": {
+          "ast": 0.2789594542191776,
+          "expr": 0.21673756273120573,
+          "flow": 0.5629483810468562,
+          "token": 0.22857087829164344
+        },
+        "score": 0.32180406907222076
+      },
+      {
+        "artifacts": [
+          "btc010",
+          "valgrind"
+        ],
+        "families": {
+          "ast": 0.2598121438451473,
+          "expr": 0.14911270981279626,
+          "flow": 0.5587645951774838,
+          "token": 0.19309061311070339
+        },
+        "score": 0.2901950154865327
+      },
+      {
+        "artifacts": [
+          "btc010",
+          "bsdiff"
+        ],
+        "families": {
+          "ast": 0.265887517349778,
+          "expr": 0.08149583025077897,
+          "flow": 0.4237693184278114,
+          "token": 0.1780501663135558
+        },
+        "score": 0.23730070808548104
+      },
+      {
+        "artifacts": [
+          "btc010",
+          "putty"
+        ],
+        "families": {
+          "ast": 0.1794465762012444,
+          "expr": 0.17142881443722613,
+          "flow": 0.44050510546942934,
+          "token": 0.07160266268691821
+        },
+        "score": 0.21574578969870453
+      }
+    ],
+    "btc013": [
+      {
+        "artifacts": [
+          "btc013",
+          "cryptopp"
+        ],
+        "families": {
+          "ast": 0.8813126466310591,
+          "expr": 0.9226068107923506,
+          "flow": 0.7971861754511992,
+          "token": 0.6058200567822961
+        },
+        "score": 0.8017314224142262
+      },
+      {
+        "artifacts": [
+          "btc013",
+          "keepassx"
+        ],
+        "families": {
+          "ast": 0.6124181973242238,
+          "expr": 0.5240059898920649,
+          "flow": 0.6711449715219282,
+          "token": 0.47992269549841765
+        },
+        "score": 0.5718729635591586
+      },
+      {
+        "artifacts": [
+          "btc013",
+          "qmail"
+        ],
+        "families": {
+          "ast": 0.5317508690871496,
+          "expr": 0.5618491653457103,
+          "flow": 0.5789825804939412,
+          "token": 0.239049101716157
+        },
+        "score": 0.47790792916073954
+      },
+      {
+        "artifacts": [
+          "btc013",
+          "puzzles"
+        ],
+        "families": {
+          "ast": 0.45666851990222407,
+          "expr": 0.42947531361790414,
+          "flow": 0.6147034694523106,
+          "token": 0.24645313582119324
+        },
+        "score": 0.436825109698408
+      },
+      {
+        "artifacts": [
+          "btc013",
+          "rpow"
+        ],
+        "families": {
+          "ast": 0.4184509446541534,
+          "expr": 0.34185621039707537,
+          "flow": 0.6676627135154807,
+          "token": 0.2510262976700484
+        },
+        "score": 0.41974904155918946
+      },
+      {
+        "artifacts": [
+          "btc013",
+          "bzip2"
+        ],
+        "families": {
+          "ast": 0.4104942628343362,
+          "expr": 0.2983412801212783,
+          "flow": 0.6309458466090757,
+          "token": 0.26071619356950815
+        },
+        "score": 0.4001243957835496
+      },
+      {
+        "artifacts": [
+          "btc013",
+          "tinycc"
+        ],
+        "families": {
+          "ast": 0.4003393508488366,
+          "expr": 0.3370359398313042,
+          "flow": 0.533694712551439,
+          "token": 0.2542875943088127
+        },
+        "score": 0.3813393993850981
+      },
+      {
+        "artifacts": [
+          "btc013",
+          "djbdns"
+        ],
+        "families": {
+          "ast": 0.3939362387169628,
+          "expr": 0.3189742766731856,
+          "flow": 0.524686655501588,
+          "token": 0.2632802635833588
+        },
+        "score": 0.3752193586187738
+      },
+      {
+        "artifacts": [
+          "btc013",
+          "hashcash"
+        ],
+        "families": {
+          "ast": 0.3629025113986759,
+          "expr": 0.2668927004320918,
+          "flow": 0.6691379674982062,
+          "token": 0.16699627485918714
+        },
+        "score": 0.3664823635470403
+      },
+      {
+        "artifacts": [
+          "btc013",
+          "scrypt"
+        ],
+        "families": {
+          "ast": 0.2873941953770509,
+          "expr": 0.19373297986759805,
+          "flow": 0.6413281055478482,
+          "token": 0.16511125107509522
+        },
+        "score": 0.3218916329668981
+      },
+      {
+        "artifacts": [
+          "btc013",
+          "qemu"
+        ],
+        "families": {
+          "ast": 0.28584610230743795,
+          "expr": 0.24683869159156274,
+          "flow": 0.5600996635946093,
+          "token": 0.17448164856766513
+        },
+        "score": 0.3168165265153188
+      },
+      {
+        "artifacts": [
+          "btc013",
+          "valgrind"
+        ],
+        "families": {
+          "ast": 0.24774746332102673,
+          "expr": 0.1452755507234737,
+          "flow": 0.5696264947157994,
+          "token": 0.15972778732516113
+        },
+        "score": 0.28059432402136525
+      },
+      {
+        "artifacts": [
+          "btc013",
+          "putty"
+        ],
+        "families": {
+          "ast": 0.19872409785760053,
+          "expr": 0.1996780675404604,
+          "flow": 0.45122605220140555,
+          "token": 0.0766864957993486
+        },
+        "score": 0.23157867834970378
+      },
+      {
+        "artifacts": [
+          "btc013",
+          "bsdiff"
+        ],
+        "families": {
+          "ast": 0.23689192997148395,
+          "expr": 0.07939490200256531,
+          "flow": 0.4398702074534273,
+          "token": 0.14781665114801226
+        },
+        "score": 0.2259934226438722
+      }
+    ],
+    "e4m200": [
+      {
+        "artifacts": [
+          "e4m200",
+          "bzip2"
+        ],
+        "families": {
+          "ast": 0.8568057423379312,
+          "expr": 0.6824866145982365,
+          "flow": 0.8893456747682678,
+          "token": 0.6237620845091956
+        },
+        "score": 0.7631000290534078
+      },
+      {
+        "artifacts": [
+          "e4m200",
+          "rpow"
+        ],
+        "families": {
+          "ast": 0.8221898959711377,
+          "expr": 0.6295989079384446,
+          "flow": 0.8610979109794245,
+          "token": 0.6777237796490545
+        },
+        "score": 0.7476526236345153
+      },
+      {
+        "artifacts": [
+          "e4m200",
+          "djbdns"
+        ],
+        "families": {
+          "ast": 0.7617816596165642,
+          "expr": 0.5692706051510669,
+          "flow": 0.7904654379164484,
+          "token": 0.5980353716061864
+        },
+        "score": 0.6798882685725665
+      },
+      {
+        "artifacts": [
+          "e4m200",
+          "puzzles"
+        ],
+        "families": {
+          "ast": 0.6336649039431207,
+          "expr": 0.601625899306508,
+          "flow": 0.7164581824878788,
+          "token": 0.5834080836073248
+        },
+        "score": 0.6337892673362081
+      },
+      {
+        "artifacts": [
+          "e4m200",
+          "qmail"
+        ],
+        "families": {
+          "ast": 0.740688233556757,
+          "expr": 0.5779460494863531,
+          "flow": 0.8128770781395382,
+          "token": 0.36015095547707693
+        },
+        "score": 0.6229155791649313
+      },
+      {
+        "artifacts": [
+          "e4m200",
+          "hashcash"
+        ],
+        "families": {
+          "ast": 0.6902623367498433,
+          "expr": 0.4586442530947544,
+          "flow": 0.8421316749290159,
+          "token": 0.4737463493254827
+        },
+        "score": 0.6161961535247741
+      },
+      {
+        "artifacts": [
+          "e4m200",
+          "tinycc"
+        ],
+        "families": {
+          "ast": 0.5866396464202299,
+          "expr": 0.37345097235094704,
+          "flow": 0.8507109522638197,
+          "token": 0.5640916742412427
+        },
+        "score": 0.5937233113190599
+      },
+      {
+        "artifacts": [
+          "e4m200",
+          "cryptopp"
+        ],
+        "families": {
+          "ast": 0.5397440934071149,
+          "expr": 0.49056143167033284,
+          "flow": 0.7250487168140711,
+          "token": 0.5584460830857174
+        },
+        "score": 0.5784500812443091
+      },
+      {
+        "artifacts": [
+          "e4m200",
+          "valgrind"
+        ],
+        "families": {
+          "ast": 0.5555076623619043,
+          "expr": 0.6347999889830509,
+          "flow": 0.7029508541817941,
+          "token": 0.3443811679045502
+        },
+        "score": 0.5594099183578249
+      },
+      {
+        "artifacts": [
+          "e4m200",
+          "scrypt"
+        ],
+        "families": {
+          "ast": 0.6432810336660794,
+          "expr": 0.4733386599080462,
+          "flow": 0.6288272899895416,
+          "token": 0.41345855213366406
+        },
+        "score": 0.5397263839243328
+      },
+      {
+        "artifacts": [
+          "e4m200",
+          "bsdiff"
+        ],
+        "families": {
+          "ast": 0.6125574056613632,
+          "expr": 0.37399630965668335,
+          "flow": 0.7261790902617424,
+          "token": 0.33512677412754527
+        },
+        "score": 0.5119648949268336
+      },
+      {
+        "artifacts": [
+          "e4m200",
+          "qemu"
+        ],
+        "families": {
+          "ast": 0.37798678474175873,
+          "expr": 0.27851131182293404,
+          "flow": 0.6604202311926748,
+          "token": 0.4412797106307404
+        },
+        "score": 0.439549509597027
+      },
+      {
+        "artifacts": [
+          "e4m200",
+          "keepassx"
+        ],
+        "families": {
+          "ast": 0.3237397756718407,
+          "expr": 0.28935236205778003,
+          "flow": 0.7484765422948588,
+          "token": 0.1781429638871156
+        },
+        "score": 0.3849279109778988
+      },
+      {
+        "artifacts": [
+          "e4m200",
+          "putty"
+        ],
+        "families": {
+          "ast": 0.1505475789714976,
+          "expr": 0.15525961651621148,
+          "flow": 0.5835104953466989,
+          "token": 0.09005988915649987
+        },
+        "score": 0.24484439499772695
+      }
+    ],
+    "e4m201": [
+      {
+        "artifacts": [
+          "e4m201",
+          "bzip2"
+        ],
+        "families": {
+          "ast": 0.850354388415707,
+          "expr": 0.6799476175615011,
+          "flow": 0.849892691342344,
+          "token": 0.6681482799531328
+        },
+        "score": 0.7620857443181712
+      },
+      {
+        "artifacts": [
+          "e4m201",
+          "rpow"
+        ],
+        "families": {
+          "ast": 0.8264039592214838,
+          "expr": 0.65409666368847,
+          "flow": 0.8501864681331409,
+          "token": 0.6971838732404533
+        },
+        "score": 0.756967741070887
+      },
+      {
+        "artifacts": [
+          "e4m201",
+          "djbdns"
+        ],
+        "families": {
+          "ast": 0.7620681074996128,
+          "expr": 0.5790256824170785,
+          "flow": 0.8293232326797598,
+          "token": 0.6022892380991662
+        },
+        "score": 0.6931765651739044
+      },
+      {
+        "artifacts": [
+          "e4m201",
+          "qmail"
+        ],
+        "families": {
+          "ast": 0.7492321446271369,
+          "expr": 0.6257968496337829,
+          "flow": 0.8125932317405754,
+          "token": 0.36867046059050707
+        },
+        "score": 0.6390731716480006
+      },
+      {
+        "artifacts": [
+          "e4m201",
+          "puzzles"
+        ],
+        "families": {
+          "ast": 0.6239073292077317,
+          "expr": 0.5868772144326225,
+          "flow": 0.7545571793306718,
+          "token": 0.5683712891190903
+        },
+        "score": 0.633428253022529
+      },
+      {
+        "artifacts": [
+          "e4m201",
+          "hashcash"
+        ],
+        "families": {
+          "ast": 0.705686773912163,
+          "expr": 0.49788193406310616,
+          "flow": 0.7938785021501634,
+          "token": 0.5267480208148992
+        },
+        "score": 0.631048807735083
+      },
+      {
+        "artifacts": [
+          "e4m201",
+          "tinycc"
+        ],
+        "families": {
+          "ast": 0.5772737381757193,
+          "expr": 0.3573873996676176,
+          "flow": 0.8395414102050756,
+          "token": 0.5461559014554832
+        },
+        "score": 0.5800896123759739
+      },
+      {
+        "artifacts": [
+          "e4m201",
+          "cryptopp"
+        ],
+        "families": {
+          "ast": 0.5385862697535057,
+          "expr": 0.4903150578266275,
+          "flow": 0.7319579279292986,
+          "token": 0.5473529194062746
+        },
+        "score": 0.5770530437289266
+      },
+      {
+        "artifacts": [
+          "e4m201",
+          "scrypt"
+        ],
+        "families": {
+          "ast": 0.6602402188860372,
+          "expr": 0.5361445756086749,
+          "flow": 0.6776417871998394,
+          "token": 0.43023877923938875
+        },
+        "score": 0.576066340233485
+      },
+      {
+        "artifacts": [
+          "e4m201",
+          "valgrind"
+        ],
+        "families": {
+          "ast": 0.5454421224585428,
+          "expr": 0.6176989546810768,
+          "flow": 0.663031802157453,
+          "token": 0.3556457090777197
+        },
+        "score": 0.5454546470936981
+      },
+      {
+        "artifacts": [
+          "e4m201",
+          "bsdiff"
+        ],
+        "families": {
+          "ast": 0.6218892881151801,
+          "expr": 0.4022601198972712,
+          "flow": 0.7255071794923499,
+          "token": 0.34680229036462573
+        },
+        "score": 0.5241147194673568
+      },
+      {
+        "artifacts": [
+          "e4m201",
+          "qemu"
+        ],
+        "families": {
+          "ast": 0.3643669141706761,
+          "expr": 0.253484991618782,
+          "flow": 0.6628611268814869,
+          "token": 0.42607658293176415
+        },
+        "score": 0.4266974039006773
+      },
+      {
+        "artifacts": [
+          "e4m201",
+          "keepassx"
+        ],
+        "families": {
+          "ast": 0.3084853636104353,
+          "expr": 0.27278393594836575,
+          "flow": 0.6570459730429297,
+          "token": 0.17040731269925147
+        },
+        "score": 0.35218064632524554
+      },
+      {
+        "artifacts": [
+          "e4m201",
+          "putty"
+        ],
+        "families": {
+          "ast": 0.14432253343153356,
+          "expr": 0.1452749278692682,
+          "flow": 0.6112859428168845,
+          "token": 0.08843886529469533
+        },
+        "score": 0.24733056735309542
+      }
+    ]
+  },
+  "within_lineage_checks": [
+    {
+      "artifacts": [
+        "e4m200",
+        "e4m201"
+      ],
+      "families": {
+        "ast": 0.9756131571616217,
+        "expr": 0.9599568404865879,
+        "flow": 0.9645989970749329,
+        "token": 0.9450711799411559
+      },
+      "score": 0.9613100436660746
+    },
+    {
+      "artifacts": [
+        "btc-nov08",
+        "btc010"
+      ],
+      "families": {
+        "ast": 0.9493098823274505,
+        "expr": 0.9732630935215149,
+        "flow": 0.9234284203759103,
+        "token": 0.8456521827213219
+      },
+      "score": 0.9229133947365494
+    },
+    {
+      "artifacts": [
+        "btc-nov08",
+        "btc013"
+      ],
+      "families": {
+        "ast": 0.9152097590776714,
+        "expr": 0.9540091669264636,
+        "flow": 0.8726317270656138,
+        "token": 0.7411950812398976
+      },
+      "score": 0.8707614335774116
+    },
+    {
+      "artifacts": [
+        "btc010",
+        "btc013"
+      ],
+      "families": {
+        "ast": 0.9897372895507133,
+        "expr": 0.9943954853146968,
+        "flow": 0.9849572129384462,
+        "token": 0.9647714932955469
+      },
+      "score": 0.9834653702748508
+    }
+  ]
+}

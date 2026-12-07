@@ -1,0 +1,134 @@
+{
+  "files_with_changed_spans_or_primary_features": [
+    {
+      "artifact": "puzzles",
+      "changed_families": [
+        "ast",
+        "flow",
+        "token",
+        "expr"
+      ],
+      "masked_functions": 23,
+      "masked_only": [],
+      "original_functions": 27,
+      "original_only": [
+        [
+          2092,
+          2096
+        ],
+        [
+          2098,
+          2106
+        ],
+        [
+          2108,
+          2111
+        ],
+        [
+          2113,
+          2123
+        ]
+      ],
+      "path": "puzzles-r7983/slant.c",
+      "sha256": "6f50b8648a6f2d155a019ef15153a29dc963310cb0b5f7cd51b260602dabec00"
+    }
+  ],
+  "frozen": {
+    "control_auc": 0.7697674418604651,
+    "errors": {
+      "fn": 1,
+      "fnr": 0.2,
+      "fp": 33,
+      "fpr": 0.38372093023255816,
+      "negative_denominator": 86,
+      "positive_denominator": 5,
+      "skipped_negative": 0,
+      "skipped_positive": 0
+    },
+    "gate_passes": false,
+    "holm_p": 0.07,
+    "rare_counts": {
+      "distinct_shared": 2178,
+      "shared_at_least_twice": 1284,
+      "shared_in_two_files_per_target": 978,
+      "two_files_and_unseen": 15
+    },
+    "target": {
+      "all_negative": {
+        "max": 0.8216744555064324,
+        "median": 0.46562096935763864,
+        "min": 0.1204106237809091,
+        "negative_pairs": 86,
+        "rank_denominator": 87,
+        "rank_descending": 28
+      },
+      "nearest_five": {
+        "max": 0.6222731590442004,
+        "median": 0.46345426014138896,
+        "min": 0.42873711239694334,
+        "negative_pairs": 5,
+        "rank_denominator": 6,
+        "rank_descending": 3
+      },
+      "score": 0.5339675340098398,
+      "strict": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "negative_pairs": 0,
+        "rank_denominator": null,
+        "rank_descending": null
+      }
+    }
+  },
+  "original_span": {
+    "control_auc": 0.7744186046511627,
+    "errors": {
+      "fn": 1,
+      "fnr": 0.2,
+      "fp": 33,
+      "fpr": 0.38372093023255816,
+      "negative_denominator": 86,
+      "positive_denominator": 5,
+      "skipped_negative": 0,
+      "skipped_positive": 0
+    },
+    "gate_passes": false,
+    "holm_p": 0.07,
+    "rare_counts": {
+      "distinct_shared": 2178,
+      "shared_at_least_twice": 1284,
+      "shared_in_two_files_per_target": 978,
+      "two_files_and_unseen": 15
+    },
+    "target": {
+      "all_negative": {
+        "max": 0.8216744555064324,
+        "median": 0.46562096935763864,
+        "min": 0.1204106237809091,
+        "negative_pairs": 86,
+        "rank_denominator": 87,
+        "rank_descending": 28
+      },
+      "nearest_five": {
+        "max": 0.6221155097431158,
+        "median": 0.46345426014138896,
+        "min": 0.4304523568936045,
+        "negative_pairs": 5,
+        "rank_denominator": 6,
+        "rank_descending": 3
+      },
+      "score": 0.5339675340098398,
+      "strict": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "negative_pairs": 0,
+        "rank_denominator": null,
+        "rank_descending": null
+      }
+    }
+  },
+  "timing": "Post-result boundary sensitivity. Frozen primary parses after masking. Alternate parses the full original file then excludes each function whose original span touches any mask.",
+  "unit": "Admitted original bytes and reviewed line intervals are identical; same structural and statistical algorithms used on both function selections."
+}

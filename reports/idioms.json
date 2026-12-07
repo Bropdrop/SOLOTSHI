@@ -1,0 +1,61 @@
+{
+  "observations": {
+    "bsdiff": {
+      "comment_five_words": 123
+    },
+    "btc010": {
+      "comment_five_words": 2203,
+      "repeated_comment_word": 1
+    },
+    "bzip2": {
+      "comment_five_words": 995,
+      "repeated_comment_word": 1
+    },
+    "cryptopp": {
+      "comment_five_words": 100
+    },
+    "djbdns": {
+      "comment_five_words": 183
+    },
+    "e4m201": {
+      "comment_five_words": 634
+    },
+    "hashcash": {
+      "comment_five_words": 145
+    },
+    "keepassx": {
+      "comment_five_words": 186
+    },
+    "putty": {
+      "comment_five_words": 910,
+      "repeated_comment_word": 7
+    },
+    "puzzles": {
+      "comment_five_words": 4712,
+      "repeated_comment_word": 6
+    },
+    "qemu": {
+      "comment_five_words": 196
+    },
+    "qmail": {
+      "comment_five_words": 216,
+      "repeated_comment_word": 3
+    },
+    "rpow": {
+      "comment_five_words": 794
+    },
+    "scrypt": {
+      "comment_five_words": 672
+    },
+    "tinycc": {
+      "comment_five_words": 902,
+      "repeated_comment_word": 1
+    },
+    "valgrind": {
+      "comment_five_words": 2383
+    }
+  },
+  "review_candidates": [],
+  "scope": "Unweighted, exploratory. Lowercased five-word comment windows within one comment; reporting requires two files per target. Repeated English function words and identical bare-name operands of four comparisons are narrow redundancy proxies. Intent or error requires manual review. No broad equivalence or common-bug claim.",
+  "shared_distinct_in_any_files": {}
+}

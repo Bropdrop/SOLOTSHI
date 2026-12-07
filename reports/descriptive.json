@@ -1,0 +1,3581 @@
+{
+  "clone_scope": "Only identical normalized body-shape digests. Counted with multiplicity in each target; a match need not implement the same computation.",
+  "dependence_scope": "Same-block local def-use motifs. Sharing a motif does not establish interprocedural dependence or behavioral equivalence.",
+  "primary": {
+    "behavior": {
+      "call.assert": {
+        "control_authors_with_feature": [
+          "Hal Finney",
+          "Simon Tatham",
+          "Wei Dai"
+        ],
+        "counts": {
+          "btc010": 17,
+          "e4m201": 0
+        },
+        "examples": [
+          {
+            "artifact": "btc010",
+            "file_sha256": "2b83d2432aa19ba3faceca58c0b610a715747089ec2d6ed580cd915b53c1a5ac",
+            "lines": [
+              175,
+              175
+            ],
+            "path": "bitcoin/src/db.cpp"
+          }
+        ]
+      },
+      "call.byte_order": {
+        "control_authors_with_feature": [
+          "Hal Finney"
+        ],
+        "counts": {
+          "btc010": 7,
+          "e4m201": 0
+        },
+        "examples": [
+          {
+            "artifact": "btc010",
+            "file_sha256": "500a513e1bf5503241a800fbd501646886d68334ab5cc29669b3496ea7b49442",
+            "lines": [
+              196,
+              196
+            ],
+            "path": "bitcoin/src/net.h"
+          }
+        ]
+      },
+      "call.heap_allocate": {
+        "control_authors_with_feature": [
+          "Adam Back",
+          "Colin Percival",
+          "Hal Finney",
+          "Julian Seward"
+        ],
+        "counts": {
+          "btc010": 0,
+          "e4m201": 3
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "d98b9889a90b8068c5d465551b58d1afe1d10ad7022466cc4b368ee2b5ee6b86",
+            "lines": [
+              222,
+              222
+            ],
+            "path": "e4m201/setup/Setup.c"
+          }
+        ]
+      },
+      "call.heap_release": {
+        "control_authors_with_feature": [
+          "Colin Percival",
+          "Hal Finney",
+          "Julian Seward"
+        ],
+        "counts": {
+          "btc010": 3,
+          "e4m201": 14
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "6881f959f825cb290de4049f93296dc0ff346ec86f24fd7daf89f9ad3dc6c6bb",
+            "lines": [
+              341,
+              341
+            ],
+            "path": "e4m201/common/Dlgcode.c"
+          },
+          {
+            "artifact": "btc010",
+            "file_sha256": "6f0abeb8ae108f9823783a71ef214824e9f6ab72e93990bc70838cd55a433eda",
+            "lines": [
+              68,
+              68
+            ],
+            "path": "bitcoin/src/db.h"
+          }
+        ]
+      },
+      "call.memory_copy": {
+        "control_authors_with_feature": [
+          "Adam Back",
+          "Colin Percival",
+          "Fabrice Bellard",
+          "Hal Finney",
+          "Wei Dai"
+        ],
+        "counts": {
+          "btc010": 20,
+          "e4m201": 11
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "9e9ece5b1793a433b03fd0cf3d40eea89cc01e17f3ada71cc040f18d76c4f914",
+            "lines": [
+              61,
+              61
+            ],
+            "path": "e4m201/common/Cache.c"
+          },
+          {
+            "artifact": "btc010",
+            "file_sha256": "f74d61273812f0966968f4bdf5e42ff8cc28837f0df463fe09980065e84209eb",
+            "lines": [
+              175,
+              175
+            ],
+            "path": "bitcoin/src/base58.h"
+          }
+        ]
+      },
+      "call.rng": {
+        "control_authors_with_feature": [],
+        "counts": {
+          "btc010": 7,
+          "e4m201": 0
+        },
+        "examples": [
+          {
+            "artifact": "btc010",
+            "file_sha256": "81c15691f9ca4c0a0d66b4a4a95e631caf3f31af26575e5ab49f8db838fa6e39",
+            "lines": [
+              134,
+              134
+            ],
+            "path": "bitcoin/src/market.cpp"
+          }
+        ]
+      },
+      "call.serialize_name": {
+        "control_authors_with_feature": [],
+        "counts": {
+          "btc010": 28,
+          "e4m201": 0
+        },
+        "examples": [
+          {
+            "artifact": "btc010",
+            "file_sha256": "797ab9b03e7abaf78a614ec2dde76365f1ef29cdc493fa86addc51cf936c678a",
+            "lines": [
+              385,
+              385
+            ],
+            "path": "bitcoin/src/serialize.h"
+          }
+        ]
+      },
+      "call.stream_io": {
+        "control_authors_with_feature": [
+          "Colin Percival",
+          "Daniel J. Bernstein",
+          "Fabrice Bellard",
+          "Hal Finney",
+          "Julian Seward",
+          "Tarek Saidi",
+          "Wei Dai"
+        ],
+        "counts": {
+          "btc010": 15,
+          "e4m201": 5
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "f61d37d861d01c8f44d158f4e9926e164b4c9569a883acf981d7abe86801ce6d",
+            "lines": [
+              135,
+              135
+            ],
+            "path": "e4m201/common/Password.c"
+          },
+          {
+            "artifact": "btc010",
+            "file_sha256": "6f0abeb8ae108f9823783a71ef214824e9f6ab72e93990bc70838cd55a433eda",
+            "lines": [
+              176,
+              176
+            ],
+            "path": "bitcoin/src/db.h"
+          }
+        ]
+      },
+      "call.win32": {
+        "control_authors_with_feature": [
+          "Wei Dai"
+        ],
+        "counts": {
+          "btc010": 0,
+          "e4m201": 220
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "a048e7d410f0ab5c7ec99eb2633cb25f342096b0ca6689f8375b1e9f1972807f",
+            "lines": [
+              16,
+              17
+            ],
+            "path": "e4m201/common/Combo.c"
+          }
+        ]
+      },
+      "call.wipe": {
+        "control_authors_with_feature": [
+          "Colin Percival",
+          "Fabrice Bellard",
+          "Hal Finney",
+          "Wei Dai"
+        ],
+        "counts": {
+          "btc010": 14,
+          "e4m201": 11
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "9e9ece5b1793a433b03fd0cf3d40eea89cc01e17f3ada71cc040f18d76c4f914",
+            "lines": [
+              80,
+              80
+            ],
+            "path": "e4m201/common/Cache.c"
+          },
+          {
+            "artifact": "btc010",
+            "file_sha256": "6f0abeb8ae108f9823783a71ef214824e9f6ab72e93990bc70838cd55a433eda",
+            "lines": [
+              58,
+              58
+            ],
+            "path": "bitcoin/src/db.h"
+          }
+        ]
+      },
+      "guard.goto_statement": {
+        "control_authors_with_feature": [
+          "Colin Percival",
+          "Daniel J. Bernstein",
+          "Fabrice Bellard",
+          "Hal Finney",
+          "Julian Seward",
+          "Wei Dai"
+        ],
+        "counts": {
+          "btc010": 0,
+          "e4m201": 43
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "d98b9889a90b8068c5d465551b58d1afe1d10ad7022466cc4b368ee2b5ee6b86",
+            "lines": [
+              225,
+              226
+            ],
+            "path": "e4m201/setup/Setup.c"
+          }
+        ]
+      },
+      "guard.return_statement": {
+        "control_authors_with_feature": [
+          "Adam Back",
+          "Colin Percival",
+          "Daniel J. Bernstein",
+          "Fabrice Bellard",
+          "Hal Finney",
+          "Julian Seward",
+          "Simon Tatham",
+          "Tarek Saidi",
+          "Wei Dai"
+        ],
+        "counts": {
+          "btc010": 222,
+          "e4m201": 48
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "cc626238c940002e6c3f705f63b7abfa2788274a1b902a5ecae92684ffcf9bc9",
+            "lines": [
+              87,
+              88
+            ],
+            "path": "e4m201/common/Dismount.c"
+          },
+          {
+            "artifact": "btc010",
+            "file_sha256": "f74d61273812f0966968f4bdf5e42ff8cc28837f0df463fe09980065e84209eb",
+            "lines": [
+              80,
+              81
+            ],
+            "path": "bitcoin/src/base58.h"
+          }
+        ]
+      },
+      "guard.throw_statement": {
+        "control_authors_with_feature": [
+          "Wei Dai"
+        ],
+        "counts": {
+          "btc010": 18,
+          "e4m201": 0
+        },
+        "examples": [
+          {
+            "artifact": "btc010",
+            "file_sha256": "f74d61273812f0966968f4bdf5e42ff8cc28837f0df463fe09980065e84209eb",
+            "lines": [
+              41,
+              42
+            ],
+            "path": "bitcoin/src/base58.h"
+          }
+        ]
+      },
+      "operator.assignment_expression.&=": {
+        "control_authors_with_feature": [
+          "Daniel J. Bernstein",
+          "Fabrice Bellard",
+          "Simon Tatham",
+          "Wei Dai"
+        ],
+        "counts": {
+          "btc010": 1,
+          "e4m201": 0
+        },
+        "examples": [
+          {
+            "artifact": "btc010",
+            "file_sha256": "347c7526932d42a4d10ae487150b709e2ead737aa4b05f50aa9e2eefeb05a5b5",
+            "lines": [
+              468,
+              468
+            ],
+            "path": "bitcoin/src/script.cpp"
+          }
+        ]
+      },
+      "operator.assignment_expression.<<=": {
+        "control_authors_with_feature": [
+          "Daniel J. Bernstein",
+          "Julian Seward",
+          "Wei Dai"
+        ],
+        "counts": {
+          "btc010": 2,
+          "e4m201": 1
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "35d605fb6baa1425185e24785aa49883aa87bccf6f04f67073b1a4e10dd9a107",
+            "lines": [
+              76,
+              76
+            ],
+            "path": "e4m201/common/Format.c"
+          },
+          {
+            "artifact": "btc010",
+            "file_sha256": "347c7526932d42a4d10ae487150b709e2ead737aa4b05f50aa9e2eefeb05a5b5",
+            "lines": [
+              533,
+              533
+            ],
+            "path": "bitcoin/src/script.cpp"
+          }
+        ]
+      },
+      "operator.assignment_expression.>>=": {
+        "control_authors_with_feature": [],
+        "counts": {
+          "btc010": 4,
+          "e4m201": 0
+        },
+        "examples": [
+          {
+            "artifact": "btc010",
+            "file_sha256": "c89f44185df7ff5d68342e5f533ae1282d5cf1259306d14c1c79315e973e0e1c",
+            "lines": [
+              680,
+              680
+            ],
+            "path": "bitcoin/src/main.cpp"
+          }
+        ]
+      },
+      "operator.assignment_expression.^=": {
+        "control_authors_with_feature": [
+          "Daniel J. Bernstein",
+          "Fabrice Bellard",
+          "Julian Seward"
+        ],
+        "counts": {
+          "btc010": 1,
+          "e4m201": 0
+        },
+        "examples": [
+          {
+            "artifact": "btc010",
+            "file_sha256": "347c7526932d42a4d10ae487150b709e2ead737aa4b05f50aa9e2eefeb05a5b5",
+            "lines": [
+              478,
+              478
+            ],
+            "path": "bitcoin/src/script.cpp"
+          }
+        ]
+      },
+      "operator.assignment_expression.|=": {
+        "control_authors_with_feature": [
+          "Colin Percival",
+          "Daniel J. Bernstein",
+          "Fabrice Bellard",
+          "Julian Seward",
+          "Wei Dai"
+        ],
+        "counts": {
+          "btc010": 7,
+          "e4m201": 0
+        },
+        "examples": [
+          {
+            "artifact": "btc010",
+            "file_sha256": "f134c66c90c9ee054573a4f3199a0231b95c9e7a26e1ee45a73748ff4ac3511e",
+            "lines": [
+              926,
+              926
+            ],
+            "path": "bitcoin/src/main.h"
+          }
+        ]
+      },
+      "operator.binary_expression.!=": {
+        "control_authors_with_feature": [
+          "Adam Back",
+          "Colin Percival",
+          "Daniel J. Bernstein",
+          "Fabrice Bellard",
+          "Hal Finney",
+          "Julian Seward",
+          "Simon Tatham",
+          "Tarek Saidi",
+          "Wei Dai"
+        ],
+        "counts": {
+          "btc010": 110,
+          "e4m201": 119
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "9e9ece5b1793a433b03fd0cf3d40eea89cc01e17f3ada71cc040f18d76c4f914",
+            "lines": [
+              41,
+              41
+            ],
+            "path": "e4m201/common/Cache.c"
+          },
+          {
+            "artifact": "btc010",
+            "file_sha256": "f74d61273812f0966968f4bdf5e42ff8cc28837f0df463fe09980065e84209eb",
+            "lines": [
+              80,
+              80
+            ],
+            "path": "bitcoin/src/base58.h"
+          }
+        ]
+      },
+      "operator.binary_expression.&": {
+        "control_authors_with_feature": [
+          "Colin Percival",
+          "Daniel J. Bernstein",
+          "Fabrice Bellard",
+          "Hal Finney",
+          "Julian Seward",
+          "Simon Tatham",
+          "Wei Dai"
+        ],
+        "counts": {
+          "btc010": 9,
+          "e4m201": 11
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "a048e7d410f0ab5c7ec99eb2633cb25f342096b0ca6689f8375b1e9f1972807f",
+            "lines": [
+              17,
+              17
+            ],
+            "path": "e4m201/common/Combo.c"
+          },
+          {
+            "artifact": "btc010",
+            "file_sha256": "f134c66c90c9ee054573a4f3199a0231b95c9e7a26e1ee45a73748ff4ac3511e",
+            "lines": [
+              909,
+              909
+            ],
+            "path": "bitcoin/src/main.h"
+          }
+        ]
+      },
+      "operator.binary_expression.*": {
+        "control_authors_with_feature": [
+          "Adam Back",
+          "Colin Percival",
+          "Daniel J. Bernstein",
+          "Fabrice Bellard",
+          "Hal Finney",
+          "Julian Seward",
+          "Simon Tatham",
+          "Tarek Saidi",
+          "Wei Dai"
+        ],
+        "counts": {
+          "btc010": 45,
+          "e4m201": 37
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "6881f959f825cb290de4049f93296dc0ff346ec86f24fd7daf89f9ad3dc6c6bb",
+            "lines": [
+              204,
+              204
+            ],
+            "path": "e4m201/common/Dlgcode.c"
+          },
+          {
+            "artifact": "btc010",
+            "file_sha256": "f74d61273812f0966968f4bdf5e42ff8cc28837f0df463fe09980065e84209eb",
+            "lines": [
+              36,
+              36
+            ],
+            "path": "bitcoin/src/base58.h"
+          }
+        ]
+      },
+      "operator.binary_expression.<": {
+        "control_authors_with_feature": [
+          "Adam Back",
+          "Colin Percival",
+          "Daniel J. Bernstein",
+          "Fabrice Bellard",
+          "Hal Finney",
+          "Julian Seward",
+          "Simon Tatham",
+          "Tarek Saidi",
+          "Wei Dai"
+        ],
+        "counts": {
+          "btc010": 138,
+          "e4m201": 37
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "9e9ece5b1793a433b03fd0cf3d40eea89cc01e17f3ada71cc040f18d76c4f914",
+            "lines": [
+              35,
+              35
+            ],
+            "path": "e4m201/common/Cache.c"
+          },
+          {
+            "artifact": "btc010",
+            "file_sha256": "f74d61273812f0966968f4bdf5e42ff8cc28837f0df463fe09980065e84209eb",
+            "lines": [
+              49,
+              49
+            ],
+            "path": "bitcoin/src/base58.h"
+          }
+        ]
+      },
+      "operator.binary_expression.<<": {
+        "control_authors_with_feature": [
+          "Colin Percival",
+          "Daniel J. Bernstein",
+          "Fabrice Bellard",
+          "Hal Finney",
+          "Julian Seward",
+          "Tarek Saidi",
+          "Wei Dai"
+        ],
+        "counts": {
+          "btc010": 42,
+          "e4m201": 3
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "cc626238c940002e6c3f705f63b7abfa2788274a1b902a5ecae92684ffcf9bc9",
+            "lines": [
+              52,
+              52
+            ],
+            "path": "e4m201/common/Dismount.c"
+          },
+          {
+            "artifact": "btc010",
+            "file_sha256": "6f0abeb8ae108f9823783a71ef214824e9f6ab72e93990bc70838cd55a433eda",
+            "lines": [
+              51,
+              51
+            ],
+            "path": "bitcoin/src/db.h"
+          }
+        ]
+      },
+      "operator.binary_expression.<=": {
+        "control_authors_with_feature": [
+          "Adam Back",
+          "Colin Percival",
+          "Daniel J. Bernstein",
+          "Fabrice Bellard",
+          "Hal Finney",
+          "Julian Seward",
+          "Simon Tatham",
+          "Tarek Saidi",
+          "Wei Dai"
+        ],
+        "counts": {
+          "btc010": 26,
+          "e4m201": 7
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "35d605fb6baa1425185e24785aa49883aa87bccf6f04f67073b1a4e10dd9a107",
+            "lines": [
+              79,
+              79
+            ],
+            "path": "e4m201/common/Format.c"
+          },
+          {
+            "artifact": "btc010",
+            "file_sha256": "f74d61273812f0966968f4bdf5e42ff8cc28837f0df463fe09980065e84209eb",
+            "lines": [
+              176,
+              176
+            ],
+            "path": "bitcoin/src/base58.h"
+          }
+        ]
+      },
+      "operator.binary_expression.==": {
+        "control_authors_with_feature": [
+          "Adam Back",
+          "Colin Percival",
+          "Daniel J. Bernstein",
+          "Fabrice Bellard",
+          "Hal Finney",
+          "Julian Seward",
+          "Simon Tatham",
+          "Tarek Saidi",
+          "Wei Dai"
+        ],
+        "counts": {
+          "btc010": 201,
+          "e4m201": 261
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "9e9ece5b1793a433b03fd0cf3d40eea89cc01e17f3ada71cc040f18d76c4f914",
+            "lines": [
+              32,
+              32
+            ],
+            "path": "e4m201/common/Cache.c"
+          },
+          {
+            "artifact": "btc010",
+            "file_sha256": "f74d61273812f0966968f4bdf5e42ff8cc28837f0df463fe09980065e84209eb",
+            "lines": [
+              49,
+              49
+            ],
+            "path": "bitcoin/src/base58.h"
+          }
+        ]
+      },
+      "operator.binary_expression.>": {
+        "control_authors_with_feature": [
+          "Adam Back",
+          "Colin Percival",
+          "Daniel J. Bernstein",
+          "Fabrice Bellard",
+          "Hal Finney",
+          "Julian Seward",
+          "Simon Tatham",
+          "Tarek Saidi",
+          "Wei Dai"
+        ],
+        "counts": {
+          "btc010": 61,
+          "e4m201": 15
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "9e9ece5b1793a433b03fd0cf3d40eea89cc01e17f3ada71cc040f18d76c4f914",
+            "lines": [
+              37,
+              37
+            ],
+            "path": "e4m201/common/Cache.c"
+          },
+          {
+            "artifact": "btc010",
+            "file_sha256": "f74d61273812f0966968f4bdf5e42ff8cc28837f0df463fe09980065e84209eb",
+            "lines": [
+              39,
+              39
+            ],
+            "path": "bitcoin/src/base58.h"
+          }
+        ]
+      },
+      "operator.binary_expression.>=": {
+        "control_authors_with_feature": [
+          "Adam Back",
+          "Colin Percival",
+          "Daniel J. Bernstein",
+          "Fabrice Bellard",
+          "Hal Finney",
+          "Julian Seward",
+          "Simon Tatham",
+          "Tarek Saidi",
+          "Wei Dai"
+        ],
+        "counts": {
+          "btc010": 34,
+          "e4m201": 10
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "6881f959f825cb290de4049f93296dc0ff346ec86f24fd7daf89f9ad3dc6c6bb",
+            "lines": [
+              71,
+              71
+            ],
+            "path": "e4m201/common/Dlgcode.c"
+          },
+          {
+            "artifact": "btc010",
+            "file_sha256": "f74d61273812f0966968f4bdf5e42ff8cc28837f0df463fe09980065e84209eb",
+            "lines": [
+              94,
+              94
+            ],
+            "path": "bitcoin/src/base58.h"
+          }
+        ]
+      },
+      "operator.binary_expression.>>": {
+        "control_authors_with_feature": [
+          "Daniel J. Bernstein",
+          "Fabrice Bellard",
+          "Hal Finney",
+          "Julian Seward",
+          "Wei Dai"
+        ],
+        "counts": {
+          "btc010": 10,
+          "e4m201": 0
+        },
+        "examples": [
+          {
+            "artifact": "btc010",
+            "file_sha256": "6f0abeb8ae108f9823783a71ef214824e9f6ab72e93990bc70838cd55a433eda",
+            "lines": [
+              64,
+              64
+            ],
+            "path": "bitcoin/src/db.h"
+          }
+        ]
+      },
+      "operator.binary_expression.^": {
+        "control_authors_with_feature": [
+          "Daniel J. Bernstein",
+          "Fabrice Bellard",
+          "Simon Tatham"
+        ],
+        "counts": {
+          "btc010": 1,
+          "e4m201": 0
+        },
+        "examples": [
+          {
+            "artifact": "btc010",
+            "file_sha256": "f134c66c90c9ee054573a4f3199a0231b95c9e7a26e1ee45a73748ff4ac3511e",
+            "lines": [
+              895,
+              895
+            ],
+            "path": "bitcoin/src/main.h"
+          }
+        ]
+      },
+      "operator.binary_expression.|": {
+        "control_authors_with_feature": [
+          "Colin Percival",
+          "Fabrice Bellard",
+          "Julian Seward",
+          "Simon Tatham",
+          "Tarek Saidi",
+          "Wei Dai"
+        ],
+        "counts": {
+          "btc010": 18,
+          "e4m201": 20
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "cc626238c940002e6c3f705f63b7abfa2788274a1b902a5ecae92684ffcf9bc9",
+            "lines": [
+              317,
+              317
+            ],
+            "path": "e4m201/common/Dismount.c"
+          },
+          {
+            "artifact": "btc010",
+            "file_sha256": "2b83d2432aa19ba3faceca58c0b610a715747089ec2d6ed580cd915b53c1a5ac",
+            "lines": [
+              71,
+              72
+            ],
+            "path": "bitcoin/src/db.cpp"
+          }
+        ]
+      },
+      "operator.pointer_expression.&": {
+        "control_authors_with_feature": [
+          "Adam Back",
+          "Colin Percival",
+          "Daniel J. Bernstein",
+          "Fabrice Bellard",
+          "Hal Finney",
+          "Julian Seward",
+          "Simon Tatham",
+          "Tarek Saidi",
+          "Wei Dai"
+        ],
+        "counts": {
+          "btc010": 166,
+          "e4m201": 123
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "a048e7d410f0ab5c7ec99eb2633cb25f342096b0ca6689f8375b1e9f1972807f",
+            "lines": [
+              146,
+              146
+            ],
+            "path": "e4m201/common/Combo.c"
+          },
+          {
+            "artifact": "btc010",
+            "file_sha256": "f74d61273812f0966968f4bdf5e42ff8cc28837f0df463fe09980065e84209eb",
+            "lines": [
+              41,
+              41
+            ],
+            "path": "bitcoin/src/base58.h"
+          }
+        ]
+      },
+      "operator.pointer_expression.*": {
+        "control_authors_with_feature": [
+          "Adam Back",
+          "Colin Percival",
+          "Daniel J. Bernstein",
+          "Fabrice Bellard",
+          "Hal Finney",
+          "Julian Seward",
+          "Simon Tatham",
+          "Tarek Saidi",
+          "Wei Dai"
+        ],
+        "counts": {
+          "btc010": 147,
+          "e4m201": 75
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "a048e7d410f0ab5c7ec99eb2633cb25f342096b0ca6689f8375b1e9f1972807f",
+            "lines": [
+              19,
+              19
+            ],
+            "path": "e4m201/common/Combo.c"
+          },
+          {
+            "artifact": "btc010",
+            "file_sha256": "f74d61273812f0966968f4bdf5e42ff8cc28837f0df463fe09980065e84209eb",
+            "lines": [
+              49,
+              49
+            ],
+            "path": "bitcoin/src/base58.h"
+          }
+        ]
+      },
+      "operator.unary_expression.~": {
+        "control_authors_with_feature": [
+          "Colin Percival",
+          "Fabrice Bellard",
+          "Hal Finney",
+          "Simon Tatham"
+        ],
+        "counts": {
+          "btc010": 2,
+          "e4m201": 0
+        },
+        "examples": [
+          {
+            "artifact": "btc010",
+            "file_sha256": "fbaf9b912f7fedd87c8a1f1e232cb04dd567e41007abe900772579cf1e29dcbe",
+            "lines": [
+              739,
+              739
+            ],
+            "path": "bitcoin/src/net.cpp"
+          }
+        ]
+      },
+      "platform.name.WIN32": {
+        "control_authors_with_feature": [
+          "Adam Back"
+        ],
+        "counts": {
+          "btc010": 1,
+          "e4m201": 0
+        },
+        "examples": [
+          {
+            "artifact": "btc010",
+            "file_sha256": "08c445327efc7b127a70897da559114b5eb0ae1576018d5a3ba7b3b998a84365",
+            "lines": [
+              271,
+              271
+            ],
+            "path": "bitcoin/src/util.cpp"
+          }
+        ]
+      },
+      "platform.name._MSC_VER": {
+        "control_authors_with_feature": [
+          "Julian Seward",
+          "Wei Dai"
+        ],
+        "counts": {
+          "btc010": 20,
+          "e4m201": 0
+        },
+        "examples": [
+          {
+            "artifact": "btc010",
+            "file_sha256": "500a513e1bf5503241a800fbd501646886d68334ab5cc29669b3496ea7b49442",
+            "lines": [
+              242,
+              242
+            ],
+            "path": "bitcoin/src/net.h"
+          }
+        ]
+      },
+      "platform.name.__BORLANDC__": {
+        "control_authors_with_feature": [],
+        "counts": {
+          "btc010": 3,
+          "e4m201": 0
+        },
+        "examples": [
+          {
+            "artifact": "btc010",
+            "file_sha256": "797ab9b03e7abaf78a614ec2dde76365f1ef29cdc493fa86addc51cf936c678a",
+            "lines": [
+              8,
+              8
+            ],
+            "path": "bitcoin/src/serialize.h"
+          }
+        ]
+      },
+      "syntax.cast_expression": {
+        "control_authors_with_feature": [
+          "Adam Back",
+          "Colin Percival",
+          "Daniel J. Bernstein",
+          "Fabrice Bellard",
+          "Hal Finney",
+          "Julian Seward",
+          "Simon Tatham",
+          "Tarek Saidi",
+          "Wei Dai"
+        ],
+        "counts": {
+          "btc010": 104,
+          "e4m201": 119
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "a048e7d410f0ab5c7ec99eb2633cb25f342096b0ca6689f8375b1e9f1972807f",
+            "lines": [
+              24,
+              24
+            ],
+            "path": "e4m201/common/Combo.c"
+          },
+          {
+            "artifact": "btc010",
+            "file_sha256": "f74d61273812f0966968f4bdf5e42ff8cc28837f0df463fe09980065e84209eb",
+            "lines": [
+              122,
+              122
+            ],
+            "path": "bitcoin/src/base58.h"
+          }
+        ]
+      },
+      "syntax.catch_clause": {
+        "control_authors_with_feature": [
+          "Wei Dai"
+        ],
+        "counts": {
+          "btc010": 13,
+          "e4m201": 0
+        },
+        "examples": [
+          {
+            "artifact": "btc010",
+            "file_sha256": "500a513e1bf5503241a800fbd501646886d68334ab5cc29669b3496ea7b49442",
+            "lines": [
+              639,
+              643
+            ],
+            "path": "bitcoin/src/net.h"
+          }
+        ]
+      },
+      "syntax.delete_expression": {
+        "control_authors_with_feature": [
+          "Tarek Saidi",
+          "Wei Dai"
+        ],
+        "counts": {
+          "btc010": 5,
+          "e4m201": 0
+        },
+        "examples": [
+          {
+            "artifact": "btc010",
+            "file_sha256": "c89f44185df7ff5d68342e5f533ae1282d5cf1259306d14c1c79315e973e0e1c",
+            "lines": [
+              1248,
+              1248
+            ],
+            "path": "bitcoin/src/main.cpp"
+          }
+        ]
+      },
+      "syntax.goto_statement": {
+        "control_authors_with_feature": [
+          "Colin Percival",
+          "Daniel J. Bernstein",
+          "Fabrice Bellard",
+          "Hal Finney",
+          "Julian Seward",
+          "Wei Dai"
+        ],
+        "counts": {
+          "btc010": 0,
+          "e4m201": 55
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "f61d37d861d01c8f44d158f4e9926e164b4c9569a883acf981d7abe86801ce6d",
+            "lines": [
+              139,
+              139
+            ],
+            "path": "e4m201/common/Password.c"
+          }
+        ]
+      },
+      "syntax.new_expression": {
+        "control_authors_with_feature": [
+          "Tarek Saidi",
+          "Wei Dai"
+        ],
+        "counts": {
+          "btc010": 16,
+          "e4m201": 0
+        },
+        "examples": [
+          {
+            "artifact": "btc010",
+            "file_sha256": "2b83d2432aa19ba3faceca58c0b610a715747089ec2d6ed580cd915b53c1a5ac",
+            "lines": [
+              313,
+              313
+            ],
+            "path": "bitcoin/src/db.cpp"
+          }
+        ]
+      },
+      "syntax.pointer_declarator": {
+        "control_authors_with_feature": [
+          "Adam Back",
+          "Colin Percival",
+          "Daniel J. Bernstein",
+          "Fabrice Bellard",
+          "Hal Finney",
+          "Julian Seward",
+          "Simon Tatham",
+          "Tarek Saidi",
+          "Wei Dai"
+        ],
+        "counts": {
+          "btc010": 63,
+          "e4m201": 21
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "6881f959f825cb290de4049f93296dc0ff346ec86f24fd7daf89f9ad3dc6c6bb",
+            "lines": [
+              194,
+              194
+            ],
+            "path": "e4m201/common/Dlgcode.c"
+          },
+          {
+            "artifact": "btc010",
+            "file_sha256": "f74d61273812f0966968f4bdf5e42ff8cc28837f0df463fe09980065e84209eb",
+            "lines": [
+              49,
+              49
+            ],
+            "path": "bitcoin/src/base58.h"
+          }
+        ]
+      },
+      "syntax.pointer_expression": {
+        "control_authors_with_feature": [
+          "Adam Back",
+          "Colin Percival",
+          "Daniel J. Bernstein",
+          "Fabrice Bellard",
+          "Hal Finney",
+          "Julian Seward",
+          "Simon Tatham",
+          "Tarek Saidi",
+          "Wei Dai"
+        ],
+        "counts": {
+          "btc010": 313,
+          "e4m201": 198
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "a048e7d410f0ab5c7ec99eb2633cb25f342096b0ca6689f8375b1e9f1972807f",
+            "lines": [
+              19,
+              19
+            ],
+            "path": "e4m201/common/Combo.c"
+          },
+          {
+            "artifact": "btc010",
+            "file_sha256": "f74d61273812f0966968f4bdf5e42ff8cc28837f0df463fe09980065e84209eb",
+            "lines": [
+              41,
+              41
+            ],
+            "path": "bitcoin/src/base58.h"
+          }
+        ]
+      },
+      "syntax.return_statement": {
+        "control_authors_with_feature": [
+          "Adam Back",
+          "Colin Percival",
+          "Daniel J. Bernstein",
+          "Fabrice Bellard",
+          "Hal Finney",
+          "Julian Seward",
+          "Simon Tatham",
+          "Tarek Saidi",
+          "Wei Dai"
+        ],
+        "counts": {
+          "btc010": 741,
+          "e4m201": 144
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "9e9ece5b1793a433b03fd0cf3d40eea89cc01e17f3ada71cc040f18d76c4f914",
+            "lines": [
+              74,
+              74
+            ],
+            "path": "e4m201/common/Cache.c"
+          },
+          {
+            "artifact": "btc010",
+            "file_sha256": "f74d61273812f0966968f4bdf5e42ff8cc28837f0df463fe09980065e84209eb",
+            "lines": [
+              54,
+              54
+            ],
+            "path": "bitcoin/src/base58.h"
+          }
+        ]
+      },
+      "syntax.sizeof_expression": {
+        "control_authors_with_feature": [
+          "Adam Back",
+          "Colin Percival",
+          "Daniel J. Bernstein",
+          "Fabrice Bellard",
+          "Hal Finney",
+          "Julian Seward",
+          "Simon Tatham",
+          "Wei Dai"
+        ],
+        "counts": {
+          "btc010": 86,
+          "e4m201": 79
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "9e9ece5b1793a433b03fd0cf3d40eea89cc01e17f3ada71cc040f18d76c4f914",
+            "lines": [
+              80,
+              80
+            ],
+            "path": "e4m201/common/Cache.c"
+          },
+          {
+            "artifact": "btc010",
+            "file_sha256": "f74d61273812f0966968f4bdf5e42ff8cc28837f0df463fe09980065e84209eb",
+            "lines": [
+              173,
+              173
+            ],
+            "path": "bitcoin/src/base58.h"
+          }
+        ]
+      },
+      "syntax.subscript_expression": {
+        "control_authors_with_feature": [
+          "Adam Back",
+          "Colin Percival",
+          "Daniel J. Bernstein",
+          "Fabrice Bellard",
+          "Hal Finney",
+          "Julian Seward",
+          "Simon Tatham",
+          "Tarek Saidi",
+          "Wei Dai"
+        ],
+        "counts": {
+          "btc010": 302,
+          "e4m201": 177
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "9e9ece5b1793a433b03fd0cf3d40eea89cc01e17f3ada71cc040f18d76c4f914",
+            "lines": [
+              37,
+              37
+            ],
+            "path": "e4m201/common/Cache.c"
+          },
+          {
+            "artifact": "btc010",
+            "file_sha256": "f74d61273812f0966968f4bdf5e42ff8cc28837f0df463fe09980065e84209eb",
+            "lines": [
+              45,
+              45
+            ],
+            "path": "bitcoin/src/base58.h"
+          }
+        ]
+      },
+      "syntax.throw_statement": {
+        "control_authors_with_feature": [
+          "Wei Dai"
+        ],
+        "counts": {
+          "btc010": 31,
+          "e4m201": 0
+        },
+        "examples": [
+          {
+            "artifact": "btc010",
+            "file_sha256": "f74d61273812f0966968f4bdf5e42ff8cc28837f0df463fe09980065e84209eb",
+            "lines": [
+              42,
+              42
+            ],
+            "path": "bitcoin/src/base58.h"
+          }
+        ]
+      },
+      "syntax.try_statement": {
+        "control_authors_with_feature": [
+          "Wei Dai"
+        ],
+        "counts": {
+          "btc010": 10,
+          "e4m201": 0
+        },
+        "examples": [
+          {
+            "artifact": "btc010",
+            "file_sha256": "500a513e1bf5503241a800fbd501646886d68334ab5cc29669b3496ea7b49442",
+            "lines": [
+              634,
+              643
+            ],
+            "path": "bitcoin/src/net.h"
+          }
+        ]
+      },
+      "type.explicit_integer_marker": {
+        "control_authors_with_feature": [
+          "Colin Percival",
+          "Daniel J. Bernstein",
+          "Fabrice Bellard",
+          "Hal Finney",
+          "Simon Tatham",
+          "Tarek Saidi",
+          "Wei Dai"
+        ],
+        "counts": {
+          "btc010": 151,
+          "e4m201": 48
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "a048e7d410f0ab5c7ec99eb2633cb25f342096b0ca6689f8375b1e9f1972807f",
+            "lines": [
+              54,
+              54
+            ],
+            "path": "e4m201/common/Combo.c"
+          },
+          {
+            "artifact": "btc010",
+            "file_sha256": "f74d61273812f0966968f4bdf5e42ff8cc28837f0df463fe09980065e84209eb",
+            "lines": [
+              27,
+              27
+            ],
+            "path": "bitcoin/src/base58.h"
+          }
+        ]
+      }
+    },
+    "clone": {},
+    "dependence": {
+      "expression_statement->expression_statement": {
+        "control_authors_with_feature": [
+          "Daniel J. Bernstein",
+          "Fabrice Bellard",
+          "Simon Tatham",
+          "Wei Dai"
+        ],
+        "counts": {
+          "btc010": 3,
+          "e4m201": 1
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "cc626238c940002e6c3f705f63b7abfa2788274a1b902a5ecae92684ffcf9bc9",
+            "lines": [
+              360,
+              361
+            ],
+            "path": "e4m201/common/Dismount.c"
+          },
+          {
+            "artifact": "btc010",
+            "file_sha256": "c89f44185df7ff5d68342e5f533ae1282d5cf1259306d14c1c79315e973e0e1c",
+            "lines": [
+              716,
+              717
+            ],
+            "path": "bitcoin/src/main.cpp"
+          }
+        ]
+      }
+    },
+    "raw": {
+      "comment.block": {
+        "control_authors_with_feature": [
+          "Adam Back",
+          "Colin Percival",
+          "Daniel J. Bernstein",
+          "Fabrice Bellard",
+          "Hal Finney",
+          "Julian Seward",
+          "Simon Tatham",
+          "Tarek Saidi"
+        ],
+        "counts": {
+          "btc010": 14,
+          "e4m201": 175
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "9e9ece5b1793a433b03fd0cf3d40eea89cc01e17f3ada71cc040f18d76c4f914",
+            "lines": [
+              28,
+              28
+            ],
+            "path": "e4m201/common/Cache.c"
+          },
+          {
+            "artifact": "btc010",
+            "file_sha256": "33db8e6b87a6a5427661acf894f006dd112f2c339daaedc454c9aaf4de67cf8a",
+            "lines": [
+              62,
+              62
+            ],
+            "path": "bitcoin/src/ui.h"
+          }
+        ]
+      },
+      "comment.double_space_after_stop": {
+        "control_authors_with_feature": [
+          "Colin Percival",
+          "Fabrice Bellard",
+          "Hal Finney",
+          "Julian Seward"
+        ],
+        "counts": {
+          "btc010": 16,
+          "e4m201": 0
+        },
+        "examples": [
+          {
+            "artifact": "btc010",
+            "file_sha256": "c89f44185df7ff5d68342e5f533ae1282d5cf1259306d14c1c79315e973e0e1c",
+            "lines": [
+              268,
+              268
+            ],
+            "path": "bitcoin/src/main.cpp"
+          }
+        ]
+      },
+      "comment.line": {
+        "control_authors_with_feature": [
+          "Fabrice Bellard",
+          "Hal Finney",
+          "Julian Seward",
+          "Tarek Saidi",
+          "Wei Dai"
+        ],
+        "counts": {
+          "btc010": 1312,
+          "e4m201": 0
+        },
+        "examples": [
+          {
+            "artifact": "btc010",
+            "file_sha256": "f74d61273812f0966968f4bdf5e42ff8cc28837f0df463fe09980065e84209eb",
+            "lines": [
+              6,
+              6
+            ],
+            "path": "bitcoin/src/base58.h"
+          }
+        ]
+      },
+      "comment.period_end": {
+        "control_authors_with_feature": [
+          "Colin Percival",
+          "Daniel J. Bernstein",
+          "Fabrice Bellard",
+          "Hal Finney",
+          "Julian Seward",
+          "Simon Tatham",
+          "Tarek Saidi"
+        ],
+        "counts": {
+          "btc010": 62,
+          "e4m201": 15
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "cc626238c940002e6c3f705f63b7abfa2788274a1b902a5ecae92684ffcf9bc9",
+            "lines": [
+              8,
+              11
+            ],
+            "path": "e4m201/common/Dismount.c"
+          },
+          {
+            "artifact": "btc010",
+            "file_sha256": "f74d61273812f0966968f4bdf5e42ff8cc28837f0df463fe09980065e84209eb",
+            "lines": [
+              9,
+              9
+            ],
+            "path": "bitcoin/src/base58.h"
+          }
+        ]
+      },
+      "comment.word.cancelled": {
+        "control_authors_with_feature": [],
+        "counts": {
+          "btc010": 1,
+          "e4m201": 0
+        },
+        "examples": [
+          {
+            "artifact": "btc010",
+            "file_sha256": "bec80418526c9fe45f3b83c99c0a708363942df271d3f048c18fec6ebff8fa63",
+            "lines": [
+              1447,
+              1447
+            ],
+            "path": "bitcoin/src/ui.cpp"
+          }
+        ]
+      },
+      "comment.word.initialize": {
+        "control_authors_with_feature": [],
+        "counts": {
+          "btc010": 1,
+          "e4m201": 4
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "6881f959f825cb290de4049f93296dc0ff346ec86f24fd7daf89f9ad3dc6c6bb",
+            "lines": [
+              370,
+              371
+            ],
+            "path": "e4m201/common/Dlgcode.c"
+          },
+          {
+            "artifact": "btc010",
+            "file_sha256": "1411b8f3ff7c712ea80f98587e3b8a9cf05b81a1dc8c45021bbf491de6292534",
+            "lines": [
+              97,
+              97
+            ],
+            "path": "bitcoin/src/util.h"
+          }
+        ]
+      },
+      "comment.word.optimise": {
+        "control_authors_with_feature": [],
+        "counts": {
+          "btc010": 1,
+          "e4m201": 0
+        },
+        "examples": [
+          {
+            "artifact": "btc010",
+            "file_sha256": "1411b8f3ff7c712ea80f98587e3b8a9cf05b81a1dc8c45021bbf491de6292534",
+            "lines": [
+              128,
+              128
+            ],
+            "path": "bitcoin/src/util.h"
+          }
+        ]
+      },
+      "comment.word.optimize": {
+        "control_authors_with_feature": [],
+        "counts": {
+          "btc010": 1,
+          "e4m201": 0
+        },
+        "examples": [
+          {
+            "artifact": "btc010",
+            "file_sha256": "c89f44185df7ff5d68342e5f533ae1282d5cf1259306d14c1c79315e973e0e1c",
+            "lines": [
+              1812,
+              1812
+            ],
+            "path": "bitcoin/src/main.cpp"
+          }
+        ]
+      },
+      "comment.word.serialize": {
+        "control_authors_with_feature": [],
+        "counts": {
+          "btc010": 5,
+          "e4m201": 0
+        },
+        "examples": [
+          {
+            "artifact": "btc010",
+            "file_sha256": "347c7526932d42a4d10ae487150b709e2ead737aa4b05f50aa9e2eefeb05a5b5",
+            "lines": [
+              873,
+              873
+            ],
+            "path": "bitcoin/src/script.cpp"
+          }
+        ]
+      },
+      "line.brace_first": {
+        "control_authors_with_feature": [
+          "Adam Back",
+          "Colin Percival",
+          "Daniel J. Bernstein",
+          "Fabrice Bellard",
+          "Hal Finney",
+          "Julian Seward",
+          "Simon Tatham",
+          "Tarek Saidi",
+          "Wei Dai"
+        ],
+        "counts": {
+          "btc010": 1373,
+          "e4m201": 603
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "9e9ece5b1793a433b03fd0cf3d40eea89cc01e17f3ada71cc040f18d76c4f914",
+            "lines": [
+              27,
+              27
+            ],
+            "path": "e4m201/common/Cache.c"
+          },
+          {
+            "artifact": "btc010",
+            "file_sha256": "f74d61273812f0966968f4bdf5e42ff8cc28837f0df463fe09980065e84209eb",
+            "lines": [
+              20,
+              20
+            ],
+            "path": "bitcoin/src/base58.h"
+          }
+        ]
+      },
+      "line.leading_space": {
+        "control_authors_with_feature": [
+          "Adam Back",
+          "Colin Percival",
+          "Daniel J. Bernstein",
+          "Fabrice Bellard",
+          "Hal Finney",
+          "Julian Seward",
+          "Simon Tatham",
+          "Tarek Saidi",
+          "Wei Dai"
+        ],
+        "counts": {
+          "btc010": 10056,
+          "e4m201": 45
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "cc626238c940002e6c3f705f63b7abfa2788274a1b902a5ecae92684ffcf9bc9",
+            "lines": [
+              5,
+              5
+            ],
+            "path": "e4m201/common/Dismount.c"
+          },
+          {
+            "artifact": "btc010",
+            "file_sha256": "f74d61273812f0966968f4bdf5e42ff8cc28837f0df463fe09980065e84209eb",
+            "lines": [
+              21,
+              21
+            ],
+            "path": "bitcoin/src/base58.h"
+          }
+        ]
+      },
+      "line.leading_tab": {
+        "control_authors_with_feature": [
+          "Adam Back",
+          "Colin Percival",
+          "Daniel J. Bernstein",
+          "Fabrice Bellard",
+          "Hal Finney",
+          "Julian Seward",
+          "Simon Tatham",
+          "Tarek Saidi",
+          "Wei Dai"
+        ],
+        "counts": {
+          "btc010": 0,
+          "e4m201": 4418
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "9e9ece5b1793a433b03fd0cf3d40eea89cc01e17f3ada71cc040f18d76c4f914",
+            "lines": [
+              26,
+              26
+            ],
+            "path": "e4m201/common/Cache.c"
+          }
+        ]
+      },
+      "line.nonblank": {
+        "control_authors_with_feature": [
+          "Adam Back",
+          "Colin Percival",
+          "Daniel J. Bernstein",
+          "Fabrice Bellard",
+          "Hal Finney",
+          "Julian Seward",
+          "Simon Tatham",
+          "Tarek Saidi",
+          "Wei Dai"
+        ],
+        "counts": {
+          "btc010": 12246,
+          "e4m201": 5256
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "9e9ece5b1793a433b03fd0cf3d40eea89cc01e17f3ada71cc040f18d76c4f914",
+            "lines": [
+              4,
+              4
+            ],
+            "path": "e4m201/common/Cache.c"
+          },
+          {
+            "artifact": "btc010",
+            "file_sha256": "f74d61273812f0966968f4bdf5e42ff8cc28837f0df463fe09980065e84209eb",
+            "lines": [
+              6,
+              6
+            ],
+            "path": "bitcoin/src/base58.h"
+          }
+        ]
+      },
+      "line.trailing_whitespace": {
+        "control_authors_with_feature": [
+          "Adam Back",
+          "Colin Percival",
+          "Daniel J. Bernstein",
+          "Fabrice Bellard",
+          "Hal Finney",
+          "Julian Seward",
+          "Simon Tatham",
+          "Tarek Saidi"
+        ],
+        "counts": {
+          "btc010": 0,
+          "e4m201": 1
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "2c9d4989aef7179ae33c5e5d4b0a4c395d0b7564a39a1b4b9a0f9b6c634aad82",
+            "lines": [
+              708,
+              708
+            ],
+            "path": "e4m201/volmount/Volmount.c"
+          }
+        ]
+      },
+      "name.contains_underscore": {
+        "control_authors_with_feature": [
+          "Adam Back",
+          "Colin Percival",
+          "Daniel J. Bernstein",
+          "Fabrice Bellard",
+          "Hal Finney",
+          "Julian Seward",
+          "Simon Tatham",
+          "Tarek Saidi",
+          "Wei Dai"
+        ],
+        "counts": {
+          "btc010": 2083,
+          "e4m201": 1475
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "9e9ece5b1793a433b03fd0cf3d40eea89cc01e17f3ada71cc040f18d76c4f914",
+            "lines": [
+              6,
+              6
+            ],
+            "path": "e4m201/common/Cache.c"
+          },
+          {
+            "artifact": "btc010",
+            "file_sha256": "f74d61273812f0966968f4bdf5e42ff8cc28837f0df463fe09980065e84209eb",
+            "lines": [
+              21,
+              21
+            ],
+            "path": "bitcoin/src/base58.h"
+          }
+        ]
+      },
+      "name.lower_camel": {
+        "control_authors_with_feature": [
+          "Colin Percival",
+          "Hal Finney",
+          "Julian Seward",
+          "Simon Tatham",
+          "Tarek Saidi",
+          "Wei Dai"
+        ],
+        "counts": {
+          "btc010": 5654,
+          "e4m201": 3130
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "9e9ece5b1793a433b03fd0cf3d40eea89cc01e17f3ada71cc040f18d76c4f914",
+            "lines": [
+              20,
+              20
+            ],
+            "path": "e4m201/common/Cache.c"
+          },
+          {
+            "artifact": "btc010",
+            "file_sha256": "f74d61273812f0966968f4bdf5e42ff8cc28837f0df463fe09980065e84209eb",
+            "lines": [
+              16,
+              16
+            ],
+            "path": "bitcoin/src/base58.h"
+          }
+        ]
+      },
+      "name.occurrence": {
+        "control_authors_with_feature": [
+          "Adam Back",
+          "Colin Percival",
+          "Daniel J. Bernstein",
+          "Fabrice Bellard",
+          "Hal Finney",
+          "Julian Seward",
+          "Simon Tatham",
+          "Tarek Saidi",
+          "Wei Dai"
+        ],
+        "counts": {
+          "btc010": 21594,
+          "e4m201": 8505
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "9e9ece5b1793a433b03fd0cf3d40eea89cc01e17f3ada71cc040f18d76c4f914",
+            "lines": [
+              6,
+              6
+            ],
+            "path": "e4m201/common/Cache.c"
+          },
+          {
+            "artifact": "btc010",
+            "file_sha256": "f74d61273812f0966968f4bdf5e42ff8cc28837f0df463fe09980065e84209eb",
+            "lines": [
+              16,
+              16
+            ],
+            "path": "bitcoin/src/base58.h"
+          }
+        ]
+      },
+      "name.prefix.b": {
+        "control_authors_with_feature": [
+          "Julian Seward"
+        ],
+        "counts": {
+          "btc010": 3,
+          "e4m201": 336
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "9e9ece5b1793a433b03fd0cf3d40eea89cc01e17f3ada71cc040f18d76c4f914",
+            "lines": [
+              25,
+              25
+            ],
+            "path": "e4m201/common/Cache.c"
+          },
+          {
+            "artifact": "btc010",
+            "file_sha256": "bec80418526c9fe45f3b83c99c0a708363942df271d3f048c18fec6ebff8fa63",
+            "lines": [
+              2574,
+              2574
+            ],
+            "path": "bitcoin/src/ui.cpp"
+          }
+        ]
+      },
+      "name.prefix.cb": {
+        "control_authors_with_feature": [],
+        "counts": {
+          "btc010": 0,
+          "e4m201": 2
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "6881f959f825cb290de4049f93296dc0ff346ec86f24fd7daf89f9ad3dc6c6bb",
+            "lines": [
+              594,
+              594
+            ],
+            "path": "e4m201/common/Dlgcode.c"
+          }
+        ]
+      },
+      "name.prefix.dw": {
+        "control_authors_with_feature": [],
+        "counts": {
+          "btc010": 0,
+          "e4m201": 83
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "cc626238c940002e6c3f705f63b7abfa2788274a1b902a5ecae92684ffcf9bc9",
+            "lines": [
+              33,
+              33
+            ],
+            "path": "e4m201/common/Dismount.c"
+          }
+        ]
+      },
+      "name.prefix.f": {
+        "control_authors_with_feature": [],
+        "counts": {
+          "btc010": 450,
+          "e4m201": 4
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "cc626238c940002e6c3f705f63b7abfa2788274a1b902a5ecae92684ffcf9bc9",
+            "lines": [
+              303,
+              303
+            ],
+            "path": "e4m201/common/Dismount.c"
+          },
+          {
+            "artifact": "btc010",
+            "file_sha256": "2b83d2432aa19ba3faceca58c0b610a715747089ec2d6ed580cd915b53c1a5ac",
+            "lines": [
+              17,
+              17
+            ],
+            "path": "bitcoin/src/db.cpp"
+          }
+        ]
+      },
+      "name.prefix.h": {
+        "control_authors_with_feature": [
+          "Wei Dai"
+        ],
+        "counts": {
+          "btc010": 84,
+          "e4m201": 377
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "a048e7d410f0ab5c7ec99eb2633cb25f342096b0ca6689f8375b1e9f1972807f",
+            "lines": [
+              12,
+              12
+            ],
+            "path": "e4m201/common/Combo.c"
+          },
+          {
+            "artifact": "btc010",
+            "file_sha256": "1713317ea55c88d5a0a61e2b72845d273eb8ca9a409b6a567fd5090eb2d5a2ff",
+            "lines": [
+              47,
+              47
+            ],
+            "path": "bitcoin/src/irc.cpp"
+          }
+        ]
+      },
+      "name.prefix.i": {
+        "control_authors_with_feature": [],
+        "counts": {
+          "btc010": 0,
+          "e4m201": 4
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "2c9d4989aef7179ae33c5e5d4b0a4c395d0b7564a39a1b4b9a0f9b6c634aad82",
+            "lines": [
+              268,
+              268
+            ],
+            "path": "e4m201/volmount/Volmount.c"
+          }
+        ]
+      },
+      "name.prefix.lp": {
+        "control_authors_with_feature": [],
+        "counts": {
+          "btc010": 0,
+          "e4m201": 18
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "6881f959f825cb290de4049f93296dc0ff346ec86f24fd7daf89f9ad3dc6c6bb",
+            "lines": [
+              213,
+              213
+            ],
+            "path": "e4m201/common/Dlgcode.c"
+          }
+        ]
+      },
+      "name.prefix.map": {
+        "control_authors_with_feature": [
+          "Julian Seward"
+        ],
+        "counts": {
+          "btc010": 397,
+          "e4m201": 0
+        },
+        "examples": [
+          {
+            "artifact": "btc010",
+            "file_sha256": "2b83d2432aa19ba3faceca58c0b610a715747089ec2d6ed580cd915b53c1a5ac",
+            "lines": [
+              19,
+              19
+            ],
+            "path": "bitcoin/src/db.cpp"
+          }
+        ]
+      },
+      "name.prefix.n": {
+        "control_authors_with_feature": [
+          "Julian Seward"
+        ],
+        "counts": {
+          "btc010": 1729,
+          "e4m201": 519
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "9e9ece5b1793a433b03fd0cf3d40eea89cc01e17f3ada71cc040f18d76c4f914",
+            "lines": [
+              21,
+              21
+            ],
+            "path": "e4m201/common/Cache.c"
+          },
+          {
+            "artifact": "btc010",
+            "file_sha256": "f74d61273812f0966968f4bdf5e42ff8cc28837f0df463fe09980065e84209eb",
+            "lines": [
+              98,
+              98
+            ],
+            "path": "bitcoin/src/base58.h"
+          }
+        ]
+      },
+      "name.prefix.p": {
+        "control_authors_with_feature": [
+          "Tarek Saidi",
+          "Wei Dai"
+        ],
+        "counts": {
+          "btc010": 3,
+          "e4m201": 0
+        },
+        "examples": [
+          {
+            "artifact": "btc010",
+            "file_sha256": "fbaf9b912f7fedd87c8a1f1e232cb04dd567e41007abe900772579cf1e29dcbe",
+            "lines": [
+              903,
+              903
+            ],
+            "path": "bitcoin/src/net.cpp"
+          }
+        ]
+      },
+      "name.prefix.psz": {
+        "control_authors_with_feature": [],
+        "counts": {
+          "btc010": 147,
+          "e4m201": 2
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "2c9d4989aef7179ae33c5e5d4b0a4c395d0b7564a39a1b4b9a0f9b6c634aad82",
+            "lines": [
+              284,
+              284
+            ],
+            "path": "e4m201/volmount/Volmount.c"
+          },
+          {
+            "artifact": "btc010",
+            "file_sha256": "f74d61273812f0966968f4bdf5e42ff8cc28837f0df463fe09980065e84209eb",
+            "lines": [
+              16,
+              16
+            ],
+            "path": "bitcoin/src/base58.h"
+          }
+        ]
+      },
+      "name.prefix.str": {
+        "control_authors_with_feature": [],
+        "counts": {
+          "btc010": 468,
+          "e4m201": 0
+        },
+        "examples": [
+          {
+            "artifact": "btc010",
+            "file_sha256": "2b83d2432aa19ba3faceca58c0b610a715747089ec2d6ed580cd915b53c1a5ac",
+            "lines": [
+              59,
+              59
+            ],
+            "path": "bitcoin/src/db.cpp"
+          }
+        ]
+      },
+      "name.prefix.sz": {
+        "control_authors_with_feature": [],
+        "counts": {
+          "btc010": 0,
+          "e4m201": 520
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "9e9ece5b1793a433b03fd0cf3d40eea89cc01e17f3ada71cc040f18d76c4f914",
+            "lines": [
+              20,
+              20
+            ],
+            "path": "e4m201/common/Cache.c"
+          }
+        ]
+      },
+      "name.prefix.u": {
+        "control_authors_with_feature": [
+          "Julian Seward"
+        ],
+        "counts": {
+          "btc010": 0,
+          "e4m201": 16
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "6881f959f825cb290de4049f93296dc0ff346ec86f24fd7daf89f9ad3dc6c6bb",
+            "lines": [
+              471,
+              471
+            ],
+            "path": "e4m201/common/Dlgcode.c"
+          }
+        ]
+      },
+      "name.prefix.v": {
+        "control_authors_with_feature": [],
+        "counts": {
+          "btc010": 529,
+          "e4m201": 0
+        },
+        "examples": [
+          {
+            "artifact": "btc010",
+            "file_sha256": "2b83d2432aa19ba3faceca58c0b610a715747089ec2d6ed580cd915b53c1a5ac",
+            "lines": [
+              118,
+              118
+            ],
+            "path": "bitcoin/src/db.cpp"
+          }
+        ]
+      },
+      "name.upper_camel": {
+        "control_authors_with_feature": [
+          "Colin Percival",
+          "Fabrice Bellard",
+          "Hal Finney",
+          "Julian Seward",
+          "Tarek Saidi",
+          "Wei Dai"
+        ],
+        "counts": {
+          "btc010": 4187,
+          "e4m201": 1356
+        },
+        "examples": [
+          {
+            "artifact": "e4m201",
+            "file_sha256": "9e9ece5b1793a433b03fd0cf3d40eea89cc01e17f3ada71cc040f18d76c4f914",
+            "lines": [
+              25,
+              25
+            ],
+            "path": "e4m201/common/Cache.c"
+          },
+          {
+            "artifact": "btc010",
+            "file_sha256": "f74d61273812f0966968f4bdf5e42ff8cc28837f0df463fe09980065e84209eb",
+            "lines": [
+              19,
+              19
+            ],
+            "path": "bitcoin/src/base58.h"
+          }
+        ]
+      }
+    }
+  },
+  "projects": {
+    "bsdiff": {
+      "behavior": {
+        "call.heap_allocate": 8,
+        "call.heap_release": 8,
+        "call.memory_copy": 1,
+        "call.stream_io": 7,
+        "guard.return_statement": 1,
+        "operator.assignment_expression.|=": 1,
+        "operator.binary_expression.!=": 29,
+        "operator.binary_expression.&": 2,
+        "operator.binary_expression.*": 13,
+        "operator.binary_expression.<": 31,
+        "operator.binary_expression.<=": 1,
+        "operator.binary_expression.==": 36,
+        "operator.binary_expression.>": 8,
+        "operator.binary_expression.>=": 3,
+        "operator.binary_expression.|": 2,
+        "operator.pointer_expression.&": 21,
+        "operator.pointer_expression.*": 2,
+        "syntax.cast_expression": 3,
+        "syntax.pointer_declarator": 17,
+        "syntax.pointer_expression": 23,
+        "syntax.return_statement": 8,
+        "syntax.sizeof_expression": 2,
+        "syntax.subscript_expression": 94
+      },
+      "coverage": {
+        "body_bytes": 10702,
+        "bytes": 16103,
+        "eligible_bytes": 11607,
+        "error_nodes": 0,
+        "flow_functions": 6,
+        "function_candidates": 6,
+        "functions": 6,
+        "lines": 608,
+        "missing_nodes": 0,
+        "skipped_directive_functions": 0,
+        "skipped_nested_functions": 0,
+        "skipped_overlap_functions": 0,
+        "skipped_recovered_or_unmodeled_functions": 0
+      },
+      "dependence": {},
+      "distinct_whole_body_shapes": 6,
+      "files": 2,
+      "raw": {
+        "comment.block": 28,
+        "comment.period_end": 1,
+        "line.brace_first": 6,
+        "line.leading_tab": 345,
+        "line.nonblank": 385,
+        "line.trailing_whitespace": 1,
+        "name.contains_underscore": 95,
+        "name.occurrence": 956,
+        "name.upper_camel": 12
+      }
+    },
+    "btc-nov08": {
+      "behavior": {
+        "call.assert": 2,
+        "call.byte_order": 6,
+        "call.memory_copy": 6,
+        "call.wipe": 1,
+        "guard.return_statement": 64,
+        "guard.throw_statement": 4,
+        "operator.assignment_expression.>>=": 2,
+        "operator.assignment_expression.|=": 4,
+        "operator.binary_expression.!=": 33,
+        "operator.binary_expression.&": 1,
+        "operator.binary_expression.*": 4,
+        "operator.binary_expression.<": 37,
+        "operator.binary_expression.<<": 24,
+        "operator.binary_expression.<=": 3,
+        "operator.binary_expression.==": 70,
+        "operator.binary_expression.>": 12,
+        "operator.binary_expression.>=": 4,
+        "operator.binary_expression.>>": 5,
+        "operator.binary_expression.^": 1,
+        "operator.binary_expression.|": 1,
+        "operator.pointer_expression.&": 21,
+        "operator.pointer_expression.*": 31,
+        "operator.unary_expression.~": 1,
+        "syntax.cast_expression": 8,
+        "syntax.catch_clause": 5,
+        "syntax.delete_expression": 5,
+        "syntax.new_expression": 2,
+        "syntax.pointer_declarator": 15,
+        "syntax.pointer_expression": 52,
+        "syntax.return_statement": 169,
+        "syntax.sizeof_expression": 14,
+        "syntax.subscript_expression": 55,
+        "syntax.throw_statement": 10,
+        "syntax.try_statement": 5,
+        "type.explicit_integer_marker": 16
+      },
+      "coverage": {
+        "body_bytes": 45314,
+        "bytes": 141996,
+        "eligible_bytes": 136125,
+        "error_nodes": 142,
+        "flow_functions": 159,
+        "function_candidates": 248,
+        "functions": 169,
+        "lines": 5005,
+        "missing_nodes": 51,
+        "skipped_directive_functions": 0,
+        "skipped_nested_functions": 14,
+        "skipped_overlap_functions": 0,
+        "skipped_recovered_or_unmodeled_functions": 65
+      },
+      "dependence": {},
+      "distinct_whole_body_shapes": 135,
+      "files": 4,
+      "raw": {
+        "comment.double_space_after_stop": 11,
+        "comment.line": 433,
+        "comment.period_end": 20,
+        "line.brace_first": 482,
+        "line.leading_space": 3434,
+        "line.nonblank": 3919,
+        "name.contains_underscore": 411,
+        "name.lower_camel": 1997,
+        "name.occurrence": 6571,
+        "name.prefix.f": 155,
+        "name.prefix.h": 41,
+        "name.prefix.map": 188,
+        "name.prefix.n": 673,
+        "name.prefix.p": 3,
+        "name.prefix.psz": 36,
+        "name.prefix.str": 48,
+        "name.prefix.v": 259,
+        "name.upper_camel": 1253
+      }
+    },
+    "btc010": {
+      "behavior": {
+        "call.assert": 17,
+        "call.byte_order": 7,
+        "call.heap_release": 3,
+        "call.memory_copy": 20,
+        "call.rng": 7,
+        "call.serialize_name": 28,
+        "call.stream_io": 15,
+        "call.wipe": 14,
+        "guard.return_statement": 222,
+        "guard.throw_statement": 18,
+        "operator.assignment_expression.&=": 1,
+        "operator.assignment_expression.<<=": 2,
+        "operator.assignment_expression.>>=": 4,
+        "operator.assignment_expression.^=": 1,
+        "operator.assignment_expression.|=": 7,
+        "operator.binary_expression.!=": 110,
+        "operator.binary_expression.&": 9,
+        "operator.binary_expression.*": 45,
+        "operator.binary_expression.<": 138,
+        "operator.binary_expression.<<": 42,
+        "operator.binary_expression.<=": 26,
+        "operator.binary_expression.==": 201,
+        "operator.binary_expression.>": 61,
+        "operator.binary_expression.>=": 34,
+        "operator.binary_expression.>>": 10,
+        "operator.binary_expression.^": 1,
+        "operator.binary_expression.|": 18,
+        "operator.pointer_expression.&": 166,
+        "operator.pointer_expression.*": 147,
+        "operator.unary_expression.~": 2,
+        "platform.name.WIN32": 1,
+        "platform.name._MSC_VER": 20,
+        "platform.name.__BORLANDC__": 3,
+        "syntax.cast_expression": 104,
+        "syntax.catch_clause": 13,
+        "syntax.delete_expression": 5,
+        "syntax.new_expression": 16,
+        "syntax.pointer_declarator": 63,
+        "syntax.pointer_expression": 313,
+        "syntax.return_statement": 741,
+        "syntax.sizeof_expression": 86,
+        "syntax.subscript_expression": 302,
+        "syntax.throw_statement": 31,
+        "syntax.try_statement": 10,
+        "type.explicit_integer_marker": 151
+      },
+      "coverage": {
+        "body_bytes": 194314,
+        "bytes": 441887,
+        "eligible_bytes": 435391,
+        "error_nodes": 223,
+        "flow_functions": 689,
+        "function_candidates": 892,
+        "functions": 717,
+        "lines": 15081,
+        "missing_nodes": 110,
+        "skipped_directive_functions": 4,
+        "skipped_nested_functions": 34,
+        "skipped_overlap_functions": 0,
+        "skipped_recovered_or_unmodeled_functions": 137
+      },
+      "dependence": {
+        "declaration->declaration": 2,
+        "declaration->expression_statement": 3,
+        "expression_statement->expression_statement": 3,
+        "expression_statement->return_statement": 4
+      },
+      "distinct_whole_body_shapes": 472,
+      "files": 17,
+      "raw": {
+        "comment.block": 14,
+        "comment.double_space_after_stop": 16,
+        "comment.line": 1312,
+        "comment.period_end": 62,
+        "comment.word.cancelled": 1,
+        "comment.word.initialize": 1,
+        "comment.word.optimise": 1,
+        "comment.word.optimize": 1,
+        "comment.word.serialize": 5,
+        "line.brace_first": 1373,
+        "line.leading_space": 10056,
+        "line.nonblank": 12246,
+        "name.contains_underscore": 2083,
+        "name.lower_camel": 5654,
+        "name.occurrence": 21594,
+        "name.prefix.b": 3,
+        "name.prefix.f": 450,
+        "name.prefix.h": 84,
+        "name.prefix.map": 397,
+        "name.prefix.n": 1729,
+        "name.prefix.p": 3,
+        "name.prefix.psz": 147,
+        "name.prefix.str": 468,
+        "name.prefix.v": 529,
+        "name.upper_camel": 4187
+      }
+    },
+    "btc013": {
+      "behavior": {
+        "call.assert": 5,
+        "call.heap_release": 3,
+        "call.memory_copy": 7,
+        "call.rng": 3,
+        "call.stream_io": 2,
+        "call.wipe": 8,
+        "guard.return_statement": 140,
+        "guard.throw_statement": 6,
+        "operator.assignment_expression.&=": 1,
+        "operator.assignment_expression.<<=": 2,
+        "operator.assignment_expression.>>=": 3,
+        "operator.assignment_expression.^=": 1,
+        "operator.assignment_expression.|=": 4,
+        "operator.binary_expression.!=": 56,
+        "operator.binary_expression.&": 5,
+        "operator.binary_expression.*": 14,
+        "operator.binary_expression.<": 96,
+        "operator.binary_expression.<<": 22,
+        "operator.binary_expression.<=": 16,
+        "operator.binary_expression.==": 126,
+        "operator.binary_expression.>": 38,
+        "operator.binary_expression.>=": 20,
+        "operator.binary_expression.>>": 8,
+        "operator.binary_expression.^": 1,
+        "operator.binary_expression.|": 4,
+        "operator.pointer_expression.&": 120,
+        "operator.pointer_expression.*": 82,
+        "operator.unary_expression.~": 1,
+        "platform.name._MSC_VER": 10,
+        "platform.name.__BORLANDC__": 2,
+        "syntax.cast_expression": 75,
+        "syntax.catch_clause": 8,
+        "syntax.delete_expression": 1,
+        "syntax.new_expression": 14,
+        "syntax.pointer_declarator": 41,
+        "syntax.pointer_expression": 202,
+        "syntax.return_statement": 456,
+        "syntax.sizeof_expression": 25,
+        "syntax.subscript_expression": 225,
+        "syntax.throw_statement": 12,
+        "syntax.try_statement": 5,
+        "type.explicit_integer_marker": 71
+      },
+      "coverage": {
+        "body_bytes": 121281,
+        "bytes": 222166,
+        "eligible_bytes": 220465,
+        "error_nodes": 98,
+        "flow_functions": 393,
+        "function_candidates": 470,
+        "functions": 402,
+        "lines": 7735,
+        "missing_nodes": 42,
+        "skipped_directive_functions": 2,
+        "skipped_nested_functions": 14,
+        "skipped_overlap_functions": 0,
+        "skipped_recovered_or_unmodeled_functions": 52
+      },
+      "dependence": {
+        "declaration->expression_statement": 1,
+        "expression_statement->expression_statement": 1,
+        "expression_statement->return_statement": 2
+      },
+      "distinct_whole_body_shapes": 275,
+      "files": 9,
+      "raw": {
+        "comment.double_space_after_stop": 11,
+        "comment.line": 631,
+        "comment.period_end": 31,
+        "comment.word.cancelled": 1,
+        "comment.word.initialize": 1,
+        "comment.word.optimise": 1,
+        "comment.word.serialize": 1,
+        "line.brace_first": 692,
+        "line.leading_space": 5224,
+        "line.nonblank": 6357,
+        "name.contains_underscore": 1304,
+        "name.lower_camel": 2736,
+        "name.occurrence": 10834,
+        "name.prefix.b": 3,
+        "name.prefix.f": 243,
+        "name.prefix.map": 192,
+        "name.prefix.n": 749,
+        "name.prefix.psz": 44,
+        "name.prefix.str": 313,
+        "name.prefix.v": 220,
+        "name.upper_camel": 2207
+      }
+    },
+    "bzip2": {
+      "behavior": {
+        "call.heap_allocate": 3,
+        "call.heap_release": 1,
+        "call.stream_io": 4,
+        "guard.goto_statement": 33,
+        "guard.return_statement": 11,
+        "operator.assignment_expression.<<=": 2,
+        "operator.assignment_expression.^=": 1,
+        "operator.assignment_expression.|=": 1,
+        "operator.binary_expression.!=": 51,
+        "operator.binary_expression.&": 24,
+        "operator.binary_expression.*": 4,
+        "operator.binary_expression.<": 23,
+        "operator.binary_expression.<<": 8,
+        "operator.binary_expression.<=": 5,
+        "operator.binary_expression.==": 85,
+        "operator.binary_expression.>": 22,
+        "operator.binary_expression.>=": 23,
+        "operator.binary_expression.>>": 18,
+        "operator.binary_expression.|": 7,
+        "operator.pointer_expression.&": 43,
+        "operator.pointer_expression.*": 7,
+        "platform.name._MSC_VER": 1,
+        "platform.name._WIN32": 2,
+        "platform.name.__GNUC__": 2,
+        "syntax.cast_expression": 26,
+        "syntax.goto_statement": 34,
+        "syntax.pointer_declarator": 31,
+        "syntax.pointer_expression": 50,
+        "syntax.return_statement": 68,
+        "syntax.sizeof_expression": 10,
+        "syntax.subscript_expression": 96
+      },
+      "coverage": {
+        "body_bytes": 48312,
+        "bytes": 114071,
+        "eligible_bytes": 110451,
+        "error_nodes": 10,
+        "flow_functions": 59,
+        "function_candidates": 69,
+        "functions": 59,
+        "lines": 3846,
+        "missing_nodes": 3,
+        "skipped_directive_functions": 7,
+        "skipped_nested_functions": 0,
+        "skipped_overlap_functions": 0,
+        "skipped_recovered_or_unmodeled_functions": 3
+      },
+      "dependence": {},
+      "distinct_whole_body_shapes": 57,
+      "files": 4,
+      "raw": {
+        "comment.block": 232,
+        "comment.double_space_after_stop": 16,
+        "comment.period_end": 19,
+        "comment.word.initialise": 2,
+        "line.brace_first": 79,
+        "line.leading_space": 2561,
+        "line.leading_tab": 39,
+        "line.nonblank": 3209,
+        "line.trailing_whitespace": 178,
+        "name.contains_underscore": 833,
+        "name.lower_camel": 1399,
+        "name.occurrence": 5352,
+        "name.prefix.b": 17,
+        "name.prefix.map": 2,
+        "name.prefix.n": 124,
+        "name.prefix.u": 17,
+        "name.upper_camel": 471
+      }
+    },
+    "cryptopp": {
+      "behavior": {
+        "call.assert": 25,
+        "call.memory_copy": 12,
+        "call.stream_io": 4,
+        "call.win32": 11,
+        "call.wipe": 8,
+        "guard.goto_statement": 8,
+        "guard.return_statement": 28,
+        "guard.throw_statement": 27,
+        "operator.assignment_expression.&=": 1,
+        "operator.assignment_expression.<<=": 1,
+        "operator.assignment_expression.|=": 4,
+        "operator.binary_expression.!=": 22,
+        "operator.binary_expression.&": 18,
+        "operator.binary_expression.*": 5,
+        "operator.binary_expression.<": 34,
+        "operator.binary_expression.<<": 3,
+        "operator.binary_expression.<=": 6,
+        "operator.binary_expression.==": 57,
+        "operator.binary_expression.>": 37,
+        "operator.binary_expression.>=": 16,
+        "operator.binary_expression.>>": 2,
+        "operator.binary_expression.|": 3,
+        "operator.pointer_expression.&": 17,
+        "operator.pointer_expression.*": 27,
+        "platform.name._MSC_VER": 2,
+        "syntax.cast_expression": 33,
+        "syntax.catch_clause": 2,
+        "syntax.delete_expression": 3,
+        "syntax.goto_statement": 9,
+        "syntax.new_expression": 11,
+        "syntax.pointer_declarator": 22,
+        "syntax.pointer_expression": 44,
+        "syntax.return_statement": 136,
+        "syntax.sizeof_expression": 2,
+        "syntax.subscript_expression": 40,
+        "syntax.throw_statement": 31,
+        "syntax.try_statement": 2,
+        "type.explicit_integer_marker": 16
+      },
+      "coverage": {
+        "body_bytes": 43308,
+        "bytes": 62822,
+        "eligible_bytes": 62822,
+        "error_nodes": 2,
+        "flow_functions": 148,
+        "function_candidates": 176,
+        "functions": 174,
+        "lines": 2532,
+        "missing_nodes": 15,
+        "skipped_directive_functions": 2,
+        "skipped_nested_functions": 0,
+        "skipped_overlap_functions": 0,
+        "skipped_recovered_or_unmodeled_functions": 0
+      },
+      "dependence": {
+        "expression_statement->expression_statement": 1
+      },
+      "distinct_whole_body_shapes": 160,
+      "files": 8,
+      "raw": {
+        "comment.line": 32,
+        "line.brace_first": 313,
+        "line.leading_space": 1,
+        "line.leading_tab": 1564,
+        "line.nonblank": 2148,
+        "name.contains_underscore": 1032,
+        "name.lower_camel": 455,
+        "name.occurrence": 4205,
+        "name.prefix.h": 2,
+        "name.prefix.p": 10,
+        "name.upper_camel": 950
+      }
+    },
+    "djbdns": {
+      "behavior": {
+        "call.stream_io": 3,
+        "guard.goto_statement": 102,
+        "guard.return_statement": 53,
+        "operator.assignment_expression.&=": 1,
+        "operator.assignment_expression.<<=": 6,
+        "operator.assignment_expression.^=": 1,
+        "operator.assignment_expression.|=": 1,
+        "operator.binary_expression.!=": 7,
+        "operator.binary_expression.&": 6,
+        "operator.binary_expression.*": 3,
+        "operator.binary_expression.<": 57,
+        "operator.binary_expression.<<": 1,
+        "operator.binary_expression.<=": 9,
+        "operator.binary_expression.==": 52,
+        "operator.binary_expression.>": 35,
+        "operator.binary_expression.>=": 16,
+        "operator.binary_expression.>>": 2,
+        "operator.binary_expression.^": 5,
+        "operator.pointer_expression.&": 223,
+        "operator.pointer_expression.*": 6,
+        "syntax.cast_expression": 6,
+        "syntax.goto_statement": 113,
+        "syntax.pointer_declarator": 12,
+        "syntax.pointer_expression": 229,
+        "syntax.return_statement": 101,
+        "syntax.sizeof_expression": 7,
+        "syntax.subscript_expression": 293,
+        "type.explicit_integer_marker": 46
+      },
+      "coverage": {
+        "body_bytes": 41752,
+        "bytes": 48175,
+        "eligible_bytes": 48175,
+        "error_nodes": 0,
+        "flow_functions": 48,
+        "function_candidates": 48,
+        "functions": 48,
+        "lines": 1961,
+        "missing_nodes": 0,
+        "skipped_directive_functions": 0,
+        "skipped_nested_functions": 0,
+        "skipped_overlap_functions": 0,
+        "skipped_recovered_or_unmodeled_functions": 0
+      },
+      "dependence": {
+        "expression_statement->expression_statement": 2,
+        "expression_statement->return_statement": 1
+      },
+      "distinct_whole_body_shapes": 48,
+      "files": 4,
+      "raw": {
+        "comment.block": 22,
+        "comment.period_end": 1,
+        "line.brace_first": 48,
+        "line.leading_space": 1110,
+        "line.leading_tab": 278,
+        "line.nonblank": 1681,
+        "name.contains_underscore": 761,
+        "name.occurrence": 4052
+      }
+    },
+    "e4m200": {
+      "behavior": {
+        "call.heap_allocate": 3,
+        "call.heap_release": 13,
+        "call.memory_copy": 6,
+        "call.stream_io": 3,
+        "call.win32": 127,
+        "call.wipe": 6,
+        "guard.goto_statement": 10,
+        "guard.return_statement": 20,
+        "operator.binary_expression.!=": 50,
+        "operator.binary_expression.&": 3,
+        "operator.binary_expression.*": 42,
+        "operator.binary_expression.<": 23,
+        "operator.binary_expression.<<": 2,
+        "operator.binary_expression.<=": 5,
+        "operator.binary_expression.==": 135,
+        "operator.binary_expression.>": 7,
+        "operator.binary_expression.>=": 8,
+        "operator.binary_expression.|": 14,
+        "operator.pointer_expression.&": 53,
+        "operator.pointer_expression.*": 32,
+        "syntax.cast_expression": 55,
+        "syntax.goto_statement": 15,
+        "syntax.pointer_declarator": 11,
+        "syntax.pointer_expression": 85,
+        "syntax.return_statement": 70,
+        "syntax.sizeof_expression": 41,
+        "syntax.subscript_expression": 105,
+        "type.explicit_integer_marker": 20
+      },
+      "coverage": {
+        "body_bytes": 51481,
+        "bytes": 98915,
+        "eligible_bytes": 98175,
+        "error_nodes": 12,
+        "flow_functions": 73,
+        "function_candidates": 87,
+        "functions": 73,
+        "lines": 3941,
+        "missing_nodes": 0,
+        "skipped_directive_functions": 2,
+        "skipped_nested_functions": 0,
+        "skipped_overlap_functions": 0,
+        "skipped_recovered_or_unmodeled_functions": 12
+      },
+      "dependence": {},
+      "distinct_whole_body_shapes": 68,
+      "files": 5,
+      "raw": {
+        "comment.block": 118,
+        "comment.period_end": 6,
+        "comment.word.initialize": 3,
+        "line.brace_first": 374,
+        "line.leading_space": 1401,
+        "line.leading_tab": 1333,
+        "line.nonblank": 3220,
+        "name.contains_underscore": 980,
+        "name.lower_camel": 2049,
+        "name.occurrence": 5513,
+        "name.prefix.b": 146,
+        "name.prefix.cb": 2,
+        "name.prefix.dw": 36,
+        "name.prefix.h": 268,
+        "name.prefix.i": 4,
+        "name.prefix.lp": 4,
+        "name.prefix.n": 365,
+        "name.prefix.psz": 4,
+        "name.prefix.sz": 274,
+        "name.prefix.u": 13,
+        "name.upper_camel": 973
+      }
+    },
+    "e4m201": {
+      "behavior": {
+        "call.heap_allocate": 3,
+        "call.heap_release": 14,
+        "call.memory_copy": 11,
+        "call.stream_io": 5,
+        "call.win32": 220,
+        "call.wipe": 11,
+        "guard.goto_statement": 43,
+        "guard.return_statement": 48,
+        "operator.assignment_expression.<<=": 1,
+        "operator.binary_expression.!=": 119,
+        "operator.binary_expression.&": 11,
+        "operator.binary_expression.*": 37,
+        "operator.binary_expression.<": 37,
+        "operator.binary_expression.<<": 3,
+        "operator.binary_expression.<=": 7,
+        "operator.binary_expression.==": 261,
+        "operator.binary_expression.>": 15,
+        "operator.binary_expression.>=": 10,
+        "operator.binary_expression.|": 20,
+        "operator.pointer_expression.&": 123,
+        "operator.pointer_expression.*": 75,
+        "syntax.cast_expression": 119,
+        "syntax.goto_statement": 55,
+        "syntax.pointer_declarator": 21,
+        "syntax.pointer_expression": 198,
+        "syntax.return_statement": 144,
+        "syntax.sizeof_expression": 79,
+        "syntax.subscript_expression": 177,
+        "type.explicit_integer_marker": 48
+      },
+      "coverage": {
+        "body_bytes": 85420,
+        "bytes": 151120,
+        "eligible_bytes": 149196,
+        "error_nodes": 16,
+        "flow_functions": 114,
+        "function_candidates": 135,
+        "functions": 114,
+        "lines": 6503,
+        "missing_nodes": 1,
+        "skipped_directive_functions": 4,
+        "skipped_nested_functions": 0,
+        "skipped_overlap_functions": 0,
+        "skipped_recovered_or_unmodeled_functions": 17
+      },
+      "dependence": {
+        "expression_statement->expression_statement": 1
+      },
+      "distinct_whole_body_shapes": 105,
+      "files": 13,
+      "raw": {
+        "comment.block": 175,
+        "comment.period_end": 15,
+        "comment.word.initialize": 4,
+        "line.brace_first": 603,
+        "line.leading_space": 45,
+        "line.leading_tab": 4418,
+        "line.nonblank": 5256,
+        "line.trailing_whitespace": 1,
+        "name.contains_underscore": 1475,
+        "name.lower_camel": 3130,
+        "name.occurrence": 8505,
+        "name.prefix.b": 336,
+        "name.prefix.cb": 2,
+        "name.prefix.dw": 83,
+        "name.prefix.f": 4,
+        "name.prefix.h": 377,
+        "name.prefix.i": 4,
+        "name.prefix.lp": 18,
+        "name.prefix.n": 519,
+        "name.prefix.psz": 2,
+        "name.prefix.sz": 520,
+        "name.prefix.u": 16,
+        "name.upper_camel": 1356
+      }
+    },
+    "hashcash": {
+      "behavior": {
+        "call.heap_allocate": 4,
+        "call.memory_copy": 1,
+        "guard.return_statement": 12,
+        "operator.binary_expression.!=": 7,
+        "operator.binary_expression.*": 5,
+        "operator.binary_expression.<": 7,
+        "operator.binary_expression.<=": 1,
+        "operator.binary_expression.==": 22,
+        "operator.binary_expression.>": 17,
+        "operator.binary_expression.>=": 2,
+        "operator.pointer_expression.&": 10,
+        "operator.pointer_expression.*": 27,
+        "platform.name.WIN32": 2,
+        "syntax.cast_expression": 4,
+        "syntax.pointer_declarator": 10,
+        "syntax.pointer_expression": 37,
+        "syntax.return_statement": 30,
+        "syntax.sizeof_expression": 2,
+        "syntax.subscript_expression": 40
+      },
+      "coverage": {
+        "body_bytes": 13643,
+        "bytes": 43797,
+        "eligible_bytes": 43797,
+        "error_nodes": 0,
+        "flow_functions": 24,
+        "function_candidates": 25,
+        "functions": 24,
+        "lines": 1434,
+        "missing_nodes": 0,
+        "skipped_directive_functions": 1,
+        "skipped_nested_functions": 0,
+        "skipped_overlap_functions": 0,
+        "skipped_recovered_or_unmodeled_functions": 0
+      },
+      "dependence": {},
+      "distinct_whole_body_shapes": 24,
+      "files": 1,
+      "raw": {
+        "comment.block": 82,
+        "line.brace_first": 14,
+        "line.leading_space": 358,
+        "line.leading_tab": 750,
+        "line.nonblank": 1275,
+        "line.trailing_whitespace": 130,
+        "name.contains_underscore": 891,
+        "name.occurrence": 2198
+      }
+    },
+    "keepassx": {
+      "behavior": {
+        "call.stream_io": 1,
+        "guard.return_statement": 10,
+        "operator.binary_expression.!=": 19,
+        "operator.binary_expression.*": 12,
+        "operator.binary_expression.<": 9,
+        "operator.binary_expression.<<": 5,
+        "operator.binary_expression.<=": 1,
+        "operator.binary_expression.==": 26,
+        "operator.binary_expression.>": 3,
+        "operator.binary_expression.>=": 1,
+        "operator.binary_expression.|": 1,
+        "operator.pointer_expression.&": 9,
+        "operator.pointer_expression.*": 3,
+        "syntax.cast_expression": 5,
+        "syntax.delete_expression": 3,
+        "syntax.new_expression": 8,
+        "syntax.pointer_declarator": 6,
+        "syntax.pointer_expression": 12,
+        "syntax.return_statement": 35,
+        "syntax.subscript_expression": 26,
+        "type.explicit_integer_marker": 2
+      },
+      "coverage": {
+        "body_bytes": 23569,
+        "bytes": 57517,
+        "eligible_bytes": 47803,
+        "error_nodes": 26,
+        "flow_functions": 82,
+        "function_candidates": 87,
+        "functions": 82,
+        "lines": 1707,
+        "missing_nodes": 0,
+        "skipped_directive_functions": 1,
+        "skipped_nested_functions": 0,
+        "skipped_overlap_functions": 0,
+        "skipped_recovered_or_unmodeled_functions": 4
+      },
+      "dependence": {},
+      "distinct_whole_body_shapes": 64,
+      "files": 7,
+      "raw": {
+        "comment.block": 8,
+        "comment.line": 28,
+        "comment.period_end": 3,
+        "comment.word.color": 2,
+        "line.brace_first": 41,
+        "line.leading_space": 11,
+        "line.leading_tab": 1073,
+        "line.nonblank": 1365,
+        "line.trailing_whitespace": 16,
+        "name.contains_underscore": 342,
+        "name.lower_camel": 840,
+        "name.occurrence": 3274,
+        "name.prefix.p": 9,
+        "name.upper_camel": 784
+      }
+    },
+    "putty": {
+      "behavior": {
+        "call.assert": 1,
+        "guard.return_statement": 18,
+        "operator.binary_expression.!=": 2,
+        "operator.binary_expression.<": 29,
+        "operator.binary_expression.<=": 4,
+        "operator.binary_expression.==": 38,
+        "operator.binary_expression.>": 2,
+        "operator.binary_expression.>=": 6,
+        "operator.pointer_expression.&": 13,
+        "operator.pointer_expression.*": 5,
+        "syntax.pointer_declarator": 23,
+        "syntax.pointer_expression": 18,
+        "syntax.return_statement": 36,
+        "syntax.subscript_expression": 494
+      },
+      "coverage": {
+        "body_bytes": 23588,
+        "bytes": 39775,
+        "eligible_bytes": 25591,
+        "error_nodes": 0,
+        "flow_functions": 16,
+        "function_candidates": 16,
+        "functions": 16,
+        "lines": 1478,
+        "missing_nodes": 0,
+        "skipped_directive_functions": 0,
+        "skipped_nested_functions": 0,
+        "skipped_overlap_functions": 0,
+        "skipped_recovered_or_unmodeled_functions": 0
+      },
+      "dependence": {},
+      "distinct_whole_body_shapes": 15,
+      "files": 1,
+      "raw": {
+        "comment.block": 61,
+        "comment.period_end": 35,
+        "comment.word.neighbour": 2,
+        "line.brace_first": 16,
+        "line.leading_space": 137,
+        "line.leading_tab": 699,
+        "line.nonblank": 907,
+        "line.trailing_whitespace": 6,
+        "name.contains_underscore": 25,
+        "name.occurrence": 1820
+      }
+    },
+    "puzzles": {
+      "behavior": {
+        "call.assert": 15,
+        "guard.return_statement": 27,
+        "operator.assignment_expression.&=": 1,
+        "operator.binary_expression.!=": 24,
+        "operator.binary_expression.&": 18,
+        "operator.binary_expression.*": 127,
+        "operator.binary_expression.<": 79,
+        "operator.binary_expression.<=": 11,
+        "operator.binary_expression.==": 51,
+        "operator.binary_expression.>": 25,
+        "operator.binary_expression.>=": 23,
+        "operator.binary_expression.^": 1,
+        "operator.binary_expression.|": 2,
+        "operator.pointer_expression.&": 21,
+        "operator.pointer_expression.*": 85,
+        "operator.unary_expression.~": 1,
+        "syntax.cast_expression": 24,
+        "syntax.pointer_declarator": 49,
+        "syntax.pointer_expression": 106,
+        "syntax.return_statement": 92,
+        "syntax.sizeof_expression": 4,
+        "syntax.subscript_expression": 206,
+        "type.explicit_integer_marker": 8
+      },
+      "coverage": {
+        "body_bytes": 36764,
+        "bytes": 152341,
+        "eligible_bytes": 148568,
+        "error_nodes": 49,
+        "flow_functions": 88,
+        "function_candidates": 121,
+        "functions": 88,
+        "lines": 5552,
+        "missing_nodes": 4,
+        "skipped_directive_functions": 5,
+        "skipped_nested_functions": 0,
+        "skipped_overlap_functions": 16,
+        "skipped_recovered_or_unmodeled_functions": 12
+      },
+      "dependence": {
+        "declaration->declaration": 4,
+        "declaration->expression_statement": 1,
+        "expression_statement->expression_statement": 10
+      },
+      "distinct_whole_body_shapes": 63,
+      "files": 3,
+      "raw": {
+        "comment.block": 295,
+        "comment.period_end": 193,
+        "comment.word.colour": 4,
+        "comment.word.initialise": 1,
+        "comment.word.neighbour": 1,
+        "line.brace_first": 141,
+        "line.leading_space": 2958,
+        "line.leading_tab": 1121,
+        "line.nonblank": 4745,
+        "line.trailing_whitespace": 36,
+        "name.contains_underscore": 1108,
+        "name.lower_camel": 6,
+        "name.occurrence": 9287
+      }
+    },
+    "qemu": {
+      "behavior": {
+        "guard.return_statement": 3,
+        "operator.assignment_expression.&=": 9,
+        "operator.assignment_expression.|=": 6,
+        "operator.binary_expression.!=": 4,
+        "operator.binary_expression.&": 16,
+        "operator.binary_expression.*": 1,
+        "operator.binary_expression.<": 8,
+        "operator.binary_expression.<<": 14,
+        "operator.binary_expression.==": 13,
+        "operator.binary_expression.>=": 3,
+        "operator.binary_expression.>>": 6,
+        "operator.binary_expression.|": 5,
+        "operator.pointer_expression.&": 8,
+        "operator.pointer_expression.*": 5,
+        "operator.unary_expression.~": 9,
+        "platform.name._WIN32": 1,
+        "syntax.pointer_declarator": 14,
+        "syntax.pointer_expression": 13,
+        "syntax.return_statement": 16,
+        "syntax.subscript_expression": 12,
+        "type.explicit_integer_marker": 2
+      },
+      "coverage": {
+        "body_bytes": 7708,
+        "bytes": 49685,
+        "eligible_bytes": 36269,
+        "error_nodes": 9,
+        "flow_functions": 26,
+        "function_candidates": 47,
+        "functions": 26,
+        "lines": 1793,
+        "missing_nodes": 1,
+        "skipped_directive_functions": 1,
+        "skipped_nested_functions": 0,
+        "skipped_overlap_functions": 20,
+        "skipped_recovered_or_unmodeled_functions": 0
+      },
+      "dependence": {},
+      "distinct_whole_body_shapes": 26,
+      "files": 4,
+      "raw": {
+        "comment.block": 108,
+        "comment.double_space_after_stop": 1,
+        "comment.line": 4,
+        "comment.period_end": 4,
+        "line.brace_first": 57,
+        "line.leading_space": 989,
+        "line.leading_tab": 4,
+        "line.nonblank": 1257,
+        "name.contains_underscore": 697,
+        "name.occurrence": 2051,
+        "name.upper_camel": 84
+      }
+    },
+    "qmail": {
+      "behavior": {
+        "call.stream_io": 5,
+        "guard.goto_statement": 17,
+        "guard.return_statement": 74,
+        "operator.binary_expression.!=": 45,
+        "operator.binary_expression.&": 5,
+        "operator.binary_expression.*": 4,
+        "operator.binary_expression.<": 50,
+        "operator.binary_expression.<<": 3,
+        "operator.binary_expression.<=": 17,
+        "operator.binary_expression.==": 155,
+        "operator.binary_expression.>": 18,
+        "operator.binary_expression.>=": 7,
+        "operator.pointer_expression.&": 367,
+        "operator.pointer_expression.*": 61,
+        "syntax.cast_expression": 14,
+        "syntax.goto_statement": 37,
+        "syntax.pointer_declarator": 12,
+        "syntax.pointer_expression": 428,
+        "syntax.return_statement": 146,
+        "syntax.sizeof_expression": 23,
+        "syntax.subscript_expression": 305,
+        "type.explicit_integer_marker": 19
+      },
+      "coverage": {
+        "body_bytes": 54975,
+        "bytes": 68390,
+        "eligible_bytes": 68390,
+        "error_nodes": 2,
+        "flow_functions": 116,
+        "function_candidates": 117,
+        "functions": 116,
+        "lines": 2731,
+        "missing_nodes": 2,
+        "skipped_directive_functions": 0,
+        "skipped_nested_functions": 0,
+        "skipped_overlap_functions": 0,
+        "skipped_recovered_or_unmodeled_functions": 1
+      },
+      "dependence": {},
+      "distinct_whole_body_shapes": 90,
+      "files": 3,
+      "raw": {
+        "comment.block": 91,
+        "comment.period_end": 3,
+        "line.brace_first": 197,
+        "line.leading_space": 1714,
+        "line.leading_tab": 82,
+        "line.nonblank": 2399,
+        "line.trailing_whitespace": 3,
+        "name.contains_underscore": 946,
+        "name.occurrence": 4811
+      }
+    },
+    "rpow": {
+      "behavior": {
+        "call.assert": 3,
+        "call.byte_order": 28,
+        "call.heap_allocate": 35,
+        "call.heap_release": 28,
+        "call.memory_copy": 7,
+        "call.stream_io": 5,
+        "call.wipe": 3,
+        "guard.goto_statement": 19,
+        "guard.return_statement": 61,
+        "operator.binary_expression.!=": 76,
+        "operator.binary_expression.&": 6,
+        "operator.binary_expression.*": 23,
+        "operator.binary_expression.<": 97,
+        "operator.binary_expression.<<": 4,
+        "operator.binary_expression.<=": 13,
+        "operator.binary_expression.==": 83,
+        "operator.binary_expression.>": 24,
+        "operator.binary_expression.>=": 8,
+        "operator.binary_expression.>>": 8,
+        "operator.pointer_expression.&": 257,
+        "operator.pointer_expression.*": 29,
+        "operator.unary_expression.~": 1,
+        "platform.name._WIN32": 10,
+        "syntax.cast_expression": 21,
+        "syntax.goto_statement": 21,
+        "syntax.pointer_declarator": 105,
+        "syntax.pointer_expression": 286,
+        "syntax.return_statement": 148,
+        "syntax.sizeof_expression": 80,
+        "syntax.subscript_expression": 151,
+        "type.explicit_integer_marker": 73
+      },
+      "coverage": {
+        "body_bytes": 47422,
+        "bytes": 70705,
+        "eligible_bytes": 63061,
+        "error_nodes": 0,
+        "flow_functions": 60,
+        "function_candidates": 64,
+        "functions": 60,
+        "lines": 2951,
+        "missing_nodes": 0,
+        "skipped_directive_functions": 4,
+        "skipped_nested_functions": 0,
+        "skipped_overlap_functions": 0,
+        "skipped_recovered_or_unmodeled_functions": 0
+      },
+      "dependence": {},
+      "distinct_whole_body_shapes": 59,
+      "files": 5,
+      "raw": {
+        "comment.block": 101,
+        "comment.double_space_after_stop": 4,
+        "comment.line": 7,
+        "comment.period_end": 7,
+        "line.brace_first": 195,
+        "line.leading_space": 60,
+        "line.leading_tab": 1944,
+        "line.nonblank": 2447,
+        "line.trailing_whitespace": 2,
+        "name.contains_underscore": 544,
+        "name.lower_camel": 3,
+        "name.occurrence": 4260,
+        "name.upper_camel": 10
+      }
+    },
+    "scrypt": {
+      "behavior": {
+        "call.memory_copy": 9,
+        "call.stream_io": 9,
+        "call.wipe": 10,
+        "guard.goto_statement": 4,
+        "guard.return_statement": 44,
+        "operator.binary_expression.!=": 18,
+        "operator.binary_expression.&": 1,
+        "operator.binary_expression.*": 5,
+        "operator.binary_expression.<": 10,
+        "operator.binary_expression.<<": 3,
+        "operator.binary_expression.<=": 1,
+        "operator.binary_expression.==": 15,
+        "operator.binary_expression.>": 2,
+        "operator.binary_expression.>=": 1,
+        "operator.binary_expression.|": 1,
+        "operator.pointer_expression.&": 74,
+        "operator.pointer_expression.*": 4,
+        "operator.unary_expression.~": 1,
+        "syntax.cast_expression": 5,
+        "syntax.goto_statement": 10,
+        "syntax.pointer_declarator": 16,
+        "syntax.pointer_expression": 78,
+        "syntax.return_statement": 61,
+        "syntax.sizeof_expression": 5,
+        "syntax.subscript_expression": 29,
+        "type.explicit_integer_marker": 40
+      },
+      "coverage": {
+        "body_bytes": 12459,
+        "bytes": 36179,
+        "eligible_bytes": 29104,
+        "error_nodes": 2,
+        "flow_functions": 14,
+        "function_candidates": 23,
+        "functions": 14,
+        "lines": 1417,
+        "missing_nodes": 0,
+        "skipped_directive_functions": 8,
+        "skipped_nested_functions": 0,
+        "skipped_overlap_functions": 0,
+        "skipped_recovered_or_unmodeled_functions": 1
+      },
+      "dependence": {},
+      "distinct_whole_body_shapes": 14,
+      "files": 5,
+      "raw": {
+        "comment.block": 139,
+        "comment.double_space_after_stop": 4,
+        "comment.period_end": 117,
+        "line.brace_first": 23,
+        "line.leading_space": 51,
+        "line.leading_tab": 808,
+        "line.nonblank": 1094,
+        "name.contains_underscore": 249,
+        "name.lower_camel": 28,
+        "name.occurrence": 1181
+      }
+    },
+    "tinycc": {
+      "behavior": {
+        "call.memory_copy": 4,
+        "call.stream_io": 6,
+        "call.wipe": 3,
+        "guard.goto_statement": 7,
+        "guard.return_statement": 6,
+        "operator.assignment_expression.&=": 1,
+        "operator.assignment_expression.^=": 1,
+        "operator.assignment_expression.|=": 1,
+        "operator.binary_expression.!=": 34,
+        "operator.binary_expression.&": 51,
+        "operator.binary_expression.*": 22,
+        "operator.binary_expression.<": 32,
+        "operator.binary_expression.<<": 11,
+        "operator.binary_expression.<=": 2,
+        "operator.binary_expression.==": 89,
+        "operator.binary_expression.>": 5,
+        "operator.binary_expression.>=": 6,
+        "operator.binary_expression.>>": 8,
+        "operator.binary_expression.^": 3,
+        "operator.binary_expression.|": 35,
+        "operator.pointer_expression.&": 31,
+        "operator.pointer_expression.*": 24,
+        "operator.unary_expression.~": 4,
+        "syntax.cast_expression": 48,
+        "syntax.goto_statement": 23,
+        "syntax.pointer_declarator": 91,
+        "syntax.pointer_expression": 55,
+        "syntax.return_statement": 29,
+        "syntax.sizeof_expression": 48,
+        "syntax.subscript_expression": 97,
+        "type.explicit_integer_marker": 18
+      },
+      "coverage": {
+        "body_bytes": 48492,
+        "bytes": 90790,
+        "eligible_bytes": 89158,
+        "error_nodes": 2,
+        "flow_functions": 57,
+        "function_candidates": 63,
+        "functions": 57,
+        "lines": 2916,
+        "missing_nodes": 0,
+        "skipped_directive_functions": 5,
+        "skipped_nested_functions": 0,
+        "skipped_overlap_functions": 0,
+        "skipped_recovered_or_unmodeled_functions": 1
+      },
+      "dependence": {
+        "expression_statement->expression_statement": 1,
+        "expression_statement->return_statement": 1
+      },
+      "distinct_whole_body_shapes": 57,
+      "files": 2,
+      "raw": {
+        "comment.block": 379,
+        "comment.line": 3,
+        "comment.period_end": 7,
+        "line.brace_first": 63,
+        "line.leading_space": 2321,
+        "line.nonblank": 2642,
+        "line.trailing_whitespace": 74,
+        "name.contains_underscore": 1891,
+        "name.occurrence": 4819,
+        "name.upper_camel": 76
+      }
+    },
+    "valgrind": {
+      "behavior": {
+        "call.stream_io": 2,
+        "guard.return_statement": 4,
+        "operator.binary_expression.!=": 1,
+        "operator.binary_expression.&": 11,
+        "operator.binary_expression.*": 3,
+        "operator.binary_expression.<": 10,
+        "operator.binary_expression.==": 10,
+        "operator.binary_expression.>=": 3,
+        "operator.pointer_expression.&": 2,
+        "operator.pointer_expression.*": 3,
+        "syntax.cast_expression": 5,
+        "syntax.pointer_declarator": 2,
+        "syntax.pointer_expression": 5,
+        "syntax.return_statement": 5,
+        "syntax.subscript_expression": 21
+      },
+      "coverage": {
+        "body_bytes": 4630,
+        "bytes": 117908,
+        "eligible_bytes": 71057,
+        "error_nodes": 38,
+        "flow_functions": 19,
+        "function_candidates": 32,
+        "functions": 19,
+        "lines": 3607,
+        "missing_nodes": 5,
+        "skipped_directive_functions": 1,
+        "skipped_nested_functions": 0,
+        "skipped_overlap_functions": 12,
+        "skipped_recovered_or_unmodeled_functions": 0
+      },
+      "dependence": {},
+      "distinct_whole_body_shapes": 18,
+      "files": 4,
+      "raw": {
+        "comment.block": 234,
+        "comment.double_space_after_stop": 49,
+        "comment.line": 7,
+        "comment.period_end": 144,
+        "comment.word.initialisation": 1,
+        "comment.word.initialise": 2,
+        "line.brace_first": 63,
+        "line.leading_space": 1588,
+        "line.leading_tab": 2,
+        "line.nonblank": 1990,
+        "line.trailing_whitespace": 115,
+        "name.contains_underscore": 1021,
+        "name.lower_camel": 50,
+        "name.occurrence": 3162,
+        "name.prefix.n": 7,
+        "name.prefix.u": 4,
+        "name.upper_camel": 327
+      }
+    }
+  },
+  "reference_authors": [
+    "Adam Back",
+    "Colin Percival",
+    "Daniel J. Bernstein",
+    "Fabrice Bellard",
+    "Hal Finney",
+    "Julian Seward",
+    "Simon Tatham",
+    "Tarek Saidi",
+    "Wei Dai"
+  ],
+  "units": "Raw lexical events across admitted files after masking. Behavior within parsed admitted functions except platform macro inventory. Anchors identify first encounter. See docs/fingerprints.md."
+}

@@ -1,0 +1,483 @@
+[
+  {
+    "id": "e4m200",
+    "url": "https://bitcoin-takeover.com/satoshi/mirror/files/leroux/E4M200s.zip",
+    "sha256": "5d8c124010f97556636fa68da8abb566264a5a8371bccd0f308137d214f80aaa",
+    "size": 568138,
+    "format": "zip",
+    "retrieved_utc": "2026-12-07",
+    "corpus": true,
+    "role": "target",
+    "mirrors": [
+      "https://web.archive.org/web/20000925062822id_/http://www.e4m.net/E4M200s.zip",
+      "https://raw.githubusercontent.com/SophiaAtkinson/E4M/e7c4942e07a7945776ad1d31667258c0b82e239d/E4M200s.zip"
+    ],
+    "license": "Custom E4M license. Free copying, conditions on derivative names, source notices and binary attribution. Eric Young portions have additional terms. Consult the enclosed license.",
+    "publication_date": "1999-06-19",
+    "date_basis": "Publisher news entries, independently recorded signature creation times and dates, see target-provenance.md.",
+    "year": 1999,
+    "project": "E4M",
+    "author": "Paul Calder Le Roux",
+    "os": [
+      "windows"
+    ],
+    "compiler": [
+      "msvc"
+    ],
+    "domain": "disk encryption",
+    "language": "c",
+    "attribution_level": "probable"
+  },
+  {
+    "id": "e4m200-wayback",
+    "url": "https://web.archive.org/web/20000925062822id_/http://www.e4m.net/E4M200s.zip",
+    "sha256": "5d8c124010f97556636fa68da8abb566264a5a8371bccd0f308137d214f80aaa",
+    "size": 568138,
+    "format": "zip",
+    "retrieved_utc": "2026-12-07",
+    "corpus": false,
+    "role": "historical publisher copy",
+    "license": "Custom E4M license. Free copying, conditions on derivative names, source notices and binary attribution. Eric Young portions have additional terms. Consult the enclosed license.",
+    "publication_date": "1999-06-19",
+    "date_basis": "Publisher news entries, independently recorded signature creation times and dates, see target-provenance.md.",
+    "year": 1999,
+    "project": "E4M",
+    "author": "Paul Calder Le Roux",
+    "os": [
+      "windows"
+    ],
+    "compiler": [
+      "msvc"
+    ],
+    "domain": "disk encryption",
+    "language": "c",
+    "attribution_level": "probable"
+  },
+  {
+    "id": "e4m200-github",
+    "url": "https://raw.githubusercontent.com/SophiaAtkinson/E4M/e7c4942e07a7945776ad1d31667258c0b82e239d/E4M200s.zip",
+    "sha256": "5d8c124010f97556636fa68da8abb566264a5a8371bccd0f308137d214f80aaa",
+    "size": 568138,
+    "format": "zip",
+    "retrieved_utc": "2026-12-07",
+    "corpus": false,
+    "role": "2021 third-party copy",
+    "license": "Custom E4M license. Free copying, conditions on derivative names, source notices and binary attribution. Eric Young portions have additional terms. Consult the enclosed license.",
+    "publication_date": "1999-06-19",
+    "date_basis": "Publisher news entries, independently recorded signature creation times and dates, see target-provenance.md.",
+    "year": 1999,
+    "project": "E4M",
+    "author": "Paul Calder Le Roux",
+    "os": [
+      "windows"
+    ],
+    "compiler": [
+      "msvc"
+    ],
+    "domain": "disk encryption",
+    "language": "c",
+    "attribution_level": "probable"
+  },
+  {
+    "id": "e4m200-sig",
+    "url": "https://web.archive.org/web/20000925062826id_/http://www.e4m.net/E4M200S.ASC",
+    "sha256": "37eedf829648c614eaa6bf4c44f61837c2b2f474dbd96dbf02750752e3fc0824",
+    "size": 292,
+    "format": "plain",
+    "retrieved_utc": "2026-12-07",
+    "corpus": false,
+    "role": "detached PGP2 binary signature",
+    "publication_date": "1999-06-19",
+    "date_basis": "Signature creation field (UTC).",
+    "license": "Archived signature, reuse terms unspecified."
+  },
+  {
+    "id": "e4m201",
+    "url": "https://bitcoin-takeover.com/satoshi/mirror/files/leroux/E4M201s.zip",
+    "sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+    "size": 414052,
+    "format": "zip",
+    "retrieved_utc": "2026-12-07",
+    "corpus": true,
+    "role": "target",
+    "mirrors": [
+      "https://web.archive.org/web/20010612041648id_/http://www.e4m.net/E4M201s.zip",
+      "https://raw.githubusercontent.com/SophiaAtkinson/E4M/e7c4942e07a7945776ad1d31667258c0b82e239d/E4M201s.zip"
+    ],
+    "license": "Custom E4M license. Free copying, conditions on derivative names, source notices and binary attribution. Eric Young portions have additional terms. Consult the enclosed license.",
+    "publication_date": "1999-09-19",
+    "date_basis": "Publisher news entries, independently recorded signature creation times and dates, see target-provenance.md.",
+    "year": 1999,
+    "project": "E4M",
+    "author": "Paul Calder Le Roux",
+    "os": [
+      "windows"
+    ],
+    "compiler": [
+      "msvc"
+    ],
+    "domain": "disk encryption",
+    "language": "c",
+    "attribution_level": "probable"
+  },
+  {
+    "id": "e4m201-wayback",
+    "url": "https://web.archive.org/web/20010612041648id_/http://www.e4m.net/E4M201s.zip",
+    "sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+    "size": 414052,
+    "format": "zip",
+    "retrieved_utc": "2026-12-07",
+    "corpus": false,
+    "role": "historical publisher copy",
+    "license": "Custom E4M license. Free copying, conditions on derivative names, source notices and binary attribution. Eric Young portions have additional terms. Consult the enclosed license.",
+    "publication_date": "1999-09-19",
+    "date_basis": "Publisher news entries, independently recorded signature creation times and dates, see target-provenance.md.",
+    "year": 1999,
+    "project": "E4M",
+    "author": "Paul Calder Le Roux",
+    "os": [
+      "windows"
+    ],
+    "compiler": [
+      "msvc"
+    ],
+    "domain": "disk encryption",
+    "language": "c",
+    "attribution_level": "probable"
+  },
+  {
+    "id": "e4m201-github",
+    "url": "https://raw.githubusercontent.com/SophiaAtkinson/E4M/e7c4942e07a7945776ad1d31667258c0b82e239d/E4M201s.zip",
+    "sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+    "size": 414052,
+    "format": "zip",
+    "retrieved_utc": "2026-12-07",
+    "corpus": false,
+    "role": "2021 third-party copy",
+    "license": "Custom E4M license. Free copying, conditions on derivative names, source notices and binary attribution. Eric Young portions have additional terms. Consult the enclosed license.",
+    "publication_date": "1999-09-19",
+    "date_basis": "Publisher news entries, independently recorded signature creation times and dates, see target-provenance.md.",
+    "year": 1999,
+    "project": "E4M",
+    "author": "Paul Calder Le Roux",
+    "os": [
+      "windows"
+    ],
+    "compiler": [
+      "msvc"
+    ],
+    "domain": "disk encryption",
+    "language": "c",
+    "attribution_level": "probable"
+  },
+  {
+    "id": "e4m201-sig",
+    "url": "https://web.archive.org/web/20000925062226id_/http://www.e4m.net/E4M201S.ASC",
+    "sha256": "1242b8d2e45585b0f6de88d0668c495dd124b39be65db4171333898e34a597bf",
+    "size": 292,
+    "format": "plain",
+    "retrieved_utc": "2026-12-07",
+    "corpus": false,
+    "role": "detached PGP2 binary signature",
+    "publication_date": "1999-09-19",
+    "date_basis": "Signature creation field (UTC).",
+    "license": "Archived signature, reuse terms unspecified."
+  },
+  {
+    "id": "e4m-key-page",
+    "url": "https://web.archive.org/web/20000619021040id_/http://www.e4m.net/download.html",
+    "sha256": "1a9db3754c4ea51bb1d9213aa9e25b571c07253549bed2a50e087ee8c58b7d8e",
+    "size": 6124,
+    "format": "plain",
+    "retrieved_utc": "2026-12-07",
+    "corpus": false,
+    "role": "publisher page with public key",
+    "publication_date": null,
+    "date_basis": "Page captured 2000-06-19. Original date unknown.",
+    "license": "Historical publisher HTML, no general reuse grant established."
+  },
+  {
+    "id": "e4m-news-page",
+    "url": "https://web.archive.org/web/20000619153513id_/http://www.e4m.net/news.html",
+    "sha256": "d00e4a17475cef61bbd907a754531975fd71085227e22cf139108f2b293fbdc2",
+    "size": 10926,
+    "format": "plain",
+    "retrieved_utc": "2026-12-07",
+    "corpus": false,
+    "role": "publisher release chronology",
+    "publication_date": null,
+    "date_basis": "Page captured 2000-06-19. Entry dates 1999-06-19 and 1999-09-19.",
+    "license": "Historical publisher HTML, no general reuse grant established."
+  },
+  {
+    "id": "mkproto",
+    "url": "https://web.archive.org/web/20010613020607id_/http://www.e4m.net/mkproto.zip",
+    "sha256": "8b3232f7bf6a36d99f35671d2a9e0dad65f58a95b2dfb5fadb9810a0e5500e4b",
+    "size": 5789,
+    "format": "zip",
+    "retrieved_utc": "2026-12-07",
+    "corpus": false,
+    "mirrors": [
+      "https://raw.githubusercontent.com/SophiaAtkinson/E4M/e7c4942e07a7945776ad1d31667258c0b82e239d/mkproto.zip"
+    ],
+    "role": "additional E4M-distributed code with mixed attribution",
+    "publication_date": null,
+    "date_basis": "Signature created 1999-09-19 UTC. Original publication day unknown.",
+    "license": "mkproto.c, lines 1–7, declares contributions public domain.",
+    "author": "Eric R. Smith; Jwahar R. Bammi; Paul Le Roux",
+    "attribution_level": "unknown at line level"
+  },
+  {
+    "id": "mkproto-sig",
+    "url": "https://web.archive.org/web/20000925062749id_/http://www.e4m.net/mkproto.asc",
+    "sha256": "57e914e0887f43332218d2fdfbb6f6c3acb9c4d4cc5ec50ef920c34d84b4d2d3",
+    "size": 292,
+    "format": "plain",
+    "retrieved_utc": "2026-12-07",
+    "corpus": false,
+    "role": "publisher signature on mkproto",
+    "publication_date": null,
+    "date_basis": "Signature created 1999-09-19 UTC.",
+    "license": "Archived signature, reuse terms unspecified."
+  },
+  {
+    "id": "btc-nov08",
+    "url": "https://cdn.nakamotoinstitute.org/code/bitcoin-nov08.tgz",
+    "sha256": "ababfeb72cf82ede27fd86a0eb330f3738afd7c5c9595e44a43570f32fcba5d7",
+    "size": 31830,
+    "format": "tar",
+    "retrieved_utc": "2026-12-07",
+    "corpus": true,
+    "publication_date": null,
+    "year": 2008,
+    "date_basis": "SNI dates source to November 15; recipient gives November 16; public four-file posting was December 23, 2013. This TGZ is a later SNI repack.",
+    "role": "target",
+    "license": "MIT-style grant in all four C++ files. The readme separately credits OpenSSL and Eric Young.",
+    "author": "Satoshi Nakamoto",
+    "project": "Bitcoin",
+    "language": "c++",
+    "os": [
+      "windows"
+    ],
+    "compiler": [],
+    "domain": "peer-to-peer payment",
+    "attribution_level": "probable"
+  },
+  {
+    "id": "btc-nov08-rar",
+    "url": "https://cdn.nakamotoinstitute.org/code/bitcoin-nov08.rar",
+    "sha256": "f0327ebbea17f7d6e14be5f5534c6ff16c7648f588cbb096fc8fdfcb7e071abf",
+    "size": 33657,
+    "format": "rar",
+    "retrieved_utc": "2026-12-07",
+    "corpus": false,
+    "publication_date": null,
+    "year": 2008,
+    "date_basis": "Privately circulated 2008-11-15/16; exact publication date of RAR unverified.",
+    "role": "SNI archive corroboration",
+    "license": "MIT-style grant in all four C++ files. The readme separately credits OpenSSL and Eric Young.",
+    "author": "Satoshi Nakamoto",
+    "project": "Bitcoin",
+    "language": "c++",
+    "os": [
+      "windows"
+    ],
+    "compiler": [],
+    "domain": "peer-to-peer payment",
+    "attribution_level": "probable"
+  },
+  {
+    "id": "btc010",
+    "url": "https://cdn.nakamotoinstitute.org/code/bitcoin-0.1.0.tgz",
+    "sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+    "size": 2935983,
+    "format": "tar",
+    "retrieved_utc": "2026-12-07",
+    "corpus": true,
+    "publication_date": "2009-01-08",
+    "year": 2009,
+    "date_basis": "Release announcement 2009-01-08 14:27 EST linked RAR. SNI catalogs release Jan 9. Exact first TGZ publication unestablished. Label is nominal: Finney correspondence describes a later 0.1.1 RAR with identical length and a removed code occurrence consistent with the recovered source. Exact Jan 8 package identity unverified.",
+    "role": "target",
+    "license": "MIT/X11 for Bitcoin. See license.txt and third-party license terms for components and binaries.",
+    "author": "Satoshi Nakamoto",
+    "project": "Bitcoin",
+    "language": "c++",
+    "os": [
+      "windows"
+    ],
+    "compiler": [
+      "gcc",
+      "msvc"
+    ],
+    "domain": "peer-to-peer payment",
+    "attribution_level": "probable",
+    "mirrors": [
+      "https://www.zorinaq.com/pub/bitcoin-0.1.0.tgz"
+    ]
+  },
+  {
+    "id": "btc010-rar",
+    "url": "https://cdn.nakamotoinstitute.org/code/bitcoin-0.1.0.rar",
+    "sha256": "8b17eb9a5707f2519defda4cdf8d14fa1b8dee630e11e6ef85ff9f5547555b56",
+    "size": 2132686,
+    "format": "rar",
+    "retrieved_utc": "2026-12-07",
+    "corpus": false,
+    "publication_date": "2009-01-08",
+    "year": 2009,
+    "date_basis": "Release announced 2009-01-08 14:27 EST. Finney recovery/checksums in 2012 forum thread. Label is nominal: Finney correspondence describes a later 0.1.1 RAR with identical length and a removed code occurrence consistent with the recovered source. Exact Jan 8 package identity unverified.",
+    "role": "SNI archive corroboration",
+    "license": "MIT/X11 for Bitcoin. See license.txt and third-party license terms for components and binaries.",
+    "author": "Satoshi Nakamoto",
+    "project": "Bitcoin",
+    "language": "c++",
+    "os": [
+      "windows"
+    ],
+    "compiler": [
+      "gcc",
+      "msvc"
+    ],
+    "domain": "peer-to-peer payment",
+    "attribution_level": "probable",
+    "mirrors": [
+      "https://www.zorinaq.com/pub/bitcoin-0.1.0.rar",
+      "https://bitcoin-takeover.com/satoshi/mirror/files/satoshi/bitcoin-0.1.0.rar"
+    ]
+  },
+  {
+    "id": "btc013",
+    "url": "https://cdn.nakamotoinstitute.org/code/bitcoin-0.1.3.rar",
+    "sha256": "3d73b1a80ce775e0cec7f9476644a6bf9b361e99567fd143807ad1d1c81b1756",
+    "size": 2127418,
+    "format": "rar",
+    "retrieved_utc": "2026-12-07",
+    "corpus": true,
+    "publication_date": null,
+    "year": 2009,
+    "date_basis": "SNI tentatively dates release 2009-01-13. Project site capture gives hard public upper bound 2009-01-31. WSJ-preserved January 11 sender message describes private transmission of a 0.1.3 executable.",
+    "role": "target",
+    "license": "MIT/X11 for Bitcoin. See license.txt and third-party license terms for components and binaries.",
+    "author": "Satoshi Nakamoto",
+    "project": "Bitcoin",
+    "language": "c++",
+    "os": [
+      "windows"
+    ],
+    "compiler": [
+      "gcc",
+      "msvc"
+    ],
+    "domain": "peer-to-peer payment",
+    "attribution_level": "probable",
+    "mirrors": [
+      "https://bitcoin-takeover.com/satoshi/mirror/files/satoshi/bitcoin-0.1.3.rar"
+    ]
+  },
+  {
+    "id": "trottier",
+    "url": "https://codeload.github.com/trottier/original-bitcoin/tar.gz/92ee8d9a994391d148733da77e2bbc2f4acc43cd",
+    "sha256": "3f06730e49ae5be8b56dc3921a0372616072b97e903767f09e77b86be7b16bf9",
+    "size": 2937228,
+    "format": "tar",
+    "retrieved_utc": "2026-12-07",
+    "corpus": false,
+    "role": "repository corroboration",
+    "publication_date": null,
+    "date_basis": "Later Git import. Raw selected files match v0.1.3.",
+    "license": "MIT/X11 for Bitcoin. See license.txt and third-party license terms for components and binaries.",
+    "revision": "92ee8d9a994391d148733da77e2bbc2f4acc43cd"
+  },
+  {
+    "id": "nov-incomplete",
+    "url": "https://bitcoin-takeover.com/satoshi/mirror/files/stylometry/raw/nakamoto-archive/src/bitcoin-nov08.tgz",
+    "sha256": "4920c1e66d617b7caa3c964d549c76c016cc0b3e6689b485ce130f07334cb8a9",
+    "size": 21509,
+    "format": "tar",
+    "retrieved_utc": "2026-12-07",
+    "corpus": false,
+    "role": "earlier incomplete transcription repack",
+    "publication_date": null,
+    "date_basis": "2015 archive metadata; first dissemination unknown.",
+    "license": "MIT-style grant in all four C++ files. The readme separately credits OpenSSL and Eric Young."
+  },
+  {
+    "id": "nov-forum",
+    "url": "https://bitcoin-takeover.com/satoshi/mirror/files/stylometry/raw/nakamoto-archive/src/bitcoin-forum-cryddit-nov08-source-code.html",
+    "sha256": "4ed4a72e8377390496d3b6d3c9dc483af3f1cda8e1d024737aa86715f842861c",
+    "size": 293790,
+    "format": "plain",
+    "retrieved_utc": "2026-12-07",
+    "corpus": false,
+    "role": "preserved 2013 recipient forum testimony and pasted code",
+    "publication_date": "2013-12-23",
+    "date_basis": "Dated posts inside the page. Capture date unknown.",
+    "license": "Third-party forum page, no general reuse grant."
+  },
+  {
+    "id": "btc-jan31-site",
+    "url": "https://web.archive.org/web/20090131115053id_/http://bitcoin.org/",
+    "sha256": "525f977a385d0783064d8a762bba5e75dee1fdd83617a7ab66244037f6e0dc8a",
+    "size": 5272,
+    "format": "plain",
+    "retrieved_utc": "2026-12-07",
+    "corpus": false,
+    "role": "historical project site offering v0.1.3",
+    "publication_date": null,
+    "date_basis": "2009-01-31 archive capture bounds public availability.",
+    "license": "Historical project HTML, no general reuse grant."
+  },
+  {
+    "id": "finney-correspondence",
+    "url": "https://web.archive.org/web/20140912004017id_/http://online.wsj.com/public/resources/documents/finneynakamotoemails.pdf",
+    "format": "plain",
+    "role": "contemporary correspondence forwarded by recipient; retrospective publication",
+    "sha256": "41b4fc834cb2ebf6eb87f6042f3d0d108c51f1801df8ad8d1abae660102655d2",
+    "size": 366175,
+    "publication_date": null,
+    "date_basis": "PDF states Finney supplied the letters to WSJ in spring 2014; archived September 12. Original letters dated January 2009.",
+    "license": "Dow Jones PDF, third-party correspondence, no general reuse grant.",
+    "retrieved_utc": "2026-12-07",
+    "corpus": false
+  },
+  {
+    "id": "btc-nov17-email",
+    "url": "https://www.metzdowd.com/pipermail/cryptography/2008-November/014863.html",
+    "format": "plain",
+    "role": "contemporaneous source circulation witness",
+    "sha256": "bc8630317b911d6297a8f8490f5d68f2cac2837c82f8e0f981bce2f0d9055599",
+    "size": 4650,
+    "publication_date": "2008-11-17",
+    "date_basis": "List archive dates sent email 12:24:43 EST.",
+    "license": "Public list message and HTML, no general reuse grant.",
+    "retrieved_utc": "2026-12-07",
+    "corpus": false
+  },
+  {
+    "id": "btc-release-email",
+    "url": "https://www.metzdowd.com/pipermail/cryptography/2009-January/014994.html",
+    "format": "plain",
+    "role": "contemporaneous release announcement",
+    "sha256": "dc44592910e2d8e04556227a225167f2c0149b6a6bb956205cfa5adb6bd00bb4",
+    "size": 5415,
+    "publication_date": "2009-01-08",
+    "date_basis": "List archive dates sent email 14:27:40 EST.",
+    "license": "Public list message and HTML, no general reuse grant.",
+    "retrieved_utc": "2026-12-07",
+    "corpus": false
+  },
+  {
+    "id": "trottier-010",
+    "url": "https://codeload.github.com/trottier/original-bitcoin/tar.gz/4184ab26345d19e87045ce7d9291e60e7d36e096",
+    "format": "tar",
+    "role": "earlier preserved repository revision",
+    "sha256": "d0b855a08533dd8ad3de34e2b8341c8d329542f5c31fa976b18b723add96b38c",
+    "size": 2934960,
+    "publication_date": null,
+    "date_basis": "Later Git import. See its version-labelled commit message.",
+    "license": "MIT/X11 for Bitcoin. See license.txt and third-party license terms for components and binaries.",
+    "retrieved_utc": "2026-12-07",
+    "corpus": false,
+    "revision": "4184ab26345d19e87045ce7d9291e60e7d36e096"
+  }
+]

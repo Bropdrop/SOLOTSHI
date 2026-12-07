@@ -1,0 +1,82 @@
+{
+  "control_input_sha256": "acf363c42e281c512f096f1c4a63ef37e8142caecbfcaa09473c59d77ec72b16",
+  "gate": {
+    "criteria": {
+      "at_least_five_held_out_positive_pairs": false,
+      "at_least_three_positive_authors": true,
+      "at_least_twenty_held_out_negative_pairs": true,
+      "bootstrap_auc_lower_above_chance": true,
+      "false_negative_rate_at_most_quarter": false,
+      "false_positive_rate_at_most_quarter": false,
+      "holm_primary_at_most_point_zero_five": false
+    },
+    "passes": false
+  },
+  "excluded": {
+    "putty": {
+      "body_bytes": 0,
+      "bytes": 105,
+      "empty": [
+        "ast",
+        "flow",
+        "token",
+        "expr"
+      ],
+      "error_nodes": 0,
+      "files": 1,
+      "flow_functions": 0,
+      "function_candidates": 0,
+      "functions": 0,
+      "lines": 1478,
+      "missing_nodes": 0,
+      "original_bytes": 39775,
+      "reason": "no eligible functions or empty primary family"
+    }
+  },
+  "status": "Superseded control-only diagnostic. The first PuTTY source mask excluded the implementation after an earlier logging #ifdef. Source review located the test harness at line 984. No target scores had been calculated.",
+  "primary": {
+    "auc": 0.7804054054054054,
+    "bootstrap": {
+      "auc": {
+        "ci95": [
+          0.5917244256193043,
+          0.9540192113245701
+        ],
+        "undefined_draws": 5,
+        "valid_draws": 994
+      },
+      "fnr": {
+        "ci95": [
+          0.0,
+          1.0
+        ],
+        "undefined_draws": 5,
+        "valid_draws": 994
+      },
+      "fpr": {
+        "ci95": [
+          0.13685340421181763,
+          0.6766896120150186
+        ],
+        "undefined_draws": 0,
+        "valid_draws": 999
+      }
+    },
+    "errors": {
+      "fn": 2,
+      "fnr": 0.5,
+      "fp": 28,
+      "fpr": 0.3783783783783784,
+      "negative_denominator": 74,
+      "positive_denominator": 4,
+      "skipped_negative": 0,
+      "skipped_positive": 0
+    },
+    "permutation": {
+      "extreme_draws": 25,
+      "holm_p": 0.104,
+      "p": 0.026,
+      "valid_draws": 999
+    }
+  }
+}

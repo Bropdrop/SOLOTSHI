@@ -1,0 +1,113 @@
+{
+  "bitcoin_010_tar_vs_010_rar": {
+    "different_members": [],
+    "identical_members": 48,
+    "left_only": [],
+    "right_only": []
+  },
+  "bitcoin_010_tar_vs_trottier": {
+    "different_members": [
+      "bitcoin.exe",
+      "readme.txt",
+      "src/db.cpp",
+      "src/irc.cpp",
+      "src/main.cpp",
+      "src/net.cpp",
+      "src/net.h",
+      "src/readme.txt",
+      "src/serialize.h",
+      "src/ui.h",
+      "src/util.cpp"
+    ],
+    "identical_members": 37,
+    "left_only": [],
+    "right_only": [
+      ".gitignore",
+      "README.md"
+    ]
+  },
+  "bitcoin_013_rar_vs_trottier": {
+    "different_members": [],
+    "identical_members": 48,
+    "left_only": [],
+    "right_only": [
+      ".gitignore",
+      "README.md"
+    ]
+  },
+  "e4m_matching_copies": [
+    "Bitcoin Takeover",
+    "archived e4m.net",
+    "SophiaAtkinson/E4M at pinned commit"
+  ],
+  "finney_correspondence": {
+    "013_mapAddresses_count_text_hits_including_comments": {
+      "src/db.cpp": [
+        458,
+        460
+      ]
+    },
+    "jan10_stated_011_rar_bytes": 2132686,
+    "jan11_013_executable_reported_in_private_correspondence": true,
+    "nominal_010_mapAddresses_count_text_hits": {},
+    "nominal_010_rar_bytes": 2132686
+  },
+  "incomplete_november_tar_members": {
+    "main.cpp": {
+      "bytes": 37166,
+      "equals_lf": false,
+      "is_prefix_of_lf": true,
+      "lines": 1307,
+      "source_lf_bytes": 63913,
+      "source_lines": 2261
+    },
+    "main.h": {
+      "bytes": 28083,
+      "equals_lf": true,
+      "is_prefix_of_lf": true,
+      "lines": 1136,
+      "source_lf_bytes": 28083,
+      "source_lines": 1136
+    },
+    "node.cpp": {
+      "bytes": 27250,
+      "equals_lf": true,
+      "is_prefix_of_lf": true,
+      "lines": 862,
+      "source_lf_bytes": 27250,
+      "source_lines": 862
+    }
+  },
+  "incomplete_tar_missing": [
+    "node.h",
+    "readme.txt"
+  ],
+  "nominal_010_tar_vs_trottier_parent": {
+    "different_members": [],
+    "identical_members": 48,
+    "left_only": [],
+    "right_only": [
+      ".gitignore",
+      "README.md"
+    ]
+  },
+  "november_forum_transcription": {
+    "main.cpp": "equal after deleting whitespace",
+    "main.h": "LF-exact",
+    "node.cpp": "LF-exact",
+    "node.h": "LF-exact"
+  },
+  "november_rar_tgz_identical_members": [
+    "main.cpp",
+    "main.h",
+    "node.cpp",
+    "node.h",
+    "readme.txt"
+  ],
+  "pgp2_fingerprint": "b37dc8649437cd4dc3139dc960e973e4",
+  "valid_pgp2_signature_times_utc": {
+    "e4m200": "1999-06-19T04:04:16+00:00",
+    "e4m201": "1999-09-19T10:59:53+00:00",
+    "mkproto": "1999-09-19T05:36:08+00:00"
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "results": {
+    "all": {
+      "negative_strata": {
+        "C++/C++": {
+          "max": 0.5194548891424768,
+          "median": 0.5194548891424768,
+          "min": 0.5194548891424768,
+          "n": 1,
+          "rank_including_target": 1
+        },
+        "C/C": {
+          "max": 0.8216744555064324,
+          "median": 0.5055913135228957,
+          "min": 0.1204106237809091,
+          "n": 61,
+          "rank_including_target": 26
+        },
+        "C/C++": {
+          "max": 0.5442745707776625,
+          "median": 0.43218095297668335,
+          "min": 0.18004975580400315,
+          "n": 24,
+          "rank_including_target": 3
+        },
+        "all": {
+          "max": 0.8216744555064324,
+          "median": 0.46562096935763864,
+          "min": 0.1204106237809091,
+          "n": 86,
+          "rank_including_target": 28
+        },
+        "year_gap_within_three": {
+          "max": 0.6428253646946889,
+          "median": 0.45225716508004776,
+          "min": 0.13577701653871488,
+          "n": 16,
+          "rank_including_target": 6
+        }
+      },
+      "omitted": {},
+      "target_coverage": {
+        "btc010": {
+          "body_bytes": 194314,
+          "bytes": 435391,
+          "error_nodes": 223,
+          "files": 17,
+          "flow_functions": 689,
+          "function_candidates": 892,
+          "functions": 717,
+          "language": "cpp",
+          "language_bytes": {
+            "cpp": 435391
+          },
+          "lines": 15081,
+          "missing_nodes": 110,
+          "original_bytes": 441887
+        },
+        "e4m201": {
+          "body_bytes": 85420,
+          "bytes": 149196,
+          "error_nodes": 16,
+          "files": 13,
+          "flow_functions": 114,
+          "function_candidates": 135,
+          "functions": 114,
+          "language": "c",
+          "language_bytes": {
+            "c": 149196
+          },
+          "lines": 6503,
+          "missing_nodes": 1,
+          "original_bytes": 151120
+        }
+      },
+      "target_score": 0.5339675340098398
+    },
+    "implementation_files_only": {
+      "negative_strata": {
+        "C++/C++": {
+          "max": 0.5194548891424768,
+          "median": 0.5194548891424768,
+          "min": 0.5194548891424768,
+          "n": 1,
+          "rank_including_target": 2
+        },
+        "C/C": {
+          "max": 0.8216744555064324,
+          "median": 0.5055913135228957,
+          "min": 0.1204106237809091,
+          "n": 61,
+          "rank_including_target": 29
+        },
+        "C/C++": {
+          "max": 0.5442745707776625,
+          "median": 0.43218095297668335,
+          "min": 0.18004975580400315,
+          "n": 24,
+          "rank_including_target": 3
+        },
+        "all": {
+          "max": 0.8216744555064324,
+          "median": 0.46562096935763864,
+          "min": 0.1204106237809091,
+          "n": 86,
+          "rank_including_target": 32
+        },
+        "year_gap_within_three": {
+          "max": 0.6428253646946889,
+          "median": 0.45225716508004776,
+          "min": 0.13577701653871488,
+          "n": 16,
+          "rank_including_target": 6
+        }
+      },
+      "omitted": {},
+      "target_coverage": {
+        "btc010": {
+          "body_bytes": 126456,
+          "bytes": 282052,
+          "error_nodes": 161,
+          "files": 8,
+          "flow_functions": 255,
+          "function_candidates": 401,
+          "functions": 266,
+          "language": "cpp",
+          "language_bytes": {
+            "cpp": 282052
+          },
+          "lines": 9541,
+          "missing_nodes": 70,
+          "original_bytes": 286014
+        },
+        "e4m201": {
+          "body_bytes": 85420,
+          "bytes": 149196,
+          "error_nodes": 16,
+          "files": 13,
+          "flow_functions": 114,
+          "function_candidates": 135,
+          "functions": 114,
+          "language": "c",
+          "language_bytes": {
+            "c": 149196
+          },
+          "lines": 6503,
+          "missing_nodes": 1,
+          "original_bytes": 151120
+        }
+      },
+      "target_score": 0.5176708266058041
+    }
+  },
+  "status": "exploratory; no new validation or calibrated decision threshold"
+}

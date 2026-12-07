@@ -1,0 +1,310 @@
+{
+  "control_input_sha256": "54a9123779b4cb3a672407814dc807e4c1e85ebae5a6e8aff2ee26bcd8938064",
+  "gate": {
+    "criteria": {
+      "at_least_five_held_out_positive_pairs": true,
+      "at_least_three_positive_authors": true,
+      "at_least_twenty_held_out_negative_pairs": true,
+      "bootstrap_auc_lower_above_chance": true,
+      "false_negative_rate_at_most_quarter": true,
+      "false_positive_rate_at_most_quarter": false,
+      "holm_primary_at_most_point_zero_five": false
+    },
+    "passes": false
+  },
+  "status": "Superseded dating diagnostic. The original panel used 2004 for RPOW (the program launch). A content match to the family archive identifies the actual retained 2005 source snapshot. Corrected after primary scoring; code membership and feature counts were unchanged.",
+  "control_primary": {
+    "auc": 0.7697674418604651,
+    "bootstrap": {
+      "auc": {
+        "ci95": [
+          0.6134047167253999,
+          0.9232610474631749
+        ],
+        "undefined_draws": 1,
+        "valid_draws": 998
+      },
+      "fnr": {
+        "ci95": [
+          0.0,
+          0.6666666666666666
+        ],
+        "undefined_draws": 1,
+        "valid_draws": 998
+      },
+      "fpr": {
+        "ci95": [
+          0.14285714285714285,
+          0.6302090843547223
+        ],
+        "undefined_draws": 0,
+        "valid_draws": 999
+      }
+    },
+    "errors": {
+      "fn": 1,
+      "fnr": 0.2,
+      "fp": 33,
+      "fpr": 0.38372093023255816,
+      "negative_denominator": 86,
+      "positive_denominator": 5,
+      "skipped_negative": 0,
+      "skipped_positive": 0
+    },
+    "permutation": {
+      "extreme_draws": 13,
+      "holm_p": 0.065,
+      "p": 0.014,
+      "valid_draws": 999
+    }
+  },
+  "target_score": 0.5339675340098398,
+  "primary_ranks": {
+    "all_negative": {
+      "max": 0.8216744555064324,
+      "median": 0.46562096935763864,
+      "min": 0.1204106237809091,
+      "negative_pairs": 86,
+      "rank_denominator": 87,
+      "rank_descending": 28
+    },
+    "nearest_five": {
+      "max": 0.6222731590442004,
+      "median": 0.46345426014138896,
+      "min": 0.42873711239694334,
+      "negative_pairs": 5,
+      "rank_denominator": 6,
+      "rank_descending": 3
+    },
+    "score": 0.5339675340098398,
+    "strict": {
+      "max": null,
+      "median": null,
+      "min": null,
+      "negative_pairs": 0,
+      "rank_denominator": null,
+      "rank_descending": null
+    }
+  },
+  "correction_recorded_on": "2026-12-07",
+  "superseded_permutation_by_family": {
+    "drop_ast": {
+      "extreme_draws": 12,
+      "holm_p": 0.065,
+      "p": 0.013,
+      "valid_draws": 999
+    },
+    "drop_expr": {
+      "extreme_draws": 31,
+      "holm_p": 0.065,
+      "p": 0.032,
+      "valid_draws": 999
+    },
+    "drop_flow": {
+      "extreme_draws": 20,
+      "holm_p": 0.065,
+      "p": 0.021,
+      "valid_draws": 999
+    },
+    "drop_token": {
+      "extreme_draws": 18,
+      "holm_p": 0.065,
+      "p": 0.019,
+      "valid_draws": 999
+    },
+    "primary": {
+      "extreme_draws": 13,
+      "holm_p": 0.065,
+      "p": 0.014,
+      "valid_draws": 999
+    }
+  },
+  "superseded_matching_coverage": [
+    {
+      "artifacts": [
+        "e4m200",
+        "btc-nov08"
+      ],
+      "any_orientation_marginal": {
+        "compiler": 0,
+        "domain": 0,
+        "gap": 19,
+        "language": 24,
+        "os": 27,
+        "size": 73
+      },
+      "negative_total": 86,
+      "ordered_criteria": [
+        "language",
+        "gap",
+        "size",
+        "os",
+        "compiler",
+        "domain"
+      ],
+      "single_orientation_cumulative": {
+        "compiler": 0,
+        "domain": 0,
+        "gap": 4,
+        "language": 24,
+        "os": 0,
+        "size": 4
+      }
+    },
+    {
+      "artifacts": [
+        "e4m200",
+        "btc010"
+      ],
+      "any_orientation_marginal": {
+        "compiler": 44,
+        "domain": 0,
+        "gap": 15,
+        "language": 24,
+        "os": 27,
+        "size": 21
+      },
+      "negative_total": 86,
+      "ordered_criteria": [
+        "language",
+        "gap",
+        "size",
+        "os",
+        "compiler",
+        "domain"
+      ],
+      "single_orientation_cumulative": {
+        "compiler": 0,
+        "domain": 0,
+        "gap": 3,
+        "language": 24,
+        "os": 0,
+        "size": 0
+      }
+    },
+    {
+      "artifacts": [
+        "e4m200",
+        "btc013"
+      ],
+      "any_orientation_marginal": {
+        "compiler": 44,
+        "domain": 0,
+        "gap": 15,
+        "language": 24,
+        "os": 27,
+        "size": 59
+      },
+      "negative_total": 86,
+      "ordered_criteria": [
+        "language",
+        "gap",
+        "size",
+        "os",
+        "compiler",
+        "domain"
+      ],
+      "single_orientation_cumulative": {
+        "compiler": 0,
+        "domain": 0,
+        "gap": 3,
+        "language": 24,
+        "os": 0,
+        "size": 1
+      }
+    },
+    {
+      "artifacts": [
+        "e4m201",
+        "btc-nov08"
+      ],
+      "any_orientation_marginal": {
+        "compiler": 0,
+        "domain": 0,
+        "gap": 19,
+        "language": 24,
+        "os": 27,
+        "size": 52
+      },
+      "negative_total": 86,
+      "ordered_criteria": [
+        "language",
+        "gap",
+        "size",
+        "os",
+        "compiler",
+        "domain"
+      ],
+      "single_orientation_cumulative": {
+        "compiler": 0,
+        "domain": 0,
+        "gap": 4,
+        "language": 24,
+        "os": 0,
+        "size": 4
+      }
+    },
+    {
+      "artifacts": [
+        "e4m201",
+        "btc010"
+      ],
+      "any_orientation_marginal": {
+        "compiler": 44,
+        "domain": 0,
+        "gap": 15,
+        "language": 24,
+        "os": 27,
+        "size": 16
+      },
+      "negative_total": 86,
+      "ordered_criteria": [
+        "language",
+        "gap",
+        "size",
+        "os",
+        "compiler",
+        "domain"
+      ],
+      "single_orientation_cumulative": {
+        "compiler": 0,
+        "domain": 0,
+        "gap": 3,
+        "language": 24,
+        "os": 0,
+        "size": 0
+      }
+    },
+    {
+      "artifacts": [
+        "e4m201",
+        "btc013"
+      ],
+      "any_orientation_marginal": {
+        "compiler": 44,
+        "domain": 0,
+        "gap": 15,
+        "language": 24,
+        "os": 27,
+        "size": 40
+      },
+      "negative_total": 86,
+      "ordered_criteria": [
+        "language",
+        "gap",
+        "size",
+        "os",
+        "compiler",
+        "domain"
+      ],
+      "single_orientation_cumulative": {
+        "compiler": 0,
+        "domain": 0,
+        "gap": 3,
+        "language": 24,
+        "os": 0,
+        "size": 1
+      }
+    }
+  ]
+}

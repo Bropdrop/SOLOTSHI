@@ -1,0 +1,439 @@
+{
+  "findings": [
+    {
+      "id": "BOUND-001",
+      "classification": "invalid or contaminated evidence",
+      "strength": "high for exclusion",
+      "observation": "Bitcoin 0.1.0 SHA implementation identifies Crypto++ 5.5.2 and Steve Reid as the SHA-1 source. E4M credits Steve Reid in its SHA-1 implementation. This establishes an external lineage on both sides without assigning the routines to either target.",
+      "sources": [
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "path": "bitcoin/src/sha.cpp",
+          "file_sha256": "e99fec6d660bf7b06f7455f41567c5454b04c63e0ad0ee16b51ef421110cd0b5",
+          "lines": [
+            1,
+            21
+          ]
+        },
+        {
+          "artifact": "e4m200",
+          "artifact_sha256": "5d8c124010f97556636fa68da8abb566264a5a8371bccd0f308137d214f80aaa",
+          "path": "crypto/sha1.c",
+          "file_sha256": "5233aa299b7bac9d04b971090ea7cd1c876ceded2662355167cd1f118c5ba5a9",
+          "lines": [
+            1,
+            9
+          ]
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "path": "e4m201/crypto/Sha1.c",
+          "file_sha256": "77e87f3a9029b5a8830ebc52b6b89758a36a1f5ef8aa732fa131cc0c85e2d7e2",
+          "lines": [
+            1,
+            9
+          ]
+        }
+      ],
+      "control_frequency": "Not applicable to documentary provenance or within-release reachability; no identity frequency is estimated.",
+      "alternative_explanations": [
+        "Distinct adaptations may share algorithms and arbitrary code decisions inherited from the same predecessor."
+      ],
+      "reproduce": "python scripts/inspect_poker.py --verify"
+    },
+    {
+      "id": "BOUND-002",
+      "classification": "invalid or contaminated evidence",
+      "strength": "high for exclusion",
+      "observation": "The E4M manuals credit Gutmann for SFS sector-scrambler source and say cryptlib supplied some RNG code. They credit Andy Neville for file-hosting code and Eric Young for crypto. Version 2.01 adds Aman for Win9x and E4m9x.c also credits Walter Oney.",
+      "sources": [
+        {
+          "artifact": "e4m200",
+          "artifact_sha256": "5d8c124010f97556636fa68da8abb566264a5a8371bccd0f308137d214f80aaa",
+          "path": "doc/manual.sdf",
+          "file_sha256": "c0f9ae44bd2a244c9c2364b5ff9800be077e5c43996b31069a64f09130fff910",
+          "lines": [
+            704,
+            714
+          ]
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "path": "e4m201/doc/manual.sdf",
+          "file_sha256": "262ec731c09bfe995a5feacff7f634dbf8530cc75ccc6bc735d5c21b97bb8f4d",
+          "lines": [
+            828,
+            841
+          ]
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "path": "e4m201/windriver/E4m9x.c",
+          "file_sha256": "b258c8d00ec47f75e7025fa9cd5a9e2ab903c7378e29ec6ab63023fa64516f1d",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "control_frequency": "Not applicable to documentary provenance or within-release reachability; no identity frequency is estimated.",
+      "alternative_explanations": [
+        "Local modifications and caller code may still be first-party; the manual provides no per-line allocation."
+      ],
+      "reproduce": "python scripts/inspect_poker.py --verify"
+    },
+    {
+      "id": "BOUND-003",
+      "classification": "invalid or contaminated evidence",
+      "strength": "high for exclusion",
+      "observation": "The 2.01 build guide states that mkproto generates non-crypto prototypes, and that the distributed code was processed with GNU Indent 1.2 using specified flags. Layout and prototype regularity cannot be independently attributed to Le Roux.",
+      "sources": [
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "path": "e4m201/readme.txt",
+          "file_sha256": "408479d5bf27678138fd43098e998c07f1cb9bb368fa07f642850bb86511fc5e",
+          "lines": [
+            126,
+            150
+          ]
+        },
+        {
+          "artifact": "e4m200",
+          "artifact_sha256": "5d8c124010f97556636fa68da8abb566264a5a8371bccd0f308137d214f80aaa",
+          "path": "tools/mkproto/mkproto.c",
+          "file_sha256": "740b3a15d78c415be1f171193a8e360435b0f496b1e0de0c5cd27b469aae8b0a",
+          "lines": [
+            1,
+            8
+          ]
+        }
+      ],
+      "control_frequency": "Not applicable to documentary provenance or within-release reachability; no identity frequency is estimated.",
+      "alternative_explanations": [
+        "The developer could have selected tool settings, but the resulting layout reflects automated production; exact 2.00 formatter usage was not verified."
+      ],
+      "reproduce": "python scripts/inspect_poker.py --verify"
+    },
+    {
+      "id": "PK-001",
+      "classification": "invalid or contaminated evidence",
+      "strength": "high for generator identification",
+      "observation": "Both January snapshots contain two poker window classes generated by wxFormBuilder. In each, the two class bodies have 32 event connections, 32 disconnections, and 20 virtual handler defaults containing only event.Skip(). The form project includes corresponding names, actions and layout choices.",
+      "sources": [
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "path": "bitcoin/src/uibase.cpp",
+          "file_sha256": "a6270e7d73012541cd086a5ca1d9b06ad8ec3422e2e3ce1c9ce0a064f0c350da",
+          "lines": [
+            1,
+            10
+          ]
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "path": "bitcoin/src/uibase.cpp",
+          "file_sha256": "a6270e7d73012541cd086a5ca1d9b06ad8ec3422e2e3ce1c9ce0a064f0c350da",
+          "lines": [
+            1573,
+            1614
+          ]
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "path": "bitcoin/src/uibase.cpp",
+          "file_sha256": "a6270e7d73012541cd086a5ca1d9b06ad8ec3422e2e3ce1c9ce0a064f0c350da",
+          "lines": [
+            1616,
+            1731
+          ]
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "path": "bitcoin/src/uibase.h",
+          "file_sha256": "945c2abf4280518a6d1ede7319e835fb3df82674e8a907ec4a2d1e8c74674eab",
+          "lines": [
+            618,
+            685
+          ]
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "path": "bitcoin/src/uiproject.fbp",
+          "file_sha256": "60a494786f42edd610c7cf23c6a6427f2897cf78fc99604a5d0a471859ae2305",
+          "lines": [
+            10417,
+            10422
+          ]
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "path": "bitcoin/src/uiproject.fbp",
+          "file_sha256": "60a494786f42edd610c7cf23c6a6427f2897cf78fc99604a5d0a471859ae2305",
+          "lines": [
+            10678,
+            10683
+          ]
+        },
+        {
+          "artifact": "btc013",
+          "artifact_sha256": "3d73b1a80ce775e0cec7f9476644a6bf9b361e99567fd143807ad1d1c81b1756",
+          "path": "src/uibase.h",
+          "file_sha256": "945c2abf4280518a6d1ede7319e835fb3df82674e8a907ec4a2d1e8c74674eab",
+          "lines": [
+            657,
+            673
+          ]
+        }
+      ],
+      "control_frequency": {
+        "pattern": "\\bCPoker(?:Lobby)?DialogBase\\b",
+        "authors_with_term": 0,
+        "authors_searched": 9,
+        "observed_authors": [],
+        "scope": "Case-insensitive matched text in admitted control files after line exclusions. This measures term incidence, not program purpose."
+      },
+      "alternative_explanations": [
+        "A human specified or reused a form design; the source does not identify its designer. The January snapshots are revisions of one program."
+      ],
+      "reproduce": "python scripts/inspect_poker.py --verify && python scripts/inspect_poker.py --control-frequency"
+    },
+    {
+      "id": "PK-002",
+      "classification": "inconclusive",
+      "strength": "high for November networking remnant; weak for authorship",
+      "observation": "In the four-file November preview, table inventory is enumerated and named. AlreadyHave tests mapTables for a hash. Disconnect iterates those tables and removes the peer as a publication source, immediately repeating the same operation for products. The surviving sources do not define CTable.",
+      "sources": [
+        {
+          "artifact": "btc-nov08",
+          "artifact_sha256": "ababfeb72cf82ede27fd86a0eb330f3738afd7c5c9595e44a43570f32fcba5d7",
+          "path": "node.h",
+          "file_sha256": "ce5102021cb0f9ad63a154d8fb86e07c117762f2bd5b550f52fe47e833335649",
+          "lines": [
+            268,
+            287
+          ]
+        },
+        {
+          "artifact": "btc-nov08",
+          "artifact_sha256": "ababfeb72cf82ede27fd86a0eb330f3738afd7c5c9595e44a43570f32fcba5d7",
+          "path": "main.cpp",
+          "file_sha256": "b15744d2478999fd3fd646f505a72e28752a9a0a9fb87e5d9dd3e379250dd498",
+          "lines": [
+            1328,
+            1339
+          ]
+        },
+        {
+          "artifact": "btc-nov08",
+          "artifact_sha256": "ababfeb72cf82ede27fd86a0eb330f3738afd7c5c9595e44a43570f32fcba5d7",
+          "path": "node.cpp",
+          "file_sha256": "f2f3ec5440b6832fe4a23b8e8898d336e77af54b17d384c738e0cbe68050cf62",
+          "lines": [
+            201,
+            216
+          ]
+        },
+        {
+          "artifact": "btc-nov08",
+          "artifact_sha256": "ababfeb72cf82ede27fd86a0eb330f3738afd7c5c9595e44a43570f32fcba5d7",
+          "path": "readme.txt",
+          "file_sha256": "b248c1b8e1eb8d6a69f2f43d2f8c46a856749d40e3049d8dea890d5f23077285",
+          "lines": [
+            1,
+            6
+          ]
+        }
+      ],
+      "control_frequency": {
+        "pattern": "\\b(?:MSG_TABLE|mapTables|CTable)\\b",
+        "authors_with_term": 0,
+        "authors_searched": 9,
+        "observed_authors": [],
+        "scope": "Case-insensitive matched text in admitted control files after line exclusions. This measures term incidence, not program purpose."
+      },
+      "alternative_explanations": [
+        "The broadcast system could support planned table discovery. Another module may once have supplied a game object. The term table alone does not establish the rules of any game."
+      ],
+      "reproduce": "python scripts/inspect_poker.py --verify && python scripts/inspect_poker.py --control-frequency"
+    },
+    {
+      "id": "PK-003",
+      "classification": "inconclusive",
+      "strength": "high for January remnants; weak for authorship",
+      "observation": "In January the table inventory tag and name survive. The generic publication template comments mention CTable and CProduct, and there are three table-event declarations and three definitions. AlreadyHave has branches for transactions, blocks, reviews and products and falls through for the table tag. No table type definition, poker-window derivation, or table event producer/consumer was identified in these releases.",
+      "sources": [
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "path": "bitcoin/src/net.h",
+          "file_sha256": "500a513e1bf5503241a800fbd501646886d68334ab5cc29669b3496ea7b49442",
+          "lines": [
+            301,
+            318
+          ]
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "path": "bitcoin/src/net.h",
+          "file_sha256": "500a513e1bf5503241a800fbd501646886d68334ab5cc29669b3496ea7b49442",
+          "lines": [
+            810,
+            831
+          ]
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "path": "bitcoin/src/net.cpp",
+          "file_sha256": "fbaf9b912f7fedd87c8a1f1e232cb04dd567e41007abe900772579cf1e29dcbe",
+          "lines": [
+            254,
+            265
+          ]
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "path": "bitcoin/src/ui.h",
+          "file_sha256": "33db8e6b87a6a5427661acf894f006dd112f2c339daaedc454c9aaf4de67cf8a",
+          "lines": [
+            12,
+            14
+          ]
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "path": "bitcoin/src/ui.cpp",
+          "file_sha256": "bec80418526c9fe45f3b83c99c0a708363942df271d3f048c18fec6ebff8fa63",
+          "lines": [
+            16,
+            18
+          ]
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "path": "bitcoin/src/main.cpp",
+          "file_sha256": "c89f44185df7ff5d68342e5f533ae1282d5cf1259306d14c1c79315e973e0e1c",
+          "lines": [
+            1592,
+            1603
+          ]
+        }
+      ],
+      "control_frequency": {
+        "pattern": "\\bwxEVT_TABLE(?:ADDED|UPDATED|DELETED)\\b",
+        "authors_with_term": 0,
+        "authors_searched": 9,
+        "observed_authors": [],
+        "scope": "Case-insensitive matched text in admitted control files after line exclusions. This measures term incidence, not program purpose."
+      },
+      "alternative_explanations": [
+        "Names and comments may survive feature removal. Generic broadcast machinery could serve other application objects."
+      ],
+      "reproduce": "python scripts/inspect_poker.py --verify && python scripts/inspect_poker.py --control-frequency"
+    },
+    {
+      "id": "PK-004",
+      "classification": "inconclusive",
+      "strength": "moderate for absence in these snapshots; none for personal identity",
+      "observation": "All 20 poker/lobby default handlers only propagate their events. A scan across 24 other C/C++ source files per January release and the four November files located no poker-specific game term from the registered search, poker-window instantiation/derivation, or CTable definition. The inspected send workflow issues checkorder and submitorder wallet requests. No path was found from table events or poker controls to card dealing, hand ranking, bet accounting, settlement, or wallet submission.",
+      "sources": [
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "path": "bitcoin/src/uibase.h",
+          "file_sha256": "945c2abf4280518a6d1ede7319e835fb3df82674e8a907ec4a2d1e8c74674eab",
+          "lines": [
+            629,
+            633
+          ]
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "path": "bitcoin/src/uibase.h",
+          "file_sha256": "945c2abf4280518a6d1ede7319e835fb3df82674e8a907ec4a2d1e8c74674eab",
+          "lines": [
+            657,
+            673
+          ]
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "path": "bitcoin/src/ui.cpp",
+          "file_sha256": "bec80418526c9fe45f3b83c99c0a708363942df271d3f048c18fec6ebff8fa63",
+          "lines": [
+            1590,
+            1598
+          ]
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "path": "bitcoin/src/ui.cpp",
+          "file_sha256": "bec80418526c9fe45f3b83c99c0a708363942df271d3f048c18fec6ebff8fa63",
+          "lines": [
+            1684,
+            1692
+          ]
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "path": "bitcoin/src/main.cpp",
+          "file_sha256": "c89f44185df7ff5d68342e5f533ae1282d5cf1259306d14c1c79315e973e0e1c",
+          "lines": [
+            1974,
+            2014
+          ]
+        },
+        {
+          "artifact": "btc013",
+          "artifact_sha256": "3d73b1a80ce775e0cec7f9476644a6bf9b361e99567fd143807ad1d1c81b1756",
+          "path": "src/uibase.cpp",
+          "file_sha256": "a6270e7d73012541cd086a5ca1d9b06ad8ec3422e2e3ce1c9ce0a064f0c350da",
+          "lines": [
+            1684,
+            1697
+          ]
+        },
+        {
+          "artifact": "btc-nov08",
+          "artifact_sha256": "ababfeb72cf82ede27fd86a0eb330f3738afd7c5c9595e44a43570f32fcba5d7",
+          "path": "readme.txt",
+          "file_sha256": "b248c1b8e1eb8d6a69f2f43d2f8c46a856749d40e3049d8dea890d5f23077285",
+          "lines": [
+            1,
+            6
+          ]
+        }
+      ],
+      "control_frequency": {
+        "pattern": "poker|hold.?em|\\b(?:ante|wager|flop|showdown|buy.?in|hole cards|side pot)\\b|dealhand|ditchplayer",
+        "authors_with_term": 0,
+        "authors_searched": 9,
+        "observed_authors": [],
+        "scope": "Case-insensitive matched text in admitted control files after line exclusions. This measures term incidence, not program purpose."
+      },
+      "alternative_explanations": [
+        "Search vocabulary and static tracing can miss generic, private, deleted, or separately distributed code. The November readme describes an incomplete preview. An unexecuted GUI cannot demonstrate service availability."
+      ],
+      "reproduce": "python scripts/inspect_poker.py --verify && python scripts/inspect_poker.py --control-frequency"
+    }
+  ]
+}

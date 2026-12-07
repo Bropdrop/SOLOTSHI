@@ -49,16 +49,32 @@ def match_orientation(targets, controls, meta, projects):
 def references(target, negatives, meta, projects):
     relaxed = []
     strict_ids = set()
+    criteria = ("language", "gap", "size", "os", "compiler", "domain")
+    marginal = dict.fromkeys(criteria, 0)
+    cumulative = dict.fromkeys(criteria, 0)
     for ids in negatives:
         assignments = [m for o in (ids, ids[::-1])
                        if (m := match_orientation(target, o, meta, projects)) is not None]
         if not assignments:
             continue
+        flags = []
+        for m in assignments:
+            c = m["components"]
+            ends = (c["end_1"], c["end_2"])
+            matches = {k: all(e[k] == 0 for e in ends) for k in ("language", "os", "compiler", "domain")}
+            matches["gap"] = c["gap"] <= .3
+            matches["size"] = all(e["size"] <= 1 for e in ends)
+            flags.append(matches)
+        for i, k in enumerate(criteria):
+            marginal[k] += any(f[k] for f in flags)
+            cumulative[k] += any(all(f[j] for j in criteria[:i+1]) for f in flags)
         if any(m["strict"] for m in assignments):
             strict_ids.add(ids)
         chosen = min(assignments, key=lambda m: (m["distance"], m["oriented_controls"]))
         relaxed.append((chosen["distance"], ids, chosen))
-    return sorted(strict_ids), [m for _, _, m in sorted(relaxed)[:5]]
+    return (sorted(strict_ids), [m for _, _, m in sorted(relaxed)[:5]],
+            {"negative_total": len(negatives), "ordered_criteria": list(criteria),
+             "any_orientation_marginal": marginal, "single_orientation_cumulative": cumulative})
 
 
 def empirical_rank(score, values):
@@ -150,7 +166,8 @@ def compare(files, controls, target_rows, validation):
         if not set(target) <= projects.keys():
             continue
         pair = describe_pair(target, scores)
-        strict, relaxed = references(target, negatives, meta, projects)
+        strict, relaxed, counts = references(target, negatives, meta, projects)
+        pair["matching_coverage"] = counts
         pair["strict_pairs"] = [list(k) for k in strict]
         pair["nearest_five"] = relaxed
         refs = {"all_negative": negatives, "strict": strict,

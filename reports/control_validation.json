@@ -1,0 +1,2765 @@
+{
+  "author_count": 9,
+  "control_input_sha256": "1f05d35724586ca3d7422c15843fda21c5f78b61b69195236394234be7ab0080",
+  "draws": 999,
+  "excluded": {},
+  "gate": {
+    "criteria": {
+      "at_least_five_held_out_positive_pairs": true,
+      "at_least_three_positive_authors": true,
+      "at_least_twenty_held_out_negative_pairs": true,
+      "bootstrap_auc_lower_above_chance": true,
+      "false_negative_rate_at_most_quarter": true,
+      "false_positive_rate_at_most_quarter": false,
+      "holm_primary_at_most_point_zero_five": false
+    },
+    "passes": false
+  },
+  "positive_authors": [
+    "Colin Percival",
+    "Daniel J. Bernstein",
+    "Fabrice Bellard",
+    "Julian Seward",
+    "Simon Tatham"
+  ],
+  "projects": {
+    "bsdiff": {
+      "author": "Colin Percival",
+      "body_bytes": 10702,
+      "bytes": 11607,
+      "error_nodes": 0,
+      "files": 2,
+      "flow_functions": 6,
+      "function_candidates": 6,
+      "functions": 6,
+      "language": "c",
+      "language_bytes": {
+        "c": 11607
+      },
+      "lines": 608,
+      "missing_nodes": 0,
+      "original_bytes": 16103,
+      "project": "bsdiff 4.3",
+      "year": 2005
+    },
+    "bzip2": {
+      "author": "Julian Seward",
+      "body_bytes": 48312,
+      "bytes": 110451,
+      "error_nodes": 10,
+      "files": 4,
+      "flow_functions": 59,
+      "function_candidates": 69,
+      "functions": 59,
+      "language": "c",
+      "language_bytes": {
+        "c": 110451
+      },
+      "lines": 3846,
+      "missing_nodes": 3,
+      "original_bytes": 114071,
+      "project": "bzip2 1.0.5",
+      "year": 2007
+    },
+    "cryptopp": {
+      "author": "Wei Dai",
+      "body_bytes": 43308,
+      "bytes": 62822,
+      "error_nodes": 2,
+      "files": 8,
+      "flow_functions": 148,
+      "function_candidates": 176,
+      "functions": 174,
+      "language": "cpp",
+      "language_bytes": {
+        "cpp": 62822
+      },
+      "lines": 2532,
+      "missing_nodes": 15,
+      "original_bytes": 62822,
+      "project": "Crypto++ 5.5.2",
+      "year": 2007
+    },
+    "djbdns": {
+      "author": "Daniel J. Bernstein",
+      "body_bytes": 41752,
+      "bytes": 48175,
+      "error_nodes": 0,
+      "files": 4,
+      "flow_functions": 48,
+      "function_candidates": 48,
+      "functions": 48,
+      "language": "c",
+      "language_bytes": {
+        "c": 48175
+      },
+      "lines": 1961,
+      "missing_nodes": 0,
+      "original_bytes": 48175,
+      "project": "djbdns 1.05",
+      "year": 2001
+    },
+    "hashcash": {
+      "author": "Adam Back",
+      "body_bytes": 13643,
+      "bytes": 43797,
+      "error_nodes": 0,
+      "files": 1,
+      "flow_functions": 24,
+      "function_candidates": 25,
+      "functions": 24,
+      "language": "c",
+      "language_bytes": {
+        "c": 43797
+      },
+      "lines": 1434,
+      "missing_nodes": 0,
+      "original_bytes": 43797,
+      "project": "Hashcash 1.17",
+      "year": 2005
+    },
+    "keepassx": {
+      "author": "Tarek Saidi",
+      "body_bytes": 23569,
+      "bytes": 47803,
+      "error_nodes": 26,
+      "files": 7,
+      "flow_functions": 82,
+      "function_candidates": 87,
+      "functions": 82,
+      "language": "cpp",
+      "language_bytes": {
+        "cpp": 47803
+      },
+      "lines": 1707,
+      "missing_nodes": 0,
+      "original_bytes": 57517,
+      "project": "KeePassX 0.3.1",
+      "year": 2008
+    },
+    "putty": {
+      "author": "Simon Tatham",
+      "body_bytes": 23588,
+      "bytes": 25591,
+      "error_nodes": 0,
+      "files": 1,
+      "flow_functions": 16,
+      "function_candidates": 16,
+      "functions": 16,
+      "language": "c",
+      "language_bytes": {
+        "c": 25591
+      },
+      "lines": 1478,
+      "missing_nodes": 0,
+      "original_bytes": 39775,
+      "project": "PuTTY 0.58",
+      "year": 2005
+    },
+    "puzzles": {
+      "author": "Simon Tatham",
+      "body_bytes": 36764,
+      "bytes": 148568,
+      "error_nodes": 49,
+      "files": 3,
+      "flow_functions": 88,
+      "function_candidates": 121,
+      "functions": 88,
+      "language": "c",
+      "language_bytes": {
+        "c": 148568
+      },
+      "lines": 5552,
+      "missing_nodes": 4,
+      "original_bytes": 152341,
+      "project": "Portable Puzzle Collection r7983",
+      "year": 2008
+    },
+    "qemu": {
+      "author": "Fabrice Bellard",
+      "body_bytes": 7708,
+      "bytes": 36269,
+      "error_nodes": 9,
+      "files": 4,
+      "flow_functions": 26,
+      "function_candidates": 47,
+      "functions": 26,
+      "language": "c",
+      "language_bytes": {
+        "c": 36269
+      },
+      "lines": 1793,
+      "missing_nodes": 1,
+      "original_bytes": 49685,
+      "project": "QEMU 0.9.1",
+      "year": 2008
+    },
+    "qmail": {
+      "author": "Daniel J. Bernstein",
+      "body_bytes": 54975,
+      "bytes": 68390,
+      "error_nodes": 2,
+      "files": 3,
+      "flow_functions": 116,
+      "function_candidates": 117,
+      "functions": 116,
+      "language": "c",
+      "language_bytes": {
+        "c": 68390
+      },
+      "lines": 2731,
+      "missing_nodes": 2,
+      "original_bytes": 68390,
+      "project": "qmail 1.03",
+      "year": 1998
+    },
+    "rpow": {
+      "author": "Hal Finney",
+      "body_bytes": 47422,
+      "bytes": 63061,
+      "error_nodes": 0,
+      "files": 5,
+      "flow_functions": 60,
+      "function_candidates": 64,
+      "functions": 60,
+      "language": "c",
+      "language_bytes": {
+        "c": 63061
+      },
+      "lines": 2951,
+      "missing_nodes": 0,
+      "original_bytes": 70705,
+      "project": "RPOW client",
+      "year": 2005
+    },
+    "scrypt": {
+      "author": "Colin Percival",
+      "body_bytes": 12459,
+      "bytes": 29104,
+      "error_nodes": 2,
+      "files": 5,
+      "flow_functions": 14,
+      "function_candidates": 23,
+      "functions": 14,
+      "language": "c",
+      "language_bytes": {
+        "c": 29104
+      },
+      "lines": 1417,
+      "missing_nodes": 0,
+      "original_bytes": 36179,
+      "project": "scrypt 1.1.6",
+      "year": 2010
+    },
+    "tinycc": {
+      "author": "Fabrice Bellard",
+      "body_bytes": 48492,
+      "bytes": 89158,
+      "error_nodes": 2,
+      "files": 2,
+      "flow_functions": 57,
+      "function_candidates": 63,
+      "functions": 57,
+      "language": "c",
+      "language_bytes": {
+        "c": 89158
+      },
+      "lines": 2916,
+      "missing_nodes": 0,
+      "original_bytes": 90790,
+      "project": "TinyCC 0.9.17",
+      "year": 2003
+    },
+    "valgrind": {
+      "author": "Julian Seward",
+      "body_bytes": 4630,
+      "bytes": 71057,
+      "error_nodes": 38,
+      "files": 4,
+      "flow_functions": 19,
+      "function_candidates": 32,
+      "functions": 19,
+      "language": "c",
+      "language_bytes": {
+        "c": 71057
+      },
+      "lines": 3607,
+      "missing_nodes": 5,
+      "original_bytes": 117908,
+      "project": "Valgrind 2.0.0",
+      "year": 2003
+    }
+  },
+  "schema": 1,
+  "scores": {
+    "drop_ast": {
+      "auc": 0.7767441860465116,
+      "bootstrap": {
+        "auc": {
+          "ci95": [
+            0.5951296439628483,
+            0.9342673679060666
+          ],
+          "undefined_draws": 1,
+          "valid_draws": 998
+        },
+        "fnr": {
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "undefined_draws": 1,
+          "valid_draws": 998
+        },
+        "fpr": {
+          "ci95": [
+            0.11627906976744186,
+            0.614736519607843
+          ],
+          "undefined_draws": 0,
+          "valid_draws": 999
+        }
+      },
+      "errors": {
+        "fn": 2,
+        "fnr": 0.4,
+        "fp": 30,
+        "fpr": 0.3488372093023256,
+        "negative_denominator": 86,
+        "positive_denominator": 5,
+        "skipped_negative": 0,
+        "skipped_positive": 0
+      },
+      "permutation": {
+        "extreme_draws": 13,
+        "holm_p": 0.07,
+        "p": 0.014,
+        "valid_draws": 999
+      }
+    },
+    "drop_expr": {
+      "auc": 0.7372093023255814,
+      "bootstrap": {
+        "auc": {
+          "ci95": [
+            0.5452234206471495,
+            0.936968291630716
+          ],
+          "undefined_draws": 1,
+          "valid_draws": 998
+        },
+        "fnr": {
+          "ci95": [
+            0.0,
+            0.6666666666666666
+          ],
+          "undefined_draws": 1,
+          "valid_draws": 998
+        },
+        "fpr": {
+          "ci95": [
+            0.16205405405405407,
+            0.6821022727272724
+          ],
+          "undefined_draws": 0,
+          "valid_draws": 999
+        }
+      },
+      "errors": {
+        "fn": 1,
+        "fnr": 0.2,
+        "fp": 35,
+        "fpr": 0.4069767441860465,
+        "negative_denominator": 86,
+        "positive_denominator": 5,
+        "skipped_negative": 0,
+        "skipped_positive": 0
+      },
+      "permutation": {
+        "extreme_draws": 29,
+        "holm_p": 0.07,
+        "p": 0.03,
+        "valid_draws": 999
+      }
+    },
+    "drop_flow": {
+      "auc": 0.7441860465116279,
+      "bootstrap": {
+        "auc": {
+          "ci95": [
+            0.5713039867109634,
+            0.9168297101449273
+          ],
+          "undefined_draws": 1,
+          "valid_draws": 998
+        },
+        "fnr": {
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "undefined_draws": 1,
+          "valid_draws": 998
+        },
+        "fpr": {
+          "ci95": [
+            0.14860257985257985,
+            0.6850599315068492
+          ],
+          "undefined_draws": 0,
+          "valid_draws": 999
+        }
+      },
+      "errors": {
+        "fn": 2,
+        "fnr": 0.4,
+        "fp": 36,
+        "fpr": 0.4186046511627907,
+        "negative_denominator": 86,
+        "positive_denominator": 5,
+        "skipped_negative": 0,
+        "skipped_positive": 0
+      },
+      "permutation": {
+        "extreme_draws": 19,
+        "holm_p": 0.07,
+        "p": 0.02,
+        "valid_draws": 999
+      }
+    },
+    "drop_token": {
+      "auc": 0.7674418604651163,
+      "bootstrap": {
+        "auc": {
+          "ci95": [
+            0.5870745767038202,
+            0.9231029106029106
+          ],
+          "undefined_draws": 1,
+          "valid_draws": 998
+        },
+        "fnr": {
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "undefined_draws": 1,
+          "valid_draws": 998
+        },
+        "fpr": {
+          "ci95": [
+            0.057972284166932155,
+            0.4676852559205499
+          ],
+          "undefined_draws": 0,
+          "valid_draws": 999
+        }
+      },
+      "errors": {
+        "fn": 2,
+        "fnr": 0.4,
+        "fp": 21,
+        "fpr": 0.2441860465116279,
+        "negative_denominator": 86,
+        "positive_denominator": 5,
+        "skipped_negative": 0,
+        "skipped_positive": 0
+      },
+      "permutation": {
+        "extreme_draws": 16,
+        "holm_p": 0.07,
+        "p": 0.017,
+        "valid_draws": 999
+      }
+    },
+    "primary": {
+      "auc": 0.7697674418604651,
+      "bootstrap": {
+        "auc": {
+          "ci95": [
+            0.6134047167253999,
+            0.9232610474631749
+          ],
+          "undefined_draws": 1,
+          "valid_draws": 998
+        },
+        "fnr": {
+          "ci95": [
+            0.0,
+            0.6666666666666666
+          ],
+          "undefined_draws": 1,
+          "valid_draws": 998
+        },
+        "fpr": {
+          "ci95": [
+            0.14285714285714285,
+            0.6302090843547223
+          ],
+          "undefined_draws": 0,
+          "valid_draws": 999
+        }
+      },
+      "errors": {
+        "fn": 1,
+        "fnr": 0.2,
+        "fp": 33,
+        "fpr": 0.38372093023255816,
+        "negative_denominator": 86,
+        "positive_denominator": 5,
+        "skipped_negative": 0,
+        "skipped_positive": 0
+      },
+      "held_out": [
+        {
+          "a": "bsdiff",
+          "authors": [
+            "Colin Percival",
+            "Julian Seward"
+          ],
+          "b": "bzip2",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.5055913135228957,
+          "threshold": 0.6824236039338829,
+          "training_ids": [
+            "cryptopp",
+            "djbdns",
+            "hashcash",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "qemu",
+            "qmail",
+            "rpow",
+            "tinycc"
+          ]
+        },
+        {
+          "a": "bsdiff",
+          "authors": [
+            "Colin Percival",
+            "Wei Dai"
+          ],
+          "b": "cryptopp",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.3050540834187756,
+          "threshold": 0.5183462978524267,
+          "training_ids": [
+            "bzip2",
+            "djbdns",
+            "hashcash",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "qemu",
+            "qmail",
+            "rpow",
+            "tinycc",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "bsdiff",
+          "authors": [
+            "Colin Percival",
+            "Daniel J. Bernstein"
+          ],
+          "b": "djbdns",
+          "positive": false,
+          "predict_positive": true,
+          "score": 0.5432691324318819,
+          "threshold": 0.5183462978524267,
+          "training_ids": [
+            "bzip2",
+            "cryptopp",
+            "hashcash",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "qemu",
+            "rpow",
+            "tinycc",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "bsdiff",
+          "authors": [
+            "Adam Back",
+            "Colin Percival"
+          ],
+          "b": "hashcash",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.39851058205723255,
+          "threshold": 0.5183462978524267,
+          "training_ids": [
+            "bzip2",
+            "cryptopp",
+            "djbdns",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "qemu",
+            "qmail",
+            "rpow",
+            "tinycc",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "bsdiff",
+          "authors": [
+            "Colin Percival",
+            "Tarek Saidi"
+          ],
+          "b": "keepassx",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.18004975580400315,
+          "threshold": 0.5183462978524267,
+          "training_ids": [
+            "bzip2",
+            "cryptopp",
+            "djbdns",
+            "hashcash",
+            "putty",
+            "puzzles",
+            "qemu",
+            "qmail",
+            "rpow",
+            "tinycc",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "bsdiff",
+          "authors": [
+            "Colin Percival",
+            "Simon Tatham"
+          ],
+          "b": "putty",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.22416116647468703,
+          "threshold": 0.5734593116975244,
+          "training_ids": [
+            "bzip2",
+            "cryptopp",
+            "djbdns",
+            "hashcash",
+            "keepassx",
+            "qemu",
+            "qmail",
+            "rpow",
+            "tinycc",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "bsdiff",
+          "authors": [
+            "Colin Percival",
+            "Simon Tatham"
+          ],
+          "b": "puzzles",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.4723799580038851,
+          "threshold": 0.5734593116975244,
+          "training_ids": [
+            "bzip2",
+            "cryptopp",
+            "djbdns",
+            "hashcash",
+            "keepassx",
+            "qemu",
+            "qmail",
+            "rpow",
+            "tinycc",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "bsdiff",
+          "authors": [
+            "Colin Percival",
+            "Fabrice Bellard"
+          ],
+          "b": "qemu",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.23664641574175752,
+          "threshold": 0.5183462978524267,
+          "training_ids": [
+            "bzip2",
+            "cryptopp",
+            "djbdns",
+            "hashcash",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "qmail",
+            "rpow",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "bsdiff",
+          "authors": [
+            "Colin Percival",
+            "Daniel J. Bernstein"
+          ],
+          "b": "qmail",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.45927838537850973,
+          "threshold": 0.5183462978524267,
+          "training_ids": [
+            "bzip2",
+            "cryptopp",
+            "hashcash",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "qemu",
+            "rpow",
+            "tinycc",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "bsdiff",
+          "authors": [
+            "Colin Percival",
+            "Hal Finney"
+          ],
+          "b": "rpow",
+          "positive": false,
+          "predict_positive": true,
+          "score": 0.5290097165995946,
+          "threshold": 0.5183462978524267,
+          "training_ids": [
+            "bzip2",
+            "cryptopp",
+            "djbdns",
+            "hashcash",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "qemu",
+            "qmail",
+            "tinycc",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "bsdiff",
+          "authors": [
+            "Colin Percival"
+          ],
+          "b": "scrypt",
+          "positive": true,
+          "predict_positive": false,
+          "score": 0.48188068011785834,
+          "threshold": 0.5183462978524267,
+          "training_ids": [
+            "bzip2",
+            "cryptopp",
+            "djbdns",
+            "hashcash",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "qemu",
+            "qmail",
+            "rpow",
+            "tinycc",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "bsdiff",
+          "authors": [
+            "Colin Percival",
+            "Fabrice Bellard"
+          ],
+          "b": "tinycc",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.4339865115169943,
+          "threshold": 0.5183462978524267,
+          "training_ids": [
+            "bzip2",
+            "cryptopp",
+            "djbdns",
+            "hashcash",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "qmail",
+            "rpow",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "bsdiff",
+          "authors": [
+            "Colin Percival",
+            "Julian Seward"
+          ],
+          "b": "valgrind",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.40653149283462386,
+          "threshold": 0.6824236039338829,
+          "training_ids": [
+            "cryptopp",
+            "djbdns",
+            "hashcash",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "qemu",
+            "qmail",
+            "rpow",
+            "tinycc"
+          ]
+        },
+        {
+          "a": "bzip2",
+          "authors": [
+            "Julian Seward",
+            "Wei Dai"
+          ],
+          "b": "cryptopp",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.45616970282539415,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "djbdns",
+            "hashcash",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "qemu",
+            "qmail",
+            "rpow",
+            "scrypt",
+            "tinycc"
+          ]
+        },
+        {
+          "a": "bzip2",
+          "authors": [
+            "Daniel J. Bernstein",
+            "Julian Seward"
+          ],
+          "b": "djbdns",
+          "positive": false,
+          "predict_positive": true,
+          "score": 0.7210364682507628,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "cryptopp",
+            "hashcash",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "qemu",
+            "rpow",
+            "scrypt",
+            "tinycc"
+          ]
+        },
+        {
+          "a": "bzip2",
+          "authors": [
+            "Adam Back",
+            "Julian Seward"
+          ],
+          "b": "hashcash",
+          "positive": false,
+          "predict_positive": true,
+          "score": 0.7188605836804691,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "cryptopp",
+            "djbdns",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "qemu",
+            "qmail",
+            "rpow",
+            "scrypt",
+            "tinycc"
+          ]
+        },
+        {
+          "a": "bzip2",
+          "authors": [
+            "Julian Seward",
+            "Tarek Saidi"
+          ],
+          "b": "keepassx",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.46345426014138896,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "cryptopp",
+            "djbdns",
+            "hashcash",
+            "putty",
+            "puzzles",
+            "qemu",
+            "qmail",
+            "rpow",
+            "scrypt",
+            "tinycc"
+          ]
+        },
+        {
+          "a": "bzip2",
+          "authors": [
+            "Julian Seward",
+            "Simon Tatham"
+          ],
+          "b": "putty",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.3415829420356611,
+          "threshold": 0.6824236039338829,
+          "training_ids": [
+            "bsdiff",
+            "cryptopp",
+            "djbdns",
+            "hashcash",
+            "keepassx",
+            "qemu",
+            "qmail",
+            "rpow",
+            "scrypt",
+            "tinycc"
+          ]
+        },
+        {
+          "a": "bzip2",
+          "authors": [
+            "Julian Seward",
+            "Simon Tatham"
+          ],
+          "b": "puzzles",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.6222731590442004,
+          "threshold": 0.6824236039338829,
+          "training_ids": [
+            "bsdiff",
+            "cryptopp",
+            "djbdns",
+            "hashcash",
+            "keepassx",
+            "qemu",
+            "qmail",
+            "rpow",
+            "scrypt",
+            "tinycc"
+          ]
+        },
+        {
+          "a": "bzip2",
+          "authors": [
+            "Fabrice Bellard",
+            "Julian Seward"
+          ],
+          "b": "qemu",
+          "positive": false,
+          "predict_positive": true,
+          "score": 0.5189078483218259,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "cryptopp",
+            "djbdns",
+            "hashcash",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "qmail",
+            "rpow",
+            "scrypt"
+          ]
+        },
+        {
+          "a": "bzip2",
+          "authors": [
+            "Daniel J. Bernstein",
+            "Julian Seward"
+          ],
+          "b": "qmail",
+          "positive": false,
+          "predict_positive": true,
+          "score": 0.582167807365002,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "cryptopp",
+            "hashcash",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "qemu",
+            "rpow",
+            "scrypt",
+            "tinycc"
+          ]
+        },
+        {
+          "a": "bzip2",
+          "authors": [
+            "Hal Finney",
+            "Julian Seward"
+          ],
+          "b": "rpow",
+          "positive": false,
+          "predict_positive": true,
+          "score": 0.8216744555064324,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "cryptopp",
+            "djbdns",
+            "hashcash",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "qemu",
+            "qmail",
+            "scrypt",
+            "tinycc"
+          ]
+        },
+        {
+          "a": "bzip2",
+          "authors": [
+            "Colin Percival",
+            "Julian Seward"
+          ],
+          "b": "scrypt",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.5018710602409623,
+          "threshold": 0.6824236039338829,
+          "training_ids": [
+            "cryptopp",
+            "djbdns",
+            "hashcash",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "qemu",
+            "qmail",
+            "rpow",
+            "tinycc"
+          ]
+        },
+        {
+          "a": "bzip2",
+          "authors": [
+            "Fabrice Bellard",
+            "Julian Seward"
+          ],
+          "b": "tinycc",
+          "positive": false,
+          "predict_positive": true,
+          "score": 0.686010708372583,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "cryptopp",
+            "djbdns",
+            "hashcash",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "qmail",
+            "rpow",
+            "scrypt"
+          ]
+        },
+        {
+          "a": "bzip2",
+          "authors": [
+            "Julian Seward"
+          ],
+          "b": "valgrind",
+          "positive": true,
+          "predict_positive": true,
+          "score": 0.5734593116975244,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "cryptopp",
+            "djbdns",
+            "hashcash",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "qemu",
+            "qmail",
+            "rpow",
+            "scrypt",
+            "tinycc"
+          ]
+        },
+        {
+          "a": "cryptopp",
+          "authors": [
+            "Daniel J. Bernstein",
+            "Wei Dai"
+          ],
+          "b": "djbdns",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.481160915110726,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "bzip2",
+            "hashcash",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "qemu",
+            "rpow",
+            "scrypt",
+            "tinycc",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "cryptopp",
+          "authors": [
+            "Adam Back",
+            "Wei Dai"
+          ],
+          "b": "hashcash",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.40283082911195833,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "bzip2",
+            "djbdns",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "qemu",
+            "qmail",
+            "rpow",
+            "scrypt",
+            "tinycc",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "cryptopp",
+          "authors": [
+            "Tarek Saidi",
+            "Wei Dai"
+          ],
+          "b": "keepassx",
+          "positive": false,
+          "predict_positive": true,
+          "score": 0.5194548891424768,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "bzip2",
+            "djbdns",
+            "hashcash",
+            "putty",
+            "puzzles",
+            "qemu",
+            "qmail",
+            "rpow",
+            "scrypt",
+            "tinycc",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "cryptopp",
+          "authors": [
+            "Simon Tatham",
+            "Wei Dai"
+          ],
+          "b": "putty",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.26565328625564744,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "bzip2",
+            "djbdns",
+            "hashcash",
+            "keepassx",
+            "qemu",
+            "qmail",
+            "rpow",
+            "scrypt",
+            "tinycc",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "cryptopp",
+          "authors": [
+            "Simon Tatham",
+            "Wei Dai"
+          ],
+          "b": "puzzles",
+          "positive": false,
+          "predict_positive": true,
+          "score": 0.537328903141018,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "bzip2",
+            "djbdns",
+            "hashcash",
+            "keepassx",
+            "qemu",
+            "qmail",
+            "rpow",
+            "scrypt",
+            "tinycc",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "cryptopp",
+          "authors": [
+            "Fabrice Bellard",
+            "Wei Dai"
+          ],
+          "b": "qemu",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.40205968587639157,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "bzip2",
+            "djbdns",
+            "hashcash",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "qmail",
+            "rpow",
+            "scrypt",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "cryptopp",
+          "authors": [
+            "Daniel J. Bernstein",
+            "Wei Dai"
+          ],
+          "b": "qmail",
+          "positive": false,
+          "predict_positive": true,
+          "score": 0.5169060849868283,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "bzip2",
+            "hashcash",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "qemu",
+            "rpow",
+            "scrypt",
+            "tinycc",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "cryptopp",
+          "authors": [
+            "Hal Finney",
+            "Wei Dai"
+          ],
+          "b": "rpow",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.47534896298163765,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "bzip2",
+            "djbdns",
+            "hashcash",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "qemu",
+            "qmail",
+            "scrypt",
+            "tinycc",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "cryptopp",
+          "authors": [
+            "Colin Percival",
+            "Wei Dai"
+          ],
+          "b": "scrypt",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.3263733609415486,
+          "threshold": 0.5183462978524267,
+          "training_ids": [
+            "bzip2",
+            "djbdns",
+            "hashcash",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "qemu",
+            "qmail",
+            "rpow",
+            "tinycc",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "cryptopp",
+          "authors": [
+            "Fabrice Bellard",
+            "Wei Dai"
+          ],
+          "b": "tinycc",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.4795294813573448,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "bzip2",
+            "djbdns",
+            "hashcash",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "qmail",
+            "rpow",
+            "scrypt",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "cryptopp",
+          "authors": [
+            "Julian Seward",
+            "Wei Dai"
+          ],
+          "b": "valgrind",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.3255516754719515,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "djbdns",
+            "hashcash",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "qemu",
+            "qmail",
+            "rpow",
+            "scrypt",
+            "tinycc"
+          ]
+        },
+        {
+          "a": "djbdns",
+          "authors": [
+            "Adam Back",
+            "Daniel J. Bernstein"
+          ],
+          "b": "hashcash",
+          "positive": false,
+          "predict_positive": true,
+          "score": 0.6110786566364369,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "bzip2",
+            "cryptopp",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "qemu",
+            "rpow",
+            "scrypt",
+            "tinycc",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "djbdns",
+          "authors": [
+            "Daniel J. Bernstein",
+            "Tarek Saidi"
+          ],
+          "b": "keepassx",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.4356247935564233,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "bzip2",
+            "cryptopp",
+            "hashcash",
+            "putty",
+            "puzzles",
+            "qemu",
+            "rpow",
+            "scrypt",
+            "tinycc",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "djbdns",
+          "authors": [
+            "Daniel J. Bernstein",
+            "Simon Tatham"
+          ],
+          "b": "putty",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.38248752753830306,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "bzip2",
+            "cryptopp",
+            "hashcash",
+            "keepassx",
+            "qemu",
+            "rpow",
+            "scrypt",
+            "tinycc",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "djbdns",
+          "authors": [
+            "Daniel J. Bernstein",
+            "Simon Tatham"
+          ],
+          "b": "puzzles",
+          "positive": false,
+          "predict_positive": true,
+          "score": 0.6428253646946889,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "bzip2",
+            "cryptopp",
+            "hashcash",
+            "keepassx",
+            "qemu",
+            "rpow",
+            "scrypt",
+            "tinycc",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "djbdns",
+          "authors": [
+            "Daniel J. Bernstein",
+            "Fabrice Bellard"
+          ],
+          "b": "qemu",
+          "positive": false,
+          "predict_positive": true,
+          "score": 0.5127854107357349,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "bzip2",
+            "cryptopp",
+            "hashcash",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "rpow",
+            "scrypt",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "djbdns",
+          "authors": [
+            "Daniel J. Bernstein"
+          ],
+          "b": "qmail",
+          "positive": true,
+          "predict_positive": true,
+          "score": 0.6824236039338829,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "bzip2",
+            "cryptopp",
+            "hashcash",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "qemu",
+            "rpow",
+            "scrypt",
+            "tinycc",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "djbdns",
+          "authors": [
+            "Daniel J. Bernstein",
+            "Hal Finney"
+          ],
+          "b": "rpow",
+          "positive": false,
+          "predict_positive": true,
+          "score": 0.7486916833076539,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "bzip2",
+            "cryptopp",
+            "hashcash",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "qemu",
+            "scrypt",
+            "tinycc",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "djbdns",
+          "authors": [
+            "Colin Percival",
+            "Daniel J. Bernstein"
+          ],
+          "b": "scrypt",
+          "positive": false,
+          "predict_positive": true,
+          "score": 0.5775880311779831,
+          "threshold": 0.5183462978524267,
+          "training_ids": [
+            "bzip2",
+            "cryptopp",
+            "hashcash",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "qemu",
+            "rpow",
+            "tinycc",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "djbdns",
+          "authors": [
+            "Daniel J. Bernstein",
+            "Fabrice Bellard"
+          ],
+          "b": "tinycc",
+          "positive": false,
+          "predict_positive": true,
+          "score": 0.667198416291753,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "bzip2",
+            "cryptopp",
+            "hashcash",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "rpow",
+            "scrypt",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "djbdns",
+          "authors": [
+            "Daniel J. Bernstein",
+            "Julian Seward"
+          ],
+          "b": "valgrind",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.4447938845726752,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "cryptopp",
+            "hashcash",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "qemu",
+            "rpow",
+            "scrypt",
+            "tinycc"
+          ]
+        },
+        {
+          "a": "hashcash",
+          "authors": [
+            "Adam Back",
+            "Tarek Saidi"
+          ],
+          "b": "keepassx",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.46778767857388825,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "bzip2",
+            "cryptopp",
+            "djbdns",
+            "putty",
+            "puzzles",
+            "qemu",
+            "qmail",
+            "rpow",
+            "scrypt",
+            "tinycc",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "hashcash",
+          "authors": [
+            "Adam Back",
+            "Simon Tatham"
+          ],
+          "b": "putty",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.3544988236708548,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "bzip2",
+            "cryptopp",
+            "djbdns",
+            "keepassx",
+            "qemu",
+            "qmail",
+            "rpow",
+            "scrypt",
+            "tinycc",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "hashcash",
+          "authors": [
+            "Adam Back",
+            "Simon Tatham"
+          ],
+          "b": "puzzles",
+          "positive": false,
+          "predict_positive": true,
+          "score": 0.5658450771268777,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "bzip2",
+            "cryptopp",
+            "djbdns",
+            "keepassx",
+            "qemu",
+            "qmail",
+            "rpow",
+            "scrypt",
+            "tinycc",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "hashcash",
+          "authors": [
+            "Adam Back",
+            "Fabrice Bellard"
+          ],
+          "b": "qemu",
+          "positive": false,
+          "predict_positive": true,
+          "score": 0.5148277369461366,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "bzip2",
+            "cryptopp",
+            "djbdns",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "qmail",
+            "rpow",
+            "scrypt",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "hashcash",
+          "authors": [
+            "Adam Back",
+            "Daniel J. Bernstein"
+          ],
+          "b": "qmail",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.44523594478158585,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "bzip2",
+            "cryptopp",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "qemu",
+            "rpow",
+            "scrypt",
+            "tinycc",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "hashcash",
+          "authors": [
+            "Adam Back",
+            "Hal Finney"
+          ],
+          "b": "rpow",
+          "positive": false,
+          "predict_positive": true,
+          "score": 0.7154863629073543,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "bzip2",
+            "cryptopp",
+            "djbdns",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "qemu",
+            "qmail",
+            "scrypt",
+            "tinycc",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "hashcash",
+          "authors": [
+            "Adam Back",
+            "Colin Percival"
+          ],
+          "b": "scrypt",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.4604411074328635,
+          "threshold": 0.5183462978524267,
+          "training_ids": [
+            "bzip2",
+            "cryptopp",
+            "djbdns",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "qemu",
+            "qmail",
+            "rpow",
+            "tinycc",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "hashcash",
+          "authors": [
+            "Adam Back",
+            "Fabrice Bellard"
+          ],
+          "b": "tinycc",
+          "positive": false,
+          "predict_positive": true,
+          "score": 0.6092183662546552,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "bzip2",
+            "cryptopp",
+            "djbdns",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "qmail",
+            "rpow",
+            "scrypt",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "hashcash",
+          "authors": [
+            "Adam Back",
+            "Julian Seward"
+          ],
+          "b": "valgrind",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.39289715062899067,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "cryptopp",
+            "djbdns",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "qemu",
+            "qmail",
+            "rpow",
+            "scrypt",
+            "tinycc"
+          ]
+        },
+        {
+          "a": "keepassx",
+          "authors": [
+            "Simon Tatham",
+            "Tarek Saidi"
+          ],
+          "b": "putty",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.39814953316733404,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "bzip2",
+            "cryptopp",
+            "djbdns",
+            "hashcash",
+            "qemu",
+            "qmail",
+            "rpow",
+            "scrypt",
+            "tinycc",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "keepassx",
+          "authors": [
+            "Simon Tatham",
+            "Tarek Saidi"
+          ],
+          "b": "puzzles",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.42873711239694334,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "bzip2",
+            "cryptopp",
+            "djbdns",
+            "hashcash",
+            "qemu",
+            "qmail",
+            "rpow",
+            "scrypt",
+            "tinycc",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "keepassx",
+          "authors": [
+            "Fabrice Bellard",
+            "Tarek Saidi"
+          ],
+          "b": "qemu",
+          "positive": false,
+          "predict_positive": true,
+          "score": 0.49889761042292946,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "bzip2",
+            "cryptopp",
+            "djbdns",
+            "hashcash",
+            "putty",
+            "puzzles",
+            "qmail",
+            "rpow",
+            "scrypt",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "keepassx",
+          "authors": [
+            "Daniel J. Bernstein",
+            "Tarek Saidi"
+          ],
+          "b": "qmail",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.3265302398190576,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "bzip2",
+            "cryptopp",
+            "hashcash",
+            "putty",
+            "puzzles",
+            "qemu",
+            "rpow",
+            "scrypt",
+            "tinycc",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "keepassx",
+          "authors": [
+            "Hal Finney",
+            "Tarek Saidi"
+          ],
+          "b": "rpow",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.4610998350472921,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "bzip2",
+            "cryptopp",
+            "djbdns",
+            "hashcash",
+            "putty",
+            "puzzles",
+            "qemu",
+            "qmail",
+            "scrypt",
+            "tinycc",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "keepassx",
+          "authors": [
+            "Colin Percival",
+            "Tarek Saidi"
+          ],
+          "b": "scrypt",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.21104899453093667,
+          "threshold": 0.5183462978524267,
+          "training_ids": [
+            "bzip2",
+            "cryptopp",
+            "djbdns",
+            "hashcash",
+            "putty",
+            "puzzles",
+            "qemu",
+            "qmail",
+            "rpow",
+            "tinycc",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "keepassx",
+          "authors": [
+            "Fabrice Bellard",
+            "Tarek Saidi"
+          ],
+          "b": "tinycc",
+          "positive": false,
+          "predict_positive": true,
+          "score": 0.5442745707776625,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "bzip2",
+            "cryptopp",
+            "djbdns",
+            "hashcash",
+            "putty",
+            "puzzles",
+            "qmail",
+            "rpow",
+            "scrypt",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "keepassx",
+          "authors": [
+            "Julian Seward",
+            "Tarek Saidi"
+          ],
+          "b": "valgrind",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.25816220069350865,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "cryptopp",
+            "djbdns",
+            "hashcash",
+            "putty",
+            "puzzles",
+            "qemu",
+            "qmail",
+            "rpow",
+            "scrypt",
+            "tinycc"
+          ]
+        },
+        {
+          "a": "putty",
+          "authors": [
+            "Simon Tatham"
+          ],
+          "b": "puzzles",
+          "positive": true,
+          "predict_positive": true,
+          "score": 0.5183462978524267,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "bzip2",
+            "cryptopp",
+            "djbdns",
+            "hashcash",
+            "keepassx",
+            "qemu",
+            "qmail",
+            "rpow",
+            "scrypt",
+            "tinycc",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "putty",
+          "authors": [
+            "Fabrice Bellard",
+            "Simon Tatham"
+          ],
+          "b": "qemu",
+          "positive": false,
+          "predict_positive": true,
+          "score": 0.5618830203814105,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "bzip2",
+            "cryptopp",
+            "djbdns",
+            "hashcash",
+            "keepassx",
+            "qmail",
+            "rpow",
+            "scrypt",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "putty",
+          "authors": [
+            "Daniel J. Bernstein",
+            "Simon Tatham"
+          ],
+          "b": "qmail",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.13577701653871488,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "bzip2",
+            "cryptopp",
+            "hashcash",
+            "keepassx",
+            "qemu",
+            "rpow",
+            "scrypt",
+            "tinycc",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "putty",
+          "authors": [
+            "Hal Finney",
+            "Simon Tatham"
+          ],
+          "b": "rpow",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.3536649036019513,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "bzip2",
+            "cryptopp",
+            "djbdns",
+            "hashcash",
+            "keepassx",
+            "qemu",
+            "qmail",
+            "scrypt",
+            "tinycc",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "putty",
+          "authors": [
+            "Colin Percival",
+            "Simon Tatham"
+          ],
+          "b": "scrypt",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.1204106237809091,
+          "threshold": 0.5734593116975244,
+          "training_ids": [
+            "bzip2",
+            "cryptopp",
+            "djbdns",
+            "hashcash",
+            "keepassx",
+            "qemu",
+            "qmail",
+            "rpow",
+            "tinycc",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "putty",
+          "authors": [
+            "Fabrice Bellard",
+            "Simon Tatham"
+          ],
+          "b": "tinycc",
+          "positive": false,
+          "predict_positive": true,
+          "score": 0.5870544839346088,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "bzip2",
+            "cryptopp",
+            "djbdns",
+            "hashcash",
+            "keepassx",
+            "qmail",
+            "rpow",
+            "scrypt",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "putty",
+          "authors": [
+            "Julian Seward",
+            "Simon Tatham"
+          ],
+          "b": "valgrind",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.2034993244121847,
+          "threshold": 0.6824236039338829,
+          "training_ids": [
+            "bsdiff",
+            "cryptopp",
+            "djbdns",
+            "hashcash",
+            "keepassx",
+            "qemu",
+            "qmail",
+            "rpow",
+            "scrypt",
+            "tinycc"
+          ]
+        },
+        {
+          "a": "puzzles",
+          "authors": [
+            "Fabrice Bellard",
+            "Simon Tatham"
+          ],
+          "b": "qemu",
+          "positive": false,
+          "predict_positive": true,
+          "score": 0.6395257548220576,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "bzip2",
+            "cryptopp",
+            "djbdns",
+            "hashcash",
+            "keepassx",
+            "qmail",
+            "rpow",
+            "scrypt",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "puzzles",
+          "authors": [
+            "Daniel J. Bernstein",
+            "Simon Tatham"
+          ],
+          "b": "qmail",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.4372998303797315,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "bzip2",
+            "cryptopp",
+            "hashcash",
+            "keepassx",
+            "qemu",
+            "rpow",
+            "scrypt",
+            "tinycc",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "puzzles",
+          "authors": [
+            "Hal Finney",
+            "Simon Tatham"
+          ],
+          "b": "rpow",
+          "positive": false,
+          "predict_positive": true,
+          "score": 0.6743730016841188,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "bzip2",
+            "cryptopp",
+            "djbdns",
+            "hashcash",
+            "keepassx",
+            "qemu",
+            "qmail",
+            "scrypt",
+            "tinycc",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "puzzles",
+          "authors": [
+            "Colin Percival",
+            "Simon Tatham"
+          ],
+          "b": "scrypt",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.3664885638091684,
+          "threshold": 0.5734593116975244,
+          "training_ids": [
+            "bzip2",
+            "cryptopp",
+            "djbdns",
+            "hashcash",
+            "keepassx",
+            "qemu",
+            "qmail",
+            "rpow",
+            "tinycc",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "puzzles",
+          "authors": [
+            "Fabrice Bellard",
+            "Simon Tatham"
+          ],
+          "b": "tinycc",
+          "positive": false,
+          "predict_positive": true,
+          "score": 0.7598015699990386,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "bzip2",
+            "cryptopp",
+            "djbdns",
+            "hashcash",
+            "keepassx",
+            "qmail",
+            "rpow",
+            "scrypt",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "puzzles",
+          "authors": [
+            "Julian Seward",
+            "Simon Tatham"
+          ],
+          "b": "valgrind",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.5284341292428602,
+          "threshold": 0.6824236039338829,
+          "training_ids": [
+            "bsdiff",
+            "cryptopp",
+            "djbdns",
+            "hashcash",
+            "keepassx",
+            "qemu",
+            "qmail",
+            "rpow",
+            "scrypt",
+            "tinycc"
+          ]
+        },
+        {
+          "a": "qemu",
+          "authors": [
+            "Daniel J. Bernstein",
+            "Fabrice Bellard"
+          ],
+          "b": "qmail",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.23273727531584446,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "bzip2",
+            "cryptopp",
+            "hashcash",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "rpow",
+            "scrypt",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "qemu",
+          "authors": [
+            "Fabrice Bellard",
+            "Hal Finney"
+          ],
+          "b": "rpow",
+          "positive": false,
+          "predict_positive": true,
+          "score": 0.5411892404930729,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "bzip2",
+            "cryptopp",
+            "djbdns",
+            "hashcash",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "qmail",
+            "scrypt",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "qemu",
+          "authors": [
+            "Colin Percival",
+            "Fabrice Bellard"
+          ],
+          "b": "scrypt",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.2266538383353659,
+          "threshold": 0.5183462978524267,
+          "training_ids": [
+            "bzip2",
+            "cryptopp",
+            "djbdns",
+            "hashcash",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "qmail",
+            "rpow",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "qemu",
+          "authors": [
+            "Fabrice Bellard"
+          ],
+          "b": "tinycc",
+          "positive": true,
+          "predict_positive": true,
+          "score": 0.7463858202920147,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "bzip2",
+            "cryptopp",
+            "djbdns",
+            "hashcash",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "qmail",
+            "rpow",
+            "scrypt",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "qemu",
+          "authors": [
+            "Fabrice Bellard",
+            "Julian Seward"
+          ],
+          "b": "valgrind",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.332257022931675,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "cryptopp",
+            "djbdns",
+            "hashcash",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "qmail",
+            "rpow",
+            "scrypt"
+          ]
+        },
+        {
+          "a": "qmail",
+          "authors": [
+            "Daniel J. Bernstein",
+            "Hal Finney"
+          ],
+          "b": "rpow",
+          "positive": false,
+          "predict_positive": true,
+          "score": 0.6174407133063959,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "bzip2",
+            "cryptopp",
+            "hashcash",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "qemu",
+            "scrypt",
+            "tinycc",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "qmail",
+          "authors": [
+            "Colin Percival",
+            "Daniel J. Bernstein"
+          ],
+          "b": "scrypt",
+          "positive": false,
+          "predict_positive": true,
+          "score": 0.5441214278698233,
+          "threshold": 0.5183462978524267,
+          "training_ids": [
+            "bzip2",
+            "cryptopp",
+            "hashcash",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "qemu",
+            "rpow",
+            "tinycc",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "qmail",
+          "authors": [
+            "Daniel J. Bernstein",
+            "Fabrice Bellard"
+          ],
+          "b": "tinycc",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.3973827900812621,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "bzip2",
+            "cryptopp",
+            "hashcash",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "rpow",
+            "scrypt",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "qmail",
+          "authors": [
+            "Daniel J. Bernstein",
+            "Julian Seward"
+          ],
+          "b": "valgrind",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.41575891539533144,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "cryptopp",
+            "hashcash",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "qemu",
+            "rpow",
+            "scrypt",
+            "tinycc"
+          ]
+        },
+        {
+          "a": "rpow",
+          "authors": [
+            "Colin Percival",
+            "Hal Finney"
+          ],
+          "b": "scrypt",
+          "positive": false,
+          "predict_positive": true,
+          "score": 0.6549901371343047,
+          "threshold": 0.5183462978524267,
+          "training_ids": [
+            "bzip2",
+            "cryptopp",
+            "djbdns",
+            "hashcash",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "qemu",
+            "qmail",
+            "tinycc",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "rpow",
+          "authors": [
+            "Fabrice Bellard",
+            "Hal Finney"
+          ],
+          "b": "tinycc",
+          "positive": false,
+          "predict_positive": true,
+          "score": 0.7144838662003212,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "bzip2",
+            "cryptopp",
+            "djbdns",
+            "hashcash",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "qmail",
+            "scrypt",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "rpow",
+          "authors": [
+            "Hal Finney",
+            "Julian Seward"
+          ],
+          "b": "valgrind",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.4781660258669629,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "cryptopp",
+            "djbdns",
+            "hashcash",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "qemu",
+            "qmail",
+            "scrypt",
+            "tinycc"
+          ]
+        },
+        {
+          "a": "scrypt",
+          "authors": [
+            "Colin Percival",
+            "Fabrice Bellard"
+          ],
+          "b": "tinycc",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.33154942959302636,
+          "threshold": 0.5183462978524267,
+          "training_ids": [
+            "bzip2",
+            "cryptopp",
+            "djbdns",
+            "hashcash",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "qmail",
+            "rpow",
+            "valgrind"
+          ]
+        },
+        {
+          "a": "scrypt",
+          "authors": [
+            "Colin Percival",
+            "Julian Seward"
+          ],
+          "b": "valgrind",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.2717423120249375,
+          "threshold": 0.6824236039338829,
+          "training_ids": [
+            "cryptopp",
+            "djbdns",
+            "hashcash",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "qemu",
+            "qmail",
+            "rpow",
+            "tinycc"
+          ]
+        },
+        {
+          "a": "tinycc",
+          "authors": [
+            "Fabrice Bellard",
+            "Julian Seward"
+          ],
+          "b": "valgrind",
+          "positive": false,
+          "predict_positive": false,
+          "score": 0.41398884994632895,
+          "threshold": 0.48188068011785834,
+          "training_ids": [
+            "bsdiff",
+            "cryptopp",
+            "djbdns",
+            "hashcash",
+            "keepassx",
+            "putty",
+            "puzzles",
+            "qmail",
+            "rpow",
+            "scrypt"
+          ]
+        }
+      ],
+      "permutation": {
+        "extreme_draws": 14,
+        "holm_p": 0.07,
+        "p": 0.015,
+        "valid_draws": 999
+      }
+    }
+  },
+  "seed": 20081101
+}

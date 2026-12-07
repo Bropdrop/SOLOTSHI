@@ -1,0 +1,264 @@
+{
+  "control_authors_in_corpus": [
+    "Adam Back",
+    "Colin Percival",
+    "Daniel J. Bernstein",
+    "Fabrice Bellard",
+    "Hal Finney",
+    "Julian Seward",
+    "Simon Tatham",
+    "Tarek Saidi",
+    "Wei Dai"
+  ],
+  "control_authors_with_signature": {},
+  "primary_pair": [
+    "e4m201",
+    "btc010"
+  ],
+  "projects": {
+    "bsdiff": {
+      "candidate_functions": 6,
+      "eligible_functions": 0,
+      "omission_reasons": {
+        "complex parameter": 2,
+        "non-builtin scalar type": 3,
+        "non-integral or environment-defined type": 1
+      },
+      "signatures": {}
+    },
+    "btc-nov08": {
+      "candidate_functions": 248,
+      "eligible_functions": 0,
+      "omission_reasons": {
+        "complex declarator": 2,
+        "complex parameter": 31,
+        "expression outside predicate fragment": 1,
+        "non-builtin scalar type": 81,
+        "non-integral or environment-defined type": 36,
+        "statement outside predicate fragment": 3,
+        "syntax recovery": 65,
+        "unsupported arity": 29
+      },
+      "signatures": {}
+    },
+    "btc010": {
+      "candidate_functions": 892,
+      "eligible_functions": 0,
+      "omission_reasons": {
+        "complex declarator": 7,
+        "complex parameter": 109,
+        "expression outside predicate fragment": 3,
+        "non-builtin scalar type": 302,
+        "non-integral or environment-defined type": 260,
+        "statement outside predicate fragment": 4,
+        "syntax recovery": 137,
+        "unsupported arity": 70
+      },
+      "signatures": {}
+    },
+    "btc013": {
+      "candidate_functions": 470,
+      "eligible_functions": 0,
+      "omission_reasons": {
+        "complex declarator": 1,
+        "complex parameter": 56,
+        "expression outside predicate fragment": 1,
+        "non-builtin scalar type": 170,
+        "non-integral or environment-defined type": 153,
+        "statement outside predicate fragment": 1,
+        "syntax recovery": 52,
+        "unsupported arity": 36
+      },
+      "signatures": {}
+    },
+    "bzip2": {
+      "candidate_functions": 69,
+      "eligible_functions": 0,
+      "omission_reasons": {
+        "non-builtin scalar type": 20,
+        "non-integral or environment-defined type": 46,
+        "syntax recovery": 3
+      },
+      "signatures": {}
+    },
+    "cryptopp": {
+      "candidate_functions": 176,
+      "eligible_functions": 0,
+      "omission_reasons": {
+        "complex parameter": 9,
+        "expression outside predicate fragment": 2,
+        "non-builtin scalar type": 33,
+        "non-integral or environment-defined type": 119,
+        "statement outside predicate fragment": 5,
+        "unsupported arity": 8
+      },
+      "signatures": {}
+    },
+    "djbdns": {
+      "candidate_functions": 48,
+      "eligible_functions": 0,
+      "omission_reasons": {
+        "complex declarator": 1,
+        "complex parameter": 7,
+        "expression outside predicate fragment": 1,
+        "non-builtin scalar type": 2,
+        "non-integral or environment-defined type": 33,
+        "unsupported arity": 4
+      },
+      "signatures": {}
+    },
+    "e4m200": {
+      "candidate_functions": 87,
+      "eligible_functions": 0,
+      "omission_reasons": {
+        "complex declarator": 3,
+        "complex parameter": 5,
+        "non-builtin scalar type": 15,
+        "non-integral or environment-defined type": 51,
+        "syntax recovery": 12,
+        "unsupported arity": 1
+      },
+      "signatures": {}
+    },
+    "e4m201": {
+      "candidate_functions": 135,
+      "eligible_functions": 0,
+      "omission_reasons": {
+        "complex declarator": 3,
+        "complex parameter": 10,
+        "non-builtin scalar type": 36,
+        "non-integral or environment-defined type": 64,
+        "statement outside predicate fragment": 2,
+        "syntax recovery": 17,
+        "unsupported arity": 3
+      },
+      "signatures": {}
+    },
+    "hashcash": {
+      "candidate_functions": 25,
+      "eligible_functions": 0,
+      "omission_reasons": {
+        "complex declarator": 1,
+        "complex parameter": 7,
+        "non-integral or environment-defined type": 14,
+        "unsupported arity": 3
+      },
+      "signatures": {}
+    },
+    "keepassx": {
+      "candidate_functions": 87,
+      "eligible_functions": 0,
+      "omission_reasons": {
+        "complex parameter": 2,
+        "non-builtin scalar type": 13,
+        "non-integral or environment-defined type": 68,
+        "syntax recovery": 4
+      },
+      "signatures": {}
+    },
+    "putty": {
+      "candidate_functions": 16,
+      "eligible_functions": 0,
+      "omission_reasons": {
+        "complex parameter": 2,
+        "non-builtin scalar type": 1,
+        "non-integral or environment-defined type": 13
+      },
+      "signatures": {}
+    },
+    "puzzles": {
+      "candidate_functions": 121,
+      "eligible_functions": 0,
+      "omission_reasons": {
+        "complex declarator": 19,
+        "complex parameter": 11,
+        "non-builtin scalar type": 19,
+        "non-integral or environment-defined type": 41,
+        "overlap with masked lines": 16,
+        "syntax recovery": 12,
+        "unsupported arity": 3
+      },
+      "signatures": {}
+    },
+    "qemu": {
+      "candidate_functions": 47,
+      "eligible_functions": 0,
+      "omission_reasons": {
+        "complex parameter": 10,
+        "non-integral or environment-defined type": 17,
+        "overlap with masked lines": 20
+      },
+      "signatures": {}
+    },
+    "qmail": {
+      "candidate_functions": 117,
+      "eligible_functions": 0,
+      "omission_reasons": {
+        "complex parameter": 11,
+        "non-builtin scalar type": 2,
+        "non-integral or environment-defined type": 98,
+        "syntax recovery": 1,
+        "unsupported arity": 5
+      },
+      "signatures": {}
+    },
+    "rpow": {
+      "candidate_functions": 64,
+      "eligible_functions": 0,
+      "omission_reasons": {
+        "complex declarator": 3,
+        "complex parameter": 26,
+        "non-builtin scalar type": 14,
+        "non-integral or environment-defined type": 12,
+        "statement outside predicate fragment": 1,
+        "unsupported arity": 8
+      },
+      "signatures": {}
+    },
+    "scrypt": {
+      "candidate_functions": 23,
+      "eligible_functions": 0,
+      "omission_reasons": {
+        "complex parameter": 12,
+        "non-integral or environment-defined type": 2,
+        "syntax recovery": 1,
+        "unsupported arity": 8
+      },
+      "signatures": {}
+    },
+    "tinycc": {
+      "candidate_functions": 63,
+      "eligible_functions": 0,
+      "omission_reasons": {
+        "complex parameter": 9,
+        "expression outside predicate fragment": 1,
+        "non-builtin scalar type": 1,
+        "non-integral or environment-defined type": 47,
+        "statement outside predicate fragment": 2,
+        "syntax recovery": 1,
+        "unsupported arity": 2
+      },
+      "signatures": {}
+    },
+    "valgrind": {
+      "candidate_functions": 32,
+      "eligible_functions": 0,
+      "omission_reasons": {
+        "non-builtin scalar type": 3,
+        "non-integral or environment-defined type": 17,
+        "overlap with masked lines": 12
+      },
+      "signatures": {}
+    }
+  },
+  "scope": "Exact behavior on lexicographic zero/nonzero inputs within the documented pure built-in predicate fragment. No checks outside this fragment.",
+  "shared_signatures": {
+    "e4m200/btc-nov08": [],
+    "e4m200/btc010": [],
+    "e4m200/btc013": [],
+    "e4m201/btc-nov08": [],
+    "e4m201/btc010": [],
+    "e4m201/btc013": []
+  },
+  "witnesses_by_signature_and_project": {}
+}

@@ -1,0 +1,201 @@
+{
+  "comparison": {
+    "behavior": {
+      "omitted_empty_vectors": [],
+      "target_pairs": [
+        {
+          "artifacts": [
+            "e4m200",
+            "btc-nov08"
+          ],
+          "cosine": 0.6581496957101767,
+          "negative_comparison": {
+            "max": 0.9302340550554854,
+            "median": 0.6993364392488266,
+            "min": 0.28973144329787043,
+            "negative_pairs": 86,
+            "rank_denominator": 87,
+            "rank_descending": 59
+          }
+        },
+        {
+          "artifacts": [
+            "e4m200",
+            "btc010"
+          ],
+          "cosine": 0.6797938575741752,
+          "negative_comparison": {
+            "max": 0.9302340550554854,
+            "median": 0.6993364392488266,
+            "min": 0.28973144329787043,
+            "negative_pairs": 86,
+            "rank_denominator": 87,
+            "rank_descending": 49
+          }
+        },
+        {
+          "artifacts": [
+            "e4m200",
+            "btc013"
+          ],
+          "cosine": 0.6867929038832702,
+          "negative_comparison": {
+            "max": 0.9302340550554854,
+            "median": 0.6993364392488266,
+            "min": 0.28973144329787043,
+            "negative_pairs": 86,
+            "rank_denominator": 87,
+            "rank_descending": 48
+          }
+        },
+        {
+          "artifacts": [
+            "e4m201",
+            "btc-nov08"
+          ],
+          "cosine": 0.6834777721008259,
+          "negative_comparison": {
+            "max": 0.9302340550554854,
+            "median": 0.6993364392488266,
+            "min": 0.28973144329787043,
+            "negative_pairs": 86,
+            "rank_denominator": 87,
+            "rank_descending": 49
+          }
+        },
+        {
+          "artifacts": [
+            "e4m201",
+            "btc010"
+          ],
+          "cosine": 0.7084083017008047,
+          "negative_comparison": {
+            "max": 0.9302340550554854,
+            "median": 0.6993364392488266,
+            "min": 0.28973144329787043,
+            "negative_pairs": 86,
+            "rank_denominator": 87,
+            "rank_descending": 42
+          }
+        },
+        {
+          "artifacts": [
+            "e4m201",
+            "btc013"
+          ],
+          "cosine": 0.7139887474795886,
+          "negative_comparison": {
+            "max": 0.9302340550554854,
+            "median": 0.6993364392488266,
+            "min": 0.28973144329787043,
+            "negative_pairs": 86,
+            "rank_denominator": 87,
+            "rank_descending": 42
+          }
+        }
+      ]
+    },
+    "raw": {
+      "omitted_empty_vectors": [],
+      "target_pairs": [
+        {
+          "artifacts": [
+            "e4m200",
+            "btc-nov08"
+          ],
+          "cosine": 0.7935196767758468,
+          "negative_comparison": {
+            "max": 0.9955939514178049,
+            "median": 0.5980792445025068,
+            "min": 0.0950052394137118,
+            "negative_pairs": 86,
+            "rank_denominator": 87,
+            "rank_descending": 29
+          }
+        },
+        {
+          "artifacts": [
+            "e4m200",
+            "btc010"
+          ],
+          "cosine": 0.8056641696145409,
+          "negative_comparison": {
+            "max": 0.9955939514178049,
+            "median": 0.5980792445025068,
+            "min": 0.0950052394137118,
+            "negative_pairs": 86,
+            "rank_denominator": 87,
+            "rank_descending": 28
+          }
+        },
+        {
+          "artifacts": [
+            "e4m200",
+            "btc013"
+          ],
+          "cosine": 0.8018734206699935,
+          "negative_comparison": {
+            "max": 0.9955939514178049,
+            "median": 0.5980792445025068,
+            "min": 0.0950052394137118,
+            "negative_pairs": 86,
+            "rank_denominator": 87,
+            "rank_descending": 29
+          }
+        },
+        {
+          "artifacts": [
+            "e4m201",
+            "btc-nov08"
+          ],
+          "cosine": 0.37036542778116177,
+          "negative_comparison": {
+            "max": 0.9955939514178049,
+            "median": 0.5980792445025068,
+            "min": 0.0950052394137118,
+            "negative_pairs": 86,
+            "rank_denominator": 87,
+            "rank_descending": 54
+          }
+        },
+        {
+          "artifacts": [
+            "e4m201",
+            "btc010"
+          ],
+          "cosine": 0.3827123131030629,
+          "negative_comparison": {
+            "max": 0.9955939514178049,
+            "median": 0.5980792445025068,
+            "min": 0.0950052394137118,
+            "negative_pairs": 86,
+            "rank_denominator": 87,
+            "rank_descending": 53
+          }
+        },
+        {
+          "artifacts": [
+            "e4m201",
+            "btc013"
+          ],
+          "cosine": 0.3767814220085347,
+          "negative_comparison": {
+            "max": 0.9955939514178049,
+            "median": 0.5980792445025068,
+            "min": 0.0950052394137118,
+            "negative_pairs": 86,
+            "rank_denominator": 87,
+            "rank_descending": 53
+          }
+        }
+      ]
+    }
+  },
+  "exact_cross_project_duplicate_files": [],
+  "exploratory": true,
+  "original_member_digests_screened": 92,
+  "raw_exposure_totals_omitted": [
+    "name.occurrence",
+    "line.nonblank"
+  ]
+}

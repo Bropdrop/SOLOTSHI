@@ -1,0 +1,662 @@
+{
+  "control_authors": [
+    "Adam Back",
+    "Colin Percival",
+    "Daniel J. Bernstein",
+    "Fabrice Bellard",
+    "Hal Finney",
+    "Julian Seward",
+    "Simon Tatham",
+    "Tarek Saidi",
+    "Wei Dai"
+  ],
+  "control_authors_with_signature": {
+    "constant:bool:1": [],
+    "guard:1:01": [
+      "Adam Back",
+      "Daniel J. Bernstein",
+      "Fabrice Bellard",
+      "Hal Finney",
+      "Tarek Saidi",
+      "Wei Dai"
+    ],
+    "guard:1:10": [
+      "Fabrice Bellard",
+      "Wei Dai"
+    ]
+  },
+  "projects": {
+    "bsdiff": {
+      "candidate_functions": 6,
+      "functions_with_hits": 0,
+      "signatures": {}
+    },
+    "btc-nov08": {
+      "candidate_functions": 248,
+      "functions_with_hits": 4,
+      "signatures": {
+        "guard:1:01": 1,
+        "guard:1:10": 3
+      }
+    },
+    "btc010": {
+      "candidate_functions": 892,
+      "functions_with_hits": 7,
+      "signatures": {
+        "constant:bool:1": 1,
+        "guard:1:01": 2,
+        "guard:1:10": 4
+      }
+    },
+    "btc013": {
+      "candidate_functions": 470,
+      "functions_with_hits": 6,
+      "signatures": {
+        "constant:bool:1": 1,
+        "guard:1:01": 2,
+        "guard:1:10": 3
+      }
+    },
+    "bzip2": {
+      "candidate_functions": 69,
+      "functions_with_hits": 0,
+      "signatures": {}
+    },
+    "cryptopp": {
+      "candidate_functions": 176,
+      "functions_with_hits": 12,
+      "signatures": {
+        "guard:1:01": 11,
+        "guard:1:10": 4
+      }
+    },
+    "djbdns": {
+      "candidate_functions": 48,
+      "functions_with_hits": 1,
+      "signatures": {
+        "guard:1:01": 1
+      }
+    },
+    "e4m200": {
+      "candidate_functions": 87,
+      "functions_with_hits": 3,
+      "signatures": {
+        "guard:1:01": 3
+      }
+    },
+    "e4m201": {
+      "candidate_functions": 135,
+      "functions_with_hits": 7,
+      "signatures": {
+        "guard:1:01": 6,
+        "guard:1:10": 1
+      }
+    },
+    "hashcash": {
+      "candidate_functions": 25,
+      "functions_with_hits": 1,
+      "signatures": {
+        "guard:1:01": 1
+      }
+    },
+    "keepassx": {
+      "candidate_functions": 87,
+      "functions_with_hits": 2,
+      "signatures": {
+        "guard:1:01": 2
+      }
+    },
+    "putty": {
+      "candidate_functions": 16,
+      "functions_with_hits": 0,
+      "signatures": {}
+    },
+    "puzzles": {
+      "candidate_functions": 109,
+      "functions_with_hits": 0,
+      "signatures": {}
+    },
+    "qemu": {
+      "candidate_functions": 27,
+      "functions_with_hits": 3,
+      "signatures": {
+        "guard:1:01": 2,
+        "guard:1:10": 2
+      }
+    },
+    "qmail": {
+      "candidate_functions": 117,
+      "functions_with_hits": 0,
+      "signatures": {}
+    },
+    "rpow": {
+      "candidate_functions": 64,
+      "functions_with_hits": 1,
+      "signatures": {
+        "guard:1:01": 1
+      }
+    },
+    "scrypt": {
+      "candidate_functions": 23,
+      "functions_with_hits": 0,
+      "signatures": {}
+    },
+    "tinycc": {
+      "candidate_functions": 63,
+      "functions_with_hits": 3,
+      "signatures": {
+        "guard:1:01": 3
+      }
+    },
+    "valgrind": {
+      "candidate_functions": 20,
+      "functions_with_hits": 0,
+      "signatures": {}
+    }
+  },
+  "scope": "Trivial constant/identity return values on direct invocation and pure control conditions on their currently observed built-in integer/Boolean parameters. Guard equivalence says nothing about the branches' effects.",
+  "shared_signatures": {
+    "e4m200/btc-nov08": [
+      "guard:1:01"
+    ],
+    "e4m200/btc010": [
+      "guard:1:01"
+    ],
+    "e4m200/btc013": [
+      "guard:1:01"
+    ],
+    "e4m201/btc-nov08": [
+      "guard:1:01",
+      "guard:1:10"
+    ],
+    "e4m201/btc010": [
+      "guard:1:01",
+      "guard:1:10"
+    ],
+    "e4m201/btc013": [
+      "guard:1:01",
+      "guard:1:10"
+    ]
+  },
+  "timing": "Post hoc after zero eligible whole-function predicates. Separate from frozen primary and original semantic screen.",
+  "witnesses_by_signature_and_project": {
+    "constant:bool:1": {
+      "btc010": [
+        {
+          "lines": [
+            49,
+            55
+          ],
+          "path": "bitcoin/src/ui.cpp",
+          "sha256": "bec80418526c9fe45f3b83c99c0a708363942df271d3f048c18fec6ebff8fa63"
+        }
+      ],
+      "btc013": [
+        {
+          "lines": [
+            49,
+            55
+          ],
+          "path": "src/ui.cpp",
+          "sha256": "bec80418526c9fe45f3b83c99c0a708363942df271d3f048c18fec6ebff8fa63"
+        }
+      ]
+    },
+    "guard:1:01": {
+      "btc-nov08": [
+        {
+          "lines": [
+            879,
+            879
+          ],
+          "path": "main.cpp",
+          "sha256": "b15744d2478999fd3fd646f505a72e28752a9a0a9fb87e5d9dd3e379250dd498"
+        }
+      ],
+      "btc010": [
+        {
+          "lines": [
+            124,
+            124
+          ],
+          "path": "bitcoin/src/market.cpp",
+          "sha256": "81c15691f9ca4c0a0d66b4a4a95e631caf3f31af26575e5ab49f8db838fa6e39"
+        },
+        {
+          "lines": [
+            384,
+            384
+          ],
+          "path": "bitcoin/src/ui.cpp",
+          "sha256": "bec80418526c9fe45f3b83c99c0a708363942df271d3f048c18fec6ebff8fa63"
+        }
+      ],
+      "btc013": [
+        {
+          "lines": [
+            124,
+            124
+          ],
+          "path": "src/market.cpp",
+          "sha256": "81c15691f9ca4c0a0d66b4a4a95e631caf3f31af26575e5ab49f8db838fa6e39"
+        },
+        {
+          "lines": [
+            384,
+            384
+          ],
+          "path": "src/ui.cpp",
+          "sha256": "bec80418526c9fe45f3b83c99c0a708363942df271d3f048c18fec6ebff8fa63"
+        }
+      ],
+      "cryptopp": [
+        {
+          "lines": [
+            86,
+            86
+          ],
+          "path": "libcrypto++-5.5.2/basecode.cpp",
+          "sha256": "e2491f9133df8d974ddceba1b7cc229243c5b65667ec2806d394a9387e727d4b"
+        },
+        {
+          "lines": [
+            161,
+            161
+          ],
+          "path": "libcrypto++-5.5.2/basecode.cpp",
+          "sha256": "e2491f9133df8d974ddceba1b7cc229243c5b65667ec2806d394a9387e727d4b"
+        },
+        {
+          "lines": [
+            201,
+            201
+          ],
+          "path": "libcrypto++-5.5.2/files.cpp",
+          "sha256": "a84fa631217572ccee755fa91554056f24c7a576d752ab042cb0d0b71477ccbd"
+        },
+        {
+          "lines": [
+            98,
+            98
+          ],
+          "path": "libcrypto++-5.5.2/filters.cpp",
+          "sha256": "c95d448decb3a40a74eb8871d7a93f38c8c4790300ee5d2ff3cbd47b7c4b6c97"
+        },
+        {
+          "lines": [
+            154,
+            154
+          ],
+          "path": "libcrypto++-5.5.2/filters.cpp",
+          "sha256": "c95d448decb3a40a74eb8871d7a93f38c8c4790300ee5d2ff3cbd47b7c4b6c97"
+        },
+        {
+          "lines": [
+            203,
+            203
+          ],
+          "path": "libcrypto++-5.5.2/filters.cpp",
+          "sha256": "c95d448decb3a40a74eb8871d7a93f38c8c4790300ee5d2ff3cbd47b7c4b6c97"
+        },
+        {
+          "lines": [
+            321,
+            321
+          ],
+          "path": "libcrypto++-5.5.2/filters.cpp",
+          "sha256": "c95d448decb3a40a74eb8871d7a93f38c8c4790300ee5d2ff3cbd47b7c4b6c97"
+        },
+        {
+          "lines": [
+            401,
+            401
+          ],
+          "path": "libcrypto++-5.5.2/filters.cpp",
+          "sha256": "c95d448decb3a40a74eb8871d7a93f38c8c4790300ee5d2ff3cbd47b7c4b6c97"
+        },
+        {
+          "lines": [
+            721,
+            721
+          ],
+          "path": "libcrypto++-5.5.2/filters.cpp",
+          "sha256": "c95d448decb3a40a74eb8871d7a93f38c8c4790300ee5d2ff3cbd47b7c4b6c97"
+        },
+        {
+          "lines": [
+            809,
+            809
+          ],
+          "path": "libcrypto++-5.5.2/filters.cpp",
+          "sha256": "c95d448decb3a40a74eb8871d7a93f38c8c4790300ee5d2ff3cbd47b7c4b6c97"
+        },
+        {
+          "lines": [
+            116,
+            116
+          ],
+          "path": "libcrypto++-5.5.2/mqueue.cpp",
+          "sha256": "649b4e3bd3d7a3f7319e700ff661f26cc762496ccf6f22e765243df7697e879d"
+        }
+      ],
+      "djbdns": [
+        {
+          "lines": [
+            69,
+            69
+          ],
+          "path": "djbdns-1.05/cache.c",
+          "sha256": "d31c169100fcb73c88a78b7b16a6a76eddc8fe4aac5920e3e1d609da334d721f"
+        }
+      ],
+      "e4m200": [
+        {
+          "lines": [
+            236,
+            236
+          ],
+          "path": "volformat/volformat.c",
+          "sha256": "844680a6625e6c56f3c361b861701161eaf458f9eacd1e6b3f786b28847cf6a4"
+        },
+        {
+          "lines": [
+            409,
+            409
+          ],
+          "path": "volformat/volformat.c",
+          "sha256": "844680a6625e6c56f3c361b861701161eaf458f9eacd1e6b3f786b28847cf6a4"
+        },
+        {
+          "lines": [
+            230,
+            230
+          ],
+          "path": "volmount/cmdline.c",
+          "sha256": "f810cd849259cac100026d94564f19e76ae13deeb0c8a5e064301f7a80d9aea2"
+        }
+      ],
+      "e4m201": [
+        {
+          "lines": [
+            307,
+            307
+          ],
+          "path": "e4m201/common/Dismount.c",
+          "sha256": "cc626238c940002e6c3f705f63b7abfa2788274a1b902a5ecae92684ffcf9bc9"
+        },
+        {
+          "lines": [
+            337,
+            337
+          ],
+          "path": "e4m201/common/Dismount.c",
+          "sha256": "cc626238c940002e6c3f705f63b7abfa2788274a1b902a5ecae92684ffcf9bc9"
+        },
+        {
+          "lines": [
+            376,
+            376
+          ],
+          "path": "e4m201/common/Dismount.c",
+          "sha256": "cc626238c940002e6c3f705f63b7abfa2788274a1b902a5ecae92684ffcf9bc9"
+        },
+        {
+          "lines": [
+            25,
+            25
+          ],
+          "path": "e4m201/common/progress.c",
+          "sha256": "b8e9dd236f63d4ee34f850a1e798a672d47d2fa16aae35d85664b7e9768df96d"
+        },
+        {
+          "lines": [
+            400,
+            400
+          ],
+          "path": "e4m201/volformat/volformat.c",
+          "sha256": "d13807fa8efbf86fdcc9e7d8e971c565b7ae859e771568e6ee059d87c0f131fd"
+        },
+        {
+          "lines": [
+            225,
+            225
+          ],
+          "path": "e4m201/volmount/Cmdline.c",
+          "sha256": "929f1eb3fb66f34e21fe6ca5dc579544aabda53e9a7f78a426e4beaa1e8afdba"
+        }
+      ],
+      "hashcash": [
+        {
+          "lines": [
+            1347,
+            1347
+          ],
+          "path": "hashcash-1.17/hashcash.c",
+          "sha256": "377202bf7ee104f6462e5a2ce4a0132e85b25609bc967c711d50d1a2ea965a8e"
+        }
+      ],
+      "keepassx": [
+        {
+          "lines": [
+            104,
+            104
+          ],
+          "path": "KeePassX-0.3.1/src/dialogs/PasswordGenDlg.cpp",
+          "sha256": "99468a9a5198f26759fb1bc73fcdd0421983a84fcb16ffb1901021007d4dfc5a"
+        },
+        {
+          "lines": [
+            125,
+            125
+          ],
+          "path": "KeePassX-0.3.1/src/dialogs/PasswordGenDlg.cpp",
+          "sha256": "99468a9a5198f26759fb1bc73fcdd0421983a84fcb16ffb1901021007d4dfc5a"
+        }
+      ],
+      "qemu": [
+        {
+          "lines": [
+            81,
+            81
+          ],
+          "path": "qemu-0.9.1/hw/i8259.c",
+          "sha256": "1444e54b659a7d284ac8eed1ace2d3ed9ffd725429b8223178d81a4701a74ba8"
+        },
+        {
+          "lines": [
+            90,
+            90
+          ],
+          "path": "qemu-0.9.1/hw/i8259.c",
+          "sha256": "1444e54b659a7d284ac8eed1ace2d3ed9ffd725429b8223178d81a4701a74ba8"
+        }
+      ],
+      "rpow": [
+        {
+          "lines": [
+            253,
+            253
+          ],
+          "path": "RPOW-fbda883917d534f3b9b78fff225420c6908725cb/client/connio.c",
+          "sha256": "7954f2d9814b42451327aff92ee7e1cdfdc1af5e2a725b1ac46871c11c6e34b7"
+        }
+      ],
+      "tinycc": [
+        {
+          "lines": [
+            101,
+            101
+          ],
+          "path": "tcc-0.9.17/i386-gen.c",
+          "sha256": "749435572a89c5f489421875464678216751fe580614e9182f1f90c75752c2f0"
+        },
+        {
+          "lines": [
+            119,
+            119
+          ],
+          "path": "tcc-0.9.17/i386-gen.c",
+          "sha256": "749435572a89c5f489421875464678216751fe580614e9182f1f90c75752c2f0"
+        },
+        {
+          "lines": [
+            400,
+            400
+          ],
+          "path": "tcc-0.9.17/tccelf.c",
+          "sha256": "905404282486878a6208370671ec75c1637b3228f4e91daddf58f507734f0cc1"
+        }
+      ]
+    },
+    "guard:1:10": {
+      "btc-nov08": [
+        {
+          "lines": [
+            1007,
+            1007
+          ],
+          "path": "main.cpp",
+          "sha256": "b15744d2478999fd3fd646f505a72e28752a9a0a9fb87e5d9dd3e379250dd498"
+        },
+        {
+          "lines": [
+            844,
+            844
+          ],
+          "path": "main.h",
+          "sha256": "47983339faeef9af50ad1b77bfaf649ac3b320506cb15bb7ad2f9824ec678816"
+        },
+        {
+          "lines": [
+            868,
+            868
+          ],
+          "path": "main.h",
+          "sha256": "47983339faeef9af50ad1b77bfaf649ac3b320506cb15bb7ad2f9824ec678816"
+        }
+      ],
+      "btc010": [
+        {
+          "lines": [
+            1435,
+            1435
+          ],
+          "path": "bitcoin/src/main.cpp",
+          "sha256": "c89f44185df7ff5d68342e5f533ae1282d5cf1259306d14c1c79315e973e0e1c"
+        },
+        {
+          "lines": [
+            925,
+            925
+          ],
+          "path": "bitcoin/src/main.h",
+          "sha256": "f134c66c90c9ee054573a4f3199a0231b95c9e7a26e1ee45a73748ff4ac3511e"
+        },
+        {
+          "lines": [
+            949,
+            949
+          ],
+          "path": "bitcoin/src/main.h",
+          "sha256": "f134c66c90c9ee054573a4f3199a0231b95c9e7a26e1ee45a73748ff4ac3511e"
+        },
+        {
+          "lines": [
+            891,
+            891
+          ],
+          "path": "bitcoin/src/script.cpp",
+          "sha256": "347c7526932d42a4d10ae487150b709e2ead737aa4b05f50aa9e2eefeb05a5b5"
+        }
+      ],
+      "btc013": [
+        {
+          "lines": [
+            925,
+            925
+          ],
+          "path": "src/main.h",
+          "sha256": "f134c66c90c9ee054573a4f3199a0231b95c9e7a26e1ee45a73748ff4ac3511e"
+        },
+        {
+          "lines": [
+            949,
+            949
+          ],
+          "path": "src/main.h",
+          "sha256": "f134c66c90c9ee054573a4f3199a0231b95c9e7a26e1ee45a73748ff4ac3511e"
+        },
+        {
+          "lines": [
+            891,
+            891
+          ],
+          "path": "src/script.cpp",
+          "sha256": "347c7526932d42a4d10ae487150b709e2ead737aa4b05f50aa9e2eefeb05a5b5"
+        }
+      ],
+      "cryptopp": [
+        {
+          "lines": [
+            318,
+            318
+          ],
+          "path": "libcrypto++-5.5.2/filters.cpp",
+          "sha256": "c95d448decb3a40a74eb8871d7a93f38c8c4790300ee5d2ff3cbd47b7c4b6c97"
+        },
+        {
+          "lines": [
+            330,
+            330
+          ],
+          "path": "libcrypto++-5.5.2/filters.cpp",
+          "sha256": "c95d448decb3a40a74eb8871d7a93f38c8c4790300ee5d2ff3cbd47b7c4b6c97"
+        },
+        {
+          "lines": [
+            964,
+            964
+          ],
+          "path": "libcrypto++-5.5.2/filters.cpp",
+          "sha256": "c95d448decb3a40a74eb8871d7a93f38c8c4790300ee5d2ff3cbd47b7c4b6c97"
+        },
+        {
+          "lines": [
+            86,
+            86
+          ],
+          "path": "libcrypto++-5.5.2/mqueue.cpp",
+          "sha256": "649b4e3bd3d7a3f7319e700ff661f26cc762496ccf6f22e765243df7697e879d"
+        }
+      ],
+      "e4m201": [
+        {
+          "lines": [
+            407,
+            407
+          ],
+          "path": "e4m201/common/Dismount.c",
+          "sha256": "cc626238c940002e6c3f705f63b7abfa2788274a1b902a5ecae92684ffcf9bc9"
+        }
+      ],
+      "qemu": [
+        {
+          "lines": [
+            229,
+            229
+          ],
+          "path": "qemu-0.9.1/hw/i8254.c",
+          "sha256": "71dc87a2fd034a5cd7dcc470439b6ff4df729b56423be6ec97577a78b7b19879"
+        },
+        {
+          "lines": [
+            105,
+            105
+          ],
+          "path": "qemu-0.9.1/hw/i8259.c",
+          "sha256": "1444e54b659a7d284ac8eed1ace2d3ed9ffd725429b8223178d81a4701a74ba8"
+        }
+      ]
+    }
+  }
+}

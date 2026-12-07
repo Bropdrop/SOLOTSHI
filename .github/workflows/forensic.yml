@@ -1,0 +1,32 @@
+name: Forensic verification
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      acquire:
+        description: Acquire historical archives and recompute results
+        required: false
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - run: python -m unittest discover -s tests -v
+      - run: python scripts/verify_results.py
+      - if: github.event_name == 'workflow_dispatch' && inputs.acquire
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y unrar poppler-utils
+          ./reproduce.sh
+          git diff --exit-code

@@ -1,0 +1,384 @@
+{
+  "findings": [
+    {
+      "id": "PROV-001",
+      "classification": "inconclusive",
+      "strength": "high for archive custody; no identity weight",
+      "observation": "Each E4M source ZIP matches two separately acquired copies, including the archived publisher download. Both RSA/MD5 signatures verify with the archived project key B37DC8649437CD4DC3139DC960E973E4. News page lines 43–52 give 19 June 1999 for 2.00 and 19 September 1999 for 2.01, matching the UTC dates encoded in the signatures.",
+      "sources": [
+        {
+          "artifact": "e4m200",
+          "artifact_sha256": "5d8c124010f97556636fa68da8abb566264a5a8371bccd0f308137d214f80aaa",
+          "path": "doc/manual.sdf",
+          "file_sha256": "c0f9ae44bd2a244c9c2364b5ff9800be077e5c43996b31069a64f09130fff910",
+          "lines": [
+            689,
+            694
+          ]
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "path": "e4m201/doc/manual.sdf",
+          "file_sha256": "262ec731c09bfe995a5feacff7f634dbf8530cc75ccc6bc735d5c21b97bb8f4d",
+          "lines": [
+            672,
+            690
+          ]
+        }
+      ],
+      "documentary_artifacts": [
+        {
+          "artifact": "e4m200-wayback",
+          "artifact_sha256": "5d8c124010f97556636fa68da8abb566264a5a8371bccd0f308137d214f80aaa",
+          "url": "https://web.archive.org/web/20000925062822id_/http://www.e4m.net/E4M200s.zip"
+        },
+        {
+          "artifact": "e4m201-wayback",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "url": "https://web.archive.org/web/20010612041648id_/http://www.e4m.net/E4M201s.zip"
+        },
+        {
+          "artifact": "e4m200-github",
+          "artifact_sha256": "5d8c124010f97556636fa68da8abb566264a5a8371bccd0f308137d214f80aaa",
+          "url": "https://raw.githubusercontent.com/SophiaAtkinson/E4M/e7c4942e07a7945776ad1d31667258c0b82e239d/E4M200s.zip"
+        },
+        {
+          "artifact": "e4m201-github",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "url": "https://raw.githubusercontent.com/SophiaAtkinson/E4M/e7c4942e07a7945776ad1d31667258c0b82e239d/E4M201s.zip"
+        },
+        {
+          "artifact": "e4m200-sig",
+          "artifact_sha256": "37eedf829648c614eaa6bf4c44f61837c2b2f474dbd96dbf02750752e3fc0824",
+          "url": "https://web.archive.org/web/20000925062826id_/http://www.e4m.net/E4M200S.ASC"
+        },
+        {
+          "artifact": "e4m201-sig",
+          "artifact_sha256": "1242b8d2e45585b0f6de88d0668c495dd124b39be65db4171333898e34a597bf",
+          "url": "https://web.archive.org/web/20000925062226id_/http://www.e4m.net/E4M201S.ASC"
+        },
+        {
+          "artifact": "e4m-news-page",
+          "artifact_sha256": "d00e4a17475cef61bbd907a754531975fd71085227e22cf139108f2b293fbdc2",
+          "url": "https://web.archive.org/web/20000619153513id_/http://www.e4m.net/news.html"
+        },
+        {
+          "artifact": "e4m-key-page",
+          "artifact_sha256": "1a9db3754c4ea51bb1d9213aa9e25b571c07253549bed2a50e087ee8c58b7d8e",
+          "url": "https://web.archive.org/web/20000619021040id_/http://www.e4m.net/download.html"
+        }
+      ],
+      "control_frequency": "Not applicable to archive custody and release identification.",
+      "alternative_explanations": [
+        "The key and signatures were published by the same project. Mirrors can share a common ancestor, MD5 has collision weaknesses, and a release signature covers contributions by all authors in the archive."
+      ],
+      "reproduce": "python scripts/verify_targets.py"
+    },
+    {
+      "id": "PROV-002",
+      "classification": "inconclusive",
+      "strength": "high for textual correspondence; no identity weight",
+      "observation": "All five November SNI RAR members equal the TGZ members byte for byte. Four code files also match the December 2013 recipient transcription after HTML and whitespace handling. Three match exactly after newline conversion. The package itself describes the partial preview.",
+      "sources": [
+        {
+          "artifact": "btc-nov08",
+          "artifact_sha256": "ababfeb72cf82ede27fd86a0eb330f3738afd7c5c9595e44a43570f32fcba5d7",
+          "path": "readme.txt",
+          "file_sha256": "b248c1b8e1eb8d6a69f2f43d2f8c46a856749d40e3049d8dea890d5f23077285",
+          "lines": [
+            1,
+            6
+          ]
+        },
+        {
+          "artifact": "btc-nov08",
+          "artifact_sha256": "ababfeb72cf82ede27fd86a0eb330f3738afd7c5c9595e44a43570f32fcba5d7",
+          "path": "main.cpp",
+          "file_sha256": "b15744d2478999fd3fd646f505a72e28752a9a0a9fb87e5d9dd3e379250dd498",
+          "lines": [
+            1,
+            18
+          ]
+        }
+      ],
+      "documentary_artifacts": [
+        {
+          "artifact": "btc-nov08-rar",
+          "artifact_sha256": "f0327ebbea17f7d6e14be5f5534c6ff16c7648f588cbb096fc8fdfcb7e071abf",
+          "url": "https://cdn.nakamotoinstitute.org/code/bitcoin-nov08.rar"
+        },
+        {
+          "artifact": "nov-forum",
+          "artifact_sha256": "4ed4a72e8377390496d3b6d3c9dc483af3f1cda8e1d024737aa86715f842861c",
+          "url": "https://bitcoin-takeover.com/satoshi/mirror/files/stylometry/raw/nakamoto-archive/src/bitcoin-forum-cryddit-nov08-source-code.html"
+        },
+        {
+          "artifact": "btc-nov17-email",
+          "artifact_sha256": "bc8630317b911d6297a8f8490f5d68f2cac2837c82f8e0f981bce2f0d9055599",
+          "url": "https://www.metzdowd.com/pipermail/cryptography/2008-November/014863.html"
+        }
+      ],
+      "control_frequency": "Not applicable to archive custody and release identification.",
+      "alternative_explanations": [
+        "Both containers and the pasted code may descend from the same recipient. The dates November 15 and 16 have different documentary sources."
+      ],
+      "reproduce": "python scripts/verify_targets.py"
+    },
+    {
+      "id": "PROV-003",
+      "classification": "invalid or contaminated evidence",
+      "strength": "high for excluding the incomplete witness from the target corpus",
+      "observation": "The earlier nested TGZ on Bitcoin Takeover contains 1,307 of 2,261 main.cpp lines, an exact prefix after CRLF conversion. It omits all 746 lines of node.h and the readme. Its other two members are complete. These differences concern a particular archived package, independently of any study author’s selection of files.",
+      "sources": [
+        {
+          "artifact": "btc-nov08",
+          "artifact_sha256": "ababfeb72cf82ede27fd86a0eb330f3738afd7c5c9595e44a43570f32fcba5d7",
+          "path": "main.cpp",
+          "file_sha256": "b15744d2478999fd3fd646f505a72e28752a9a0a9fb87e5d9dd3e379250dd498",
+          "lines": [
+            1305,
+            1311
+          ]
+        },
+        {
+          "artifact": "btc-nov08",
+          "artifact_sha256": "ababfeb72cf82ede27fd86a0eb330f3738afd7c5c9595e44a43570f32fcba5d7",
+          "path": "main.cpp",
+          "file_sha256": "b15744d2478999fd3fd646f505a72e28752a9a0a9fb87e5d9dd3e379250dd498",
+          "lines": [
+            2256,
+            2261
+          ]
+        },
+        {
+          "artifact": "btc-nov08",
+          "artifact_sha256": "ababfeb72cf82ede27fd86a0eb330f3738afd7c5c9595e44a43570f32fcba5d7",
+          "path": "node.h",
+          "file_sha256": "ce5102021cb0f9ad63a154d8fb86e07c117762f2bd5b550f52fe47e833335649",
+          "lines": [
+            741,
+            746
+          ]
+        },
+        {
+          "artifact": "btc-nov08",
+          "artifact_sha256": "ababfeb72cf82ede27fd86a0eb330f3738afd7c5c9595e44a43570f32fcba5d7",
+          "path": "readme.txt",
+          "file_sha256": "b248c1b8e1eb8d6a69f2f43d2f8c46a856749d40e3049d8dea890d5f23077285",
+          "lines": [
+            1,
+            6
+          ]
+        }
+      ],
+      "documentary_artifacts": [
+        {
+          "artifact": "nov-incomplete",
+          "artifact_sha256": "4920c1e66d617b7caa3c964d549c76c016cc0b3e6689b485ce130f07334cb8a9",
+          "url": "https://bitcoin-takeover.com/satoshi/mirror/files/stylometry/raw/nakamoto-archive/src/bitcoin-nov08.tgz"
+        },
+        {
+          "artifact": "btc-nov08-rar",
+          "artifact_sha256": "f0327ebbea17f7d6e14be5f5534c6ff16c7648f588cbb096fc8fdfcb7e071abf",
+          "url": "https://cdn.nakamotoinstitute.org/code/bitcoin-nov08.rar"
+        },
+        {
+          "artifact": "nov-forum",
+          "artifact_sha256": "4ed4a72e8377390496d3b6d3c9dc483af3f1cda8e1d024737aa86715f842861c",
+          "url": "https://bitcoin-takeover.com/satoshi/mirror/files/stylometry/raw/nakamoto-archive/src/bitcoin-forum-cryddit-nov08-source-code.html"
+        }
+      ],
+      "control_frequency": "Not applicable to archive custody and release identification.",
+      "alternative_explanations": [
+        "The source was originally pasted in segments, and an early reconstruction could easily omit a segment or a file."
+      ],
+      "reproduce": "python scripts/verify_targets.py"
+    },
+    {
+      "id": "PROV-004",
+      "classification": "invalid or contaminated evidence",
+      "strength": "high for version identification; no identity weight",
+      "observation": "The trottier Git snapshot contains every one of the 48 regular 0.1.3 release members unchanged, plus README.md and .gitignore. Eleven of the corresponding 0.1.0 members differ, eight of them C/C++ files. Both 0.1.0 archive containers recovered by Finney contain the same 48 regular members.",
+      "sources": [
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "path": "bitcoin/src/readme.txt",
+          "file_sha256": "9a735646db7a90f423f5f96c03af43afe2b1a836eb143f620dc7b21d09dc654d",
+          "lines": [
+            1,
+            8
+          ]
+        },
+        {
+          "artifact": "btc013",
+          "artifact_sha256": "3d73b1a80ce775e0cec7f9476644a6bf9b361e99567fd143807ad1d1c81b1756",
+          "path": "src/readme.txt",
+          "file_sha256": "dc0b70534e186d74e268c5fc21c050d565139b6dc79e39a2d220a23c8e48af1c",
+          "lines": [
+            1,
+            8
+          ]
+        },
+        {
+          "artifact": "btc013",
+          "artifact_sha256": "3d73b1a80ce775e0cec7f9476644a6bf9b361e99567fd143807ad1d1c81b1756",
+          "path": "src/main.cpp",
+          "file_sha256": "c7357a9bece0a9efc19de966f6a2c1c6a708918359b27a9c992a7a2873b2057a",
+          "lines": [
+            1,
+            6
+          ]
+        }
+      ],
+      "documentary_artifacts": [
+        {
+          "artifact": "trottier",
+          "artifact_sha256": "3f06730e49ae5be8b56dc3921a0372616072b97e903767f09e77b86be7b16bf9",
+          "url": "https://codeload.github.com/trottier/original-bitcoin/tar.gz/92ee8d9a994391d148733da77e2bbc2f4acc43cd"
+        },
+        {
+          "artifact": "trottier-010",
+          "artifact_sha256": "d0b855a08533dd8ad3de34e2b8341c8d329542f5c31fa976b18b723add96b38c",
+          "url": "https://codeload.github.com/trottier/original-bitcoin/tar.gz/4184ab26345d19e87045ce7d9291e60e7d36e096"
+        },
+        {
+          "artifact": "btc010-rar",
+          "artifact_sha256": "8b17eb9a5707f2519defda4cdf8d14fa1b8dee630e11e6ef85ff9f5547555b56",
+          "url": "https://cdn.nakamotoinstitute.org/code/bitcoin-0.1.0.rar"
+        },
+        {
+          "artifact": "btc-jan31-site",
+          "artifact_sha256": "525f977a385d0783064d8a762bba5e75dee1fdd83617a7ab66244037f6e0dc8a",
+          "url": "https://web.archive.org/web/20090131115053id_/http://bitcoin.org/"
+        },
+        {
+          "artifact": "btc-release-email",
+          "artifact_sha256": "dc44592910e2d8e04556227a225167f2c0149b6a6bb956205cfa5adb6bd00bb4",
+          "url": "https://www.metzdowd.com/pipermail/cryptography/2009-January/014994.html"
+        }
+      ],
+      "control_frequency": "Not applicable to archive custody and release identification.",
+      "alternative_explanations": [
+        "The repository describes itself as historical original Bitcoin without selecting an exact release in its README. A casual version label can therefore be ambiguous."
+      ],
+      "reproduce": "python scripts/verify_targets.py"
+    },
+    {
+      "id": "PROV-005",
+      "classification": "invalid or contaminated evidence",
+      "strength": "high for excluding the undifferentiated program from the Le Roux corpus",
+      "observation": "The publisher key also verifies the mkproto ZIP. Its single C source credits Eric R. Smith with the program, Jwahar R. Bammi with fixes, and Paul Le Roux with several enhancements. Its distribution and a project signature supply no line-level allocation of enhancements.",
+      "sources": [
+        {
+          "artifact": "mkproto",
+          "artifact_sha256": "8b3232f7bf6a36d99f35671d2a9e0dad65f58a95b2dfb5fadb9810a0e5500e4b",
+          "path": "mkproto/mkproto.c",
+          "file_sha256": "740b3a15d78c415be1f171193a8e360435b0f496b1e0de0c5cd27b469aae8b0a",
+          "lines": [
+            1,
+            7
+          ]
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "path": "e4m201/readme.txt",
+          "file_sha256": "408479d5bf27678138fd43098e998c07f1cb9bb368fa07f642850bb86511fc5e",
+          "lines": [
+            126,
+            138
+          ]
+        }
+      ],
+      "documentary_artifacts": [
+        {
+          "artifact": "mkproto-sig",
+          "artifact_sha256": "57e914e0887f43332218d2fdfbb6f6c3acb9c4d4cc5ec50ef920c34d84b4d2d3",
+          "url": "https://web.archive.org/web/20000925062749id_/http://www.e4m.net/mkproto.asc"
+        },
+        {
+          "artifact": "e4m-key-page",
+          "artifact_sha256": "1a9db3754c4ea51bb1d9213aa9e25b571c07253549bed2a50e087ee8c58b7d8e",
+          "url": "https://web.archive.org/web/20000619021040id_/http://www.e4m.net/download.html"
+        }
+      ],
+      "control_frequency": "Not applicable to archive custody and release identification.",
+      "alternative_explanations": [
+        "Several individual changes might be attributable with an independently substantiated upstream baseline. Whole-program measurements confound the contributors."
+      ],
+      "reproduce": "python scripts/verify_targets.py"
+    },
+    {
+      "id": "PROV-006",
+      "classification": "inconclusive",
+      "strength": "moderate for a release-label ambiguity; no identity weight",
+      "observation": "The Finney-supplied correspondence published by the Wall Street Journal (PDF pp. 3–4) dates to 10 January 2009 a sender description of a 2,132,686-byte 0.1.1 RAR and a removed mapAddresses.count occurrence. The recovered RAR labeled 0.1.0 is exactly 2,132,686 bytes. Its C++ files and headers contain zero occurrences, including src/irc.cpp. The recovered 0.1.3 contains one comment and one call in src/db.cpp. The PDF also describes a private transmission of a 0.1.3 executable on January 11 (p. 7).",
+      "sources": [
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "path": "bitcoin/src/irc.cpp",
+          "file_sha256": "1713317ea55c88d5a0a61e2b72845d273eb8ca9a409b6a567fd5090eb2d5a2ff",
+          "lines": [
+            216,
+            235
+          ]
+        },
+        {
+          "artifact": "btc013",
+          "artifact_sha256": "3d73b1a80ce775e0cec7f9476644a6bf9b361e99567fd143807ad1d1c81b1756",
+          "path": "src/db.cpp",
+          "file_sha256": "d30fa51dedf951e2a36abf7a2096be87c8e0b16bc82fb710de776b754ecd9bf5",
+          "lines": [
+            454,
+            462
+          ]
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "path": "bitcoin/src/readme.txt",
+          "file_sha256": "9a735646db7a90f423f5f96c03af43afe2b1a836eb143f620dc7b21d09dc654d",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "documentary_artifacts": [
+        {
+          "artifact": "finney-correspondence",
+          "artifact_sha256": "41b4fc834cb2ebf6eb87f6042f3d0d108c51f1801df8ad8d1abae660102655d2",
+          "url": "https://web.archive.org/web/20140912004017id_/http://online.wsj.com/public/resources/documents/finneynakamotoemails.pdf"
+        },
+        {
+          "artifact": "btc010-rar",
+          "artifact_sha256": "8b17eb9a5707f2519defda4cdf8d14fa1b8dee630e11e6ef85ff9f5547555b56",
+          "url": "https://cdn.nakamotoinstitute.org/code/bitcoin-0.1.0.rar"
+        },
+        {
+          "artifact": "trottier-010",
+          "artifact_sha256": "d0b855a08533dd8ad3de34e2b8341c8d329542f5c31fa976b18b723add96b38c",
+          "url": "https://codeload.github.com/trottier/original-bitcoin/tar.gz/4184ab26345d19e87045ce7d9291e60e7d36e096"
+        },
+        {
+          "artifact": "btc-release-email",
+          "artifact_sha256": "dc44592910e2d8e04556227a225167f2c0149b6a6bb956205cfa5adb6bd00bb4",
+          "url": "https://www.metzdowd.com/pipermail/cryptography/2009-January/014994.html"
+        },
+        {
+          "artifact": "btc-jan31-site",
+          "artifact_sha256": "525f977a385d0783064d8a762bba5e75dee1fdd83617a7ab66244037f6e0dc8a",
+          "url": "https://web.archive.org/web/20090131115053id_/http://bitcoin.org/"
+        }
+      ],
+      "control_frequency": "Not applicable to archive custody and release identification.",
+      "alternative_explanations": [
+        "An original attachment digest is absent. A mistyped size, an ancestral build with the same edits or a renaming during distribution or recovery remain possible. The date of a private executable is distinct from the date of public publication of an entire source release."
+      ],
+      "reproduce": "python scripts/verify_targets.py"
+    }
+  ]
+}

@@ -1,0 +1,490 @@
+{
+  "findings": [
+    {
+      "id": "REP-001",
+      "classification": "invalid or contaminated evidence",
+      "strength": "high for shared public precedent",
+      "observation": "E4M and Bitcoin query the Windows Global performance registry data. E4M grows a buffer, checks PERF and submits to its pool; Bitcoin hashes the result from a fixed buffer and credits OpenSSL. The E4M manual acknowledges cryptlib RNG code. Libgcrypt 1.2.1 independently documents cryptlib ancestry, shares a disk-counter comment with E4M and uses the same registry query by 2005.",
+      "sources": [
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "path": "e4m201/common/Random.c",
+          "file_sha256": "e1a99fb7bd0e1d5f17b7fa60c381620dcbddc742b54eebd1321e9dba47a2abf4",
+          "lines": [
+            474,
+            507
+          ]
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "path": "bitcoin/src/util.cpp",
+          "file_sha256": "08c445327efc7b127a70897da559114b5eb0ae1576018d5a3ba7b3b998a84365",
+          "lines": [
+            57,
+            86
+          ]
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "path": "e4m201/doc/manual.sdf",
+          "file_sha256": "262ec731c09bfe995a5feacff7f634dbf8530cc75ccc6bc735d5c21b97bb8f4d",
+          "lines": [
+            828,
+            834
+          ]
+        },
+        {
+          "artifact": "libgcrypt121",
+          "artifact_sha256": "13786a26a4201fc09f88faa24830d16319c92ab28f94921c2aef090eaf17a7b2",
+          "path": "libgcrypt-1.2.1/cipher/rndw32.c",
+          "file_sha256": "501997de2d39e51ce26a1e5407f969c0c24b9f964488e466507146b9a784c1e4",
+          "lines": [
+            3,
+            23
+          ]
+        },
+        {
+          "artifact": "libgcrypt121",
+          "artifact_sha256": "13786a26a4201fc09f88faa24830d16319c92ab28f94921c2aef090eaf17a7b2",
+          "path": "libgcrypt-1.2.1/cipher/rndw32.c",
+          "file_sha256": "501997de2d39e51ce26a1e5407f969c0c24b9f964488e466507146b9a784c1e4",
+          "lines": [
+            394,
+            401
+          ]
+        },
+        {
+          "artifact": "libgcrypt121",
+          "artifact_sha256": "13786a26a4201fc09f88faa24830d16319c92ab28f94921c2aef090eaf17a7b2",
+          "path": "libgcrypt-1.2.1/cipher/rndw32.c",
+          "file_sha256": "501997de2d39e51ce26a1e5407f969c0c24b9f964488e466507146b9a784c1e4",
+          "lines": [
+            462,
+            495
+          ]
+        }
+      ],
+      "documentary_sources": [
+        {
+          "artifact": "ratliff-wired",
+          "artifact_sha256": "1c1126e3b36d0c911e4db89be4658b67d613d2b2b00cf9c71823374350176fc5",
+          "url": "https://www.wired.com/story/was-bitcoin-created-by-this-international-drug-dealer-maybe/",
+          "locator": "Article paragraph beginning “Still, he volunteered”, and following paragraph."
+        },
+        {
+          "artifact": "takeover-top-five",
+          "artifact_sha256": "20366686e5d1a7bece847f078926ca1f91beca6fa0ae4dbedf7880c3607bbf46",
+          "url": "https://bitcoin-takeover.com/satoshi-top-5-suspects/",
+          "locator": "Sections on layout, dialect and the Windows trick."
+        }
+      ],
+      "control_frequency": "0/9 control authors have the literal API/key query in any admitted project. A separately acquired 2005 cryptlib-derived source supplies a direct third-party counterexample.",
+      "alternative_explanations": [
+        "Windows exposes the same data through this API. The entropy sources and interfaces are task-constrained. The study cannot assign the transfer path of the Bitcoin implementation."
+      ],
+      "reproduce": "python scripts/replicate_research.py"
+    },
+    {
+      "id": "REP-002",
+      "classification": "invalid or contaminated evidence",
+      "strength": "high for the archive layout difference; weak for personal attribution",
+      "observation": "On the published Takeover rosters the scanner counts 9,746 tab vs 47 space E4M indents, 0 tabs vs 10,083 spaces in BTC, and split return headers 245/246 vs 0/350. E4M says GNU Indent 1.2 formatted its distribution.",
+      "sources": [
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "path": "e4m201/readme.txt",
+          "file_sha256": "408479d5bf27678138fd43098e998c07f1cb9bb368fa07f642850bb86511fc5e",
+          "lines": [
+            140,
+            150
+          ]
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "path": "e4m201/common/Dlgcode.c",
+          "file_sha256": "6881f959f825cb290de4049f93296dc0ff346ec86f24fd7daf89f9ad3dc6c6bb",
+          "lines": [
+            124,
+            143
+          ]
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "path": "bitcoin/src/util.cpp",
+          "file_sha256": "08c445327efc7b127a70897da559114b5eb0ae1576018d5a3ba7b3b998a84365",
+          "lines": [
+            57,
+            86
+          ]
+        }
+      ],
+      "documentary_sources": [
+        {
+          "artifact": "ratliff-wired",
+          "artifact_sha256": "1c1126e3b36d0c911e4db89be4658b67d613d2b2b00cf9c71823374350176fc5",
+          "url": "https://www.wired.com/story/was-bitcoin-created-by-this-international-drug-dealer-maybe/",
+          "locator": "Article paragraph beginning “Still, he volunteered”, and following paragraph."
+        },
+        {
+          "artifact": "takeover-top-five",
+          "artifact_sha256": "20366686e5d1a7bece847f078926ca1f91beca6fa0ae4dbedf7880c3607bbf46",
+          "url": "https://bitcoin-takeover.com/satoshi-top-5-suspects/",
+          "locator": "Sections on layout, dialect and the Windows trick."
+        }
+      ],
+      "control_frequency": "6/9 control authors have a majority-tab project; 1/9 have a pure-space project. These tests operate on admitted files, and authors can have more than one project.",
+      "alternative_explanations": [
+        "Tool settings, module mix, language and support for target compilers differ. Indent and return layout are correlated."
+      ],
+      "reproduce": "python scripts/replicate_research.py"
+    },
+    {
+      "id": "REP-003",
+      "classification": "inconclusive",
+      "strength": "moderate for sensitivity to corpus definition",
+      "observation": "Comment word tokens per thousand code lines switch from 686 E4M vs 498 Bitcoin on the published Takeover rosters to 241 vs 486 on the strict file and line roster. Strict counts are 1,229 words on 5,105 code lines vs 5,318 on 10,936. Explanatory intent has no ground truth.",
+      "sources": [
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "path": "e4m201/common/Random.c",
+          "file_sha256": "e1a99fb7bd0e1d5f17b7fa60c381620dcbddc742b54eebd1321e9dba47a2abf4",
+          "lines": [
+            474,
+            507
+          ]
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "path": "bitcoin/src/main.cpp",
+          "file_sha256": "c89f44185df7ff5d68342e5f533ae1282d5cf1259306d14c1c79315e973e0e1c",
+          "lines": [
+            346,
+            353
+          ]
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "path": "e4m201/doc/manual.sdf",
+          "file_sha256": "262ec731c09bfe995a5feacff7f634dbf8530cc75ccc6bc735d5c21b97bb8f4d",
+          "lines": [
+            828,
+            834
+          ]
+        }
+      ],
+      "documentary_sources": [
+        {
+          "artifact": "ratliff-wired",
+          "artifact_sha256": "1c1126e3b36d0c911e4db89be4658b67d613d2b2b00cf9c71823374350176fc5",
+          "url": "https://www.wired.com/story/was-bitcoin-created-by-this-international-drug-dealer-maybe/",
+          "locator": "Article paragraph beginning “Still, he volunteered”, and following paragraph."
+        },
+        {
+          "artifact": "takeover-top-five",
+          "artifact_sha256": "20366686e5d1a7bece847f078926ca1f91beca6fa0ae4dbedf7880c3607bbf46",
+          "url": "https://bitcoin-takeover.com/satoshi-top-5-suspects/",
+          "locator": "Sections on layout, dialect and the Windows trick."
+        }
+      ],
+      "control_frequency": "5/9 control authors use at least one of the four reason markers in a retained program. Strict target counts are 2 vs 5; the markers measure only these word choices.",
+      "alternative_explanations": [
+        "Different raw file rosters admit externally authored explanatory material. Block and line delimiters also split prose differently."
+      ],
+      "reproduce": "python scripts/replicate_research.py"
+    },
+    {
+      "id": "REP-004",
+      "classification": "contradicting common authorship",
+      "strength": "weak and conditional on language and domain",
+      "observation": "The Takeover scanner finds b/f Boolean-prefix occurrence counts 90/3 vs 0/139, 129 vs 0 goto occurrences. Under strict exclusions counts are 66/2 vs 0/133 and 74 vs 0. These archive-level differences survive the stricter file and line audit.",
+      "sources": [
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "path": "e4m201/common/Dlgcode.c",
+          "file_sha256": "6881f959f825cb290de4049f93296dc0ff346ec86f24fd7daf89f9ad3dc6c6bb",
+          "lines": [
+            124,
+            143
+          ]
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "path": "e4m201/common/Dlgcode.c",
+          "file_sha256": "6881f959f825cb290de4049f93296dc0ff346ec86f24fd7daf89f9ad3dc6c6bb",
+          "lines": [
+            694,
+            705
+          ]
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "path": "bitcoin/src/util.cpp",
+          "file_sha256": "08c445327efc7b127a70897da559114b5eb0ae1576018d5a3ba7b3b998a84365",
+          "lines": [
+            57,
+            86
+          ]
+        }
+      ],
+      "documentary_sources": [
+        {
+          "artifact": "takeover-top-five",
+          "artifact_sha256": "20366686e5d1a7bece847f078926ca1f91beca6fa0ae4dbedf7880c3607bbf46",
+          "url": "https://bitcoin-takeover.com/satoshi-top-5-suspects/",
+          "locator": "Sections on layout, dialect and the Windows trick."
+        }
+      ],
+      "control_frequency": "8/9 control authors have a retained project using goto. 0/9 have an admitted project with b-count > f-count. 0/9 have a project with f positive and b zero under the exact BOOL/bool regex; this can miss alternative datatypes.",
+      "alternative_explanations": [
+        "Win32 BOOL conventions and C cleanup versus C++ affect which expressions are available. Controls poorly represent matched Windows C and C++ environments. Repeated declarations are not independent preferences."
+      ],
+      "reproduce": "python scripts/replicate_research.py"
+    },
+    {
+      "id": "REP-005",
+      "classification": "inconclusive",
+      "strength": "high for arithmetic replication; no validated authorship likelihood",
+      "observation": "Both 29-feature Takeover target profiles and four Boolean declaration-prefix counts match the published values. The calculated distance is 1.328434 (published 1.328) using two freshly calculated target vectors and the remaining six published calibration rows.",
+      "sources": [
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "path": "e4m201/common/Dlgcode.c",
+          "file_sha256": "6881f959f825cb290de4049f93296dc0ff346ec86f24fd7daf89f9ad3dc6c6bb",
+          "lines": [
+            124,
+            143
+          ]
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "path": "bitcoin/src/util.cpp",
+          "file_sha256": "08c445327efc7b127a70897da559114b5eb0ae1576018d5a3ba7b3b998a84365",
+          "lines": [
+            57,
+            86
+          ]
+        }
+      ],
+      "documentary_sources": [
+        {
+          "artifact": "takeover-top-five",
+          "artifact_sha256": "20366686e5d1a7bece847f078926ca1f91beca6fa0ae4dbedf7880c3607bbf46",
+          "url": "https://bitcoin-takeover.com/satoshi-top-5-suspects/",
+          "locator": "Sections on layout, dialect and the Windows trick."
+        },
+        {
+          "artifact": "takeover-metrics-csv",
+          "artifact_sha256": "8c6fb91a1309303b5b8ba1659ba47e0cb9024cca85d2941dbe3ac6997fe95a06",
+          "url": "https://bitcoin-takeover.com/satoshi/mirror/files/scripts/metrics.csv",
+          "locator": "rows leroux_e4m_2.01 and satoshi_v0.1.0 plus six other scaling rows"
+        },
+        {
+          "artifact": "takeover-code-odds",
+          "artifact_sha256": "c240ea93324356a41adf285788d16fb6ebdde66147f9ffa2c3ac47bd3613c408",
+          "url": "https://bitcoin-takeover.com/who-is-satoshi-nakamoto/code-odds/",
+          "locator": "odds method and the three cross-project calibration pairs"
+        }
+      ],
+      "control_frequency": "The distance belongs to one target pair. Six other published calibration rows provide its scale; these are not six independent author-validation tests. The separate blinded control validation uses a different score.",
+      "alternative_explanations": [
+        "The metric contains correlated layout and naming coordinates, and its scale includes the target and an earlier Bitcoin version. The full candidate ranking was not independently regenerated."
+      ],
+      "reproduce": "python scripts/replicate_research.py"
+    },
+    {
+      "id": "REP-006",
+      "classification": "invalid or contaminated evidence",
+      "strength": "high for raw counts; poor author calibration",
+      "observation": "All seven matching criteria reproduce on all four Mato source rosters. On the ten-row scale E4M has a composite of −2.516, the trottier Bitcoin import +3.666, and function-word Delta 0.944. The twelve-row scale gives −3.030, +2.968 and 0.941. Three related Bitcoin snapshots enter both scales.",
+      "sources": [
+        {
+          "artifact": "mato-stylometry",
+          "artifact_sha256": "3518d7c8582bf5e024ed09d47138e4468ae6a47c9fb6b5111d2addef51b21ca0",
+          "path": "satoshi-stylometry-2aeb37146c1dd2bcbb087748bb0059a914220f65/forensics/e4m-mfc-test.md",
+          "file_sha256": "1ccbc2ec25593c035e4652ebab1a86de8c4212bbdced1412318eab34a529902e",
+          "lines": [
+            40,
+            55
+          ]
+        },
+        {
+          "artifact": "mato-stylometry",
+          "artifact_sha256": "3518d7c8582bf5e024ed09d47138e4468ae6a47c9fb6b5111d2addef51b21ca0",
+          "path": "satoshi-stylometry-2aeb37146c1dd2bcbb087748bb0059a914220f65/forensics/e4m-mfc-test.md",
+          "file_sha256": "1ccbc2ec25593c035e4652ebab1a86de8c4212bbdced1412318eab34a529902e",
+          "lines": [
+            129,
+            143
+          ]
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "path": "e4m201/crypto/Sha1.c",
+          "file_sha256": "77e87f3a9029b5a8830ebc52b6b89758a36a1f5ef8aa732fa131cc0c85e2d7e2",
+          "lines": [
+            1,
+            9
+          ]
+        },
+        {
+          "artifact": "e4m201",
+          "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+          "path": "e4m201/readme.txt",
+          "file_sha256": "408479d5bf27678138fd43098e998c07f1cb9bb368fa07f642850bb86511fc5e",
+          "lines": [
+            140,
+            150
+          ]
+        }
+      ],
+      "documentary_sources": [
+        {
+          "artifact": "mato-stylometry",
+          "artifact_sha256": "3518d7c8582bf5e024ed09d47138e4468ae6a47c9fb6b5111d2addef51b21ca0",
+          "url": "https://codeload.github.com/MatoTeziTanka/satoshi-stylometry/tar.gz/2aeb37146c1dd2bcbb087748bb0059a914220f65",
+          "locator": "src/code_style.py lines 242–257, results/code-style-features.json"
+        }
+      ],
+      "control_frequency": "Four target rows recomputed, six or eight other published rows reused depending on the scaling pool. Control-author detection error is not measured by this statistic.",
+      "alternative_explanations": [
+        "The C[A-Z] feature includes type and macro occurrences. Raw E4M includes external crypto and misses uppercase .C files. The selected axes were chosen for target separation. A derivative TrueCrypt version cannot independently validate Le Roux attribution."
+      ],
+      "reproduce": "python scripts/replicate_research.py"
+    },
+    {
+      "id": "REP-007",
+      "classification": "invalid or contaminated evidence",
+      "strength": "high for chronology and incomplete roster",
+      "observation": "The trottier import contains January 0.1.3. Mato describes it as a December 2009 release and elsewhere calls 0.1.0 binary-only despite using 0.1.0 source. A Jan 31 project-site capture already offered 0.1.3. The four-file November count is 8.845% C-prefix tokens vs 9.582% in the truncated three-file roster.",
+      "sources": [
+        {
+          "artifact": "mato-stylometry",
+          "artifact_sha256": "3518d7c8582bf5e024ed09d47138e4468ae6a47c9fb6b5111d2addef51b21ca0",
+          "path": "satoshi-stylometry-2aeb37146c1dd2bcbb087748bb0059a914220f65/code-corpus/satoshi/SOURCE.md",
+          "file_sha256": "36e5509ea06ade35f3ab536c48120857a28881acb4356913c76b2a8d45116e90",
+          "lines": [
+            3,
+            12
+          ]
+        },
+        {
+          "artifact": "mato-stylometry",
+          "artifact_sha256": "3518d7c8582bf5e024ed09d47138e4468ae6a47c9fb6b5111d2addef51b21ca0",
+          "path": "satoshi-stylometry-2aeb37146c1dd2bcbb087748bb0059a914220f65/code-corpus/satoshi-v0.1.0/SOURCE.md",
+          "file_sha256": "540261f31fb20b14b9a5cb734718d73e14f77f6a9a06f4b02395a78beb824c19",
+          "lines": [
+            13,
+            20
+          ]
+        },
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "path": "bitcoin/readme.txt",
+          "file_sha256": "db5528d95fb71b2102a09ff7b58de1e4b0a68358feaf3986c22893288bddb3bc",
+          "lines": [
+            1,
+            8
+          ]
+        },
+        {
+          "artifact": "btc013",
+          "artifact_sha256": "3d73b1a80ce775e0cec7f9476644a6bf9b361e99567fd143807ad1d1c81b1756",
+          "path": "readme.txt",
+          "file_sha256": "8e20b611f302f536db97bcd5153a3fd1dc3fe10fee432db875a03e395a0908dd",
+          "lines": [
+            1,
+            8
+          ]
+        },
+        {
+          "artifact": "btc-nov08",
+          "artifact_sha256": "ababfeb72cf82ede27fd86a0eb330f3738afd7c5c9595e44a43570f32fcba5d7",
+          "path": "readme.txt",
+          "file_sha256": "b248c1b8e1eb8d6a69f2f43d2f8c46a856749d40e3049d8dea890d5f23077285",
+          "lines": [
+            1,
+            6
+          ]
+        }
+      ],
+      "documentary_sources": [
+        {
+          "artifact": "btc-jan31-site",
+          "artifact_sha256": "525f977a385d0783064d8a762bba5e75dee1fdd83617a7ab66244037f6e0dc8a",
+          "url": "https://web.archive.org/web/20090131115053id_/http://bitcoin.org/",
+          "locator": "line 19"
+        },
+        {
+          "artifact": "nov-incomplete",
+          "artifact_sha256": "4920c1e66d617b7caa3c964d549c76c016cc0b3e6689b485ce130f07334cb8a9",
+          "url": "https://bitcoin-takeover.com/satoshi/mirror/files/stylometry/raw/nakamoto-archive/src/bitcoin-nov08.tgz",
+          "locator": "three archived source files"
+        }
+      ],
+      "control_frequency": "Not a cross-author feature; release identities and the observation window are documentary properties.",
+      "alternative_explanations": [
+        "A repack or repository import date can postdate release. The three-file repack and differently sized main.cpp change the mix of declarations."
+      ],
+      "reproduce": "python scripts/replicate_research.py"
+    },
+    {
+      "id": "REP-008",
+      "classification": "inconclusive",
+      "strength": "bounded negative search result",
+      "observation": "WIRED reports that Le Roux built casino software but provides no attributable source artifact. A GitHub repository metadata/readme phrase search and an Internet Archive software/creator search returned zero items. The reviewed Le Roux mirror lists E4M artifacts. No authenticated gambling comparator was located.",
+      "sources": [
+        {
+          "artifact": "btc010",
+          "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+          "path": "bitcoin/src/uibase.h",
+          "file_sha256": "945c2abf4280518a6d1ede7319e835fb3df82674e8a907ec4a2d1e8c74674eab",
+          "lines": [
+            618,
+            633
+          ]
+        }
+      ],
+      "documentary_sources": [
+        {
+          "artifact": "gambling-gh",
+          "artifact_sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+          "url": "https://api.github.com/search/repositories?q=%22Paul+Le+Roux%22+poker+in%3Aname%2Cdescription%2Creadme&per_page=25",
+          "locator": "JSON total_count"
+        },
+        {
+          "artifact": "gambling-ia",
+          "artifact_sha256": "50d5a74d84753fe3364f54b5f14f9a255524f315affc6d274290812597e59090",
+          "url": "https://archive.org/advancedsearch.php?q=mediatype%3Asoftware+AND+%28creator%3A%28%22Paul+Le+Roux%22%29+OR+creator%3A%28%22Paul+Calder+Le+Roux%22%29+OR+creator%3A%28%22Paul+LeRoux%22%29%29&output=json&fl%5B%5D=identifier&rows=30",
+          "locator": "JSON response.numFound"
+        },
+        {
+          "artifact": "ratliff-wired",
+          "artifact_sha256": "1c1126e3b36d0c911e4db89be4658b67d613d2b2b00cf9c71823374350176fc5",
+          "url": "https://www.wired.com/story/was-bitcoin-created-by-this-international-drug-dealer-maybe/",
+          "locator": "article paragraph beginning “There was, too, a Satoshi forum post”"
+        }
+      ],
+      "control_frequency": "Not applicable; these are catalog searches for the proposed comparison artifact, independent of the control author corpus.",
+      "alternative_explanations": [
+        "Either catalog can omit historical private, uncredited, differently named or unindexed material. Catalogs change. The presence of Bitcoin lobby UI does not identify its designer."
+      ],
+      "reproduce": "python scripts/replicate_research.py --check-catalogs"
+    }
+  ]
+}

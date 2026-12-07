@@ -1,0 +1,559 @@
+{
+  "control_frequencies": {
+    "authors": 9,
+    "positive_authors": {
+      "allman_ratio_at_least_099": 1,
+      "any_goto": 8,
+      "any_reason_marker": 5,
+      "bool_b_more_than_f": 0,
+      "bool_f_no_b": 0,
+      "global_performance_query": 0,
+      "majority_tab": 6,
+      "pure_space": 1
+    },
+    "projects": {
+      "bsdiff": {
+        "allman_ratio_at_least_099": false,
+        "any_goto": false,
+        "any_reason_marker": false,
+        "author": "Colin Percival",
+        "bool_b_more_than_f": false,
+        "bool_f_no_b": false,
+        "global_performance_query": false,
+        "majority_tab": true,
+        "pure_space": false
+      },
+      "bzip2": {
+        "allman_ratio_at_least_099": false,
+        "any_goto": true,
+        "any_reason_marker": true,
+        "author": "Julian Seward",
+        "bool_b_more_than_f": false,
+        "bool_f_no_b": false,
+        "global_performance_query": false,
+        "majority_tab": false,
+        "pure_space": false
+      },
+      "cryptopp": {
+        "allman_ratio_at_least_099": true,
+        "any_goto": true,
+        "any_reason_marker": false,
+        "author": "Wei Dai",
+        "bool_b_more_than_f": false,
+        "bool_f_no_b": false,
+        "global_performance_query": false,
+        "majority_tab": true,
+        "pure_space": false
+      },
+      "djbdns": {
+        "allman_ratio_at_least_099": false,
+        "any_goto": true,
+        "any_reason_marker": false,
+        "author": "Daniel J. Bernstein",
+        "bool_b_more_than_f": false,
+        "bool_f_no_b": false,
+        "global_performance_query": false,
+        "majority_tab": false,
+        "pure_space": false
+      },
+      "hashcash": {
+        "allman_ratio_at_least_099": false,
+        "any_goto": true,
+        "any_reason_marker": true,
+        "author": "Adam Back",
+        "bool_b_more_than_f": false,
+        "bool_f_no_b": false,
+        "global_performance_query": false,
+        "majority_tab": true,
+        "pure_space": false
+      },
+      "keepassx": {
+        "allman_ratio_at_least_099": false,
+        "any_goto": false,
+        "any_reason_marker": false,
+        "author": "Tarek Saidi",
+        "bool_b_more_than_f": false,
+        "bool_f_no_b": false,
+        "global_performance_query": false,
+        "majority_tab": true,
+        "pure_space": false
+      },
+      "putty": {
+        "allman_ratio_at_least_099": false,
+        "any_goto": false,
+        "any_reason_marker": true,
+        "author": "Simon Tatham",
+        "bool_b_more_than_f": false,
+        "bool_f_no_b": false,
+        "global_performance_query": false,
+        "majority_tab": true,
+        "pure_space": false
+      },
+      "puzzles": {
+        "allman_ratio_at_least_099": false,
+        "any_goto": true,
+        "any_reason_marker": true,
+        "author": "Simon Tatham",
+        "bool_b_more_than_f": false,
+        "bool_f_no_b": false,
+        "global_performance_query": false,
+        "majority_tab": false,
+        "pure_space": false
+      },
+      "qemu": {
+        "allman_ratio_at_least_099": false,
+        "any_goto": true,
+        "any_reason_marker": false,
+        "author": "Fabrice Bellard",
+        "bool_b_more_than_f": false,
+        "bool_f_no_b": false,
+        "global_performance_query": false,
+        "majority_tab": false,
+        "pure_space": false
+      },
+      "qmail": {
+        "allman_ratio_at_least_099": false,
+        "any_goto": true,
+        "any_reason_marker": false,
+        "author": "Daniel J. Bernstein",
+        "bool_b_more_than_f": false,
+        "bool_f_no_b": false,
+        "global_performance_query": false,
+        "majority_tab": false,
+        "pure_space": false
+      },
+      "rpow": {
+        "allman_ratio_at_least_099": false,
+        "any_goto": true,
+        "any_reason_marker": false,
+        "author": "Hal Finney",
+        "bool_b_more_than_f": false,
+        "bool_f_no_b": false,
+        "global_performance_query": false,
+        "majority_tab": true,
+        "pure_space": false
+      },
+      "scrypt": {
+        "allman_ratio_at_least_099": false,
+        "any_goto": true,
+        "any_reason_marker": true,
+        "author": "Colin Percival",
+        "bool_b_more_than_f": false,
+        "bool_f_no_b": false,
+        "global_performance_query": false,
+        "majority_tab": true,
+        "pure_space": false
+      },
+      "tinycc": {
+        "allman_ratio_at_least_099": false,
+        "any_goto": true,
+        "any_reason_marker": true,
+        "author": "Fabrice Bellard",
+        "bool_b_more_than_f": false,
+        "bool_f_no_b": false,
+        "global_performance_query": false,
+        "majority_tab": false,
+        "pure_space": true
+      },
+      "valgrind": {
+        "allman_ratio_at_least_099": false,
+        "any_goto": true,
+        "any_reason_marker": true,
+        "author": "Julian Seward",
+        "bool_b_more_than_f": false,
+        "bool_f_no_b": false,
+        "global_performance_query": false,
+        "majority_tab": false,
+        "pure_space": false
+      }
+    }
+  },
+  "manual_audit_anchors": [
+    {
+      "artifact": "e4m201",
+      "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+      "lines": [
+        [
+          1,
+          2
+        ],
+        [
+          474,
+          482
+        ],
+        [
+          486,
+          507
+        ]
+      ],
+      "member_sha256": "e1a99fb7bd0e1d5f17b7fa60c381620dcbddc742b54eebd1321e9dba47a2abf4",
+      "path": "e4m201/common/Random.c"
+    },
+    {
+      "artifact": "e4m201",
+      "artifact_sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+      "lines": [
+        [
+          124,
+          143
+        ]
+      ],
+      "member_sha256": "6881f959f825cb290de4049f93296dc0ff346ec86f24fd7daf89f9ad3dc6c6bb",
+      "path": "e4m201/common/Dlgcode.c"
+    },
+    {
+      "artifact": "btc010",
+      "artifact_sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+      "lines": [
+        [
+          57,
+          86
+        ],
+        [
+          295,
+          308
+        ]
+      ],
+      "member_sha256": "08c445327efc7b127a70897da559114b5eb0ae1576018d5a3ba7b3b998a84365",
+      "path": "bitcoin/src/util.cpp"
+    },
+    {
+      "artifact": "libgcrypt121",
+      "artifact_sha256": "13786a26a4201fc09f88faa24830d16319c92ab28f94921c2aef090eaf17a7b2",
+      "lines": [
+        [
+          1,
+          24
+        ],
+        [
+          398,
+          400
+        ],
+        [
+          462,
+          495
+        ]
+      ],
+      "member_sha256": "501997de2d39e51ce26a1e5407f969c0c24b9f964488e466507146b9a784c1e4",
+      "path": "libgcrypt-1.2.1/cipher/rndw32.c"
+    }
+  ],
+  "mato_pool_sensitivity": {
+    "ten_row_article": {
+      "composites": {
+        "e4m": -2.5156696828910996,
+        "satoshi": 3.665564395139584,
+        "satoshi-nov2008": 5.255798300750318,
+        "satoshi-v0.1.0": 3.679900936365714
+      },
+      "e4m_to_trottier_function_word_delta": 0.9439588212731804,
+      "independently_recounted_rows": 4,
+      "number_of_rows": 10
+    },
+    "twelve_row_pinned_revision": {
+      "composites": {
+        "e4m": -3.0300395210062003,
+        "satoshi": 2.967757215052251,
+        "satoshi-nov2008": 4.534851920503943,
+        "satoshi-v0.1.0": 2.9815858274928213
+      },
+      "e4m_to_trottier_function_word_delta": 0.9411741905891137,
+      "independently_recounted_rows": 4,
+      "number_of_rows": 12
+    }
+  },
+  "mato_raw_study_boundaries": {
+    "btc-nov08": {
+      "block_comments": 0,
+      "block_per_kloc": 0.0,
+      "files": 4,
+      "hungarian_C_ratio": 0.08844874508618082,
+      "hungarian_C_tokens": 585,
+      "identifier_tokens": 6614,
+      "line_comments": 509,
+      "line_per_kloc": 126.17749132374814,
+      "nonblank": 4034,
+      "space_ratio": 1.0,
+      "spaces": 3465,
+      "tabs": 0
+    },
+    "btc010": {
+      "block_comments": 14,
+      "block_per_kloc": 1.0257913247362251,
+      "differences_from_published": {},
+      "files": 22,
+      "hungarian_C_ratio": 0.06381506654185828,
+      "hungarian_C_tokens": 1568,
+      "identifier_tokens": 24571,
+      "line_comments": 1441,
+      "line_per_kloc": 105.58323563892145,
+      "nonblank": 13648,
+      "published_fields_tested": [
+        "files",
+        "nonblank",
+        "identifier_tokens",
+        "hungarian_C_ratio",
+        "line_per_kloc",
+        "block_per_kloc",
+        "space_ratio"
+      ],
+      "space_ratio": 1.0,
+      "spaces": 11074,
+      "tabs": 0
+    },
+    "e4m201": {
+      "block_comments": 1495,
+      "block_per_kloc": 80.74534161490683,
+      "differences_from_published": {},
+      "files": 93,
+      "hungarian_C_ratio": 0.0009575065209495823,
+      "hungarian_C_tokens": 29,
+      "identifier_tokens": 30287,
+      "line_comments": 25,
+      "line_per_kloc": 1.3502565487442615,
+      "nonblank": 18515,
+      "published_fields_tested": [
+        "files",
+        "nonblank",
+        "identifier_tokens",
+        "hungarian_C_ratio",
+        "line_per_kloc",
+        "block_per_kloc",
+        "space_ratio"
+      ],
+      "space_ratio": 0.13491408934707905,
+      "spaces": 1963,
+      "tabs": 12587
+    },
+    "nov-incomplete": {
+      "block_comments": 0,
+      "block_per_kloc": 0.0,
+      "differences_from_published": {},
+      "files": 3,
+      "hungarian_C_ratio": 0.09582082659893788,
+      "hungarian_C_tokens": 415,
+      "identifier_tokens": 4331,
+      "line_comments": 367,
+      "line_per_kloc": 136.5327380952381,
+      "nonblank": 2688,
+      "published_fields_tested": [
+        "files",
+        "nonblank",
+        "identifier_tokens",
+        "hungarian_C_ratio",
+        "line_per_kloc",
+        "block_per_kloc",
+        "space_ratio"
+      ],
+      "space_ratio": 1.0,
+      "spaces": 2269,
+      "tabs": 0
+    },
+    "trottier": {
+      "block_comments": 14,
+      "block_per_kloc": 1.020705745115194,
+      "differences_from_published": {},
+      "files": 22,
+      "hungarian_C_ratio": 0.06364262840001622,
+      "hungarian_C_tokens": 1570,
+      "identifier_tokens": 24669,
+      "line_comments": 1442,
+      "line_per_kloc": 105.13269174686498,
+      "nonblank": 13716,
+      "published_fields_tested": [
+        "files",
+        "nonblank",
+        "identifier_tokens",
+        "hungarian_C_ratio",
+        "line_per_kloc",
+        "block_per_kloc",
+        "space_ratio"
+      ],
+      "space_ratio": 1.0,
+      "spaces": 11136,
+      "tabs": 0
+    }
+  },
+  "strict_file_comment_sensitivity": {
+    "btc010": {
+      "comment_proxies": {
+        "comment_bytes": 40776,
+        "comment_words": 5318,
+        "reason_markers": 5
+      },
+      "counts": {
+        "block": 14,
+        "bool_b": 0,
+        "bool_f": 133,
+        "code_lines": 10936,
+        "comment_only": 1310,
+        "end_brace": 2,
+        "funcs": 565,
+        "goto": 0,
+        "line": 1312,
+        "pascal": 517,
+        "same_return": 343,
+        "solo_brace": 1364,
+        "space": 9082,
+        "split_return": 0,
+        "tab": 0
+      },
+      "files": 17,
+      "nonblank": 12246
+    },
+    "e4m201": {
+      "comment_proxies": {
+        "comment_bytes": 9044,
+        "comment_words": 1229,
+        "reason_markers": 2
+      },
+      "counts": {
+        "block": 175,
+        "bool_b": 66,
+        "bool_f": 2,
+        "code_lines": 5105,
+        "comment_only": 151,
+        "end_brace": 0,
+        "funcs": 130,
+        "goto": 74,
+        "line": 0,
+        "pascal": 111,
+        "same_return": 0,
+        "solo_brace": 589,
+        "space": 16,
+        "split_return": 127,
+        "tab": 4317
+      },
+      "files": 13,
+      "nonblank": 5256
+    }
+  },
+  "takeover_distance": {
+    "dimensions": 29,
+    "recomputed": 1.328434,
+    "reported": 1.328,
+    "scaling": "Two target rows recomputed from source, six published calibration rows from metrics.csv."
+  },
+  "takeover_raw_study_boundaries": {
+    "leroux_e4m_2.01": {
+      "bool_counts_match_published": true,
+      "comment_proxies": {
+        "comment_bytes": 60295,
+        "comment_words": 8299,
+        "reason_markers": 12
+      },
+      "counts": {
+        "block": 1144,
+        "bool_b": 90,
+        "bool_f": 3,
+        "code_lines": 12103,
+        "comment_only": 939,
+        "end_brace": 0,
+        "funcs": 254,
+        "goto": 129,
+        "line": 0,
+        "pascal": 186,
+        "same_return": 1,
+        "solo_brace": 1213,
+        "space": 47,
+        "split_return": 245,
+        "tab": 9746
+      },
+      "differences_from_published": {},
+      "distinct_declared": 765,
+      "features": {
+        "allman_ratio": 1.0,
+        "assign_spaced_ratio": 0.999,
+        "call_space_before_paren_ratio": 0.975,
+        "comma_space_ratio": 0.985,
+        "comment_lines_pct": 7.2,
+        "cuddled_else_per_kloc": 0.0,
+        "decl_camel_lower_pct": 10.3,
+        "decl_lowercase_word_pct": 31.1,
+        "decl_m_prefix_pct": 0.0,
+        "decl_satoshi_prefix_pct": 9.8,
+        "decl_snake_pct": 7.1,
+        "decl_win_hungarian_pct": 26.9,
+        "define_per_kloc": 13.96,
+        "eq_null_per_kloc": 10.0,
+        "func_name_camel_pct": 3.1,
+        "func_name_pascal_pct": 73.2,
+        "gnu_return_type_own_line_ratio": 0.996,
+        "goto_per_kloc": 10.66,
+        "hex_lower_ratio": 0.938,
+        "kw_space_ratio": 1.0,
+        "line_comment_ratio": 0.0,
+        "mean_line_len": 34.7,
+        "oneline_body_per_kloc": 0.0,
+        "p95_line_len": 80,
+        "preinc_ratio": 0.048,
+        "printf_family_per_kloc": 11.82,
+        "ptr_type_side_ratio": 0.0,
+        "return_paren_per_kloc": 4.3,
+        "tab_indent_ratio": 0.995
+      },
+      "files": 59,
+      "nonblank": 13042
+    },
+    "satoshi_v0.1.0": {
+      "bool_counts_match_published": true,
+      "comment_proxies": {
+        "comment_bytes": 46838,
+        "comment_words": 6086,
+        "reason_markers": 5
+      },
+      "counts": {
+        "block": 14,
+        "bool_b": 0,
+        "bool_f": 139,
+        "code_lines": 12209,
+        "comment_only": 1439,
+        "end_brace": 2,
+        "funcs": 624,
+        "goto": 0,
+        "line": 1441,
+        "pascal": 552,
+        "same_return": 350,
+        "solo_brace": 1516,
+        "space": 10083,
+        "split_return": 0,
+        "tab": 0
+      },
+      "differences_from_published": {},
+      "distinct_declared": 593,
+      "features": {
+        "allman_ratio": 0.999,
+        "assign_spaced_ratio": 0.867,
+        "call_space_before_paren_ratio": 0.0,
+        "comma_space_ratio": 0.925,
+        "comment_lines_pct": 10.5,
+        "cuddled_else_per_kloc": 0.0,
+        "decl_camel_lower_pct": 9.1,
+        "decl_lowercase_word_pct": 27.5,
+        "decl_m_prefix_pct": 0.0,
+        "decl_satoshi_prefix_pct": 52.6,
+        "decl_snake_pct": 1.0,
+        "decl_win_hungarian_pct": 1.3,
+        "define_per_kloc": 2.78,
+        "eq_null_per_kloc": 2.05,
+        "func_name_camel_pct": 0.0,
+        "func_name_pascal_pct": 88.5,
+        "gnu_return_type_own_line_ratio": 0.0,
+        "goto_per_kloc": 0.0,
+        "hex_lower_ratio": 0.921,
+        "kw_space_ratio": 1.0,
+        "line_comment_ratio": 0.99,
+        "mean_line_len": 33.3,
+        "oneline_body_per_kloc": 23.83,
+        "p95_line_len": 83,
+        "preinc_ratio": 0.16,
+        "printf_family_per_kloc": 22.93,
+        "ptr_type_side_ratio": 0.973,
+        "return_paren_per_kloc": 14.01,
+        "tab_indent_ratio": 0.0
+      },
+      "files": 22,
+      "nonblank": 13648
+    }
+  }
+}

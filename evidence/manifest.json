@@ -1,0 +1,2962 @@
+{
+  "schema": 1,
+  "hash_algorithm": "sha256",
+  "artifacts": [
+    {
+      "id": "e4m200",
+      "url": "https://bitcoin-takeover.com/satoshi/mirror/files/leroux/E4M200s.zip",
+      "sha256": "5d8c124010f97556636fa68da8abb566264a5a8371bccd0f308137d214f80aaa",
+      "size": 568138,
+      "format": "zip",
+      "retrieved_utc": "2026-12-07",
+      "corpus": true,
+      "role": "target",
+      "mirrors": [
+        "https://web.archive.org/web/20000925062822id_/http://www.e4m.net/E4M200s.zip",
+        "https://raw.githubusercontent.com/SophiaAtkinson/E4M/e7c4942e07a7945776ad1d31667258c0b82e239d/E4M200s.zip"
+      ],
+      "license": "Custom E4M license. Free copying, conditions on derivative names, source notices and binary attribution. Eric Young portions have additional terms. Consult the enclosed license.",
+      "publication_date": "1999-06-19",
+      "date_basis": "Publisher news entries, independently recorded signature creation times and dates, see target-provenance.md.",
+      "year": 1999,
+      "project": "E4M",
+      "author": "Paul Calder Le Roux",
+      "os": [
+        "windows"
+      ],
+      "compiler": [
+        "msvc"
+      ],
+      "domain": "disk encryption",
+      "language": "c",
+      "attribution_level": "probable",
+      "registry": "targets"
+    },
+    {
+      "id": "e4m200-wayback",
+      "url": "https://web.archive.org/web/20000925062822id_/http://www.e4m.net/E4M200s.zip",
+      "sha256": "5d8c124010f97556636fa68da8abb566264a5a8371bccd0f308137d214f80aaa",
+      "size": 568138,
+      "format": "zip",
+      "retrieved_utc": "2026-12-07",
+      "corpus": false,
+      "role": "historical publisher copy",
+      "license": "Custom E4M license. Free copying, conditions on derivative names, source notices and binary attribution. Eric Young portions have additional terms. Consult the enclosed license.",
+      "publication_date": "1999-06-19",
+      "date_basis": "Publisher news entries, independently recorded signature creation times and dates, see target-provenance.md.",
+      "year": 1999,
+      "project": "E4M",
+      "author": "Paul Calder Le Roux",
+      "os": [
+        "windows"
+      ],
+      "compiler": [
+        "msvc"
+      ],
+      "domain": "disk encryption",
+      "language": "c",
+      "attribution_level": "probable",
+      "registry": "targets"
+    },
+    {
+      "id": "e4m200-github",
+      "url": "https://raw.githubusercontent.com/SophiaAtkinson/E4M/e7c4942e07a7945776ad1d31667258c0b82e239d/E4M200s.zip",
+      "sha256": "5d8c124010f97556636fa68da8abb566264a5a8371bccd0f308137d214f80aaa",
+      "size": 568138,
+      "format": "zip",
+      "retrieved_utc": "2026-12-07",
+      "corpus": false,
+      "role": "2021 third-party copy",
+      "license": "Custom E4M license. Free copying, conditions on derivative names, source notices and binary attribution. Eric Young portions have additional terms. Consult the enclosed license.",
+      "publication_date": "1999-06-19",
+      "date_basis": "Publisher news entries, independently recorded signature creation times and dates, see target-provenance.md.",
+      "year": 1999,
+      "project": "E4M",
+      "author": "Paul Calder Le Roux",
+      "os": [
+        "windows"
+      ],
+      "compiler": [
+        "msvc"
+      ],
+      "domain": "disk encryption",
+      "language": "c",
+      "attribution_level": "probable",
+      "registry": "targets"
+    },
+    {
+      "id": "e4m200-sig",
+      "url": "https://web.archive.org/web/20000925062826id_/http://www.e4m.net/E4M200S.ASC",
+      "sha256": "37eedf829648c614eaa6bf4c44f61837c2b2f474dbd96dbf02750752e3fc0824",
+      "size": 292,
+      "format": "plain",
+      "retrieved_utc": "2026-12-07",
+      "corpus": false,
+      "role": "detached PGP2 binary signature",
+      "publication_date": "1999-06-19",
+      "date_basis": "Signature creation field (UTC).",
+      "license": "Archived signature, reuse terms unspecified.",
+      "registry": "targets"
+    },
+    {
+      "id": "e4m201",
+      "url": "https://bitcoin-takeover.com/satoshi/mirror/files/leroux/E4M201s.zip",
+      "sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+      "size": 414052,
+      "format": "zip",
+      "retrieved_utc": "2026-12-07",
+      "corpus": true,
+      "role": "target",
+      "mirrors": [
+        "https://web.archive.org/web/20010612041648id_/http://www.e4m.net/E4M201s.zip",
+        "https://raw.githubusercontent.com/SophiaAtkinson/E4M/e7c4942e07a7945776ad1d31667258c0b82e239d/E4M201s.zip"
+      ],
+      "license": "Custom E4M license. Free copying, conditions on derivative names, source notices and binary attribution. Eric Young portions have additional terms. Consult the enclosed license.",
+      "publication_date": "1999-09-19",
+      "date_basis": "Publisher news entries, independently recorded signature creation times and dates, see target-provenance.md.",
+      "year": 1999,
+      "project": "E4M",
+      "author": "Paul Calder Le Roux",
+      "os": [
+        "windows"
+      ],
+      "compiler": [
+        "msvc"
+      ],
+      "domain": "disk encryption",
+      "language": "c",
+      "attribution_level": "probable",
+      "registry": "targets"
+    },
+    {
+      "id": "e4m201-wayback",
+      "url": "https://web.archive.org/web/20010612041648id_/http://www.e4m.net/E4M201s.zip",
+      "sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+      "size": 414052,
+      "format": "zip",
+      "retrieved_utc": "2026-12-07",
+      "corpus": false,
+      "role": "historical publisher copy",
+      "license": "Custom E4M license. Free copying, conditions on derivative names, source notices and binary attribution. Eric Young portions have additional terms. Consult the enclosed license.",
+      "publication_date": "1999-09-19",
+      "date_basis": "Publisher news entries, independently recorded signature creation times and dates, see target-provenance.md.",
+      "year": 1999,
+      "project": "E4M",
+      "author": "Paul Calder Le Roux",
+      "os": [
+        "windows"
+      ],
+      "compiler": [
+        "msvc"
+      ],
+      "domain": "disk encryption",
+      "language": "c",
+      "attribution_level": "probable",
+      "registry": "targets"
+    },
+    {
+      "id": "e4m201-github",
+      "url": "https://raw.githubusercontent.com/SophiaAtkinson/E4M/e7c4942e07a7945776ad1d31667258c0b82e239d/E4M201s.zip",
+      "sha256": "65b4b94bd724b19be90680003003f1bd85c7174af3c7318ba1ef0a72b384f570",
+      "size": 414052,
+      "format": "zip",
+      "retrieved_utc": "2026-12-07",
+      "corpus": false,
+      "role": "2021 third-party copy",
+      "license": "Custom E4M license. Free copying, conditions on derivative names, source notices and binary attribution. Eric Young portions have additional terms. Consult the enclosed license.",
+      "publication_date": "1999-09-19",
+      "date_basis": "Publisher news entries, independently recorded signature creation times and dates, see target-provenance.md.",
+      "year": 1999,
+      "project": "E4M",
+      "author": "Paul Calder Le Roux",
+      "os": [
+        "windows"
+      ],
+      "compiler": [
+        "msvc"
+      ],
+      "domain": "disk encryption",
+      "language": "c",
+      "attribution_level": "probable",
+      "registry": "targets"
+    },
+    {
+      "id": "e4m201-sig",
+      "url": "https://web.archive.org/web/20000925062226id_/http://www.e4m.net/E4M201S.ASC",
+      "sha256": "1242b8d2e45585b0f6de88d0668c495dd124b39be65db4171333898e34a597bf",
+      "size": 292,
+      "format": "plain",
+      "retrieved_utc": "2026-12-07",
+      "corpus": false,
+      "role": "detached PGP2 binary signature",
+      "publication_date": "1999-09-19",
+      "date_basis": "Signature creation field (UTC).",
+      "license": "Archived signature, reuse terms unspecified.",
+      "registry": "targets"
+    },
+    {
+      "id": "e4m-key-page",
+      "url": "https://web.archive.org/web/20000619021040id_/http://www.e4m.net/download.html",
+      "sha256": "1a9db3754c4ea51bb1d9213aa9e25b571c07253549bed2a50e087ee8c58b7d8e",
+      "size": 6124,
+      "format": "plain",
+      "retrieved_utc": "2026-12-07",
+      "corpus": false,
+      "role": "publisher page with public key",
+      "publication_date": null,
+      "date_basis": "Page captured 2000-06-19. Original date unknown.",
+      "license": "Historical publisher HTML, no general reuse grant established.",
+      "registry": "targets"
+    },
+    {
+      "id": "e4m-news-page",
+      "url": "https://web.archive.org/web/20000619153513id_/http://www.e4m.net/news.html",
+      "sha256": "d00e4a17475cef61bbd907a754531975fd71085227e22cf139108f2b293fbdc2",
+      "size": 10926,
+      "format": "plain",
+      "retrieved_utc": "2026-12-07",
+      "corpus": false,
+      "role": "publisher release chronology",
+      "publication_date": null,
+      "date_basis": "Page captured 2000-06-19. Entry dates 1999-06-19 and 1999-09-19.",
+      "license": "Historical publisher HTML, no general reuse grant established.",
+      "registry": "targets"
+    },
+    {
+      "id": "mkproto",
+      "url": "https://web.archive.org/web/20010613020607id_/http://www.e4m.net/mkproto.zip",
+      "sha256": "8b3232f7bf6a36d99f35671d2a9e0dad65f58a95b2dfb5fadb9810a0e5500e4b",
+      "size": 5789,
+      "format": "zip",
+      "retrieved_utc": "2026-12-07",
+      "corpus": false,
+      "mirrors": [
+        "https://raw.githubusercontent.com/SophiaAtkinson/E4M/e7c4942e07a7945776ad1d31667258c0b82e239d/mkproto.zip"
+      ],
+      "role": "additional E4M-distributed code with mixed attribution",
+      "publication_date": null,
+      "date_basis": "Signature created 1999-09-19 UTC. Original publication day unknown.",
+      "license": "mkproto.c, lines 1–7, declares contributions public domain.",
+      "author": "Eric R. Smith; Jwahar R. Bammi; Paul Le Roux",
+      "attribution_level": "unknown at line level",
+      "registry": "targets"
+    },
+    {
+      "id": "mkproto-sig",
+      "url": "https://web.archive.org/web/20000925062749id_/http://www.e4m.net/mkproto.asc",
+      "sha256": "57e914e0887f43332218d2fdfbb6f6c3acb9c4d4cc5ec50ef920c34d84b4d2d3",
+      "size": 292,
+      "format": "plain",
+      "retrieved_utc": "2026-12-07",
+      "corpus": false,
+      "role": "publisher signature on mkproto",
+      "publication_date": null,
+      "date_basis": "Signature created 1999-09-19 UTC.",
+      "license": "Archived signature, reuse terms unspecified.",
+      "registry": "targets"
+    },
+    {
+      "id": "btc-nov08",
+      "url": "https://cdn.nakamotoinstitute.org/code/bitcoin-nov08.tgz",
+      "sha256": "ababfeb72cf82ede27fd86a0eb330f3738afd7c5c9595e44a43570f32fcba5d7",
+      "size": 31830,
+      "format": "tar",
+      "retrieved_utc": "2026-12-07",
+      "corpus": true,
+      "publication_date": null,
+      "year": 2008,
+      "date_basis": "SNI dates source to November 15; recipient gives November 16; public four-file posting was December 23, 2013. This TGZ is a later SNI repack.",
+      "role": "target",
+      "license": "MIT-style grant in all four C++ files. The readme separately credits OpenSSL and Eric Young.",
+      "author": "Satoshi Nakamoto",
+      "project": "Bitcoin",
+      "language": "c++",
+      "os": [
+        "windows"
+      ],
+      "compiler": [],
+      "domain": "peer-to-peer payment",
+      "attribution_level": "probable",
+      "registry": "targets"
+    },
+    {
+      "id": "btc-nov08-rar",
+      "url": "https://cdn.nakamotoinstitute.org/code/bitcoin-nov08.rar",
+      "sha256": "f0327ebbea17f7d6e14be5f5534c6ff16c7648f588cbb096fc8fdfcb7e071abf",
+      "size": 33657,
+      "format": "rar",
+      "retrieved_utc": "2026-12-07",
+      "corpus": false,
+      "publication_date": null,
+      "year": 2008,
+      "date_basis": "Privately circulated 2008-11-15/16; exact publication date of RAR unverified.",
+      "role": "SNI archive corroboration",
+      "license": "MIT-style grant in all four C++ files. The readme separately credits OpenSSL and Eric Young.",
+      "author": "Satoshi Nakamoto",
+      "project": "Bitcoin",
+      "language": "c++",
+      "os": [
+        "windows"
+      ],
+      "compiler": [],
+      "domain": "peer-to-peer payment",
+      "attribution_level": "probable",
+      "registry": "targets"
+    },
+    {
+      "id": "btc010",
+      "url": "https://cdn.nakamotoinstitute.org/code/bitcoin-0.1.0.tgz",
+      "sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+      "size": 2935983,
+      "format": "tar",
+      "retrieved_utc": "2026-12-07",
+      "corpus": true,
+      "publication_date": "2009-01-08",
+      "year": 2009,
+      "date_basis": "Release announcement 2009-01-08 14:27 EST linked RAR. SNI catalogs release Jan 9. Exact first TGZ publication unestablished. Label is nominal: Finney correspondence describes a later 0.1.1 RAR with identical length and a removed code occurrence consistent with the recovered source. Exact Jan 8 package identity unverified.",
+      "role": "target",
+      "license": "MIT/X11 for Bitcoin. See license.txt and third-party license terms for components and binaries.",
+      "author": "Satoshi Nakamoto",
+      "project": "Bitcoin",
+      "language": "c++",
+      "os": [
+        "windows"
+      ],
+      "compiler": [
+        "gcc",
+        "msvc"
+      ],
+      "domain": "peer-to-peer payment",
+      "attribution_level": "probable",
+      "mirrors": [
+        "https://www.zorinaq.com/pub/bitcoin-0.1.0.tgz"
+      ],
+      "registry": "targets"
+    },
+    {
+      "id": "btc010-rar",
+      "url": "https://cdn.nakamotoinstitute.org/code/bitcoin-0.1.0.rar",
+      "sha256": "8b17eb9a5707f2519defda4cdf8d14fa1b8dee630e11e6ef85ff9f5547555b56",
+      "size": 2132686,
+      "format": "rar",
+      "retrieved_utc": "2026-12-07",
+      "corpus": false,
+      "publication_date": "2009-01-08",
+      "year": 2009,
+      "date_basis": "Release announced 2009-01-08 14:27 EST. Finney recovery/checksums in 2012 forum thread. Label is nominal: Finney correspondence describes a later 0.1.1 RAR with identical length and a removed code occurrence consistent with the recovered source. Exact Jan 8 package identity unverified.",
+      "role": "SNI archive corroboration",
+      "license": "MIT/X11 for Bitcoin. See license.txt and third-party license terms for components and binaries.",
+      "author": "Satoshi Nakamoto",
+      "project": "Bitcoin",
+      "language": "c++",
+      "os": [
+        "windows"
+      ],
+      "compiler": [
+        "gcc",
+        "msvc"
+      ],
+      "domain": "peer-to-peer payment",
+      "attribution_level": "probable",
+      "mirrors": [
+        "https://www.zorinaq.com/pub/bitcoin-0.1.0.rar",
+        "https://bitcoin-takeover.com/satoshi/mirror/files/satoshi/bitcoin-0.1.0.rar"
+      ],
+      "registry": "targets"
+    },
+    {
+      "id": "btc013",
+      "url": "https://cdn.nakamotoinstitute.org/code/bitcoin-0.1.3.rar",
+      "sha256": "3d73b1a80ce775e0cec7f9476644a6bf9b361e99567fd143807ad1d1c81b1756",
+      "size": 2127418,
+      "format": "rar",
+      "retrieved_utc": "2026-12-07",
+      "corpus": true,
+      "publication_date": null,
+      "year": 2009,
+      "date_basis": "SNI tentatively dates release 2009-01-13. Project site capture gives hard public upper bound 2009-01-31. WSJ-preserved January 11 sender message describes private transmission of a 0.1.3 executable.",
+      "role": "target",
+      "license": "MIT/X11 for Bitcoin. See license.txt and third-party license terms for components and binaries.",
+      "author": "Satoshi Nakamoto",
+      "project": "Bitcoin",
+      "language": "c++",
+      "os": [
+        "windows"
+      ],
+      "compiler": [
+        "gcc",
+        "msvc"
+      ],
+      "domain": "peer-to-peer payment",
+      "attribution_level": "probable",
+      "mirrors": [
+        "https://bitcoin-takeover.com/satoshi/mirror/files/satoshi/bitcoin-0.1.3.rar"
+      ],
+      "registry": "targets"
+    },
+    {
+      "id": "trottier",
+      "url": "https://codeload.github.com/trottier/original-bitcoin/tar.gz/92ee8d9a994391d148733da77e2bbc2f4acc43cd",
+      "sha256": "3f06730e49ae5be8b56dc3921a0372616072b97e903767f09e77b86be7b16bf9",
+      "size": 2937228,
+      "format": "tar",
+      "retrieved_utc": "2026-12-07",
+      "corpus": false,
+      "role": "repository corroboration",
+      "publication_date": null,
+      "date_basis": "Later Git import. Raw selected files match v0.1.3.",
+      "license": "MIT/X11 for Bitcoin. See license.txt and third-party license terms for components and binaries.",
+      "revision": "92ee8d9a994391d148733da77e2bbc2f4acc43cd",
+      "registry": "targets"
+    },
+    {
+      "id": "nov-incomplete",
+      "url": "https://bitcoin-takeover.com/satoshi/mirror/files/stylometry/raw/nakamoto-archive/src/bitcoin-nov08.tgz",
+      "sha256": "4920c1e66d617b7caa3c964d549c76c016cc0b3e6689b485ce130f07334cb8a9",
+      "size": 21509,
+      "format": "tar",
+      "retrieved_utc": "2026-12-07",
+      "corpus": false,
+      "role": "earlier incomplete transcription repack",
+      "publication_date": null,
+      "date_basis": "2015 archive metadata; first dissemination unknown.",
+      "license": "MIT-style grant in all four C++ files. The readme separately credits OpenSSL and Eric Young.",
+      "registry": "targets"
+    },
+    {
+      "id": "nov-forum",
+      "url": "https://bitcoin-takeover.com/satoshi/mirror/files/stylometry/raw/nakamoto-archive/src/bitcoin-forum-cryddit-nov08-source-code.html",
+      "sha256": "4ed4a72e8377390496d3b6d3c9dc483af3f1cda8e1d024737aa86715f842861c",
+      "size": 293790,
+      "format": "plain",
+      "retrieved_utc": "2026-12-07",
+      "corpus": false,
+      "role": "preserved 2013 recipient forum testimony and pasted code",
+      "publication_date": "2013-12-23",
+      "date_basis": "Dated posts inside the page. Capture date unknown.",
+      "license": "Third-party forum page, no general reuse grant.",
+      "registry": "targets"
+    },
+    {
+      "id": "btc-jan31-site",
+      "url": "https://web.archive.org/web/20090131115053id_/http://bitcoin.org/",
+      "sha256": "525f977a385d0783064d8a762bba5e75dee1fdd83617a7ab66244037f6e0dc8a",
+      "size": 5272,
+      "format": "plain",
+      "retrieved_utc": "2026-12-07",
+      "corpus": false,
+      "role": "historical project site offering v0.1.3",
+      "publication_date": null,
+      "date_basis": "2009-01-31 archive capture bounds public availability.",
+      "license": "Historical project HTML, no general reuse grant.",
+      "registry": "targets"
+    },
+    {
+      "id": "finney-correspondence",
+      "url": "https://web.archive.org/web/20140912004017id_/http://online.wsj.com/public/resources/documents/finneynakamotoemails.pdf",
+      "format": "plain",
+      "role": "contemporary correspondence forwarded by recipient; retrospective publication",
+      "sha256": "41b4fc834cb2ebf6eb87f6042f3d0d108c51f1801df8ad8d1abae660102655d2",
+      "size": 366175,
+      "publication_date": null,
+      "date_basis": "PDF states Finney supplied the letters to WSJ in spring 2014; archived September 12. Original letters dated January 2009.",
+      "license": "Dow Jones PDF, third-party correspondence, no general reuse grant.",
+      "retrieved_utc": "2026-12-07",
+      "corpus": false,
+      "registry": "targets"
+    },
+    {
+      "id": "btc-nov17-email",
+      "url": "https://www.metzdowd.com/pipermail/cryptography/2008-November/014863.html",
+      "format": "plain",
+      "role": "contemporaneous source circulation witness",
+      "sha256": "bc8630317b911d6297a8f8490f5d68f2cac2837c82f8e0f981bce2f0d9055599",
+      "size": 4650,
+      "publication_date": "2008-11-17",
+      "date_basis": "List archive dates sent email 12:24:43 EST.",
+      "license": "Public list message and HTML, no general reuse grant.",
+      "retrieved_utc": "2026-12-07",
+      "corpus": false,
+      "registry": "targets"
+    },
+    {
+      "id": "btc-release-email",
+      "url": "https://www.metzdowd.com/pipermail/cryptography/2009-January/014994.html",
+      "format": "plain",
+      "role": "contemporaneous release announcement",
+      "sha256": "dc44592910e2d8e04556227a225167f2c0149b6a6bb956205cfa5adb6bd00bb4",
+      "size": 5415,
+      "publication_date": "2009-01-08",
+      "date_basis": "List archive dates sent email 14:27:40 EST.",
+      "license": "Public list message and HTML, no general reuse grant.",
+      "retrieved_utc": "2026-12-07",
+      "corpus": false,
+      "registry": "targets"
+    },
+    {
+      "id": "trottier-010",
+      "url": "https://codeload.github.com/trottier/original-bitcoin/tar.gz/4184ab26345d19e87045ce7d9291e60e7d36e096",
+      "format": "tar",
+      "role": "earlier preserved repository revision",
+      "sha256": "d0b855a08533dd8ad3de34e2b8341c8d329542f5c31fa976b18b723add96b38c",
+      "size": 2934960,
+      "publication_date": null,
+      "date_basis": "Later Git import. See its version-labelled commit message.",
+      "license": "MIT/X11 for Bitcoin. See license.txt and third-party license terms for components and binaries.",
+      "retrieved_utc": "2026-12-07",
+      "corpus": false,
+      "revision": "4184ab26345d19e87045ce7d9291e60e7d36e096",
+      "registry": "targets"
+    },
+    {
+      "id": "bsdiff",
+      "corpus": true,
+      "url": "https://deb.debian.org/debian/pool/main/b/bsdiff/bsdiff_4.3.orig.tar.gz",
+      "sha256": "18821588b2dc5bf159aa37d3bcb7b885d85ffd1e19f23a0c57a58723fea85f48",
+      "format": "tar",
+      "retrieved_on": "2026-12-07",
+      "bytes": 5740,
+      "project": "bsdiff 4.3",
+      "author": "Colin Percival",
+      "year": 2005,
+      "publication_date": "2005 (year only)",
+      "date_basis": "FreeBSD revision ID 2005-08-06 in bsdiff.1 at line 26 and the 2005 release copyright. Exact release day unverified.",
+      "os": [
+        "unix"
+      ],
+      "compiler": [
+        "gcc"
+      ],
+      "domain": "binary patching",
+      "language": "c",
+      "attribution_level": "verified",
+      "provenance": "Both files carry the named author. Exclude the suffix sorting routines described by Percival as using Larsson and Sadakane.",
+      "license": "BSD-2-Clause",
+      "references": [
+        "https://www.daemonology.net/bsdiff/",
+        "https://archive.debian.org/debian/pool/main/b/bsdiff/bsdiff_4.3-22.dsc"
+      ],
+      "include_globs": [
+        "bsdiff-4.3/bsdiff.c",
+        "bsdiff-4.3/bspatch.c"
+      ],
+      "exclude_ranges": {
+        "bsdiff-4.3/bsdiff.c": [
+          [
+            43,
+            140
+          ]
+        ]
+      },
+      "registry": "controls"
+    },
+    {
+      "id": "scrypt",
+      "corpus": true,
+      "url": "https://www.tarsnap.com/scrypt/scrypt-1.1.6.tgz",
+      "sha256": "dfd0d1a544439265bbb9b58043ad3c8ce50a3987b44a61b1d39fd7a3ed5b7fb8",
+      "format": "tar",
+      "retrieved_on": "2026-12-07",
+      "bytes": 83776,
+      "project": "scrypt 1.1.6",
+      "author": "Colin Percival",
+      "year": 2010,
+      "publication_date": "2010-01-16",
+      "date_basis": "Tarsnap official releases table; source notices date selected code to 2009.",
+      "os": [
+        "unix"
+      ],
+      "compiler": [
+        "gcc"
+      ],
+      "domain": "cryptography",
+      "language": "c",
+      "attribution_level": "verified",
+      "provenance": "File notices and the Tarsnap release site. Some modules originated in the same author’s Tarsnap program; neither Tarsnap nor another scrypt version serves as a control. Exclude primitive implementations.",
+      "license": "BSD-2-Clause",
+      "references": [
+        "https://www.tarsnap.com/scrypt/",
+        "https://www.tarsnap.com/scrypt/scrypt-sigs-1.1.6.asc",
+        "https://www.tarsnap.com/tarsnap-signing-key-2009.asc"
+      ],
+      "include_globs": [
+        "scrypt-1.1.6/main.c",
+        "scrypt-1.1.6/lib/scryptenc/scryptenc.c",
+        "scrypt-1.1.6/lib/scryptenc/scryptenc_cpuperf.c",
+        "scrypt-1.1.6/lib/util/memlimit.c",
+        "scrypt-1.1.6/lib/util/readpass.c"
+      ],
+      "registry": "controls"
+    },
+    {
+      "id": "bzip2",
+      "corpus": true,
+      "url": "https://www.sourceware.org/pub/bzip2/bzip2-1.0.5.tar.gz",
+      "sha256": "f7bf5368309d76e5daf3a89d4d1bea688dac7780742e7a0ae1af19be9316fe22",
+      "format": "tar",
+      "retrieved_on": "2026-12-07",
+      "bytes": 841402,
+      "project": "bzip2 1.0.5",
+      "author": "Julian Seward",
+      "year": 2007,
+      "publication_date": "2007-12-10",
+      "date_basis": "Release README and CHANGES (dated version header); some third-party indexes date the public upload to 2008.",
+      "os": [
+        "windows",
+        "unix"
+      ],
+      "compiler": [
+        "gcc",
+        "msvc"
+      ],
+      "domain": "compression",
+      "language": "c",
+      "attribution_level": "verified",
+      "provenance": "Headers name Seward and the release README identifies his work. Omit table sources, blocksort/Huffman algorithm modules, and bzlib.c with contributed code.",
+      "license": "bzip2 BSD-style license; retain original notice",
+      "references": [
+        "https://sourceware.org/bzip2/"
+      ],
+      "include_globs": [
+        "bzip2-1.0.5/bzip2.c",
+        "bzip2-1.0.5/bzip2recover.c",
+        "bzip2-1.0.5/compress.c",
+        "bzip2-1.0.5/decompress.c"
+      ],
+      "registry": "controls"
+    },
+    {
+      "id": "valgrind",
+      "corpus": true,
+      "url": "https://sourceware.org/pub/valgrind/valgrind-2.0.0.tar.bz2",
+      "sha256": "36f95c24257c440eadcff12f88b18d8572aa7e47c014494d8804f3d194719cd9",
+      "format": "tar",
+      "retrieved_on": "2026-12-07",
+      "bytes": 710902,
+      "project": "Valgrind 2.0.0",
+      "author": "Julian Seward",
+      "year": 2003,
+      "publication_date": "2003-11-05",
+      "date_basis": "NEWS, stable release heading; the imported release tag is several days later.",
+      "os": [
+        "unix"
+      ],
+      "compiler": [
+        "gcc"
+      ],
+      "domain": "instrumentation",
+      "language": "c",
+      "attribution_level": "verified",
+      "provenance": "AUTHORS identifies Seward as original author. Use source-matched CVS/SVN history and positive allowlist of Seward changes; omit other maintainers and embedded third-party patches.",
+      "license": "GPL-2.0-or-later",
+      "references": [
+        "https://valgrind.org/docs/older.html"
+      ],
+      "include_globs": [
+        "valgrind-2.0.0/coregrind/vg_execontext.c",
+        "valgrind-2.0.0/coregrind/vg_transtab.c",
+        "valgrind-2.0.0/coregrind/vg_messages.c",
+        "valgrind-2.0.0/coregrind/vg_translate.c"
+      ],
+      "attribution_audit": {
+        "url": "https://sourceware.org/git/valgrind.git",
+        "revision": "3f9b465c0fb8b3ae33e1f5237020b182b1a36be7",
+        "blame_author": "Julian Seward",
+        "allowed_commits": [
+          "0facd982d21d5a8217f0835dddb3df21d6ec8403",
+          "205244f4f1312d3949dc98bae60f58e0ab402fe6",
+          "31fb0482e78bf2371f69b0f266d27130f30b0ac4",
+          "449e67d0794859cce21c1a2dc46bda8085fd61e1",
+          "53220a1cbbfe1fb3e7ae7d9e1169125af94958ed",
+          "5777e313ad8c8d1b8a469185edf6d6ff53ab82b2",
+          "6610ca19b3820e27c72ab97154e2b3acc52aa6b4",
+          "72a784f3b192a4cc4d9f8a55e7cab80dbbeb1aae",
+          "72edb7fc20d693b8395b7c4e3cea171cd44a6bb2",
+          "8138f264e0bb69f1d0199408f0c8cca41fdc3766",
+          "925baa1d0004cc92c62f3b874677fca7301a2900",
+          "939ecfc8ca969a82f6b17230311d07c99f821c1d",
+          "a03f1877f6a7943b3a2b0f9c7ce60ca18e7cda6b",
+          "a37fdf4d16c372c4eac1b662b9ee5814b9433857",
+          "c873dac6c466ed6020215412d94c68cf3836935b",
+          "ca2f7bac2a2d59a51984f8acc7f7421f6e17611e"
+        ],
+        "method": "git blame --line-porcelain REV -- PATH; intervals outside allowed commits and author rejected"
+      },
+      "exclude_ranges": {
+        "valgrind-2.0.0/coregrind/vg_execontext.c": [
+          [
+            8,
+            9
+          ],
+          [
+            11,
+            11
+          ],
+          [
+            29,
+            29
+          ],
+          [
+            117,
+            117
+          ],
+          [
+            119,
+            150
+          ],
+          [
+            165,
+            166
+          ],
+          [
+            170,
+            170
+          ],
+          [
+            184,
+            203
+          ],
+          [
+            225,
+            225
+          ],
+          [
+            228,
+            230
+          ],
+          [
+            265,
+            265
+          ],
+          [
+            272,
+            274
+          ],
+          [
+            282,
+            282
+          ],
+          [
+            286,
+            315
+          ]
+        ],
+        "valgrind-2.0.0/coregrind/vg_transtab.c": [
+          [
+            8,
+            9
+          ],
+          [
+            11,
+            11
+          ],
+          [
+            29,
+            29
+          ],
+          [
+            33,
+            33
+          ],
+          [
+            48,
+            48
+          ],
+          [
+            63,
+            65
+          ],
+          [
+            73,
+            74
+          ],
+          [
+            97,
+            97
+          ],
+          [
+            139,
+            183
+          ],
+          [
+            197,
+            197
+          ],
+          [
+            229,
+            229
+          ],
+          [
+            281,
+            281
+          ],
+          [
+            289,
+            306
+          ],
+          [
+            335,
+            336
+          ],
+          [
+            340,
+            345
+          ],
+          [
+            400,
+            400
+          ],
+          [
+            490,
+            491
+          ],
+          [
+            501,
+            502
+          ],
+          [
+            504,
+            506
+          ],
+          [
+            518,
+            520
+          ],
+          [
+            524,
+            525
+          ],
+          [
+            551,
+            551
+          ],
+          [
+            554,
+            554
+          ],
+          [
+            558,
+            558
+          ],
+          [
+            590,
+            591
+          ],
+          [
+            594,
+            594
+          ],
+          [
+            602,
+            602
+          ],
+          [
+            640,
+            643
+          ]
+        ],
+        "valgrind-2.0.0/coregrind/vg_messages.c": [
+          [
+            8,
+            9
+          ],
+          [
+            11,
+            11
+          ],
+          [
+            29,
+            29
+          ]
+        ],
+        "valgrind-2.0.0/coregrind/vg_translate.c": [
+          [
+            8,
+            9
+          ],
+          [
+            11,
+            11
+          ],
+          [
+            29,
+            29
+          ],
+          [
+            38,
+            38
+          ],
+          [
+            45,
+            46
+          ],
+          [
+            48,
+            48
+          ],
+          [
+            54,
+            63
+          ],
+          [
+            65,
+            65
+          ],
+          [
+            67,
+            68
+          ],
+          [
+            73,
+            73
+          ],
+          [
+            81,
+            81
+          ],
+          [
+            84,
+            84
+          ],
+          [
+            89,
+            89
+          ],
+          [
+            99,
+            99
+          ],
+          [
+            104,
+            106
+          ],
+          [
+            108,
+            108
+          ],
+          [
+            112,
+            112
+          ],
+          [
+            119,
+            119
+          ],
+          [
+            128,
+            128
+          ],
+          [
+            144,
+            144
+          ],
+          [
+            152,
+            152
+          ],
+          [
+            165,
+            165
+          ],
+          [
+            172,
+            172
+          ],
+          [
+            182,
+            182
+          ],
+          [
+            188,
+            188
+          ],
+          [
+            194,
+            195
+          ],
+          [
+            206,
+            215
+          ],
+          [
+            220,
+            220
+          ],
+          [
+            226,
+            255
+          ],
+          [
+            261,
+            263
+          ],
+          [
+            268,
+            268
+          ],
+          [
+            270,
+            272
+          ],
+          [
+            274,
+            275
+          ],
+          [
+            278,
+            278
+          ],
+          [
+            285,
+            285
+          ],
+          [
+            288,
+            293
+          ],
+          [
+            295,
+            321
+          ],
+          [
+            386,
+            388
+          ],
+          [
+            396,
+            398
+          ],
+          [
+            402,
+            402
+          ],
+          [
+            404,
+            408
+          ],
+          [
+            410,
+            415
+          ],
+          [
+            417,
+            449
+          ],
+          [
+            463,
+            464
+          ],
+          [
+            471,
+            487
+          ],
+          [
+            495,
+            496
+          ],
+          [
+            498,
+            499
+          ],
+          [
+            503,
+            552
+          ],
+          [
+            564,
+            567
+          ],
+          [
+            569,
+            572
+          ],
+          [
+            574,
+            587
+          ],
+          [
+            589,
+            593
+          ],
+          [
+            599,
+            600
+          ],
+          [
+            602,
+            618
+          ],
+          [
+            629,
+            629
+          ],
+          [
+            632,
+            633
+          ],
+          [
+            639,
+            648
+          ],
+          [
+            651,
+            663
+          ],
+          [
+            666,
+            666
+          ],
+          [
+            752,
+            755
+          ],
+          [
+            775,
+            775
+          ],
+          [
+            802,
+            802
+          ],
+          [
+            809,
+            809
+          ],
+          [
+            823,
+            823
+          ],
+          [
+            829,
+            829
+          ],
+          [
+            853,
+            853
+          ],
+          [
+            861,
+            861
+          ],
+          [
+            877,
+            877
+          ],
+          [
+            887,
+            887
+          ],
+          [
+            894,
+            894
+          ],
+          [
+            896,
+            899
+          ],
+          [
+            903,
+            903
+          ],
+          [
+            906,
+            915
+          ],
+          [
+            919,
+            937
+          ],
+          [
+            939,
+            963
+          ],
+          [
+            966,
+            966
+          ],
+          [
+            968,
+            968
+          ],
+          [
+            993,
+            993
+          ],
+          [
+            995,
+            995
+          ],
+          [
+            997,
+            997
+          ],
+          [
+            1002,
+            1002
+          ],
+          [
+            1004,
+            1004
+          ],
+          [
+            1007,
+            1007
+          ],
+          [
+            1013,
+            1013
+          ],
+          [
+            1018,
+            1018
+          ],
+          [
+            1038,
+            1038
+          ],
+          [
+            1040,
+            1042
+          ],
+          [
+            1046,
+            1049
+          ],
+          [
+            1064,
+            1064
+          ],
+          [
+            1069,
+            1069
+          ],
+          [
+            1073,
+            1073
+          ],
+          [
+            1075,
+            1075
+          ],
+          [
+            1082,
+            1082
+          ],
+          [
+            1084,
+            1091
+          ],
+          [
+            1104,
+            1118
+          ],
+          [
+            1121,
+            1121
+          ],
+          [
+            1123,
+            1123
+          ],
+          [
+            1126,
+            1139
+          ],
+          [
+            1142,
+            1145
+          ],
+          [
+            1148,
+            1172
+          ],
+          [
+            1176,
+            1176
+          ],
+          [
+            1181,
+            1181
+          ],
+          [
+            1183,
+            1183
+          ],
+          [
+            1189,
+            1189
+          ],
+          [
+            1192,
+            1200
+          ],
+          [
+            1210,
+            1215
+          ],
+          [
+            1219,
+            1227
+          ],
+          [
+            1229,
+            1229
+          ],
+          [
+            1232,
+            1232
+          ],
+          [
+            1234,
+            1235
+          ],
+          [
+            1245,
+            1251
+          ],
+          [
+            1253,
+            1254
+          ],
+          [
+            1256,
+            1257
+          ],
+          [
+            1264,
+            1265
+          ],
+          [
+            1271,
+            1275
+          ],
+          [
+            1277,
+            1278
+          ],
+          [
+            1281,
+            1293
+          ],
+          [
+            1306,
+            1306
+          ],
+          [
+            1311,
+            1311
+          ],
+          [
+            1324,
+            1324
+          ],
+          [
+            1332,
+            1340
+          ],
+          [
+            1349,
+            1352
+          ],
+          [
+            1357,
+            1358
+          ],
+          [
+            1360,
+            1360
+          ],
+          [
+            1364,
+            1365
+          ],
+          [
+            1367,
+            1367
+          ],
+          [
+            1371,
+            1372
+          ],
+          [
+            1374,
+            1374
+          ],
+          [
+            1390,
+            1390
+          ],
+          [
+            1396,
+            1399
+          ],
+          [
+            1419,
+            1419
+          ],
+          [
+            1431,
+            1431
+          ],
+          [
+            1434,
+            1436
+          ],
+          [
+            1438,
+            1438
+          ],
+          [
+            1446,
+            1447
+          ],
+          [
+            1455,
+            1458
+          ],
+          [
+            1460,
+            1460
+          ],
+          [
+            1482,
+            1483
+          ],
+          [
+            1511,
+            1513
+          ],
+          [
+            1515,
+            1516
+          ],
+          [
+            1532,
+            1532
+          ],
+          [
+            1536,
+            1537
+          ],
+          [
+            1573,
+            1573
+          ],
+          [
+            1578,
+            1578
+          ],
+          [
+            1580,
+            1580
+          ],
+          [
+            1624,
+            1624
+          ],
+          [
+            1626,
+            1626
+          ],
+          [
+            1641,
+            1641
+          ],
+          [
+            1644,
+            1644
+          ],
+          [
+            1646,
+            1646
+          ],
+          [
+            1656,
+            1660
+          ],
+          [
+            1672,
+            1675
+          ],
+          [
+            1677,
+            1677
+          ],
+          [
+            1704,
+            1704
+          ],
+          [
+            1717,
+            1717
+          ],
+          [
+            1719,
+            1719
+          ],
+          [
+            1734,
+            1734
+          ],
+          [
+            1756,
+            1764
+          ],
+          [
+            1771,
+            1772
+          ],
+          [
+            1791,
+            1796
+          ],
+          [
+            1799,
+            1911
+          ],
+          [
+            1959,
+            1959
+          ],
+          [
+            1964,
+            1966
+          ],
+          [
+            1974,
+            1975
+          ],
+          [
+            1991,
+            1993
+          ],
+          [
+            1997,
+            1998
+          ],
+          [
+            2007,
+            2011
+          ],
+          [
+            2052,
+            2052
+          ],
+          [
+            2064,
+            2065
+          ],
+          [
+            2071,
+            2071
+          ],
+          [
+            2078,
+            2078
+          ],
+          [
+            2085,
+            2087
+          ],
+          [
+            2090,
+            2091
+          ],
+          [
+            2125,
+            2126
+          ],
+          [
+            2132,
+            2134
+          ],
+          [
+            2144,
+            2144
+          ],
+          [
+            2146,
+            2146
+          ],
+          [
+            2151,
+            2151
+          ],
+          [
+            2177,
+            2177
+          ],
+          [
+            2188,
+            2188
+          ],
+          [
+            2230,
+            2230
+          ],
+          [
+            2239,
+            2239
+          ],
+          [
+            2243,
+            2244
+          ],
+          [
+            2250,
+            2250
+          ],
+          [
+            2257,
+            2257
+          ],
+          [
+            2260,
+            2261
+          ],
+          [
+            2274,
+            2276
+          ],
+          [
+            2278,
+            2279
+          ],
+          [
+            2285,
+            2285
+          ],
+          [
+            2287,
+            2287
+          ],
+          [
+            2297,
+            2308
+          ],
+          [
+            2313,
+            2313
+          ],
+          [
+            2315,
+            2315
+          ],
+          [
+            2317,
+            2324
+          ],
+          [
+            2340,
+            2341
+          ],
+          [
+            2343,
+            2348
+          ],
+          [
+            2350,
+            2350
+          ],
+          [
+            2355,
+            2355
+          ],
+          [
+            2361,
+            2374
+          ],
+          [
+            2384,
+            2385
+          ],
+          [
+            2387,
+            2390
+          ],
+          [
+            2392,
+            2396
+          ],
+          [
+            2398,
+            2398
+          ],
+          [
+            2400,
+            2401
+          ],
+          [
+            2408,
+            2409
+          ],
+          [
+            2411,
+            2412
+          ],
+          [
+            2415,
+            2416
+          ],
+          [
+            2418,
+            2418
+          ],
+          [
+            2421,
+            2438
+          ],
+          [
+            2440,
+            2441
+          ],
+          [
+            2443,
+            2443
+          ],
+          [
+            2445,
+            2457
+          ],
+          [
+            2459,
+            2460
+          ],
+          [
+            2463,
+            2463
+          ],
+          [
+            2470,
+            2470
+          ],
+          [
+            2476,
+            2476
+          ]
+        ]
+      },
+      "registry": "controls"
+    },
+    {
+      "id": "tinycc",
+      "corpus": true,
+      "url": "https://bellard.org/tcc/tcc-0.9.17.tar.gz",
+      "sha256": "9b99a73a110d468865fc11abb32382feeee5987025bcf8bde5aaa288047c7abb",
+      "format": "tar",
+      "retrieved_on": "2026-12-07",
+      "bytes": 183609,
+      "project": "TinyCC 0.9.17",
+      "author": "Fabrice Bellard",
+      "year": 2003,
+      "publication_date": "2003 (year only)",
+      "date_basis": "Author-hosted distribution with HTTP Last-Modified 2003-04-12, internal copyright 2001–02 and matching publisher changelog. Day of publication unverified.",
+      "os": [
+        "unix"
+      ],
+      "compiler": [
+        "gcc"
+      ],
+      "domain": "compiler",
+      "language": "c",
+      "attribution_level": "verified",
+      "provenance": "Both headers name Bellard. His site and stamped README independently identify his work on the compiler. Omit the main driver containing acknowledged third-party patches and all libraries, demo/test and system headers.",
+      "license": "GPL-2.0-or-later for these release files",
+      "references": [
+        "https://bellard.org/tcc/changelog.html"
+      ],
+      "include_globs": [
+        "tcc-0.9.17/i386-gen.c",
+        "tcc-0.9.17/tccelf.c"
+      ],
+      "registry": "controls"
+    },
+    {
+      "id": "qemu",
+      "corpus": true,
+      "url": "https://download.qemu.org/qemu-0.9.1.tar.gz",
+      "sha256": "4756d0b4a4dc7dd88354bc6b37d381e4462dd328d0feef94803e90c0455835a5",
+      "format": "tar",
+      "retrieved_on": "2026-12-07",
+      "bytes": 2804104,
+      "project": "QEMU 0.9.1",
+      "author": "Fabrice Bellard",
+      "year": 2008,
+      "publication_date": "2008-01 (release month)",
+      "date_basis": "Original project release archive and CVS release_0_9_1 tag import dated 2008-01-06. Exact publication day unverified.",
+      "os": [
+        "windows",
+        "unix"
+      ],
+      "compiler": [
+        "gcc"
+      ],
+      "domain": "emulator",
+      "language": "c",
+      "attribution_level": "verified",
+      "provenance": "Bellard file notices and matching historical release tree. Exclude functions touching any lines outside an explicit allowlist of Bellard changes. The CVS account sometimes landed patches for others.",
+      "license": "MIT-style notice, selected emulation/driver files",
+      "references": [
+        "https://github.com/qemu/qemu/tree/v0.9.1"
+      ],
+      "include_globs": [
+        "qemu-0.9.1/hw/i8254.c",
+        "qemu-0.9.1/hw/i8259.c",
+        "qemu-0.9.1/block-cow.c",
+        "qemu-0.9.1/hw/serial.c"
+      ],
+      "attribution_audit": {
+        "url": "https://github.com/qemu/qemu.git",
+        "revision": "20a407eba1f3f01a83e2cf21ffe061c19acc5413",
+        "blame_author": "bellard",
+        "allowed_commits": [
+          "1154e441aa19ce3bf15fb0cabab2a5656321b43f",
+          "15aeac38055aadc788b85eb1e66385723942ba8a",
+          "3de388f676e936097f99fb58e8a58c5461eb696e",
+          "508d92d0573319d7dbd827f6216aec44c1421832",
+          "660de33686226402a064e3fbab9cc6dfed06b087",
+          "712e78744e3a0332825a80298f38225b30dec88c",
+          "80cabfad16384ca47f783a7c494bd1c3c6e3c4bc",
+          "82c643ff50dfdd82b89e9c5361fd132c79e0872c",
+          "83f6409109acd7cd13ff8a603f29c46033c4fb00",
+          "b0a21b5334fb31042d555bfb66de864291c53140",
+          "b41a2cd1e4228c765e3b82ec6c89096528b4d7d9",
+          "d5249393efe472d50eb027e286566a57ba868bf2",
+          "d7d02e3c3a50782c0fa6b17d16f9957f1cc82a65",
+          "e2731add29e3c74a472dcb81f90bf9aa14f4b8e1",
+          "ea2384d36e1e5f6dfd44b748d290762181c38350",
+          "ec844b96c083340a4c04849c2c1cdc09e85e0595",
+          "f8d179e33d71ddac580fb41f2b452099e7805d67"
+        ],
+        "method": "git blame --line-porcelain REV -- PATH; intervals outside allowed commits and author rejected"
+      },
+      "exclude_ranges": {
+        "qemu-0.9.1/hw/i8254.c": [
+          [
+            3,
+            3
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            24,
+            27
+          ],
+          [
+            53,
+            53
+          ],
+          [
+            127,
+            127
+          ],
+          [
+            153,
+            153
+          ],
+          [
+            215,
+            226
+          ],
+          [
+            315,
+            315
+          ],
+          [
+            372,
+            372
+          ],
+          [
+            375,
+            375
+          ],
+          [
+            397,
+            397
+          ],
+          [
+            400,
+            400
+          ],
+          [
+            412,
+            412
+          ],
+          [
+            414,
+            414
+          ],
+          [
+            425,
+            425
+          ],
+          [
+            431,
+            431
+          ],
+          [
+            443,
+            443
+          ],
+          [
+            445,
+            445
+          ],
+          [
+            466,
+            466
+          ]
+        ],
+        "qemu-0.9.1/hw/i8259.c": [
+          [
+            3,
+            3
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            24,
+            27
+          ],
+          [
+            33,
+            33
+          ],
+          [
+            50,
+            50
+          ],
+          [
+            60,
+            60
+          ],
+          [
+            62,
+            64
+          ],
+          [
+            67,
+            73
+          ],
+          [
+            158,
+            159
+          ],
+          [
+            161,
+            161
+          ],
+          [
+            164,
+            164
+          ],
+          [
+            166,
+            166
+          ],
+          [
+            168,
+            174
+          ],
+          [
+            181,
+            181
+          ],
+          [
+            185,
+            185
+          ],
+          [
+            187,
+            189
+          ],
+          [
+            191,
+            194
+          ],
+          [
+            199,
+            199
+          ],
+          [
+            203,
+            205
+          ],
+          [
+            218,
+            220
+          ],
+          [
+            249,
+            249
+          ],
+          [
+            251,
+            253
+          ],
+          [
+            279,
+            280
+          ],
+          [
+            296,
+            297
+          ],
+          [
+            300,
+            300
+          ],
+          [
+            357,
+            357
+          ],
+          [
+            435,
+            435
+          ],
+          [
+            454,
+            454
+          ],
+          [
+            469,
+            469
+          ],
+          [
+            476,
+            476
+          ],
+          [
+            494,
+            494
+          ],
+          [
+            512,
+            516
+          ],
+          [
+            519,
+            520
+          ],
+          [
+            523,
+            524
+          ],
+          [
+            526,
+            546
+          ],
+          [
+            549,
+            549
+          ],
+          [
+            557,
+            557
+          ],
+          [
+            560,
+            561
+          ],
+          [
+            563,
+            569
+          ]
+        ],
+        "qemu-0.9.1/block-cow.c": [
+          [
+            3,
+            3
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            25,
+            25
+          ],
+          [
+            59,
+            59
+          ],
+          [
+            88,
+            88
+          ],
+          [
+            93,
+            93
+          ],
+          [
+            95,
+            95
+          ],
+          [
+            98,
+            99
+          ],
+          [
+            112,
+            112
+          ],
+          [
+            146,
+            146
+          ],
+          [
+            153,
+            153
+          ],
+          [
+            158,
+            158
+          ],
+          [
+            163,
+            163
+          ],
+          [
+            182,
+            182
+          ],
+          [
+            187,
+            187
+          ],
+          [
+            190,
+            190
+          ],
+          [
+            193,
+            193
+          ],
+          [
+            214,
+            214
+          ],
+          [
+            249,
+            254
+          ],
+          [
+            264,
+            264
+          ]
+        ],
+        "qemu-0.9.1/hw/serial.c": [
+          [
+            3,
+            3
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            24,
+            27
+          ],
+          [
+            84,
+            84
+          ],
+          [
+            89,
+            89
+          ],
+          [
+            92,
+            93
+          ],
+          [
+            106,
+            106
+          ],
+          [
+            108,
+            108
+          ],
+          [
+            115,
+            115
+          ],
+          [
+            125,
+            125
+          ],
+          [
+            133,
+            139
+          ],
+          [
+            148,
+            148
+          ],
+          [
+            176,
+            179
+          ],
+          [
+            193,
+            194
+          ],
+          [
+            199,
+            199
+          ],
+          [
+            221,
+            221
+          ],
+          [
+            226,
+            226
+          ],
+          [
+            311,
+            314
+          ],
+          [
+            316,
+            329
+          ],
+          [
+            331,
+            332
+          ],
+          [
+            337,
+            348
+          ],
+          [
+            350,
+            350
+          ],
+          [
+            360,
+            360
+          ],
+          [
+            363,
+            363
+          ],
+          [
+            367,
+            368
+          ],
+          [
+            371,
+            460
+          ],
+          [
+            462,
+            472
+          ]
+        ]
+      },
+      "registry": "controls"
+    },
+    {
+      "id": "putty",
+      "corpus": true,
+      "url": "https://the.earth.li/~sgtatham/putty/0.58/putty-0.58.tar.gz",
+      "sha256": "f770ae6a76bb261fc65f0fd2faf34cf767b3887c799db0948d2dc70e8c57c433",
+      "format": "tar",
+      "retrieved_on": "2026-12-07",
+      "bytes": 1567268,
+      "project": "PuTTY 0.58",
+      "author": "Simon Tatham",
+      "year": 2005,
+      "publication_date": "2005-04-05",
+      "date_basis": "Author’s release page with explicit day.",
+      "os": [
+        "windows",
+        "unix"
+      ],
+      "compiler": [
+        "gcc",
+        "msvc"
+      ],
+      "domain": "secure networking",
+      "language": "c",
+      "attribution_level": "verified",
+      "provenance": "Tree module has a file-specific license and a fully Tatham-attributed history, including a bulk reformat with GNU indent. Original counted-tree implementation and test harness have his separate historical commits. Omit the test harness from the scored project.",
+      "license": "MIT",
+      "references": [
+        "https://www.chiark.greenend.org.uk/~sgtatham/putty/releases/0.58.html",
+        "https://git.tartarus.org/simon/putty.git"
+      ],
+      "include_globs": [
+        "putty-0.58/tree234.c"
+      ],
+      "exclude_ranges": {
+        "putty-0.58/tree234.c": [
+          [
+            984,
+            1478
+          ]
+        ]
+      },
+      "registry": "controls"
+    },
+    {
+      "id": "puzzles",
+      "corpus": true,
+      "url": "https://archive.debian.org/debian/pool/main/s/sgt-puzzles/sgt-puzzles_7983.orig.tar.gz",
+      "sha256": "b12d6e0bd2b60e6183259cccfdf791ca0a9b233740d34071f85ca55cd708f5aa",
+      "format": "tar",
+      "retrieved_on": "2026-12-07",
+      "bytes": 2077804,
+      "project": "Portable Puzzle Collection r7983",
+      "author": "Simon Tatham",
+      "year": 2008,
+      "publication_date": "2008-04 (snapshot)",
+      "date_basis": "Upstream commit imported from r7983 on 2008-04-10; archive.debian.org lists the orig tar on 2008-04-13. No separate named release day.",
+      "os": [
+        "windows",
+        "unix"
+      ],
+      "compiler": [
+        "gcc",
+        "msvc"
+      ],
+      "domain": "games",
+      "language": "c",
+      "attribution_level": "verified",
+      "provenance": "Release and historical author tree agree. Select game-specific implementations with original Tatham commits and explicit change-level allowlists; exclude shared PuTTY tree234, common framework and implementation by other puzzle authors.",
+      "license": "MIT",
+      "references": [
+        "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+        "https://archive.debian.org/debian/pool/main/s/sgt-puzzles/sgt-puzzles_7983-1.dsc"
+      ],
+      "include_globs": [
+        "puzzles-r7983/dominosa.c",
+        "puzzles-r7983/slant.c",
+        "puzzles-r7983/untangle.c"
+      ],
+      "attribution_audit": {
+        "url": "https://git.tartarus.org/simon/puzzles.git",
+        "revision": "4bd99ecae9d1d02f85ed63c9cfd7ef21dfb7d29a",
+        "blame_author": "Simon Tatham",
+        "allowed_commits": [
+          "0e68ad82a9f514a987c1d56efac6387792d2ec07",
+          "27160f7ad291b486efb108502722a7e8999c42c8",
+          "2bd8e241a93165a99f5e2c4a2dd9c3b3b1e3c6f3",
+          "3b5711c6a567bf4d48822b3aa21f2a0080e3aa25",
+          "40fcf516f40e10f23f5a9f6760bfffae206b2e49",
+          "69410c7961e901b03ae694e80e39918e30e316c9",
+          "7b1f7d3e01f0fbb3ff08ba1f20ab1c9f9d7db179",
+          "8392232d57b4d1aba82b8005813d39854e8cf74e",
+          "8a8474a31191804890c2fed03173832f0d81d81e",
+          "a42b11add35eb1986ff2db7817221ace550a8480",
+          "a8a903db475885c719bb242b669a2675e702ea68",
+          "af59dcf6858264103bbc621761feee3aed5aaf2a",
+          "afe80030e4935fdebfbed24eeae94274cb7f0632",
+          "bed038e17f647becf7ab418c721cb0d2624017e8",
+          "c321a88408c4541160c66151210bd048761ae392",
+          "c5edffdd2c38080d86747e2dfc9c796665fa3c96",
+          "cc06b70328faf5a9c9806bd1108636f98846cd3b",
+          "efda6cff49e7579b5c10b16694ac57340ce2fc2b"
+        ],
+        "method": "git blame --line-porcelain REV -- PATH; intervals outside allowed commits and author rejected"
+      },
+      "exclude_ranges": {
+        "puzzles-r7983/dominosa.c": [
+          [
+            1096,
+            1096
+          ],
+          [
+            1158,
+            1158
+          ],
+          [
+            1261,
+            1261
+          ],
+          [
+            1774,
+            1774
+          ],
+          [
+            1776,
+            1776
+          ]
+        ],
+        "puzzles-r7983/slant.c": [
+          [
+            39,
+            40
+          ],
+          [
+            181,
+            181
+          ],
+          [
+            290,
+            293
+          ],
+          [
+            308,
+            308
+          ],
+          [
+            321,
+            321
+          ],
+          [
+            471,
+            471
+          ],
+          [
+            477,
+            477
+          ],
+          [
+            490,
+            490
+          ],
+          [
+            1007,
+            1007
+          ],
+          [
+            1301,
+            1304
+          ],
+          [
+            1306,
+            1307
+          ],
+          [
+            1388,
+            1388
+          ],
+          [
+            1581,
+            1581
+          ],
+          [
+            1583,
+            1584
+          ],
+          [
+            1602,
+            1602
+          ],
+          [
+            1731,
+            1753
+          ],
+          [
+            1775,
+            1775
+          ],
+          [
+            1859,
+            1866
+          ],
+          [
+            1893,
+            1893
+          ],
+          [
+            1917,
+            1917
+          ],
+          [
+            1920,
+            1922
+          ],
+          [
+            1974,
+            1974
+          ],
+          [
+            1977,
+            1977
+          ],
+          [
+            1980,
+            1980
+          ],
+          [
+            1983,
+            1983
+          ],
+          [
+            1986,
+            1986
+          ],
+          [
+            2009,
+            2009
+          ],
+          [
+            2049,
+            2050
+          ],
+          [
+            2060,
+            2061
+          ],
+          [
+            2220,
+            2220
+          ],
+          [
+            2222,
+            2222
+          ],
+          [
+            2280,
+            2280
+          ]
+        ],
+        "puzzles-r7983/untangle.c": [
+          [
+            37,
+            37
+          ],
+          [
+            51,
+            52
+          ],
+          [
+            221,
+            221
+          ],
+          [
+            250,
+            250
+          ],
+          [
+            279,
+            279
+          ],
+          [
+            385,
+            385
+          ],
+          [
+            1226,
+            1233
+          ],
+          [
+            1287,
+            1293
+          ],
+          [
+            1459,
+            1459
+          ],
+          [
+            1461,
+            1461
+          ]
+        ]
+      },
+      "registry": "controls"
+    },
+    {
+      "id": "qmail",
+      "corpus": true,
+      "url": "https://archive.debian.org/debian/pool/non-free/q/qmail/qmail_1.03.orig.tar.gz",
+      "sha256": "21ed6c562cbb55092a66197c35c8222b84115d1acab0854fdb1ad1f301626f88",
+      "format": "tar",
+      "retrieved_on": "2026-12-07",
+      "bytes": 220668,
+      "project": "qmail 1.03",
+      "author": "Daniel J. Bernstein",
+      "year": 1998,
+      "publication_date": "1998-06-15",
+      "date_basis": "README lines 1–4 and CHANGES line 1.",
+      "os": [
+        "unix"
+      ],
+      "compiler": [
+        "gcc"
+      ],
+      "domain": "mail networking",
+      "language": "c",
+      "attribution_level": "verified",
+      "provenance": "Original distribution identifies Bernstein. Retain only mail application logic. All shared djb parsing, strings, buffered I/O, system helpers and packaging modules omitted from both programs.",
+      "license": "Original package copyright D. J. Bernstein; later public-domain dedication. No code redistributed.",
+      "references": [
+        "https://cr.yp.to/qmail.html",
+        "https://archive.debian.org/debian/pool/non-free/q/qmail/qmail_1.03-49.2.dsc"
+      ],
+      "include_globs": [
+        "qmail-1.03/qmail-send.c",
+        "qmail-1.03/qmail-local.c",
+        "qmail-1.03/qmail-smtpd.c"
+      ],
+      "registry": "controls"
+    },
+    {
+      "id": "djbdns",
+      "corpus": true,
+      "url": "https://archive.debian.org/debian/pool/main/d/djbdns/djbdns_1.05.orig.tar.gz",
+      "sha256": "e5242a593599fc7b0ec931249e71e8362e029fcbbf9dbe995ff8458a75b5d067",
+      "format": "tar",
+      "retrieved_on": "2026-12-07",
+      "bytes": 92238,
+      "project": "djbdns 1.05",
+      "author": "Daniel J. Bernstein",
+      "year": 2001,
+      "publication_date": "2001-02-11",
+      "date_basis": "README lines 1–4 and CHANGES lines 373–376.",
+      "os": [
+        "unix"
+      ],
+      "compiler": [
+        "gcc"
+      ],
+      "domain": "dns networking",
+      "language": "c",
+      "attribution_level": "verified",
+      "provenance": "Original distribution identifies Bernstein. Retain only DNS-specific resolver, cache, server, and zone compiler. Shared utility libraries are omitted. Application calls to the author’s libraries may remain.",
+      "license": "Original package copyright D. J. Bernstein; later public-domain dedication. No code redistributed.",
+      "references": [
+        "https://cr.yp.to/djbdns.html",
+        "https://archive.debian.org/debian/pool/main/d/djbdns/djbdns_1.05-13+deb11u1.dsc"
+      ],
+      "include_globs": [
+        "djbdns-1.05/query.c",
+        "djbdns-1.05/cache.c",
+        "djbdns-1.05/dnscache.c",
+        "djbdns-1.05/tinydns-data.c"
+      ],
+      "registry": "controls"
+    },
+    {
+      "id": "hashcash",
+      "corpus": true,
+      "url": "https://archive.debian.org/debian/pool/main/h/hashcash/hashcash_1.17.orig.tar.gz",
+      "sha256": "83d64ff5e78eea49c04bddba5ca12a59efdb9c5bc99f2aaf224141065088240f",
+      "format": "tar",
+      "retrieved_on": "2026-12-07",
+      "bytes": 185522,
+      "project": "Hashcash 1.17",
+      "author": "Adam Back",
+      "year": 2005,
+      "publication_date": "2005-03-30",
+      "date_basis": "Version-specific CHANGELOG line 1.",
+      "os": [
+        "windows",
+        "unix"
+      ],
+      "compiler": [
+        "gcc"
+      ],
+      "domain": "proof of work",
+      "language": "c",
+      "attribution_level": "verified",
+      "provenance": "hashcash.1 explicitly credits Back with writing the program. Allow the CLI only; exclude third-party fast minters, SHA1, portability library and regex/getopt. Individual minor contributor edits remain possible.",
+      "license": "LICENSE offers CPL, public domain, 3-clause BSD, LGPL 2.1, or GPL 2; bundled components differ.",
+      "references": [
+        "https://www.hashcash.org/",
+        "https://archive.debian.org/debian/pool/main/h/hashcash/hashcash_1.17-1sarge1.dsc"
+      ],
+      "include_globs": [
+        "hashcash-1.17/hashcash.c"
+      ],
+      "registry": "controls"
+    },
+    {
+      "id": "cryptopp",
+      "corpus": true,
+      "url": "https://archive.debian.org/debian/pool/main/libc/libcrypto++/libcrypto++_5.5.2.orig.tar.gz",
+      "sha256": "b3b57c96a14535d7bcf505c39732e18c075a314bdebe1ec648e68f3b615d907e",
+      "format": "tar",
+      "retrieved_on": "2026-12-07",
+      "bytes": 901959,
+      "project": "Crypto++ 5.5.2",
+      "author": "Wei Dai",
+      "year": 2007,
+      "publication_date": "2007-09-24",
+      "date_basis": "Readme.txt release header, line 2.",
+      "os": [
+        "windows",
+        "unix"
+      ],
+      "compiler": [
+        "gcc",
+        "msvc"
+      ],
+      "domain": "cryptography",
+      "language": "cpp",
+      "attribution_level": "verified",
+      "provenance": "Each retained implementation carries an explicit Wei Dai byline. Use library infrastructure and I/O, including Windows pipes. Exclude tables, copied cipher implementations and other authors’ code.",
+      "license": "Selected files explicitly placed in public domain by Wei Dai. Compilation and third-party components have distinct licenses.",
+      "references": [
+        "https://github.com/weidai11/cryptopp/tree/CRYPTOPP_5_5_2",
+        "https://archive.debian.org/debian/pool/main/libc/libcrypto++/libcrypto++_5.5.2-2.dsc"
+      ],
+      "include_globs": [
+        "libcrypto++-5.5.2/queue.cpp",
+        "libcrypto++-5.5.2/algparam.cpp",
+        "libcrypto++-5.5.2/basecode.cpp",
+        "libcrypto++-5.5.2/mqueue.cpp",
+        "libcrypto++-5.5.2/files.cpp",
+        "libcrypto++-5.5.2/misc.cpp",
+        "libcrypto++-5.5.2/winpipes.cpp",
+        "libcrypto++-5.5.2/filters.cpp"
+      ],
+      "registry": "controls"
+    },
+    {
+      "id": "keepassx",
+      "corpus": true,
+      "url": "https://archive.debian.org/debian/pool/main/k/keepassx/keepassx_0.3.1.orig.tar.gz",
+      "sha256": "1f37b67f64d1b8d13b9c9c51fdfe15fe1cb33d122773b12688bb5213510876d2",
+      "format": "tar",
+      "retrieved_on": "2026-12-07",
+      "bytes": 501954,
+      "project": "KeePassX 0.3.1",
+      "author": "Tarek Saidi",
+      "year": 2008,
+      "publication_date": "2008 (year only)",
+      "date_basis": "Distro package publication and release changelog. Exact upstream release day unverified.",
+      "os": [
+        "windows",
+        "unix"
+      ],
+      "compiler": [
+        "gcc"
+      ],
+      "domain": "cryptography GUI",
+      "language": "cpp",
+      "attribution_level": "verified",
+      "provenance": "Every selected .cpp credits Saidi. Choose handwritten Qt slots/dialog controllers. Exclude .ui, generated files, main.cpp (Trolltech), imported crypto and files by Felix Geyer.",
+      "license": "GPL-2.0-only notices on selected implementations",
+      "references": [
+        "https://sourceforge.net/projects/keepassx/files/KeePassX/0.3.1/",
+        "https://archive.debian.org/debian/pool/main/k/keepassx/keepassx_0.3.1-1.dsc"
+      ],
+      "include_globs": [
+        "KeePassX-0.3.1/src/dialogs/PasswordDlg.cpp",
+        "KeePassX-0.3.1/src/dialogs/EditGroupDlg.cpp",
+        "KeePassX-0.3.1/src/dialogs/EditEntryDlg.cpp",
+        "KeePassX-0.3.1/src/dialogs/CollectEntropyDlg.cpp",
+        "KeePassX-0.3.1/src/dialogs/SearchDlg.cpp",
+        "KeePassX-0.3.1/src/dialogs/PasswordGenDlg.cpp",
+        "KeePassX-0.3.1/src/dialogs/SettingsDlg.cpp"
+      ],
+      "registry": "controls"
+    },
+    {
+      "id": "rpow",
+      "corpus": true,
+      "url": "https://codeload.github.com/NakamotoInstitute/RPOW/tar.gz/fbda883917d534f3b9b78fff225420c6908725cb",
+      "sha256": "b23d004445b81b4610acd29822234333b0d6125fe20e9558e81e588129ecf419",
+      "format": "tar",
+      "retrieved_on": "2026-12-07",
+      "bytes": 196826,
+      "project": "RPOW client",
+      "author": "Hal Finney",
+      "year": 2005,
+      "publication_date": "2005-02 (recovered 1.2.0 source; exact first publication day unverified)",
+      "date_basis": "The family-sourced 1.2.0 tarball has regular member timestamps 2005-02-17 through 2005-02-28 UTC. Its five admitted files match the snapshot. The retrospective tag also labels February 2005. Finney’s August 15, 2004 announcement dates the project launch.",
+      "os": [
+        "windows",
+        "unix"
+      ],
+      "compiler": [
+        "gcc"
+      ],
+      "domain": "proof of work",
+      "language": "c",
+      "attribution_level": "verified",
+      "provenance": "Selected client files have direct Finney bylines. Exclude server/card duplicated functions, copied SHA1, OpenSSL and IBM SDK code. Only caller-side references to external APIs remain.",
+      "license": "BSD-3-Clause in selected client modules",
+      "references": [
+        "https://www.metzdowd.com/pipermail/cryptography/2004-August/007362.html",
+        "https://github.com/NakamotoInstitute/RPOW/releases/tag/v1.2.0",
+        "https://github.com/NakamotoInstitute/RPOW/releases/download/v1.2.0/rpow-1.2.0.tar.gz"
+      ],
+      "include_globs": [
+        "RPOW-fbda883917d534f3b9b78fff225420c6908725cb/client/rpowcli.c",
+        "RPOW-fbda883917d534f3b9b78fff225420c6908725cb/client/rpowclient.c",
+        "RPOW-fbda883917d534f3b9b78fff225420c6908725cb/client/rpowutil.c",
+        "RPOW-fbda883917d534f3b9b78fff225420c6908725cb/client/rpio.c",
+        "RPOW-fbda883917d534f3b9b78fff225420c6908725cb/client/connio.c"
+      ],
+      "registry": "controls"
+    },
+    {
+      "id": "ratliff-wired",
+      "url": "https://www.wired.com/story/was-bitcoin-created-by-this-international-drug-dealer-maybe/",
+      "sha256": "1c1126e3b36d0c911e4db89be4658b67d613d2b2b00cf9c71823374350176fc5",
+      "size": 1374463,
+      "format": "plain",
+      "publication_date": "2019-07-16",
+      "date_basis": "Publisher article:published_time metadata",
+      "license": "WIRED editorial article. No redistribution license established. Capture hash applies to fetched HTML, including dynamic content.",
+      "retrieved_utc": "2026-12-07",
+      "corpus": false,
+      "role": "prior research",
+      "registry": "literature"
+    },
+    {
+      "id": "takeover-top-five",
+      "url": "https://bitcoin-takeover.com/satoshi-top-5-suspects/",
+      "sha256": "20366686e5d1a7bece847f078926ca1f91beca6fa0ae4dbedf7880c3607bbf46",
+      "size": 226894,
+      "format": "plain",
+      "publication_date": "2026-12-01",
+      "date_basis": "Publisher datePublished JSON-LD. dateModified is 2026-12-03.",
+      "license": "Publisher editorial page. No general reuse license established. Capture hash applies to fetched HTML, including navigation and dynamic content.",
+      "retrieved_utc": "2026-12-07",
+      "corpus": false,
+      "role": "prior research",
+      "registry": "literature"
+    },
+    {
+      "id": "mato-stylometry",
+      "url": "https://codeload.github.com/MatoTeziTanka/satoshi-stylometry/tar.gz/2aeb37146c1dd2bcbb087748bb0059a914220f65",
+      "sha256": "3518d7c8582bf5e024ed09d47138e4468ae6a47c9fb6b5111d2addef51b21ca0",
+      "size": 721308,
+      "format": "tar",
+      "publication_date": null,
+      "date_basis": "Pinned revision 2aeb37146c1dd2bcbb087748bb0059a914220f65, commit metadata dated 2026-05-28. This date does not establish first publication.",
+      "license": "Repository LICENSE contains GNU Affero General Public License version 3. Third-party corpora and other materials may have different rights. No snapshot files redistributed.",
+      "retrieved_utc": "2026-12-07",
+      "corpus": false,
+      "role": "prior research",
+      "registry": "literature"
+    },
+    {
+      "id": "takeover-code-odds",
+      "url": "https://bitcoin-takeover.com/who-is-satoshi-nakamoto/code-odds/",
+      "sha256": "c240ea93324356a41adf285788d16fb6ebdde66147f9ffa2c3ac47bd3613c408",
+      "size": 132760,
+      "format": "plain",
+      "publication_date": null,
+      "date_basis": "Modern study supplement, no authenticated first-publication date.",
+      "license": "Rights retained or unspecified. Acquisition only.",
+      "retrieved_utc": "2026-12-07",
+      "corpus": false,
+      "role": "prior research",
+      "registry": "literature"
+    },
+    {
+      "id": "takeover-corpus-index",
+      "url": "https://bitcoin-takeover.com/satoshi/mirror/corpus/",
+      "sha256": "44bcb182782a7c196e3d5aa18cba7d3f2e79e44a12e8f8a87042cced630038b9",
+      "size": 500914,
+      "format": "plain",
+      "publication_date": null,
+      "date_basis": "Modern study supplement, no authenticated first-publication date.",
+      "license": "Rights retained or unspecified. Acquisition only.",
+      "retrieved_utc": "2026-12-07",
+      "corpus": false,
+      "role": "prior research",
+      "registry": "literature"
+    },
+    {
+      "id": "takeover-style_metrics-py",
+      "url": "https://bitcoin-takeover.com/satoshi/mirror/files/scripts/style_metrics.py",
+      "sha256": "385d067f827fc1dc2843d7f279f5ba55b4cd99e740c4c46cf037fa8e8977baac",
+      "size": 12914,
+      "format": "plain",
+      "publication_date": null,
+      "date_basis": "Modern study supplement, no authenticated first-publication date.",
+      "license": "Rights retained or unspecified. Acquisition only.",
+      "retrieved_utc": "2026-12-07",
+      "corpus": false,
+      "role": "prior research",
+      "registry": "literature"
+    },
+    {
+      "id": "takeover-metrics-csv",
+      "url": "https://bitcoin-takeover.com/satoshi/mirror/files/scripts/metrics.csv",
+      "sha256": "8c6fb91a1309303b5b8ba1659ba47e0cb9024cca85d2941dbe3ac6997fe95a06",
+      "size": 25488,
+      "format": "plain",
+      "publication_date": null,
+      "date_basis": "Modern study supplement, no authenticated first-publication date.",
+      "license": "Rights retained or unspecified. Acquisition only.",
+      "retrieved_utc": "2026-12-07",
+      "corpus": false,
+      "role": "prior research",
+      "registry": "literature"
+    },
+    {
+      "id": "takeover-similarity-py",
+      "url": "https://bitcoin-takeover.com/satoshi/mirror/files/scripts/similarity.py",
+      "sha256": "ce56205893d9630734af3bed9042d5c9a73b41b1b5dcceb242104d4b0faaa35e",
+      "size": 6218,
+      "format": "plain",
+      "publication_date": null,
+      "date_basis": "Modern study supplement, no authenticated first-publication date.",
+      "license": "Rights retained or unspecified. Acquisition only.",
+      "retrieved_utc": "2026-12-07",
+      "corpus": false,
+      "role": "prior research",
+      "registry": "literature"
+    },
+    {
+      "id": "takeover-extra_metrics-py",
+      "url": "https://bitcoin-takeover.com/satoshi/mirror/files/scripts/extra_metrics.py",
+      "sha256": "6eddab3719562c0b7dc8228100135b9c714bdd55359c6a10bb58ea89694f1118",
+      "size": 2902,
+      "format": "plain",
+      "publication_date": null,
+      "date_basis": "Modern study supplement, no authenticated first-publication date.",
+      "license": "Rights retained or unspecified. Acquisition only.",
+      "retrieved_utc": "2026-12-07",
+      "corpus": false,
+      "role": "prior research",
+      "registry": "literature"
+    },
+    {
+      "id": "libgcrypt121",
+      "url": "https://gnupg.org/ftp/gcrypt/libgcrypt/libgcrypt-1.2.1.tar.bz2",
+      "format": "tar",
+      "sha256": "13786a26a4201fc09f88faa24830d16319c92ab28f94921c2aef090eaf17a7b2",
+      "size": 773697,
+      "publication_date": "2005-01-05",
+      "date_basis": "Release NEWS line 1 and GNU distribution directory listing agree. No signature validation claimed.",
+      "license": "Package includes multiple licenses. Targeted cipher/rndw32.c identifies cryptlib terms or GPL version 2 or later.",
+      "retrieved_utc": "2026-12-07",
+      "role": "prior research",
+      "corpus": false,
+      "registry": "literature"
+    },
+    {
+      "id": "gambling-gh",
+      "url": "https://api.github.com/search/repositories?q=%22Paul+Le+Roux%22+poker+in%3Aname%2Cdescription%2Creadme&per_page=25",
+      "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+      "format": "plain",
+      "size": 55,
+      "publication_date": null,
+      "date_basis": "Search result as retrieved, not a historical publication.",
+      "license": "Catalog response metadata, no software redistributed.",
+      "retrieved_utc": "2026-12-07",
+      "corpus": false,
+      "role": "prior research",
+      "registry": "literature"
+    },
+    {
+      "id": "gambling-ia",
+      "url": "https://archive.org/advancedsearch.php?q=mediatype%3Asoftware+AND+%28creator%3A%28%22Paul+Le+Roux%22%29+OR+creator%3A%28%22Paul+Calder+Le+Roux%22%29+OR+creator%3A%28%22Paul+LeRoux%22%29%29&output=json&fl%5B%5D=identifier&rows=30",
+      "sha256": "50d5a74d84753fe3364f54b5f14f9a255524f315affc6d274290812597e59090",
+      "format": "plain",
+      "size": 449,
+      "publication_date": null,
+      "date_basis": "Search result as retrieved, not a historical publication.",
+      "license": "Catalog response metadata, no software redistributed.",
+      "retrieved_utc": "2026-12-07",
+      "corpus": false,
+      "role": "prior research",
+      "registry": "literature"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+# Evidence custody
+
+The acquisition manifest registers the exact container bytes recovered on December 7, 2026 UTC. The target, control and literature registries supply the retrieval URL, SHA-256, artifact role, available publication evidence, rights information and, where available, alternative locations. Unknown publication days remain null. A retrieval hash binds this investigation to a particular copy. The authorship of each file is a separate question. [Manifest](evidence/manifest.json)
+
+| Target | Historical date and confidence | Byte verification |
+| --- | --- | --- |
+| E4M 2.00 | June 19, 1999, recorded by the project and the release signature | The study mirror, archived publisher download and a separate repository copy have the same SHA-256. The archived publisher key verifies the detached signature. |
+| E4M 2.01 | September 19, 1999, recorded by the project and the release signature | Same three-way byte comparison and signature check. The signatures use historical RSA/MD5. |
+| November Bitcoin preview | November 2008. The recipient and catalogue differ by a day, and the archive is partial. | Two modern containers have the same five members. An independent comparison against the recipient's 2013 forum transcription checks the four code files. |
+| Bitcoin 0.1.0 | Satoshi's announcement reached the cryptography list on January 8, 2009, US Eastern time. Some catalogues use January 9. | The nominal 0.1.0 TAR and RAR match across 48 files. The 0.1.1 attachment size and change described in Finney’s correspondence raise an unresolved patch-level question. |
+| Bitcoin 0.1.3 | January 2009. The archived project page offered this release by January 31. | The RAR and the pinned trottier snapshot agree on all 48 original files. The repository adds two files. |
+
+The E4M signing key is tied to a project-site capture. A valid signature verifies the archive against that key. It cannot identify who wrote every line. Bitcoin release archaeology is supported by announcements, archives and cross-copy agreement. A modern Git import date supplies no independent evidence of original publication. The E4M project also distributed a signed mkproto modification. Its base implementation has a separate named author and the surviving archive does not localize Le Roux's edits. [Target provenance and historical links](docs/target-provenance.md) · [Member and signature verification](evidence/target-verification.json)
+
+The original Bitcoin archives, their executables, Le Roux's source and historical control sources stay under ignored local storage. Acquisition compares the expected digest before materializing selected ordinary source and documentation files. The separate custody check can hash binary member bytes in memory. The analysis does not load, link or execute the historical programs. Project copyright and derivative terms travel with the original downloads. [Control provenance](docs/control-provenance.md) · [Authorship decisions](docs/boundaries-poker.md)
+
+The statistical corpus and literature-replication corpus have different file lists. In particular the modern November repack used in a prior study has three source members, lacks node.h, and truncates main.cpp. Its metrics are reproducible as measurements of that particular surviving repack. [Prior-research replication](docs/prior-research.md) · [Replication roster](evidence/replication-roster.json)
+
+From the repository root, `python scripts/acquire_sources.py --build-manifest` recombines the reviewed registries. `python scripts/verify_targets.py` checks the archived signatures, copies and transcriptions. `python scripts/acquire_sources.py --no-extract` attempts to verify every registered capture, including editorial pages whose HTML may have changed. A changed page causes a hash mismatch. The core analysis uses pinned archive inputs and does not depend on refreshing live editorial captures.
