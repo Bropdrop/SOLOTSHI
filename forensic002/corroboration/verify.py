@@ -32,10 +32,12 @@ def check(value, message):
 def project_signature(src, sig, key, cache):
     # Separate temporary keyring. No global trust, config, or automatic key retrieval.
     with tempfile.TemporaryDirectory(dir=cache) as directory:
-        cmd = ['gpg', '--no-options', '--homedir', directory, '--batch', '--no-auto-key-retrieve']
-        subprocess.run(cmd + ['--import', str(key)], check=True, capture_output=True, timeout=30)
-        result = subprocess.run(cmd + ['--status-fd', '1', '--verify', str(sig), str(src)],
-                                check=True, capture_output=True, timeout=30)
+        keyring = Path(directory) / 'release-key.gpg'
+        cmd = ['gpg', '--no-options', '--homedir', directory, '--batch', '--no-autostart', '--no-auto-key-retrieve']
+        subprocess.run(cmd + ['--output', str(keyring), '--dearmor', str(key)], check=True,
+                       capture_output=True, timeout=30)
+        result = subprocess.run(cmd + ['--no-default-keyring', '--keyring', str(keyring), '--status-fd', '1',
+                                       '--verify', str(sig), str(src)], check=True, capture_output=True, timeout=30)
     records = [s.split() for s in result.stdout.decode().splitlines() if s.startswith('[GNUPG:] VALIDSIG ')]
     check(len(records) == 1 and records[0][2] == TEAM, 'unexpected TrueCrypt release key')
     return {'fingerprint': records[0][2], 'signed_date': records[0][3]}

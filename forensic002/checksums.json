@@ -18,7 +18,7 @@
   "forensic002/corroboration/manifest.json": "0ed935d5f398fcc0d6e9181ddcd596a6fef9bf06f72f7d6001e92e8ba125c5a1",
   "forensic002/corroboration/results.json": "0b6b60b7ab5fb0992303e5b6fe11dd7db69c800d0989c4c86c3b602eec295230",
   "forensic002/corroboration/searches.json": "effe09a2a929370d2fc229f05b090037ac837894553842e83a1a99c932643a56",
-  "forensic002/corroboration/verify.py": "280670b7058060cdb87d90531afee57aa936e39f92bddf53982f03d6f158841d",
+  "forensic002/corroboration/verify.py": "e7d18fadd4caac4f6346bce3708487d621b5cd1a6a514040e96da9e47f430a78",
   "forensic002/discovery/README.md": "592e9725105815652d75bd4a6b2a9bc5864efee150db13e8d1dfc2c89133d007",
   "forensic002/discovery/leads.json.gz": "317f29ada2c9066b2f5daff06189ac3925da391bbee89828ec4dd30faf0771a2",
   "forensic002/discovery/manifest.json.gz": "745e8e48df6cd0e458a63b2b1621ec55c065a060f60670a904a182ea00184b3b",
