@@ -1,0 +1,399 @@
+[
+  {
+    "id": "janik-glib",
+    "author": "Tim Janik",
+    "project": "GLib",
+    "lineage": "GLib",
+    "year": 1999,
+    "language": "c",
+    "domain": "dynamic module loading",
+    "libraries": [
+      "libc",
+      "dl"
+    ],
+    "license": "GNU Library GPL v2 or later",
+    "format": "tar.gz",
+    "url": "https://download.gnome.org/sources/glib/1.1/glib-1.1.12.tar.gz",
+    "sha256": "d08c3dfd1ff9deaa7788359711d4206673053e2168518e6f2f1bf6867398dac2",
+    "files": [
+      {
+        "path": "glib-1.1.12/gmodule/gmodule.c",
+        "sha256": "7bcd9d16c6c95e678b6dce079a46a50146b36f5d46d8e17204fe6a2c8d46d14f",
+        "include_lines": [
+          [
+            182,
+            188
+          ],
+          [
+            397,
+            406
+          ]
+        ]
+      },
+      {
+        "path": "glib-1.1.12/gmodule/gmodule-dl.c",
+        "sha256": "7af2809cac9c2900d1f2a1ab1d8c39d7aee208eb249cedef3110906310454988",
+        "include_lines": [
+          [
+            66,
+            77
+          ],
+          [
+            79,
+            93
+          ]
+        ]
+      }
+    ],
+    "attribution_evidence": "GModule initial import by Janik, sole individual credit in original loader sources and GModule AUTHORS. Retain only complete functions line-matched to the initial import after horizontal whitespace normalization.",
+    "date_evidence": "Publisher dates the GLib 1.1.12 source tarball 1999-01-06. The GModule ChangeLog in the release begins in 1998; the public import and release establish a dated development interval.",
+    "os": [
+      "posix"
+    ],
+    "compiler": [
+      "gcc"
+    ],
+    "environment_evidence": "GLib 1.1.12 README explicitly solicits Linux system details; configure discovers gcc. Selected modules call the platform dynamic loading API.",
+    "references": [
+      "https://github.com/GNOME/glib/commit/db5918bf8e6707b66c175e73635937e65d91357e",
+      "https://download.gnome.org/sources/glib/1.1/"
+    ]
+  },
+  {
+    "id": "janik-beast",
+    "author": "Tim Janik",
+    "project": "BEAST",
+    "lineage": "BEAST",
+    "year": 2007,
+    "language": "cpp",
+    "domain": "audio synthesis",
+    "libraries": [
+      "BSE",
+      "GLib",
+      "libm"
+    ],
+    "license": "GNU LGPL v2 or later",
+    "format": "tar.gz",
+    "url": "https://archive.debian.org/debian/pool/main/b/beast/beast_0.7.1.orig.tar.gz",
+    "sha256": "62bd8f01f2da96f5af96a7f6cff950e046453c465530dc2c4d6d0bbb50b28f19",
+    "files": [
+      {
+        "path": "beast-0.7.1/plugins/bsequantizer.cc",
+        "sha256": "227ee0770d4c143ab53230d562414db16ddcd4b842e33ecbc7f3f7174c26903a",
+        "include_lines": [
+          [
+            31,
+            35
+          ],
+          [
+            36,
+            38
+          ],
+          [
+            71,
+            88
+          ]
+        ]
+      }
+    ],
+    "attribution_evidence": "Janik’s 2006 change adds and documents the bit-quantizer class. The implementation, unlike its included generated IDL bindings, is handwritten C++. Admit complete functions preserved from the introduction.",
+    "date_evidence": "The BEAST 0.7.1 original distribution is archived by Debian on 2007-09-29. Both the 2006 introduction and independent release ChangeLog name the new module.",
+    "os": [
+      "posix"
+    ],
+    "compiler": [
+      "gcc"
+    ],
+    "environment_evidence": "BEAST release build runs Autoconf GNU C/C++ checks on Linux and links GLib and BSE; the source defines nested, derived C++ classes.",
+    "references": [
+      "https://github.com/tim-janik/beast/commit/d39c044f0c18f40f3d6f43c47b384de4345dba0a",
+      "https://archive.debian.org/debian/pool/main/b/beast/"
+    ]
+  },
+  {
+    "id": "adler-nautilus",
+    "author": "Darin Adler",
+    "project": "Nautilus",
+    "lineage": "Nautilus",
+    "year": 2000,
+    "language": "c",
+    "domain": "file manager",
+    "libraries": [
+      "Bonobo",
+      "GLib",
+      "GTK"
+    ],
+    "license": "GNU Library GPL v2 or later",
+    "format": "tar.gz",
+    "url": "https://download.gnome.org/sources/nautilus/0.5/nautilus-0.5.tar.gz",
+    "sha256": "4a498eb5d2e5f4005283f372aa5fea5ee9534797e665fbc1644aad606e5051d5",
+    "files": [
+      {
+        "path": "nautilus-0.5/libnautilus/nautilus-undo.c",
+        "sha256": "8f04e0b20bfd20dd5a8f9829ad2aa77a2485e5998f4ae498e7e83206459cf846",
+        "include_lines": [
+          [
+            38,
+            77
+          ],
+          [
+            80,
+            112
+          ],
+          [
+            115,
+            122
+          ],
+          [
+            124,
+            140
+          ],
+          [
+            142,
+            193
+          ],
+          [
+            195,
+            199
+          ],
+          [
+            201,
+            215
+          ],
+          [
+            218,
+            233
+          ],
+          [
+            276,
+            284
+          ]
+        ]
+      }
+    ],
+    "attribution_evidence": "Sole file-level author credit for Adler, additionally matched to the publisher Git mirror. All five path changes through this release are recorded under Adler; first change describes rewriting the undo manager. Admit release functions intact in the last historical file revision.",
+    "date_evidence": "GNOME publisher dates 0.5 to 2000-11-07. The public release ChangeLog and contemporaneous history give development dates.",
+    "os": [
+      "posix"
+    ],
+    "compiler": [
+      "gcc"
+    ],
+    "environment_evidence": "GNOME Nautilus runs on GNU/Linux. The release configure script probes gcc; this C module implements Bonobo/GNOME undo management.",
+    "references": [
+      "https://github.com/GNOME/nautilus/commit/62ae037752dc780c7def921c36df45dc2cfb66f0",
+      "https://github.com/GNOME/nautilus/commit/a96c73cb262f2a722ac9c8417a56d8dc1c2b3d90",
+      "https://download.gnome.org/sources/nautilus/0.5/"
+    ]
+  },
+  {
+    "id": "adler-webkit",
+    "author": "Darin Adler",
+    "project": "WebKit",
+    "lineage": "WebKit",
+    "year": 2008,
+    "language": "cpp",
+    "domain": "browser JavaScript runtime",
+    "libraries": [
+      "JavaScriptCore",
+      "WTF"
+    ],
+    "license": "Apple permissive 2-clause BSD-style notice",
+    "format": "plain",
+    "url": "https://raw.githubusercontent.com/WebKit/WebKit/5bc78fc6d564c4c8ea66841f950e1483c50cca30/JavaScriptCore/kjs/SmallStrings.cpp",
+    "sha256": "8a28430cd38fdaa5978e54a62784a68ff4ff1e85b8d611e9a03f3e0b9c3f1073",
+    "files": [
+      {
+        "path": "JavaScriptCore/kjs/SmallStrings.cpp",
+        "sha256": "8a28430cd38fdaa5978e54a62784a68ff4ff1e85b8d611e9a03f3e0b9c3f1073"
+      }
+    ],
+    "attribution_evidence": "The public patch adds SmallStrings.cpp in full and its ChangeLog describes Adler’s new storage class and methods. Maciej reviews the patch. No preexisting KJS file or generated bindings enter selection.",
+    "date_evidence": "WebKit bug 20333 contains the August 2008 dated review/attachment record; the WebKit SVN history and project ChangeLog identify the August 30–31 patch. Git commit IDs pin the public SVN revisions.",
+    "os": [
+      "posix"
+    ],
+    "compiler": [
+      "gcc"
+    ],
+    "environment_evidence": "The checked-in configure.ac at this revision checks for GNU C++ on the GTK/POSIX port. This C++ class is part of platform-independent JavaScriptCore.",
+    "references": [
+      "https://github.com/WebKit/WebKit/commit/5bc78fc6d564c4c8ea66841f950e1483c50cca30",
+      "https://bugs.webkit.org/show_bug.cgi?id=20333",
+      "https://commits.webkit.org/28409@main",
+      "https://raw.githubusercontent.com/WebKit/WebKit/5bc78fc6d564c4c8ea66841f950e1483c50cca30/configure.ac"
+    ]
+  },
+  {
+    "id": "haible-libiconv",
+    "author": "Bruno Haible",
+    "project": "GNU libiconv",
+    "lineage": "GNU libiconv",
+    "year": 2000,
+    "language": "c",
+    "domain": "character set conversion",
+    "libraries": [
+      "libc"
+    ],
+    "license": "GNU Library GPL v2 or later",
+    "format": "tar.gz",
+    "url": "https://codeload.github.com/arthenica/libiconv/tar.gz/refs/tags/v1.4",
+    "sha256": "7001a3f4a923de8a457de7546fa692fc79de06d940ca5f29831dffa489e3af3e",
+    "files": [
+      {
+        "path": "libiconv-1.4/src/iconv.c",
+        "sha256": "9280192d813102b1ba1e20eb0f1845f5a7b7b63f5716910eded78b8da2941cc3",
+        "include_lines": [
+          [
+            439,
+            456
+          ]
+        ]
+      }
+    ],
+    "attribution_evidence": "Release ChangeLog 2000-01-22 credits Haible with introducing iconvctl; the file notice is an FSF copyright. This is manual conversion-state control. None of the generated encoding tables or externally supplied charsets enter the file ranges.",
+    "date_evidence": "Public FreeBSD ports introduced the library 2000-07-17 and updated to 1.4 2000-11-20. The v1.4 mirror and original ChangeLog are consistent with that release. The archive is hash-locked.",
+    "os": [
+      "posix"
+    ],
+    "compiler": [
+      "gcc"
+    ],
+    "environment_evidence": "FreeBSD release port and libiconv configure/Makefile use the POSIX C build toolchain, including GCC. The selected function operates on portable conversion state.",
+    "references": [
+      "https://github.com/arthenica/libiconv/commit/c04b6a9c4f3b192dc32d8e7da527292db0c6793a",
+      "https://github.com/freebsd/freebsd-ports/commit/e9469cf34bda820c46bd06b3a9b2d8ee27dd7cee",
+      "https://github.com/freebsd/freebsd-ports/commit/41cfa4f1b04b9f15fd644043d79eae364bb49056"
+    ]
+  },
+  {
+    "id": "haible-gperf",
+    "author": "Bruno Haible",
+    "project": "GNU gperf",
+    "lineage": "GNU gperf",
+    "year": 2009,
+    "language": "cpp",
+    "domain": "lookup function code generator",
+    "libraries": [
+      "libc",
+      "GNU C++ runtime"
+    ],
+    "license": "GNU GPL v3 or later",
+    "format": "tar.gz",
+    "url": "https://ftp.gnu.org/gnu/gperf/gperf-3.0.4.tar.gz",
+    "sha256": "767112a204407e62dbc3106647cf839ed544f3cf5d0f0523aaa2508623aad63e",
+    "files": [
+      {
+        "path": "gperf-3.0.4/src/output.cc",
+        "sha256": "a2f3fe5bc552580f37c690ac4396a844399d83b02d0b8b93e11ef1e0efc15ab4",
+        "include_lines": [
+          [
+            476,
+            486
+          ]
+        ]
+      }
+    ],
+    "attribution_evidence": "The 2006-01-13 ChangeLog lists the new output_line_directive function under Haible; the host tool uses the Options C++ object API. Retain only this manually written emitter function. Exclude the broader coauthored implementation and all generated output.",
+    "date_evidence": "GNU lists the 3.0.4 distribution 2009-02-03; the named body was introduced in January 2006. Release-to-release spacing is nine years, body-introduction spacing is six. This discrepancy limits its use as a strict development-time control.",
+    "os": [
+      "posix"
+    ],
+    "compiler": [
+      "gcc"
+    ],
+    "environment_evidence": "GNU gperf configures and builds src/*.cc with the GNU C++ compiler on Unix/POSIX targets. Its checked-in portability layer is outside the included range.",
+    "references": [
+      "https://ftp.gnu.org/gnu/gperf/",
+      "https://www.gnu.org/software/gperf/"
+    ]
+  },
+  {
+    "id": "demaille-a2ps",
+    "author": "Akim Demaille",
+    "project": "GNU a2ps",
+    "lineage": "GNU a2ps",
+    "year": 1999,
+    "language": "c",
+    "domain": "document typesetting",
+    "libraries": [
+      "libc",
+      "liba2ps"
+    ],
+    "license": "GNU GPL v2 or later",
+    "format": "tar.gz",
+    "url": "https://ftp.gnu.org/gnu/a2ps/a2ps-4.12.tar.gz",
+    "sha256": "ee18f089e0e72d84cf803d487a3d46ab8c3b0e4005ddd0f409a28632c04b2c8a",
+    "files": [
+      {
+        "path": "a2ps-4.12/lib/prolog.c",
+        "sha256": "856733998e2126ae7424eef1367f5b1c98b225acc96b472072bc1c0f630a3d92",
+        "include_lines": [
+          [
+            106,
+            155
+          ],
+          [
+            189,
+            196
+          ]
+        ]
+      }
+    ],
+    "attribution_evidence": "The release ChangeLog credits Demaille with the explicitly new prologue_print_signature (1998-01-19) and prologues_list_texinfo (1998-02-12). Use only those bodies from this coauthored project. Exclude generated parsers, PostScript prologues and contributors’ other routines.",
+    "date_evidence": "GNU publisher release index dates a2ps 4.12 to 1999. Project authorship, ChangeLog and file revision notices are separately present in the release.",
+    "os": [
+      "posix"
+    ],
+    "compiler": [
+      "gcc"
+    ],
+    "environment_evidence": "GNU a2ps configures gcc on Unix, uses a POSIX-oriented print pipeline. Source calls the application’s own stream/prologue interfaces.",
+    "references": [
+      "https://ftp.gnu.org/gnu/a2ps/",
+      "https://directory.fsf.org/wiki/A2ps"
+    ]
+  },
+  {
+    "id": "demaille-vaucanson",
+    "author": "Akim Demaille",
+    "project": "Vaucanson",
+    "lineage": "Vaucanson",
+    "year": 2009,
+    "language": "cpp",
+    "domain": "finite-state automata toolkit",
+    "libraries": [
+      "GNU C++ runtime"
+    ],
+    "license": "GNU GPL v2 or later",
+    "format": "tar.bz2",
+    "url": "https://www.lrde.epita.fr/dload/vaucanson/1.3/vaucanson-1.3.tar.bz2",
+    "sha256": "0e1be12dbc8c55e47c58d34535e05dc7dc25df97cb1895dca22158397c5a4933",
+    "files": [
+      {
+        "path": "vaucanson-1.3/include/vaucanson/algorithms/isomorph.hxx",
+        "sha256": "89c0fc6f0b67b5c7e1821b552e884e4ecad8908d18d8911401ed678f324798d2",
+        "include_lines": [
+          [
+            68,
+            75
+          ]
+        ]
+      }
+    ],
+    "attribution_evidence": "Release ChangeLog 2007-02-02 specifically credits Demaille with a new Trie copy constructor. It is unchanged from 1.1 to 1.3. Only the handwritten constructor body is admitted; all surrounding generic automata algorithms and multi-author XML and timer code are excluded.",
+    "date_evidence": "The LRDE publication directory dates 1.1 November 2007, 1.3 May 2009. The 1.1 history independently attests the same named code in the 2007 source.",
+    "os": [
+      "posix"
+    ],
+    "compiler": [
+      "gcc"
+    ],
+    "environment_evidence": "Vaucanson is a GNU/Linux POSIX C++ template library; archive configure selects g++, and this implementation uses a C++ copy constructor, references and iterators.",
+    "references": [
+      "https://www.lrde.epita.fr/dload/vaucanson/1.1/",
+      "https://www.lrde.epita.fr/dload/vaucanson/1.3/",
+      "https://www.lrde.epita.fr/wiki/Vaucanson"
+    ]
+  }
+]

@@ -1,0 +1,389 @@
+[
+  {
+    "id": "gfx-cannam-rose",
+    "author": "Chris Cannam",
+    "project": "Rosegarden Classic 2.1pl2",
+    "lineage": "rosegarden-classic",
+    "year": 1999,
+    "language": "c",
+    "domain": "musical notation editor",
+    "os": [
+      "posix"
+    ],
+    "compiler": [
+      "gcc"
+    ],
+    "libraries": [
+      "X11",
+      "Xt",
+      "Xaw"
+    ],
+    "url": "https://archive.debian.org/debian/pool/main/r/rosegarden/rosegarden_2.1pl2.orig.tar.gz",
+    "sha256": "cc7cd2e2104043e2f3c228c0a77f6fb50c40a0bf937169cccfd446f5c13f7a31",
+    "format": "tar",
+    "files": [
+      {
+        "path": "rosegarden-2.1pl2/yawn/src/YToolbar.c",
+        "sha256": "5e1b11585623fa40ff45a2da55b1e6829d2ff47c0c2a34f9c66009edbb51cc34",
+        "attribution": "The file-specific byline names Chris Cannam, 1996; COPYRIGHT explicitly assigns this subdirectory to him, with other named files excepted."
+      },
+      {
+        "path": "rosegarden-2.1pl2/editor/src/MenuEdit.c",
+        "sha256": "dbc5fc7129040a2baa55adb0184809fc98559fe3614f09de627d66cfeeb3fb30",
+        "attribution": "Copyright scope and individual source header both name Cannam; the file byline covers 1994–97."
+      },
+      {
+        "path": "rosegarden-2.1pl2/editor/src/MenuChord.c",
+        "sha256": "62515da0e542bcbecb466b9ff5b7436e12d05f97a6caa11738fbef346e7b7271",
+        "attribution": "The named author and 1994–96 attribution are corroborated by the release rights roster. The separately credited Rechord.c by Laurent is excluded."
+      }
+    ],
+    "date_evidence": "Archive README signed September 1999. Debian source archive catalogue records the distribution in November 1999. The selected file credits identify 1996/97 work.",
+    "attribution_evidence": "COPYRIGHT attributes editor and yawn code to Chris Cannam except separately enumerated resource/third-party files; none of those enter this selection.",
+    "references": [
+      "https://archive.debian.org/debian/pool/main/r/rosegarden/",
+      "https://www.rosegardenmusic.com/"
+    ],
+    "license": "GPL, see included COPYING and COPYRIGHT.",
+    "environment_evidence": "The README and make/configure files specify Unix/X11, provide C compilation and GNU compiler flags. The selected widget and editor files include X11/Athena/Xt headers."
+  },
+  {
+    "id": "gfx-cannam-vamp",
+    "author": "Chris Cannam",
+    "project": "Vamp SDK 1.2",
+    "lineage": "vamp-plugin-sdk",
+    "year": 2008,
+    "language": "cpp",
+    "domain": "audio analysis plug-in interface",
+    "os": [
+      "posix",
+      "windows"
+    ],
+    "compiler": [
+      "gcc"
+    ],
+    "libraries": [
+      "Vamp ABI",
+      "C++ standard library"
+    ],
+    "url": "https://archive.debian.org/debian/pool/main/v/vamp-plugin-sdk/vamp-plugin-sdk_1.2.orig.tar.gz",
+    "sha256": "d878144186e7d18007acdf955fc3263f00f0e09e627732bd55751481cce47abb",
+    "format": "tar",
+    "files": [
+      {
+        "path": "vamp-plugin-sdk-1.2/vamp-sdk/PluginHostAdapter.cpp",
+        "sha256": "e58a52e23477db64fdb473f1bf2e33aebd9e0f8bd25e81d1aeebda513a104061",
+        "attribution": "Single-person 2006 copyright in the implementation; README independently identifies Cannam as the SDK writer.",
+        "include_lines": [
+          [
+            1,
+            286
+          ],
+          [
+            300,
+            428
+          ]
+        ]
+      },
+      {
+        "path": "vamp-plugin-sdk-1.2/vamp-sdk/PluginAdapter.cpp",
+        "sha256": "00e3c43c38112ccbb2fe27794d8c6ddf2c8e4e17143b478f3824872095b6939b",
+        "attribution": "Single-person 2006 copyright in the implementation; README independently identifies Cannam as the SDK writer."
+      }
+    ],
+    "date_evidence": "Release archive README credits 2005–2008 work; source headers date these C++ implementations to 2006. Debian lists the exact orig tar in May 2008.",
+    "attribution_evidence": "These two adapters carry Cannam’s individual attribution. Omitted mixed-author buffering, examples, and code potentially shared with the Rosegarden RealTime class. These adapters implement a different plug-in ABI. The inspected March 2008 GCC 4.3 compatibility patch credited to Tim Blechmann changed includes and comments in these two files outside all function bodies. The host adapter omits getMinChannelCount and getMaxChannelCount because the addition thanked Craig without distinguishing a suggestion from authored code.",
+    "references": [
+      "https://archive.debian.org/debian/pool/main/v/vamp-plugin-sdk/",
+      "https://www.vamp-plugins.org/",
+      "https://github.com/vamp-plugins/vamp-plugin-sdk/commit/9b6fe60b2a887f61317fa9343a91efb063d0b028",
+      "https://github.com/vamp-plugins/vamp-plugin-sdk/commit/bce4843baca8ee597bbd3ffa9d8f35b8dd0845d7"
+    ],
+    "license": "MIT-style permission notice in both implementations and COPYING.",
+    "environment_evidence": "Makefile provides Linux and OS X g++ settings. README lists Windows DLLs, Linux shared objects and Mac support."
+  },
+  {
+    "id": "gfx-meeks-bonobo",
+    "author": "Michael Meeks",
+    "project": "Bonobo 0.29",
+    "lineage": "bonobo",
+    "year": 2000,
+    "language": "c",
+    "domain": "distributed component middleware",
+    "os": [
+      "posix"
+    ],
+    "compiler": [
+      "gcc"
+    ],
+    "libraries": [
+      "GTK",
+      "GLib",
+      "ORBit CORBA"
+    ],
+    "url": "https://download.gnome.org/sources/bonobo/0.29/bonobo-0.29.tar.gz",
+    "sha256": "1ff7938f6a66a3bf7960b768b273a4d2455f437bb67f41013fddcc26960967e6",
+    "format": "tar",
+    "files": [
+      {
+        "path": "bonobo-0.29/bonobo/bonobo-context.c",
+        "sha256": "fa10d1b37b65a4e8c41626f3fec1a70737b949e9f21e034582c01b54fd90284c",
+        "attribution": "Author field names only Meeks with his contemporary Helix Code email."
+      },
+      {
+        "path": "bonobo-0.29/bonobo/bonobo-running-context.c",
+        "sha256": "b12717ddaa42f261e5c9c9c2515b8dccb9ed2d78cd3a9f043237354c3aa8b8cf",
+        "attribution": "Author field names only Meeks with his contemporary Helix Code email."
+      },
+      {
+        "path": "bonobo-0.29/bonobo/bonobo-arg.c",
+        "sha256": "bdd41cf50dd87608d0cfd38293d535b6bb61088a9d24d00fb276457655c65091",
+        "attribution": "Author field names only Meeks with his contemporary Helix Code email."
+      }
+    ],
+    "date_evidence": "GNOME upstream dates this tarball to December 13, 2000. The selected sources identify Helix Code and 2000.",
+    "attribution_evidence": "Only individually credited component-context, running-service and argument files. Mixed-author persistence/UI and generated IDL outputs are excluded.",
+    "references": [
+      "https://download.gnome.org/sources/bonobo/0.29/"
+    ],
+    "license": "See archive COPYING and COPYING.LIB and individual notices; GNOME Bonobo library.",
+    "environment_evidence": "Archive configures for the GNU C compiler and the Unix GNOME environment; the admitted implementations use GTK and CORBA/ORBit types."
+  },
+  {
+    "id": "gfx-mcnamara-libwmf",
+    "author": "Caolán McNamara",
+    "project": "libwmf 0.1.16 bitmap conversion",
+    "lineage": "libwmf",
+    "year": 1999,
+    "language": "c",
+    "domain": "graphics format conversion",
+    "os": [
+      "posix"
+    ],
+    "compiler": [
+      "gcc"
+    ],
+    "libraries": [
+      "C standard library",
+      "libwmf"
+    ],
+    "url": "https://archive.debian.org/debian/dists/potato/main/source/libs/libwmf_0.1.16.orig.tar.gz",
+    "sha256": "050bdb8665990848bcd537d2a4f131ff1dd4e58c6bc28ee66751dfc83f76aa6f",
+    "format": "tar",
+    "files": [
+      {
+        "path": "libwmf-0.1.16.orig/libdib/bytelevel.c",
+        "sha256": "ef56891a08a7e9f798aa61e38b3a3801a429836b12969acda90048120b88bebb",
+        "attribution": "Author email and project URL in file."
+      },
+      {
+        "path": "libwmf-0.1.16.orig/libdib/dibtoxpm.c",
+        "sha256": "66a870ee39e9021ed02669d27727cfe1d163e36ee73ff1a9ca10abca2ffcb2d4",
+        "attribution": "Named author email and personal project URL. Excludes bundled libgd, FreeType, and unrelated WMF rendering modules."
+      }
+    ],
+    "date_evidence": "Debian potato source index dates exact tar to September 22, 1999; the archive credits and documents the contemporary release.",
+    "attribution_evidence": "Project README and file-level bylines name Caolán McNamara as the author of the WMF and DIB tools.",
+    "references": [
+      "https://archive.debian.org/debian/dists/potato/main/source/libs/"
+    ],
+    "license": "GPL, see individual files and COPYING.",
+    "environment_evidence": "README places library on Unix; configure probes gcc; source uses C stdio/bitmap parser."
+  },
+  {
+    "id": "gfx-mcnamara-office",
+    "author": "Caolán McNamara",
+    "project": "LibreOffice encoding conversion tests",
+    "lineage": "libreoffice",
+    "year": 2010,
+    "language": "cpp",
+    "domain": "office suite text encoding",
+    "os": [
+      "posix",
+      "windows"
+    ],
+    "compiler": [
+      "gcc",
+      "msvc"
+    ],
+    "libraries": [
+      "CppUnit",
+      "LibreOffice SAL"
+    ],
+    "url": "https://raw.githubusercontent.com/LibreOffice/core/968de06474c3b7f0e2658355ec155752725fc186/tools/qa/test_reversemap.cxx",
+    "sha256": "6dbaf79771f90cfc8f7a46c7e7dd9b2dec258bf81b8e347ced623c8038aec4ad",
+    "format": "plain",
+    "files": [
+      {
+        "path": "test_reversemap.cxx",
+        "sha256": "6dbaf79771f90cfc8f7a46c7e7dd9b2dec258bf81b8e347ced623c8038aec4ad",
+        "attribution": "This common encoding-test implementation is wholly newly added by McNamara in the cited changeset. Only the complete Test::testEncoding() implementation is retained. Ten near-identical per-encoding test invocation wrappers are excluded.",
+        "include_lines": [
+          [
+            78,
+            120
+          ]
+        ]
+      }
+    ],
+    "date_evidence": "The dated first-parent changeset, 968de06474c3b7f0e2658355ec155752725fc186 (2010-12-17), introduces the admitted lines into the public project history. New test_reversemap.cxx is introduced by this substantively described 2010 commit; paired implementation and test changes are documented.",
+    "attribution_evidence": "Only complete functions added in the identified patch by Caolán McNamara are selected. Surrounding code and pre-existing function bodies are not included.",
+    "references": [
+      "https://github.com/LibreOffice/core/commit/968de06474c3b7f0e2658355ec155752725fc186",
+      "https://github.com/LibreOffice/core/commit/968de06474c3b7f0e2658355ec155752725fc186.patch",
+      "https://www.openoffice.org/dev_docs/source/sys_reqs_30.html",
+      "https://lists.freedesktop.org/archives/libreoffice/2010-December/date.html"
+    ],
+    "license": "LGPLv3 in source header.",
+    "environment_evidence": "Uses CppUnit and RTL conversion on LibreOffice platforms; GNU/Linux GCC and Windows Visual C++ in project build requirements."
+  },
+  {
+    "id": "gfx-grobgeld-fribidi",
+    "author": "Dov Grobgeld",
+    "project": "FriBidi 0.1.15",
+    "lineage": "fribidi",
+    "year": 2000,
+    "language": "c",
+    "domain": "bidirectional text layout",
+    "os": [
+      "posix"
+    ],
+    "compiler": [
+      "gcc"
+    ],
+    "libraries": [
+      "GLib"
+    ],
+    "url": "https://downloads.sourceforge.net/project/fribidi/OldFiles/fribidi-0.1.15.tar.gz",
+    "sha256": "7395655fda6c42311812728e3dd7d53104b893447d8a75da9a729a87f9b0dab2",
+    "format": "tar",
+    "files": [
+      {
+        "path": "fribidi-0.1.15/fribidi_utils.c",
+        "sha256": "7abd62a8c78e42d77e98adadf66189a694cc517d50210ddd1dce683cb59fb7d5",
+        "attribution": "Individual byline. ChangeLog specifically credits Grobgeld with fribidi_find_string_changes in February 1999 and fribidi_xpos_resolve in December 1999.",
+        "include_lines": [
+          [
+            119,
+            152
+          ],
+          [
+            202,
+            305
+          ]
+        ]
+      },
+      {
+        "path": "fribidi-0.1.15/fribidi_benchmark.c",
+        "sha256": "1e92e6cddc91a77411b6ca7790d10830aaca5bea80eda7bfea4c4d1fca9749a1",
+        "attribution": "The individually credited benchmarking driver is recorded in Grobgeld’s February 1999 changelog. Timers and third-party lookup tables are excluded.",
+        "include_lines": [
+          [
+            35,
+            109
+          ]
+        ]
+      }
+    ],
+    "date_evidence": "SourceForge OldFiles dates this exact source release December 25, 2000. The original release ChangeLog dates the selected features to 1999. Contemporary Pango documentation independently credits this project.",
+    "attribution_evidence": "Use only specifically credited utilities and the main benchmark function. AUTHORS and ChangeLog separately credit Owen Taylor, Raphael Finkel, Omer Zak, Pablo Saratxaga and others. Omit the mixed core shaping and conversion implementations, generated character tables and generic timing wrapper.",
+    "references": [
+      "https://sourceforge.net/projects/fribidi/files/OldFiles/",
+      "https://raw.githubusercontent.com/GNOME/pango/016c4d7047fd3ac2f76667f4ffe3b3a22ad0b902/pango/mini-fribidi/README"
+    ],
+    "license": "GNU Library GPL version 2 or later, as stated in the files.",
+    "environment_evidence": "Package configure probes gcc. The benchmark imports sys/time.h and sys/resource.h. README and ChangeLog document GLib on the Unix build."
+  },
+  {
+    "id": "gfx-grobgeld-giv",
+    "author": "Dov Grobgeld",
+    "project": "Giv 0.9.9",
+    "lineage": "giv",
+    "year": 2008,
+    "language": "cpp",
+    "domain": "scientific raster and vector image viewer",
+    "os": [
+      "posix",
+      "windows"
+    ],
+    "compiler": [
+      "gcc"
+    ],
+    "libraries": [
+      "GTK",
+      "GLib",
+      "Cairo",
+      "plis"
+    ],
+    "url": "https://downloads.sourceforge.net/project/giv/giv/0.9.9/giv-0.9.9.tar.gz",
+    "sha256": "b0e6122eb7ad637f157af51016e4b30ad59680541beb373c0a07a62b491daef1",
+    "format": "tar",
+    "files": [
+      {
+        "path": "giv-0.9.9/src/GivParser.cc",
+        "sha256": "ca180ebc4e34c6ebdb96cb969660274b4f060cba743bca6d7e7ab177dc269520",
+        "attribution": "The C++ implementation has a named and dated header by Dov Grobgeld. Giv AUTHORS and project README corroborate his authorship."
+      },
+      {
+        "path": "giv-0.9.9/src/GivPainterCairo.cc",
+        "sha256": "1c659330fb7112b3254e71f43169e7d7d24acbc429a38207ec03a66a0a097f1a",
+        "attribution": "The C++ implementation has a named and dated header by Dov Grobgeld. Giv AUTHORS and project README corroborate his authorship."
+      }
+    ],
+    "date_evidence": "The SourceForge 0.9.9 directory dates the exact tarball to October 1, 2008. The two selected files carry author dates in November 2007 and April 2008. The release README is signed April 25, 2008.",
+    "attribution_evidence": "Select the author-signed Giv parser and Cairo painter implementation. Leave out the rendering clipper, generated GObject/glue outputs, bundled libraries and samples.",
+    "references": [
+      "https://sourceforge.net/projects/giv/files/giv/0.9.9/",
+      "https://sourceforge.net/projects/giv/"
+    ],
+    "license": "GPLv2 distribution, see COPYING.",
+    "environment_evidence": "The project README describes the cross-platform viewer; configure.in and configure probe GNU C++, and src/makefile.mingw explicitly builds for Windows with the GCC toolchain. The admitted source implements C++ methods."
+  },
+  {
+    "id": "gfx-meeks-office-brand",
+    "author": "Michael Meeks",
+    "project": "LibreOffice localized artwork lookup",
+    "lineage": "libreoffice",
+    "year": 2010,
+    "language": "cpp",
+    "domain": "office suite localized resources",
+    "os": [
+      "posix",
+      "windows"
+    ],
+    "compiler": [
+      "gcc",
+      "msvc"
+    ],
+    "libraries": [
+      "LibreOffice VCL",
+      "LibreOffice RTL"
+    ],
+    "url": "https://raw.githubusercontent.com/LibreOffice/core/a7cfd7067022da7caf08ca36f1245711b3d458bb/sfx2/source/appl/brand.cxx",
+    "sha256": "16a6d6c556f6f407f5366da5d0fffc8ddfd90a76d932ac7f4980719439f570b8",
+    "format": "plain",
+    "files": [
+      {
+        "path": "brand.cxx",
+        "sha256": "16a6d6c556f6f407f5366da5d0fffc8ddfd90a76d932ac7f4980719439f570b8",
+        "attribution": "In the new 2010 source file the named contributor is Michael Meeks. His change implements locale-based resource name construction and fallback in LoadBrandBitmap. Exclude loadPng because it retains operations from older about.cxx code, plus the generated precompiled-header include.",
+        "include_lines": [
+          [
+            57,
+            79
+          ]
+        ]
+      }
+    ],
+    "date_evidence": "The October 11, 2010 commit creates brand.cxx, explicitly documenting the rewrite. Contemporary file header states 2010 and full contributor name. The October 2010 project archive records the active public project.",
+    "attribution_evidence": "File-level individual contributor attribution agrees with the author of the patch. The predecessor method used a comma-separated list and resource fallback; the name/locale selection body is newly implemented. Generic experimental-flag accessors from another candidate commit are excluded.",
+    "references": [
+      "https://github.com/LibreOffice/core/commit/a7cfd7067022da7caf08ca36f1245711b3d458bb",
+      "https://github.com/LibreOffice/core/commit/a7cfd7067022da7caf08ca36f1245711b3d458bb.patch",
+      "https://lists.freedesktop.org/archives/libreoffice/2010-October/date.html",
+      "https://www.openoffice.org/dev_docs/source/sys_reqs_30.html"
+    ],
+    "license": "MPL 1.1 / GPLv3+ / LGPLv3+ as stated in the source header.",
+    "environment_evidence": "The cross-platform sfx2 component uses RTL/VCL. Historical OpenOffice.org platform build requirements include GNU/Linux gcc and Win32 MSVC."
+  }
+]

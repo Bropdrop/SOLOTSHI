@@ -4,6 +4,7 @@ import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from forensic002 import validate as v
+from forensic002.audit_statistics import audit
 
 
 def panel(n):
@@ -101,6 +102,20 @@ class Forensic002Statistics(unittest.TestCase):
         self.assertEqual(target["vocabulary_sizes"]["conjunction"], 1)
         self.assertEqual(target["rare_features_present_per_endpoint"]["conjunction"], [1, 1])
         self.assertEqual(target["fitted"]["conjunction_only"], 1)
+
+    def test_independent_audit_detects_corrupt_fold_and_interval(self):
+        reg, features = panel(8)
+        result = v.evaluate(reg, features, draws=17)
+        audit(reg, features, result)
+        first = result["rows"][0]
+        saved = first["thresholds"]["primary"]
+        first["thresholds"]["primary"] = 9.
+        with self.assertRaisesRegex(ValueError, "threshold"):
+            audit(reg, features, result)
+        first["thresholds"]["primary"] = saved
+        result["estimates"]["drift/guard/positive"]["ci95"][0] = .7
+        with self.assertRaisesRegex(ValueError, "interval"):
+            audit(reg, features, result)
 
     def test_weighted_median_and_finite_sample_uncertainty(self):
         self.assertEqual(v.median_weighted([(.1,2), (.5,1), (.7,1)]), .3)

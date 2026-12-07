@@ -1,0 +1,390 @@
+[
+  {
+    "id": "parmenter-balsa",
+    "author": "Stuart Parmenter",
+    "project": "Balsa 0.6.0",
+    "lineage": "balsa",
+    "year": 1999,
+    "language": "c",
+    "domain": "email client",
+    "url": "https://archive.debian.org/debian/dists/potato/main/source/mail/balsa_0.6.0.orig.tar.gz",
+    "sha256": "64fba8131ab4f2ac88f5095eba5af09308d48b032fbdeaa7e3c154a19e72b17a",
+    "format": "tar",
+    "files": [
+      {
+        "path": "balsa-0.6.0/src/balsa-icons.c",
+        "sha256": "2993fab770ce2d69899dd8af97d602af06703b4877c1aa177992bc379fa6219d",
+        "include_lines": [
+          [
+            81,
+            131
+          ]
+        ],
+        "attribution": "Two handwritten icon-initialization/lookup bodies. All five file-history entries through the release credit Parmenter. Excludes XPM images, disabled imlib implementation and the parallel bitmap switch."
+      }
+    ],
+    "date_evidence": "Parmenter announces 0.6.0 in the December 21, 1999 release ChangeLog. He first authored the icon module December 12, 1998 and modified it through February 21, 1999.",
+    "attribution_evidence": "Individual copyright and historical GNOME file-change credits to pavlov. Excluded send.c and balsa-index-page.c after their ChangeLog identified substantive changes by other developers.",
+    "references": [
+      "https://archive.debian.org/debian/dists/potato/main/source/mail/",
+      "https://github.com/GNOME/balsa/commit/723a6b3af904a1014ee3ef7fcc741e4be5d04dd1",
+      "https://github.com/GNOME/balsa/commit/2d80fd9356fdb238562dcca390a3336b1ae05708"
+    ],
+    "license": "GPL-2.0-or-later",
+    "environment_evidence": "Unix sendmail and GTK/GNOME UI, autoconf checks GCC in configure.",
+    "libraries": [
+      "gtk",
+      "glib",
+      "libc"
+    ],
+    "os": [
+      "posix"
+    ],
+    "compiler": [
+      "gcc"
+    ]
+  },
+  {
+    "id": "parmenter-gecko",
+    "author": "Stuart Parmenter",
+    "project": "Gecko canvas display-list implementation",
+    "lineage": "gecko",
+    "year": 2009,
+    "language": "cpp",
+    "domain": "browser rendering",
+    "url": "https://raw.githubusercontent.com/mozilla/gecko-dev/cf576e693419c85fea75336b20e9de1174a30448/layout/generic/nsHTMLCanvasFrame.cpp",
+    "sha256": "e758f0439bf7fe752c93f199da2e6ae583ecd9a41c33ced2ff4daea51e5eb3b0",
+    "format": "plain",
+    "files": [
+      {
+        "path": "nsHTMLCanvasFrame.cpp",
+        "sha256": "e758f0439bf7fe752c93f199da2e6ae583ecd9a41c33ced2ff4daea51e5eb3b0",
+        "attribution": "Only the newly added nsDisplayItemCanvas class. The commit diff adds the complete range, including constructor, destructor, Paint, IsOpaque and GetBounds. Existing functions are excluded.",
+        "include_lines": [
+          [
+            53,
+            84
+          ]
+        ]
+      }
+    ],
+    "date_evidence": "March 5, 2009 landing and contemporary bug 480233, including a public review.",
+    "attribution_evidence": "The source change is attributed to Stuart Parmenter (pavlov@pavlov.net), with review credited separately to roc.",
+    "references": [
+      "https://github.com/mozilla/gecko-dev/commit/cf576e693419c85fea75336b20e9de1174a30448",
+      "https://bugzilla.mozilla.org/show_bug.cgi?id=480233"
+    ],
+    "license": "MPL-1.1 OR GPL-2.0-or-later OR LGPL-2.1-or-later as documented in file",
+    "environment_evidence": "Cross-platform Gecko frame class using XPCOM and Gecko layout. GNU/Linux GCC build supported.",
+    "libraries": [
+      "xpcom",
+      "gecko"
+    ],
+    "os": [
+      "posix"
+    ],
+    "compiler": [
+      "gcc"
+    ]
+  },
+  {
+    "id": "tromey-gnome",
+    "author": "Tom Tromey",
+    "project": "GNOME desktop libraries regex cache",
+    "lineage": "gnome-libs",
+    "year": 1998,
+    "language": "c",
+    "domain": "desktop services",
+    "url": "https://gitlab.gnome.org/Archive/gnome-libs/-/raw/eebb9b0129ba334c4e03d3b6abc985ed6b889119/libgnome/gnome-regex.c",
+    "sha256": "fa2c06167203ea7e00be348685b1315886a42df0025c7a20dddf2a63a8bfe8fd",
+    "format": "plain",
+    "files": [
+      {
+        "path": "gnome-regex.c",
+        "sha256": "fa2c06167203ea7e00be348685b1315886a42df0025c7a20dddf2a63a8bfe8fd",
+        "attribution": "Initial implementation of the regex-cache object. Tom Tromey supplied the complete new file. The POSIX matcher itself is external and absent."
+      }
+    ],
+    "date_evidence": "Initial September 1998 GNOME CVS commit. Independently corroborated in the dated September 1998 libgnome/ChangeLog entries in GNOME 1.0.50.",
+    "attribution_evidence": "Personal byline and original CVS commit with explicit new-file credit and a detailed signed ChangeLog entry. Using the first revision prevents later contributors’ maintenance changes from entering the sample.",
+    "references": [
+      "https://gitlab.gnome.org/Archive/gnome-libs/-/commit/eebb9b0129ba334c4e03d3b6abc985ed6b889119",
+      "https://download.gnome.org/sources/gnome-libs/1.0/gnome-libs-1.0.50.tar.gz"
+    ],
+    "license": "Library GPL, consult individual files and COPYING.LIB.",
+    "environment_evidence": "GNOME libgnome C on Unix, package configure tests GCC; these sources use POSIX and GLib.",
+    "libraries": [
+      "glib",
+      "libc"
+    ],
+    "os": [
+      "posix"
+    ],
+    "compiler": [
+      "gcc"
+    ]
+  },
+  {
+    "id": "tromey-libgcj",
+    "author": "Tom Tromey",
+    "project": "GNU libgcj 4.3.0 Java runtime",
+    "lineage": "libgcj",
+    "year": 2008,
+    "language": "cpp",
+    "domain": "managed-language runtime",
+    "url": "https://ftp.gnu.org/gnu/gcc/gcc-4.3.0/gcc-java-4.3.0.tar.bz2",
+    "sha256": "46d6956421b776d0584cfb8be77afd9c5c4afbb21b8aee352fa93fd25ff92d9d",
+    "format": "tar",
+    "files": [
+      {
+        "path": "gcc-4.3.0/libjava/gnu/gcj/runtime/natSystemClassLoader.cc",
+        "sha256": "a461740fe6aebbd792847a8895b07bfbec66938332566e22ba1e067c0fbbd56e",
+        "attribution": "Byte-identical to new file in commit b149e89e77, May 2006."
+      },
+      {
+        "path": "gcc-4.3.0/libjava/java/lang/natVMProcess.cc",
+        "sha256": "b7ee7f387f36afd7621465328d04568cf6ebcc123efa4916cb62a24f089f8144",
+        "attribution": "Native implementation unchanged from f4a2a1deec, March 2007. The later include refactor is outside the selected range.",
+        "include_lines": [
+          [
+            26,
+            33
+          ]
+        ]
+      }
+    ],
+    "date_evidence": "GCC 4.3.0 released March 5, 2008. GCC commits and ChangeLogs date the retained original routines to 2006 and 2007.",
+    "attribution_evidence": "Selected new class-loader native and process initialization body match their Tom Tromey addition commits. Dropped StringBuilder.regionMatches because the library already had a StringBuffer counterpart.",
+    "references": [
+      "https://ftp.gnu.org/gnu/gcc/gcc-4.3.0/",
+      "https://gcc.gnu.org/gcc-4.3/",
+      "https://github.com/gcc-mirror/gcc/commit/b149e89e77531944d9575190084dee9816391bc2",
+      "https://github.com/gcc-mirror/gcc/commit/f4a2a1deec8e1c2c8f9ed80d166a37341fbafd19"
+    ],
+    "license": "File headers refer to LIBGCJ_LICENSE, GPL with libgcj linking exception.",
+    "environment_evidence": "GNU libgcj C++ Native Interface using gcj runtime classes; package supports GNU/Linux and other platforms.",
+    "libraries": [
+      "libgcj",
+      "libstdc++"
+    ],
+    "os": [
+      "posix"
+    ],
+    "compiler": [
+      "gcc"
+    ]
+  },
+  {
+    "id": "ousterhout-tcl",
+    "author": "John Ousterhout",
+    "project": "Tcl 8.0p2 interpreter",
+    "lineage": "tcl",
+    "year": 1997,
+    "language": "c",
+    "domain": "scripting language runtime",
+    "url": "https://archive.debian.org/debian/dists/hamm/main/source/libs/tcl8.0_8.0p2.orig.tar.gz",
+    "sha256": "f273d09427915c91b68f8ba40509f393bd117c964160aa73d1a4bdab694b4b9e",
+    "format": "tar",
+    "files": [
+      {
+        "path": "tcl8.0/generic/tclStringObj.c",
+        "sha256": "49fc598bd6e2b86ee4eab85bbe2282e1875ca66b1b19e4803e5ff54c55592ad3",
+        "attribution": "Tcl_AppendToObj, named as a JO addition in the February 10, 1997 changes log.",
+        "include_lines": [
+          [
+            320,
+            361
+          ]
+        ]
+      },
+      {
+        "path": "tcl8.0/generic/tclIndexObj.c",
+        "sha256": "f338b754c2a15ad2a0b98751c059cab22b1402d2e206019c4b2c86668f951636",
+        "attribution": "Tcl_WrongNumArgs, explicitly credited to JO as a new function on February 10, 1997.",
+        "include_lines": [
+          [
+            265,
+            308
+          ]
+        ]
+      }
+    ],
+    "date_evidence": "Tcl README identifies patchlevel 8.0p2 and November 20, 1997 SCCS revision. changes timestamps the two new procedures to February 10, 1997; Debian hamm preserves the tarball.",
+    "attribution_evidence": "Original Tcl author John Ousterhout (JO in changes). Restrict to two newly identified procedures. Later small edits between introduction and this patchlevel cannot all be attributed. Excluded Tcl_SetObjLength because of later recorded fixes.",
+    "references": [
+      "https://archive.debian.org/debian/dists/hamm/main/source/libs/",
+      "https://web.stanford.edu/~ouster/cgi-bin/home.php"
+    ],
+    "license": "Tcl license. See distribution license.terms.",
+    "environment_evidence": "Unix source tree with autoconf GCC support. Selected routines call Tcl core APIs.",
+    "libraries": [
+      "tcl",
+      "libc"
+    ],
+    "os": [
+      "posix"
+    ],
+    "compiler": [
+      "gcc"
+    ]
+  },
+  {
+    "id": "ousterhout-ramcloud",
+    "author": "John Ousterhout",
+    "project": "RAMCloud asynchronous TCP transport",
+    "lineage": "ramcloud",
+    "year": 2010,
+    "language": "cpp",
+    "domain": "distributed storage",
+    "url": "https://raw.githubusercontent.com/PlatformLab/RAMCloud/8932a050054db17c144eef7679a3db5825010953/src/TcpTransport2.cc",
+    "sha256": "3b0a9ff2d5a59341a1fa18523620e24a05d5beb1a5587a753deed146e6b1f790",
+    "format": "plain",
+    "files": [
+      {
+        "path": "TcpTransport2.cc",
+        "sha256": "3b0a9ff2d5a59341a1fa18523620e24a05d5beb1a5587a753deed146e6b1f790",
+        "attribution": "Five new event/nonblocking receive methods. These functions are absent from the older TCP implementation. Excludes constructors, shared transport scaffolding and test machinery.",
+        "include_lines": [
+          [
+            149,
+            208
+          ],
+          [
+            222,
+            268
+          ],
+          [
+            344,
+            357
+          ],
+          [
+            403,
+            442
+          ],
+          [
+            527,
+            566
+          ]
+        ]
+      }
+    ],
+    "date_evidence": "December 5–6, 2010 project commits introduce the asynchronous transport; RAMCloud was publicly described in ACM SIGOPS OS Review in March 2010.",
+    "attribution_evidence": "John Ousterhout (ouster@cs.stanford.edu) supplied the files as part of his new transport. Compared method set to preexisting synchronous src/TcpTransport.cc, excluded preexisting function names/bodies. Event API contracts remain a confounder.",
+    "references": [
+      "https://github.com/PlatformLab/RAMCloud/commit/8932a050054db17c144eef7679a3db5825010953",
+      "https://github.com/PlatformLab/RAMCloud/commit/362bcfb5164e076ae42100b9cb05db56772639f7",
+      "https://doi.org/10.1145/1713254.1713271"
+    ],
+    "license": "ISC-style Stanford license (see source notice).",
+    "environment_evidence": "GNU/Linux GCC, POSIX sockets and libevent C++ transport integration; GNUmakefile documents build.",
+    "libraries": [
+      "libevent",
+      "libc",
+      "libstdc++"
+    ],
+    "os": [
+      "posix"
+    ],
+    "compiler": [
+      "gcc"
+    ]
+  },
+  {
+    "id": "vepstas-gnucash",
+    "author": "Linas Vepstas",
+    "project": "GnuCash ledger register date cell",
+    "lineage": "gnucash",
+    "year": 1998,
+    "language": "c",
+    "domain": "financial application",
+    "url": "https://raw.githubusercontent.com/Gnucash/gnucash/2b0e78ed57a718d49358852d1028047935353ecf/src/register/datecell.c",
+    "sha256": "0a9faab9eaffc65c9ede5bac748a1692a4dce8179308579dfa82b5ec22df7bde",
+    "format": "plain",
+    "files": [
+      {
+        "path": "datecell.c",
+        "sha256": "0a9faab9eaffc65c9ede5bac748a1692a4dce8179308579dfa82b5ec22df7bde",
+        "attribution": "Two new complete date-parsing and validation bodies. The two consecutive January 13 commits respectively introduce these implementations in the register date-cell module.",
+        "include_lines": [
+          [
+            12,
+            66
+          ],
+          [
+            75,
+            119
+          ]
+        ]
+      }
+    ],
+    "date_evidence": "January 13, 1998 public CVS/SVN history for the register design. GnuCash CHANGES records January 24 release 1.1.1 with the new modular register. Debian preserves the later project history in the 1.3.4 tarball.",
+    "attribution_evidence": "Two function-adding commits credited to Linas Vepstas explicitly describe implementing date parsing and accelerators. Later 901c8180ae adds the personal 1998 copyright. The later release also credits original developer Robin Clark. Restrict to these two new function bodies and exclude prior callbacks. Distinctive text from the additions was absent from the C files in the immediately preceding source tree.",
+    "references": [
+      "https://github.com/Gnucash/gnucash/commit/18c6477fa9c65df1bb5d948d347b0964edd70046",
+      "https://github.com/Gnucash/gnucash/commit/2b0e78ed57a718d49358852d1028047935353ecf",
+      "https://github.com/Gnucash/gnucash/commit/901c8180ae73",
+      "https://archive.debian.org/debian/dists/potato/main/source/utils/gnucash_1.3.4.orig.tar.gz"
+    ],
+    "license": "GNU GPL-2.0-or-later in the later distribution copy of datecell.c. The selected earlier single-file snapshot has no separate license header.",
+    "environment_evidence": "Modular register C code built on Unix with GCC, Motif and libc. The selected date implementation uses POSIX/C runtime and project cell types.",
+    "libraries": [
+      "motif",
+      "libc"
+    ],
+    "os": [
+      "posix"
+    ],
+    "compiler": [
+      "gcc"
+    ]
+  },
+  {
+    "id": "vepstas-opencog",
+    "author": "Linas Vepstas",
+    "project": "OpenCog NLP disambiguation graph traversal",
+    "lineage": "opencog",
+    "year": 2009,
+    "language": "cpp",
+    "domain": "knowledge representation and language processing",
+    "url": "https://codeload.github.com/opencog/opencog/tar.gz/231075ca3ce37c88a3991b720e2132098db7093e",
+    "sha256": "bacd4283f89b35f2adbf25e4d7b313b36c5e313b93038186418a928808df41e8",
+    "format": "tar",
+    "files": [
+      {
+        "path": "opencog-231075ca3ce37c88a3991b720e2132098db7093e/opencog/nlp/wsd/Sweep.cc",
+        "sha256": "e85612c781baf20c7e1e090f03aa36730d87cc9edb55905f029695f28dbf0970",
+        "attribution": "Only the completed walk and callback bodies. The three file-history revisions through this snapshot credit Vepstas. Excludes unfinished deletion code.",
+        "include_lines": [
+          [
+            44,
+            61
+          ],
+          [
+            109,
+            116
+          ]
+        ]
+      }
+    ],
+    "date_evidence": "Three November 2009 source additions and revisions in the historical repository plus individual 2009 source copyright. Project was publicly presented at AGI 2008.",
+    "attribution_evidence": "NLP sweep draft explicitly signed by Linas Vepstas. Only fully implemented methods retained. The separately examined 2008 NameIndex file follows the existing index API/implementation pattern and was excluded.",
+    "references": [
+      "https://github.com/opencog/opencog/commit/231075ca3ce37c88a3991b720e2132098db7093e",
+      "https://github.com/opencog/opencog/commit/ed2f99add6a7",
+      "https://github.com/opencog/opencog/commit/07979c9118ae",
+      "https://openalex.org/W84557034"
+    ],
+    "license": "NameIndex.cc states AGPL v3 or later; Sweep.cc carries individual copyright; see repository licensing.",
+    "environment_evidence": "CMake Linux C++ build with libstdc++, STL structures and local AtomSpace API.",
+    "libraries": [
+      "libstdc++",
+      "atomspace"
+    ],
+    "os": [
+      "posix"
+    ],
+    "compiler": [
+      "gcc"
+    ]
+  }
+]

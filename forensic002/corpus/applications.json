@@ -1,0 +1,306 @@
+[
+  {
+    "id": "apps-esr-fetchmail",
+    "author": "Eric S. Raymond",
+    "project": "fetchmail",
+    "lineage": "fetchmail",
+    "year": 1998,
+    "language": "c",
+    "domain": "email retrieval",
+    "os": [
+      "posix"
+    ],
+    "compiler": [
+      "gcc"
+    ],
+    "libraries": [
+      "libc"
+    ],
+    "url": "https://gitlab.com/fetchmail/fetchmail/-/raw/5ad40a26e24ce408c56db32b536545560a1e9e4f/conf.c",
+    "sha256": "9f12d14b136196b315174f872640349816d376ef722c26371da927cf3e6e708d",
+    "format": "plain",
+    "files": [
+      {
+        "path": "conf.c",
+        "sha256": "9f12d14b136196b315174f872640349816d376ef722c26371da927cf3e6e708d",
+        "include_lines": [
+          [
+            28,
+            113
+          ]
+        ],
+        "attribution": "Release-file git blame -w lines 28–113 reports solely Raymond commits 44cacf5 and 8397dc3 (new C implementation on 1998-05-23). The five formatting functions implement the new fetchmailconf interface. Other authors contributed to other areas of fetchmail."
+      }
+    ],
+    "date_evidence": "4.5.0 release NEWS dates its gold release and fetchmailconf 1.0 to 1998-06-16. The later Debian-preserved 5.3.3 NEWS independently carries the same release chronology.",
+    "attribution_evidence": "Release-file git blame -w lines 28–113 reports solely Raymond commits 44cacf5 and 8397dc3 (new C implementation on 1998-05-23). The five formatting functions implement the new fetchmailconf interface. Other authors contributed to other areas of fetchmail.",
+    "references": [
+      "https://gitlab.com/fetchmail/fetchmail/-/commit/44cacf5a0e6ebfed70606e12e002a4f2bce0ba9e",
+      "https://gitlab.com/fetchmail/fetchmail/-/commit/8397dc3c13adbed6de9ca6c3b6f0663f9d63ad0b",
+      "https://gitlab.com/fetchmail/fetchmail/-/blob/5ad40a26e24ce408c56db32b536545560a1e9e4f/NEWS",
+      "https://archive.debian.org/debian/pool/main/f/fetchmail/fetchmail_5.3.3.orig.tar.gz",
+      "https://www.catb.org/~esr/writings/cathedral-bazaar/cathedral-bazaar/"
+    ],
+    "license": "Distribution COPYING contains GPL v2 and the fetchmail-specific NO-VIRUS CLAUSE.",
+    "environment_evidence": "4.5.0 configure.in checks POSIX; INSTALL line 43 names GCC and Makefile.in explicitly invokes gcc. POSIX and GNU-family compiler overlap with the later game."
+  },
+  {
+    "id": "apps-esr-wesnoth",
+    "author": "Eric S. Raymond",
+    "project": "The Battle for Wesnoth",
+    "lineage": "the battle for wesnoth",
+    "year": 2007,
+    "language": "cpp",
+    "domain": "strategy game",
+    "os": [
+      "posix"
+    ],
+    "compiler": [
+      "gcc"
+    ],
+    "libraries": [
+      "SDL",
+      "C++ standard library"
+    ],
+    "url": "https://raw.githubusercontent.com/wesnoth/wesnoth/31ccad07524fa261fb565f1a84631642a921f759/src/playsingle_controller.cpp",
+    "sha256": "fd95b1b263c2271074ddc048ca9181ae8fc0eb2f8851f12e06b0b647647505ca",
+    "format": "plain",
+    "files": [
+      {
+        "path": "src/playsingle_controller.cpp",
+        "sha256": "fd95b1b263c2271074ddc048ca9181ae8fc0eb2f8851f12e06b0b647647505ca",
+        "include_lines": [
+          [
+            119,
+            133
+          ]
+        ],
+        "attribution": "Raymond introduced the entire method at lines 119–133 in one commit. The Wesnoth 1.4.4 credits separately identify him as the developer of linger mode. Only this complete method is admitted from the multi-author file."
+      }
+    ],
+    "date_evidence": "The July 31 2007 public development revision introduces single-player end-of-scenario linger. The dated 1.4 release (March 8 2008) and its archived credits corroborate the feature and developer. Measurements use the initial 2007 method.",
+    "attribution_evidence": "Raymond introduced the entire method at lines 119–133 in one commit. The Wesnoth 1.4.4 credits separately identify him as the developer of linger mode. Only this complete method is admitted from the multi-author file.",
+    "references": [
+      "https://github.com/wesnoth/wesnoth/commit/31ccad07524fa261fb565f1a84631642a921f759",
+      "https://raw.githubusercontent.com/wesnoth/wesnoth/1.4.4/data/core/about.cfg",
+      "https://www.wesnoth.org/start/1.4/",
+      "https://raw.githubusercontent.com/wesnoth/wesnoth/75dbd607882a41432e7beaf994c256fea88237eb/configure.ac"
+    ],
+    "license": "File header GPL v2 or later.",
+    "environment_evidence": "Project configure.ac checks the GNU C++ toolchain and SDL, and 1.4 release notes identify GNU/Linux support. The method uses class scope, C++ references and typed exceptions."
+  },
+  {
+    "id": "apps-kohler-gifsicle",
+    "author": "Eddie Kohler",
+    "project": "Gifdiff (Gifsicle 1.19)",
+    "lineage": "gifsicle",
+    "year": 2000,
+    "language": "c",
+    "domain": "image comparison",
+    "os": [
+      "posix"
+    ],
+    "compiler": [
+      "gcc"
+    ],
+    "libraries": [
+      "libc",
+      "Gifsicle GIF library"
+    ],
+    "url": "https://codeload.github.com/kohler/gifsicle/tar.gz/fed9bf6ef4914876620a6574b0afc3d01939d8a9",
+    "sha256": "2248557c25444f941518b7f6475193ffb4d5f28395b8b9713a9f85a0d1ead696",
+    "format": "tar",
+    "files": [
+      {
+        "path": "gifsicle-fed9bf6ef4914876620a6574b0afc3d01939d8a9/src/gifdiff.c",
+        "sha256": "76650de2ae0e1667d435a4f6f82d5e8fbc2b2f7a14c2cdc8a1ce91f2b2671df9",
+        "include_lines": [
+          [
+            44,
+            280
+          ]
+        ],
+        "attribution": "The file byline names Kohler. All changes to this file through v1.19 name him. Retain comparison logic and helpers, omitting CLI scaffolding, external GIF decoding implementation and other package programs."
+      }
+    ],
+    "date_evidence": "Release NEWS dates version 1.19 to 2000-04-25; the LCDF public release history gives the same date. Changes to this implementation date to 1998–2000 in the tagged history.",
+    "attribution_evidence": "src/gifdiff.c carries an Eddie Kohler byline. The Harvard faculty page links his Gifsicle work. The changelog identifies independently reported bugs and the program supports concrete comparison operations.",
+    "environment_evidence": "Gifsicle 1.19 README line 59 explicitly names GCC as an ANSI C compiler. Its configure.in builds the independent gifdiff executable on Unix and its project documentation lists Linux.",
+    "license": "Selected file header specifies GPL v2 or later. Other package members have different notices.",
+    "references": [
+      "https://www.lcdf.org/gifsicle/changes.html",
+      "https://www.read.seas.harvard.edu/~kohler/",
+      "https://github.com/kohler/gifsicle/commits/v1.19/src/gifdiff.c",
+      "https://www.lcdf.org/gifsicle/"
+    ]
+  },
+  {
+    "id": "apps-kohler-click",
+    "author": "Eddie Kohler",
+    "project": "Click modular router 1.8.0",
+    "lineage": "click modular router",
+    "year": 2010,
+    "language": "cpp",
+    "domain": "network packet routing",
+    "os": [
+      "posix"
+    ],
+    "compiler": [
+      "gcc"
+    ],
+    "libraries": [
+      "Click runtime",
+      "C++ standard library"
+    ],
+    "url": "https://codeload.github.com/kohler/click/tar.gz/3e2cf2e354e8f712b20c1a2e2c40ab04f564ac1e",
+    "sha256": "8b8e2d6bd55590b5bbada98107beb0e63a3177ae84032ebffd495ebf47b06053",
+    "format": "tar",
+    "files": [
+      {
+        "path": "click-3e2cf2e354e8f712b20c1a2e2c40ab04f564ac1e/elements/standard/annotationinfo.cc",
+        "sha256": "31a2f32c66374244879651d3b0b76e8bdb5c3c540820d16252a14619f4ec1acb",
+        "include_lines": [
+          [
+            35,
+            109
+          ]
+        ],
+        "attribution": "Complete non-boilerplate configuration/initialization methods. File byline and all file commits through the release name Kohler. Newly implemented in e154e7aa in 2008."
+      },
+      {
+        "path": "click-3e2cf2e354e8f712b20c1a2e2c40ab04f564ac1e/elements/standard/flowinfo.cc",
+        "sha256": "869e00860fb97bc577fa8c468c6db4e7bb6c368ede70a204950d281f4abbc496",
+        "include_lines": [
+          [
+            34,
+            47
+          ]
+        ],
+        "attribution": "The release file names Kohler and all modifications since his 2008 introduction 6a42af69 are his. Retain the substantive flow-code override method."
+      }
+    ],
+    "date_evidence": "Release NEWS dates 1.8.0 to 2010-02-28. Source records establish addition of the selected C++ methods in 2008 and modifications in 2008–09.",
+    "attribution_evidence": "Both selected elements carry personal file-level bylines in addition to Meraki notices. Historical creation commits and subsequent file histories identify Eddie Kohler. The Click paper and Harvard faculty record corroborate his connection with this independently distributed program.",
+    "environment_evidence": "Release README documents Unix user-level/Linux execution and configure lines 4795 and 4839 probe g++. Implementation uses templates, class methods and references.",
+    "license": "Click LICENSE applies. Individual file notices require notice preservation and restrict advertising references.",
+    "references": [
+      "https://github.com/kohler/click/commit/e154e7aa08763fc4173db441a4ff188e7efa9b46",
+      "https://github.com/kohler/click/commit/6a42af697ca673b960b351063d1c3b6d3718d152",
+      "https://doi.org/10.1145/354871.354874",
+      "https://www.read.seas.harvard.edu/~kohler/"
+    ]
+  },
+  {
+    "id": "apps-mcgrath-make",
+    "author": "Roland McGrath",
+    "project": "GNU Make 3.75",
+    "lineage": "GNU Make",
+    "year": 1996,
+    "language": "c",
+    "domain": "build automation",
+    "os": [
+      "posix"
+    ],
+    "compiler": [
+      "gcc"
+    ],
+    "libraries": [
+      "libc",
+      "GNU glob"
+    ],
+    "url": "https://ftp.gnu.org/gnu/make/make-3.75.tar.gz",
+    "sha256": "2bc876304905aee78abf0f7163ba55a2efcec803034f75c75d1b94650c36aba7",
+    "format": "tar",
+    "files": [
+      {
+        "path": "make-3.75/dir.c",
+        "sha256": "ad62d81cfed82d9aa90d7e1173eef1f35cc801878ff4c24c8842018b12d0cfa0",
+        "include_lines": [
+          [
+            955,
+            968
+          ]
+        ],
+        "attribution": "December 1995 source and ChangeLog trace conversion to dir_setup_glob and all substantive assignments to McGrath (caa2fe5 and b8db661). Its declaration and brace lines reuse his 1992 implementation."
+      },
+      {
+        "path": "make-3.75/main.c",
+        "sha256": "178e4accb7bb4e3d67f261925b3961c4b37de0d0ad1b2dae29d8fa01a3ca7c6e",
+        "include_lines": [
+          [
+            446,
+            451
+          ]
+        ],
+        "attribution": "The complete debug_signal_handler function was added by McGrath in January 1995, 3fb9ebf. No third-party port code included."
+      }
+    ],
+    "date_evidence": "The GNU archive index records 1996-08-28. McGrath records the 3.75 release in ChangeLog on 1996-08-27. The selected logic originated in January and December 1995.",
+    "attribution_evidence": "Per-function ChangeLog entries and release-line blame identify Roland McGrath. The two methods cover debug control and build-directory scanning. Incoming ports and GLibC copies in adjacent commits were excluded.",
+    "references": [
+      "https://ftp.gnu.org/gnu/make/",
+      "https://github.com/mirror/make/commit/3fb9ebf83fab981420d24865a4076496c2e20d7d",
+      "https://github.com/mirror/make/commit/caa2fe5d39b5e598a5504fd6c1b88171f3eda94b",
+      "https://www.gnu.org/software/make/manual/make.html"
+    ],
+    "license": "GNU GPL v2 or later, see source headers and distribution COPYING.",
+    "environment_evidence": "GNU Make README and configure document Unix and GCC builds, including direct GCC detection in configure."
+  },
+  {
+    "id": "apps-mcgrath-stap",
+    "author": "Roland McGrath",
+    "project": "SystemTap",
+    "lineage": "SystemTap",
+    "year": 2006,
+    "language": "cpp",
+    "domain": "dynamic system instrumentation",
+    "os": [
+      "posix"
+    ],
+    "compiler": [
+      "gcc"
+    ],
+    "libraries": [
+      "elfutils/libdwfl",
+      "C++ standard library"
+    ],
+    "url": "https://sourceware.org/git/?p=systemtap.git;a=blob_plain;f=tapsets.cxx;hb=e38d6504b909da172c5c4a5f8730bcee4bf62389",
+    "sha256": "fe8bce5354e982067f5086bc02c72c454ce47927a9c972b17e38e7b56182ceff",
+    "format": "plain",
+    "files": [
+      {
+        "path": "tapsets.cxx",
+        "sha256": "fe8bce5354e982067f5086bc02c72c454ce47927a9c972b17e38e7b56182ceff",
+        "include_lines": [
+          [
+            1161,
+            1169
+          ],
+          [
+            1171,
+            1202
+          ],
+          [
+            1204,
+            1209
+          ],
+          [
+            1266,
+            1295
+          ]
+        ],
+        "attribution": "Four complete dwflpp methods. Release-line blame only names roland and changes introducing them name Roland McGrath in ChangeLog. Every selected span byte-matches the October 2006 archived release."
+      }
+    ],
+    "date_evidence": "June 27 2006 repository revision. All four method bodies also match the October 28 2006 source tarball preserved by Debian, including whitespace. Individual authored introductions are dated 2005–06.",
+    "attribution_evidence": "McGrath’s named ChangeLog entries identify the new methods at e36387d7, 4b1ad75e, d1531387 and e38d6504. Historical project .mailmap maps roland to Roland McGrath, also included in AUTHORS. All retained source lines blame to these contributions. Neighboring contributors’ methods omitted.",
+    "references": [
+      "https://sourceware.org/git/?p=systemtap.git;a=commit;h=e38d6504b909da172c5c4a5f8730bcee4bf62389",
+      "https://sourceware.org/git/?p=systemtap.git;a=history;f=tapsets.cxx;hb=e38d6504b909da172c5c4a5f8730bcee4bf62389",
+      "https://archive.debian.org/debian/pool/main/s/systemtap/systemtap_0.0.20061028.orig.tar.gz",
+      "https://sourceware.org/systemtap/"
+    ],
+    "license": "GPL v2 or later, as stated by tapsets.cxx.",
+    "environment_evidence": "SystemTap Linux tracing translator uses GNU toolchain and elfutils. October distribution configure has C++ compiler checks including g++; implementations include C++ member methods and exception expressions."
+  }
+]

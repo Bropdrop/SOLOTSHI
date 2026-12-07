@@ -1,0 +1,93 @@
+{
+  "byte_identical_tc_to_e4m202": {
+    "Crypto/BF_ECB.C": [
+      "E4m202/CRYPTO/BF_ECB.C"
+    ],
+    "Crypto/BF_ENC.C": [
+      "E4m202/CRYPTO/BF_ENC.C"
+    ],
+    "Crypto/BF_LOCL.H": [
+      "E4m202/CRYPTO/BF_LOCL.H"
+    ],
+    "Crypto/BF_PI.H": [
+      "E4m202/CRYPTO/BF_PI.H"
+    ],
+    "Crypto/CAST_S.H": [
+      "E4m202/CRYPTO/CAST_S.H"
+    ],
+    "Crypto/C_ENC.C": [
+      "E4m202/CRYPTO/C_ENC.C"
+    ],
+    "Crypto/DES.C": [
+      "E4m202/CRYPTO/DES.C"
+    ],
+    "Crypto/DES_ENC.C": [
+      "E4m202/CRYPTO/DES_ENC.C"
+    ],
+    "Crypto/PODD.H": [
+      "E4m202/CRYPTO/PODD.H"
+    ],
+    "Crypto/SK.H": [
+      "E4m202/CRYPTO/SK.H"
+    ],
+    "Crypto/SPR.H": [
+      "E4m202/CRYPTO/SPR.H"
+    ],
+    "Setup/DIR.H": [
+      "E4m202/SETUP/DIR.H"
+    ]
+  },
+  "coff_seconds_after_announcement": 186500,
+  "drive40_zip_members": {
+    "DC_40_stand_eng.exe": {
+      "sha256": "8d5fe9e3cce25c9556b50af8892b2fc2861e2e20c5a7d8d3db114b83801c6840",
+      "size": 2973696
+    },
+    "DC_manual_eng.pdf": {
+      "sha256": "b9fac3f9bf89c9feb5e5ab6321701b92fb527b8a93fefd8f4073d59c52116157",
+      "size": 4405712
+    },
+    "readme.txt": {
+      "sha256": "0de3909ee381da00e94b52e1682f000367a750ef0c658bc47aac071f1f59ef32",
+      "size": 1416
+    }
+  },
+  "e4m202_c_family_files": 101,
+  "le_roux_2003_2009_verified_new_individual_source_files": 0,
+  "nominal_010_equal_later_witnesses": [
+    "zorinaq-2013",
+    "ia-btc"
+  ],
+  "nominal_010_rar_bytes": 2132686,
+  "pe": {
+    "btc010-rar": {
+      "coff_timestamp_offset": 136,
+      "sha256": "fbcac071d92e26d82ec917214e334bd43850c0691f113bab1d4741c9bdd30d2d",
+      "size": 6440960,
+      "timestamp_integer": 1231629360,
+      "timestamp_utc": "2009-01-10T23:16:00+00:00"
+    },
+    "btc013": {
+      "coff_timestamp_offset": 136,
+      "sha256": "72906601a2ca1de16b3b1cf2760f37969397781f6d46e3b767832d27470040ee",
+      "size": 6438912,
+      "timestamp_integer": 1231737624,
+      "timestamp_utc": "2009-01-12T05:20:24+00:00"
+    }
+  },
+  "reported_011_rar_bytes": 2132686,
+  "signed_e4m_utc": {
+    "e4m202": "2000-10-05T04:16:17+00:00",
+    "e4m202a": "2000-11-18T05:20:32+00:00"
+  },
+  "signed_patch_members": {
+    "e4mdefs.h.patch": "01b4f5946d04ba8127d9cd6829a1f9df8ffd883b4c6cff320e063f8eab1b8ba9",
+    "volmount.c.patch": "25fe532eba6afbb8e7255aa3c8bcc1e614e03a2dece612b2423c0bd27ccb0bc4"
+  },
+  "tc100_c_family_files": 101,
+  "tc_signature": {
+    "fingerprint": "4D1A772151CA6FD696F4DA3987ACBC9E55266F63",
+    "signed_date": "2004-02-02"
+  },
+  "training_admissions": []
+}

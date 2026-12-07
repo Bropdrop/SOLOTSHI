@@ -1,0 +1,746 @@
+[
+  {
+    "id": "taylor-uucp",
+    "author": "Ian Lance Taylor",
+    "project": "Taylor UUCP 1.06.1",
+    "lineage": "taylor-uucp",
+    "year": 1995,
+    "language": "c",
+    "domain": "store-and-forward networking",
+    "os": [
+      "posix"
+    ],
+    "compiler": [
+      "gcc"
+    ],
+    "libraries": [
+      "libc"
+    ],
+    "url": "https://ftp.gnu.org/gnu/uucp/uucp-1.06.2.tar.gz",
+    "sha256": "f2c36d1a61853c61bf91f7a9b5e0e66a1798a47a413359fcea63dcc8f9ba234e",
+    "format": "tar",
+    "files": [
+      {
+        "path": "uucp-1.06.1/unix/sync.c",
+        "sha256": "02aac9afe48f9aaf57e81fad9c4550abb48e9860b4ba000cddb08dce9a01b31a",
+        "attribution": "Release ChangeLog line 58 credits Taylor for this file."
+      },
+      {
+        "path": "uucp-1.06.1/unix/uid.c",
+        "sha256": "4c678d3c0cb76670abf00fac3936998035a107aa9571f6d97a967ad10c96d602",
+        "attribution": "ChangeLog line 577 credits Taylor with the 1995 introduction of this module; the header also names him."
+      },
+      {
+        "path": "uucp-1.06.1/uuconf/strip.c",
+        "sha256": "f119d3d5ea7e5172ecdecab77471dcb91b76df29e3f9782db00476b07ba1ecd4",
+        "attribution": "1995 file-specific Taylor copyright; manual uuconf option handling."
+      }
+    ],
+    "date_evidence": "GNU distributes a file labeled 1.06.2 containing the uucp-1.06.1 tree. ChangeLog explicitly records the 1.06.1 release by Taylor on 20 Aug 1995. Use the documented release year of its members.",
+    "attribution_evidence": "1995 ChangeLog records the new sync module (Aug 1), user-permission module (May 25) and uuconf stripping code. Selected source includes Taylor’s notices.",
+    "references": [
+      "https://ftp.gnu.org/gnu/uucp/",
+      "https://www.airs.com/ian/uucp.html"
+    ],
+    "license": "GPL-2.0-or-later",
+    "environment_evidence": "The distribution targets Unix; configure and README document GNU C support. The selected Unix sources call system I/O and credential APIs."
+  },
+  {
+    "id": "taylor-gold",
+    "author": "Ian Lance Taylor",
+    "project": "gold, binutils 2.19",
+    "lineage": "gnu-gold",
+    "year": 2008,
+    "language": "cpp",
+    "domain": "linker",
+    "os": [
+      "posix"
+    ],
+    "compiler": [
+      "gcc"
+    ],
+    "libraries": [
+      "libstdc++",
+      "libc"
+    ],
+    "url": "https://sourceware.org/pub/binutils/releases/binutils-2.19.tar.bz2",
+    "sha256": "bd2ea10ffc2bf62a917b05f4fbe3d02212589c2bc177fa0c51a9c874d3da528a",
+    "format": "tar",
+    "files": [
+      {
+        "path": "binutils-2.19/gold/binary.cc",
+        "sha256": "86f6f17ef38b52a1acd7a200ce5204a603e390c45cb1aa23e8db94308c7c9bd1",
+        "attribution": "Explicit Written by Ian Lance Taylor byline."
+      },
+      {
+        "path": "binutils-2.19/gold/errors.cc",
+        "sha256": "e624342281a5497ccd98c1d0c8503286ae636400461ddb43487601950265249c",
+        "attribution": "Explicit Written by Ian Lance Taylor byline."
+      },
+      {
+        "path": "binutils-2.19/gold/stringpool.cc",
+        "sha256": "dfe650f2ce9d2869d8395bdc41511dcc711214689a494f4cdb42f4de9cd3acbd",
+        "attribution": "Explicit Written by Ian Lance Taylor byline."
+      }
+    ],
+    "date_evidence": "Sourceware binutils 2.19 release, October 2008; Ian Taylor announced gold publicly in March 2008. Selected headers date implementation to 2006–08.",
+    "attribution_evidence": "Each selected .cc file explicitly names Ian Lance Taylor as writer. Both endpoints use independently documented Ian identities; gold source belongs to a different program and organization.",
+    "references": [
+      "https://sourceware.org/pub/binutils/releases/",
+      "https://sourceware.org/pipermail/binutils/2008-March/subject.html"
+    ],
+    "license": "GPL-3.0-or-later",
+    "environment_evidence": "gold/Makefile.am and configure.ac implement the Unix C++ toolchain build. The selected code implements ELF symbol handling, binary inputs and diagnostics."
+  },
+  {
+    "id": "blandy-guile",
+    "author": "Jim Blandy",
+    "project": "GNU Guile 1.3.4",
+    "lineage": "gnu-guile",
+    "year": 1999,
+    "language": "c",
+    "domain": "scheme interpreter",
+    "os": [
+      "posix"
+    ],
+    "compiler": [
+      "gcc"
+    ],
+    "libraries": [
+      "libc"
+    ],
+    "url": "https://ftp.gnu.org/gnu/guile/guile-1.3.4.tar.gz",
+    "sha256": "b3986f283070765f4e87ff7bdd5c77f2d18ed1b13a1415a77c22a21f77a9ddda",
+    "format": "tar",
+    "files": [
+      {
+        "path": "guile-1.3.4/libguile/strings.c",
+        "sha256": "f767af4d1dc319866d97ecc5c8fa7bca26a6116a8fc01425b0899c530a7c0608",
+        "attribution": "scm_take_str; ChangeLog June 9 1999, line 1289.",
+        "include_lines": [
+          [
+            184,
+            195
+          ]
+        ]
+      },
+      {
+        "path": "guile-1.3.4/libguile/strop.c",
+        "sha256": "a665844dfc34093835f359c6522755af93b1074cb1341636a5a3de1a45b5ec5c",
+        "attribution": "scm_substring_move_x; ChangeLog May 9 1999, line 1687.",
+        "include_lines": [
+          [
+            124,
+            156
+          ]
+        ]
+      },
+      {
+        "path": "guile-1.3.4/libguile/smob.c",
+        "sha256": "a372a3d37824144ed063ce6bbaa6ca4e3bde08425830996e9e1267507b5f5a02",
+        "attribution": "freeprint; ChangeLog Dec 5 1998, line 2277.",
+        "include_lines": [
+          [
+            243,
+            254
+          ]
+        ]
+      }
+    ],
+    "date_evidence": "GNU lists 1.3.4 on Oct 2 1999; the individual new-function records are dated 1998–99.",
+    "attribution_evidence": "libguile/ChangeLog explicitly credits Jim Blandy with named new functions. Restrict multi-author files to those definitions.",
+    "references": [
+      "https://ftp.gnu.org/gnu/guile/"
+    ],
+    "license": "GPL-2.0-or-later with Guile linking exception, see selected file headers.",
+    "environment_evidence": "Guile configure probes GCC and standard Unix libraries. These are manually written Scheme runtime functions."
+  },
+  {
+    "id": "blandy-breakpad",
+    "author": "Jim Blandy",
+    "project": "Google Breakpad in Firefox 3.6.12",
+    "lineage": "google-breakpad",
+    "year": 2010,
+    "language": "cpp",
+    "domain": "crash diagnostics",
+    "os": [
+      "posix"
+    ],
+    "compiler": [
+      "gcc"
+    ],
+    "libraries": [
+      "libstdc++"
+    ],
+    "url": "https://archive.mozilla.org/pub/firefox/releases/3.6.12/source/firefox-3.6.12.source.tar.bz2",
+    "sha256": "dd478c653070f451b76befc798cfa1d6b61745d8badf831a3bae453c32e68c2d",
+    "format": "tar",
+    "files": [
+      {
+        "path": "mozilla-1.9.2/toolkit/crashreporter/google-breakpad/src/processor/cfi_frame_info.cc",
+        "sha256": "7c2d68ac6c0f604642cadb77f2f11d12b9b527d2ce2fc2c3165a5640ff5beb4f",
+        "attribution": "2010 Google header with Author: Jim Blandy; original call-frame evaluation."
+      }
+    ],
+    "date_evidence": "Archived Firefox 3.6.12 source release (Oct 2010) vendors the Google Breakpad project. The selected modules carry 2010 dates and a personal author byline; this is separate from Mozilla browser/rendering code.",
+    "attribution_evidence": "The selected processor modules identify Jim Blandy (Mozilla) by name and email. Restrict to Breakpad source; omit generated parser, sample and test suites.",
+    "references": [
+      "https://archive.mozilla.org/pub/firefox/releases/3.6.12/source/",
+      "https://github.com/google/breakpad"
+    ],
+    "license": "BSD-3-Clause (Google Breakpad).",
+    "environment_evidence": "Breakpad Makefile.am and Mozilla build files support POSIX C++/GNU toolchains. The processors use standard containers and stack-machine expressions."
+  },
+  {
+    "id": "davis-alsa",
+    "author": "Paul Davis",
+    "project": "ALSA WaveFront driver 0.5.9d",
+    "lineage": "alsa-wavefront",
+    "year": 2000,
+    "language": "c",
+    "domain": "kernel hardware driver",
+    "os": [
+      "posix"
+    ],
+    "compiler": [
+      "gcc"
+    ],
+    "libraries": [
+      "linux-kernel",
+      "ALSA"
+    ],
+    "url": "https://www.alsa-project.org/files/pub/driver/alsa-driver-0.5.9d.tar.bz2",
+    "sha256": "d41e073a149975dc0703ade55ece07c482b643b68c27d946aa35b15762d4cb9e",
+    "format": "tar",
+    "files": [
+      {
+        "path": "alsa-driver-0.5.9d/cards/card-wavefront.c",
+        "sha256": "15b80e7c33516eb148b9657da59abd1ebf0c3d82e625860f85b868dd2e1a7e6c",
+        "attribution": "1997–99 Paul Barton-Davis file-specific credit."
+      },
+      {
+        "path": "alsa-driver-0.5.9d/lowlevel/isa/wavefront_fx.c",
+        "sha256": "705f8a93185502cd9aa1580b772d8a82c88f1b3faf7f80f28a5f5db3076b67aa",
+        "attribution": "1998–99 Paul Barton-Davis file-specific credit; omit the other low-level module which credits Savolainen."
+      }
+    ],
+    "date_evidence": "ALSA publisher lists 0.5.9d on Oct 10 2000. File-specific notices place the code in 1997–99.",
+    "attribution_evidence": "Paul Barton-Davis signed both hardware driver files. Ardour gtk2_ardour/canvas-simplerect.h line 3 identifies Paul Davis with the same pbd@op.net address as the Paul Barton-Davis WaveFront source. Exclude shared-credit Digi9652 and borrowed wavefront.c low-level module.",
+    "references": [
+      "https://www.alsa-project.org/files/pub/driver/",
+      "https://ardour.org/",
+      "https://archive.debian.org/debian/pool/main/a/ardour/"
+    ],
+    "license": "GPL-2.0-or-later.",
+    "environment_evidence": "ALSA archive Makefiles target Linux/Kbuild and GCC; the selected files use ISA/card services in kernel context."
+  },
+  {
+    "id": "davis-ardour",
+    "author": "Paul Davis",
+    "project": "Ardour 2.8.11",
+    "lineage": "ardour",
+    "year": 2010,
+    "language": "cpp",
+    "domain": "digital audio workstation GUI",
+    "os": [
+      "posix"
+    ],
+    "compiler": [
+      "gcc"
+    ],
+    "libraries": [
+      "gtkmm",
+      "libstdc++"
+    ],
+    "url": "https://archive.debian.org/debian/pool/main/a/ardour/ardour_2.8.11.orig.tar.bz2",
+    "sha256": "6a743f42b795bb66179dd467c9b8e417e99d38fa915159155dd582709b563b73",
+    "format": "tar",
+    "files": [
+      {
+        "path": "ardour-2.8.11/gtk2_ardour/region_selection.cc",
+        "sha256": "a729d777bdf243a44517bd07b4b639da0a7901daffa77fb90af79d6a72aed13f",
+        "attribution": "2006 Paul Davis byline."
+      },
+      {
+        "path": "ardour-2.8.11/gtk2_ardour/boolean_automation_line.cc",
+        "sha256": "91be44c4a282d2f0998e72578f4df417fbcfdc296f3182c9f48078c1a40fa0d1",
+        "attribution": "2007 Paul Davis byline."
+      },
+      {
+        "path": "ardour-2.8.11/gtk2_ardour/export_range_markers_dialog.cc",
+        "sha256": "6684e4905b590b4e6ab8366dc4dde00ffbb395e77d08b15e6c5ce04cd77414e1",
+        "attribution": "2006 Paul Davis byline."
+      }
+    ],
+    "date_evidence": "Debian’s 2.8.11 original distribution was published July 2010. The three selected GUI files carry Paul Davis creation-era 2006–07 notices.",
+    "attribution_evidence": "Individual implementation notices name Paul Davis. These files implement user-interface selection, export and automation. The two projects share the audio ecosystem; their application and kernel code have different purposes.",
+    "references": [
+      "https://archive.debian.org/debian/pool/main/a/ardour/",
+      "https://ardour.org/"
+    ],
+    "license": "GPL-2.0-or-later.",
+    "environment_evidence": "SConstruct and gtk2_ardour build a GNU C++ GTKmm workstation on Unix. Exclude bundled audio libraries and driver glue."
+  },
+  {
+    "id": "miller-aegis",
+    "author": "Peter Miller",
+    "project": "Aegis 3.20",
+    "lineage": "aegis-scm",
+    "year": 1999,
+    "language": "c",
+    "domain": "software configuration management",
+    "os": [
+      "posix"
+    ],
+    "compiler": [
+      "gcc"
+    ],
+    "libraries": [
+      "libc"
+    ],
+    "url": "https://archive.debian.org/debian/dists/potato/main/source/devel/aegis_3.20.orig.tar.gz",
+    "sha256": "2825559f9eee5d811c6e3c5d169e2a5107627d917b91bc7f332a87a61ef715f0",
+    "format": "tar",
+    "files": [
+      {
+        "path": "aegis-3.20/aedist/open.c",
+        "sha256": "b08705279fb593b7137aee1b4b7acd790dbe62d0f4a0599599f8971c46907219",
+        "attribution": "1999 personal byline."
+      },
+      {
+        "path": "aegis-3.20/aedist/list.c",
+        "sha256": "4cf1aa9061636647ef8041ac33726cafaee644e0f618c7136be3d96c615e85fb",
+        "attribution": "1999 personal byline."
+      },
+      {
+        "path": "aegis-3.20/aedist/header.c",
+        "sha256": "28c7c305cc5409966c34af39a8bc99918aeb2dfaa9b18c8e889a1a638347f7b7",
+        "attribution": "1999 personal byline."
+      }
+    ],
+    "date_evidence": "Aegis 3.20 source archive in Debian potato, Nov 1999. The three release members carry 1999 authorship notices.",
+    "attribution_evidence": "All three non-generated aedist implementation files name Peter Miller. This is the change-set distribution subsystem.",
+    "references": [
+      "https://archive.debian.org/debian/dists/potato/main/source/devel/",
+      "https://sourceforge.net/projects/aegis/"
+    ],
+    "license": "GPL-2.0-or-later.",
+    "environment_evidence": "The archive configures for Unix C; Makefile/configure support cc/GCC. Code uses POSIX paths and libc."
+  },
+  {
+    "id": "miller-srecord",
+    "author": "Peter Miller",
+    "project": "SRecord 1.39",
+    "lineage": "srecord",
+    "year": 2008,
+    "language": "cpp",
+    "domain": "firmware image processing",
+    "os": [
+      "posix"
+    ],
+    "compiler": [
+      "gcc"
+    ],
+    "libraries": [
+      "libstdc++",
+      "libc"
+    ],
+    "url": "https://archive.debian.org/debian/pool/main/s/srecord/srecord_1.39.orig.tar.gz",
+    "sha256": "42f9e880fa7b7c935bd6c0eb7a1ceacbed6f95e6b85db361c6b036586c248ada",
+    "format": "tar",
+    "files": [
+      {
+        "path": "srecord-1.39/lib/srec/input/filter/sequence.cc",
+        "sha256": "f082ac9f5b3a18ce6a76c599cd5f85f86a186790aedaf7b4c533ad874d5189f2",
+        "attribution": "2006–07 Peter Miller byline."
+      },
+      {
+        "path": "srecord-1.39/lib/srec/input/generator/repeat.cc",
+        "sha256": "919b53f996cda84148ed59e4d19a0c95b36051f15262098a5f75432c68725397",
+        "attribution": "2007 Peter Miller byline."
+      },
+      {
+        "path": "srecord-1.39/lib/srec/input/generator/constant.cc",
+        "sha256": "fb2f6b1fbe98cd409c4e33e6c6746ca057d753f46d3467ccf7182c9ece3e3e6e",
+        "attribution": "Peter Miller file-specific credit; original generator code."
+      }
+    ],
+    "date_evidence": "The 1.39 source is archived by Debian in February 2008. The specific filter and generator files are individually dated 2006–07.",
+    "attribution_evidence": "These implementations have Peter Miller’s individual copyright, with no recognized outside byline. Exclude CRC routines, third-party file formats credited to others, and shared arglex support used elsewhere in his tools.",
+    "references": [
+      "https://archive.debian.org/debian/pool/main/s/srecord/",
+      "https://srecord.sourceforge.net/"
+    ],
+    "license": "GPL-3.0-or-later; see individual file notices.",
+    "environment_evidence": "SRecord configures with a C++ compiler. The selected filter and binary data generator classes use the project API and standard C++ library."
+  },
+  {
+    "id": "cagney-psim",
+    "author": "Andrew Cagney",
+    "project": "PSIM in GNU GDB 5.0",
+    "lineage": "psim",
+    "year": 2000,
+    "language": "c",
+    "domain": "hardware emulation",
+    "os": [
+      "posix"
+    ],
+    "compiler": [
+      "gcc"
+    ],
+    "libraries": [
+      "libc"
+    ],
+    "url": "https://sourceware.org/pub/gdb/old-releases/gdb-5.0.tar.gz",
+    "sha256": "a38c8e3f2b565ebb14a7f2d7a05234df7be690e628bb24a7831f140818a2fec0",
+    "format": "tar",
+    "files": [
+      {
+        "path": "gdb-5.0/sim/ppc/hw_ide.c",
+        "sha256": "3fbe462591c44ef1771c4ebc0a16c4a4b54319a6a064a84c63125226013b68c8",
+        "attribution": "Copyright (C) 1996, Andrew Cagney."
+      }
+    ],
+    "date_evidence": "GNU GDB 5.0 released May 2000. Its bundled PSIM emulated IDE device credits Cagney and is dated 1996.",
+    "attribution_evidence": "Explicit personal byline in the IDE simulation module. PSIM was a standalone PowerPC simulation project maintained by Cagney and distributed with GDB.",
+    "references": [
+      "https://sourceware.org/gdb/news/",
+      "https://sourceware.org/pub/gdb/old-releases/"
+    ],
+    "license": "GPL-2.0-or-later.",
+    "environment_evidence": "sim/ppc build files configure for a Unix GNU toolchain. Selected file models an IDE device; it is independent from Frysk’s Java-native procfs services."
+  },
+  {
+    "id": "cagney-frysk",
+    "author": "Andrew Cagney",
+    "project": "Frysk 0.4",
+    "lineage": "frysk",
+    "year": 2008,
+    "language": "cpp",
+    "domain": "process inspection",
+    "os": [
+      "posix"
+    ],
+    "compiler": [
+      "gcc"
+    ],
+    "libraries": [
+      "libgcj",
+      "libc"
+    ],
+    "url": "https://sourceware.org/pub/frysk/frysk-0.4.tar.bz2",
+    "sha256": "d85d419b2346c2b9011499052a893d814d6ef042a92d1b69cfb38ccd72d616b2",
+    "format": "tar",
+    "files": [
+      {
+        "path": "frysk-0.4/frysk-sys/frysk/sys/proc/cni/CmdLineBuilder.cxx",
+        "sha256": "cf387ce1157dc970d6a6036366ca218a30590973c2270ac10c19f1592bf0485b",
+        "attribution": "frysk/sys/proc/ChangeLog line 309 names Andrew Cagney and this new file."
+      },
+      {
+        "path": "frysk-0.4/frysk-sys/frysk/sys/proc/cni/Exe.cxx",
+        "sha256": "0422691dcadd1a530f8c7b6b36948dfbe8e9457d9a41a32729cf34646061e857",
+        "attribution": "frysk/sys/proc/ChangeLog line 303 names Andrew Cagney and this new file."
+      },
+      {
+        "path": "frysk-0.4/frysk-sys/frysk/sys/cni/PipePair.cxx",
+        "sha256": "9d659a99d982cc665f13440bf88c5a890145de37305cc74a3fe0fe5ec90c741b",
+        "attribution": "frysk/sys/ChangeLog line 53 names Andrew Cagney and the new file."
+      }
+    ],
+    "date_evidence": "Sourceware 0.4 release dated June 9 2008. Frysk’s dated subsystem ChangeLogs name Cagney and the new CNI files in January 2006 and May 2008.",
+    "attribution_evidence": "Use manually written CNI procfs and pipe helpers created in named ChangeLog entries. Exclude automatically generated Java declarations, generated JNI adapters and imported libraries.",
+    "references": [
+      "https://sourceware.org/pub/frysk/",
+      "https://sourceware.org/frysk/"
+    ],
+    "license": "GPL-2.0-or-later with Red Hat special linking exception as stated in source.",
+    "environment_evidence": "Native C++ CNI implementation runs under Linux/libgcj with GNU C++; reads procfs and creates file descriptors."
+  },
+  {
+    "id": "weinberg-gcc",
+    "author": "Zack Weinberg",
+    "project": "GNU CPP in GCC 2.95.2",
+    "lineage": "gcc-cpp",
+    "year": 1999,
+    "language": "c",
+    "domain": "compiler preprocessing",
+    "os": [
+      "posix"
+    ],
+    "compiler": [
+      "gcc"
+    ],
+    "libraries": [
+      "libc"
+    ],
+    "url": "https://ftp.gnu.org/gnu/gcc/gcc-2.95.2/gcc-core-2.95.2.tar.gz",
+    "sha256": "65e68d39ba3f2a6b23431ee361b62fe0103b35c3ccaa818d174ace80dfc587b1",
+    "format": "tar",
+    "files": [
+      {
+        "path": "gcc-2.95.2/gcc/cppfiles.c",
+        "sha256": "0c923a70b614fb9342293b5d06d28527cbd4127e919043f48f2b4a5d2e354025",
+        "attribution": "find_position (Mar 16) and initialize_input_buffer (May 10) individually credited as new.",
+        "include_lines": [
+          [
+            770,
+            787
+          ],
+          [
+            1090,
+            1144
+          ]
+        ]
+      },
+      {
+        "path": "gcc-2.95.2/gcc/cpphash.c",
+        "sha256": "ac18d9ce3d13b4d5236be30669eb8330a9d9faada299aa57b318e1a996600c99",
+        "attribution": "dump_definition (Apr 26) explicitly credited as new.",
+        "include_lines": [
+          [
+            1643,
+            1735
+          ]
+        ]
+      }
+    ],
+    "date_evidence": "The GCC 2.95.2 release is dated October 1999. The GCC ChangeLog names specific new functions between March and May 1999.",
+    "attribution_evidence": "Retain only three new definitions explicitly credited to Zack Weinberg. cppfiles.c was split from an earlier implementation by others, so the remainder is excluded.",
+    "references": [
+      "https://gcc.gnu.org/releases.html",
+      "https://ftp.gnu.org/gnu/gcc/gcc-2.95.2/"
+    ],
+    "license": "GPL-2.0-or-later.",
+    "environment_evidence": "GNU toolchain bootstrap using native cc/GCC on Unix. The selected functions manage preprocessing buffers and macro output."
+  },
+  {
+    "id": "weinberg-perf",
+    "author": "Zack Weinberg",
+    "project": "SpiderMonkey Linux performance monitor",
+    "lineage": "spidermonkey",
+    "year": 2010,
+    "language": "cpp",
+    "domain": "runtime performance instrumentation",
+    "os": [
+      "posix"
+    ],
+    "compiler": [
+      "gcc"
+    ],
+    "libraries": [
+      "linux-perf",
+      "libc"
+    ],
+    "url": "https://raw.githubusercontent.com/mozilla/gecko-dev/35f8dd4bc8c974d63850c34d696b5b551c733584/js/src/perf/pm_linux.cpp",
+    "sha256": "721d60b4433d1927f8db310d13d7ca47ccabaccf1b52b339a1623f3550146884",
+    "format": "plain",
+    "files": [
+      {
+        "path": "pm_linux.cpp",
+        "sha256": "721d60b4433d1927f8db310d13d7ca47ccabaccf1b52b339a1623f3550146884",
+        "attribution": "Original fully added file in an individually authored, reviewed change; exclude unrelated JS bindings."
+      }
+    ],
+    "date_evidence": "Mozilla Bugzilla 568863 and linked public changeset in 2010. The July 30 commit adds an entire new implementation file (342 added lines), supplying the assignee, code review, date and the actual diff.",
+    "attribution_evidence": "Mozilla’s public provenance names Zack Weinberg in the original addition. Select one C++ backend for kernel perf counters; neither a vendored library nor part of Breakpad. File SHA is pinned directly to the introduction commit.",
+    "references": [
+      "https://bugzilla.mozilla.org/show_bug.cgi?id=568863",
+      "https://github.com/mozilla/gecko-dev/commit/35f8dd4bc8c974d63850c34d696b5b551c733584",
+      "https://archive.mozilla.org/pub/js/js185-1.0.0.tar.gz"
+    ],
+    "license": "MPL-1.1 OR GPL-2.0-or-later OR LGPL-2.1-or-later; see file notice.",
+    "environment_evidence": "Code uses Linux perf_event and syscall interfaces in a browser scripting runtime. Mozilla’s POSIX build supported GCC. The original change adds RegisterPerfMeasurement to js/src/shell/js.cpp and conditionally builds pm_linux.cpp in js/src/Makefile.in. Independent SpiderMonkey 1.8.5 source tar (SHA-256 5d12f7e1f5b4a99436685d97b9b7b75f094d33580227aa998c406bbae6f2a687) contains this backend. Its member is 25 bytes larger than the introduction commit."
+  },
+  {
+    "id": "jansen-binascii-1995",
+    "author": "Jack Jansen",
+    "project": "CPython binascii module",
+    "lineage": "cpython",
+    "year": 1995,
+    "language": "c",
+    "domain": "binary data conversion",
+    "os": [
+      "posix"
+    ],
+    "compiler": [
+      "gcc"
+    ],
+    "libraries": [
+      "libc",
+      "CPython"
+    ],
+    "url": "https://www.python.org/ftp/python/src/python-1.3.tar.gz",
+    "sha256": "892a12d7360b5e6aed0f6a637f5dbdd4ea9a27ee0e2741337393b1d5711d2d33",
+    "format": "tar",
+    "files": [
+      {
+        "path": "Python-1.3/Modules/binascii.c",
+        "sha256": "18d99287cc4a9c244652d3bb19a845c7215eb792b011072e314d589358f24a3e",
+        "include_lines": [
+          [
+            432,
+            489
+          ],
+          [
+            493,
+            537
+          ],
+          [
+            541,
+            578
+          ],
+          [
+            582,
+            674
+          ]
+        ],
+        "attribution": "Original HQX and run-length routines. The first repository addition and all path-specific revisions preceding release 1.3 identify Jack Jansen. The file byline at line 68 dates the work to July 1995."
+      }
+    ],
+    "date_evidence": "Release 1.3 Misc/NEWS line 2 explicitly records 13 October 1995. The module is byte-identical in the official historical source tarball and the v1.3 source tag. Git history shows Jansen introducing the module on 7 August 1995.",
+    "attribution_evidence": "The module carries Jack Jansen’s personal CWI byline, the original path-specific revision names him, and all changes through 13 October 1995 identify him. Four complete HQX and run-length spans are registered. Excludes original tables, CRC and boilerplate. The frozen parser misses the K&R definitions in this unmodified release.",
+    "references": [
+      "https://www.python.org/ftp/python/src/",
+      "https://github.com/python/cpython/commit/727811907cd23676fd6f2c9d1bde7587f6c629bb",
+      "https://github.com/python/cpython/blob/v1.3/Modules/binascii.c",
+      "https://github.com/python/cpython/blob/v1.3/Misc/NEWS"
+    ],
+    "license": "Stichting Mathematisch Centrum permission notice in release README, dating the rights to 1991–1995.",
+    "environment_evidence": "The 1.3 source release includes Unix configure and configure.in with GCC detection, Unix build instructions, and the C module using the CPython C API. The preserved source uses K&R-style function definitions.",
+    "size": 2037062
+  },
+  {
+    "id": "jansen-ambulant",
+    "author": "Jack Jansen",
+    "project": "Ambulant SMIL State implementation",
+    "lineage": "ambulant",
+    "year": 2007,
+    "language": "cpp",
+    "domain": "adaptive multimedia playback",
+    "os": [
+      "posix"
+    ],
+    "compiler": [
+      "gcc"
+    ],
+    "libraries": [
+      "libxml2",
+      "libstdc++"
+    ],
+    "url": "https://raw.githubusercontent.com/cwi-dis/ambulant/1b96360efa06ab87eaa21b50642d623651fb04c3/src/plugins/xpath_stateplugin.cpp",
+    "sha256": "71af64e1146aa3fe7830f2039b0341f59f72b878a9b2ed40d9dd47b7cf48ee1a",
+    "format": "plain",
+    "files": [
+      {
+        "path": "xpath_stateplugin.cpp",
+        "sha256": "71af64e1146aa3fe7830f2039b0341f59f72b878a9b2ed40d9dd47b7cf48ee1a",
+        "attribution": "Implementations of the SMIL state component, excluding the external plugin entrypoint and scaffolding.",
+        "include_lines": [
+          [
+            210,
+            543
+          ]
+        ]
+      }
+    ],
+    "date_evidence": "A dated public CWI project revision (Oct 10 2007) implements the state src attribute. Jansen and Bulterman’s Sept 2008 publication independently identifies the Ambulant SMIL State implementation, followed by archived project source releases. Exact first distribution day of the single-file introduction is uncertain; the 2008 corroboration remains within the specified gap.",
+    "attribution_evidence": "Original C++ source history includes multiple 2007 commits by Jack Jansen implementing newvalue/delvalue and file state. All 576 source lines in this snapshot are assigned to him by historical blame. Retain only state component methods; exclude C-linkage plugin entry points, generated bindings and external XML libraries.",
+    "references": [
+      "https://github.com/cwi-dis/ambulant/commit/1b96360efa06ab87eaa21b50642d623651fb04c3",
+      "https://doi.org/10.1145/1410140.1410146",
+      "https://sourceforge.net/projects/ambulant/files/Ambulant%20Player%20Source/"
+    ],
+    "license": "LGPL-2.1-or-later.",
+    "environment_evidence": "The Unix project configures for C++, uses libxml2 XPath, and stores document state for adaptive multimedia. Compiler support is corroborated by project configure/Makefile.am."
+  },
+  {
+    "id": "lukyanov-xrus",
+    "author": "Alexander V. Lukyanov",
+    "project": "Xrus 1.10.0",
+    "lineage": "xruskb",
+    "year": 1999,
+    "language": "c",
+    "domain": "X11 keyboard layout switching",
+    "os": [
+      "posix"
+    ],
+    "compiler": [
+      "gcc"
+    ],
+    "libraries": [
+      "X11",
+      "Xt",
+      "libc"
+    ],
+    "url": "https://archive.debian.org/debian/dists/potato/main/source/x11/xruskb_1.10.0.orig.tar.gz",
+    "sha256": "29af2e8e46c660f357f1942b0c9d9ae089862c759a434bbcf991ada6ecd42859",
+    "format": "tar",
+    "files": [
+      {
+        "path": "xruskb-1.10.0.orig/keycomb.c",
+        "sha256": "96bc4a3122a02bb2fb6030e4610338057907f1666750380a9eb8c9c562e05a27",
+        "attribution": "1996 Alexander V. Lukyanov, manual key-combination handling."
+      },
+      {
+        "path": "xruskb-1.10.0.orig/kbdstate.c",
+        "sha256": "c1a148dad94953cb4789ea93faf24beec33d270f8631ac6e8d82db4111afb0b3",
+        "attribution": "1996 Alexander V. Lukyanov, user keyboard-state management."
+      },
+      {
+        "path": "xruskb-1.10.0.orig/menu.c",
+        "sha256": "72a8396fcb724d0abf273eb6a988f132e94e4915ce4bf7adbd898f443d27729e",
+        "attribution": "1996 Alexander V. Lukyanov, handwritten application menu; no dialog generators."
+      }
+    ],
+    "date_evidence": "Debian potato source directory lists this exact original tarball on Dec 3 1999. The selected implementations have 1996 notices. README describes the X keyboard-layout program and optional UI libraries.",
+    "attribution_evidence": "Each of the three selected manually written files separately credits Alexander V. Lukyanov, also named by the archive. Exclude X Consortium xmodmap sources, the contributed eight-column map changes, and props.c which credits Vladimir Grachev.",
+    "references": [
+      "https://archive.debian.org/debian/dists/potato/main/source/x11/"
+    ],
+    "license": "GPL version 2 is supplied in COPYING; file headers refer to COPYING.",
+    "environment_evidence": "configure and Makefile templates build a Unix X11 program with C compiler support and Xt headers; GNU cc is among supported C toolchains."
+  },
+  {
+    "id": "lukyanov-lftp",
+    "author": "Alexander V. Lukyanov",
+    "project": "lftp 4.0.6",
+    "lineage": "lftp",
+    "year": 2010,
+    "language": "cpp",
+    "domain": "network file transfer",
+    "os": [
+      "posix"
+    ],
+    "compiler": [
+      "gcc"
+    ],
+    "libraries": [
+      "libc",
+      "libstdc++"
+    ],
+    "url": "https://archive.debian.org/debian/pool/main/l/lftp/lftp_4.0.6.orig.tar.gz",
+    "sha256": "55a88cc3c72e1f62fada05f78e52760cc7514015c36cff83747776b7681e30ae",
+    "format": "tar",
+    "files": [
+      {
+        "path": "lftp-4.0.6/src/Bencode.cc",
+        "sha256": "74689023b8db491d76caba6dec7832f071cc7cc6ffef9cbad2d0d95816d4b55c",
+        "attribution": "2009 file-specific personal notice; application serialization code for the newly added torrent client."
+      },
+      {
+        "path": "lftp-4.0.6/src/ProtoLog.cc",
+        "sha256": "f55131c18a31e5232044b4f1eb5fb5f4ea5dadd3ff6925e4bd6b78ce37421527",
+        "attribution": "2009 file-specific personal notice; handwritten protocol logging."
+      }
+    ],
+    "date_evidence": "Upstream NEWS dates release 4.0.6 March 25 2010. 4.0.0 introduced torrent client support on Sept 11 2009. The selected .cc modules each carry an individual 2009 author notice. Debian archived the 4.0.6 original on April 9 2010.",
+    "attribution_evidence": "The lftp implementation identifies the same Alexander V. Lukyanov as writer of these files, with named source notices and contact. Include his Bencode implementation and protocol logger. Exclude vendored compatibility routines, hash primitives and the main torrent engine.",
+    "references": [
+      "https://archive.debian.org/debian/pool/main/l/lftp/",
+      "https://github.com/lavv17/lftp"
+    ],
+    "license": "GPL-3.0-or-later in selected implementation files.",
+    "environment_evidence": "Project configure, Makefile.am and headers describe a Unix C++ network transfer tool. Bencode and ProtoLog use the project buffer and stream APIs; there is no Xrus application lineage."
+  }
+]

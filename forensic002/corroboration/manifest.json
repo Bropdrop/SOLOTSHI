@@ -1,0 +1,233 @@
+[
+  {
+    "id": "e4m202",
+    "url": "https://raw.githubusercontent.com/DrWhax/truecrypt-archive/1a0900a2f40f916cb8297700f0fb5ea44a10193e/e4m202s.zip",
+    "sha256": "7aa5faf51ce60d028de70069b64b1eb6e20bb6f62f199ba473c04af38a3c945a",
+    "size": 426100,
+    "role": "supplemental signed E4M source",
+    "date_basis": "Project news: 2000-10-24; signature 2000-10-05.",
+    "license": "Custom E4M license and external notices. Retained locally only.",
+    "retrieved_utc": "2026-12-07",
+    "training_eligible": false
+  },
+  {
+    "id": "e4m202a",
+    "url": "https://raw.githubusercontent.com/DrWhax/truecrypt-archive/1a0900a2f40f916cb8297700f0fb5ea44a10193e/e4m202as.zip",
+    "sha256": "28cd5edf4a5477d5f5c5f98bad27191dcd61c034873a3f3cc8fa8a51b6bc4397",
+    "size": 764,
+    "role": "two-file signed patch",
+    "date_basis": "Project news and detached signature: 2000-11-18.",
+    "license": "Custom E4M license and external notices. Retained locally only.",
+    "retrieved_utc": "2026-12-07",
+    "training_eligible": false
+  },
+  {
+    "id": "tc100",
+    "url": "https://raw.githubusercontent.com/DrWhax/truecrypt-archive/1a0900a2f40f916cb8297700f0fb5ea44a10193e/truecrypt-1.0-source-code.zip",
+    "sha256": "bb50e9a7af2b7cbb30795767211cea1a198bd967c76a9d92789212df8a1f4e56",
+    "size": 474805,
+    "role": "mixed-author historical derivative",
+    "date_basis": "Release signature creation time 2004-02-02; source README credits TrueCrypt Team 2004.",
+    "license": "TrueCrypt 1.0 custom license, including separate terms for incorporated code. Retained locally only.",
+    "retrieved_utc": "2026-12-07",
+    "training_eligible": false
+  },
+  {
+    "id": "tc100-sig",
+    "url": "https://raw.githubusercontent.com/DrWhax/truecrypt-archive/1a0900a2f40f916cb8297700f0fb5ea44a10193e/truecrypt-1.0-source-code.zip.sig",
+    "sha256": "22effee05f5c3d5d3bcd4c6268e49012e8cd091e2de1b3d9a8458bd4881f9a72",
+    "size": 66,
+    "role": "detached TrueCrypt Team signature",
+    "date_basis": "Signature creation field 2004-02-02.",
+    "license": "Historical web page or correspondence; no general reuse grant established.",
+    "retrieved_utc": "2026-12-07",
+    "training_eligible": false
+  },
+  {
+    "id": "tc-team-key",
+    "url": "https://raw.githubusercontent.com/DrWhax/truecrypt-archive/1a0900a2f40f916cb8297700f0fb5ea44a10193e/TrueCrypt_Team_PGP_public_key.asc",
+    "sha256": "2c6b8198ebbbedd421a41e2ef440d82e5b4b0b4f0e61c239f280f54299cc31ab",
+    "size": 2416,
+    "role": "TrueCrypt Team public key",
+    "date_basis": "Key creation time from packet; published copy pinned to later archive revision.",
+    "license": "Historical web page or correspondence; no general reuse grant established.",
+    "retrieved_utc": "2026-12-07",
+    "training_eligible": false
+  },
+  {
+    "id": "e4m202-original",
+    "url": "https://web.archive.org/web/20010612031617id_/http://www.e4m.net/E4M202s.zip",
+    "sha256": "7aa5faf51ce60d028de70069b64b1eb6e20bb6f62f199ba473c04af38a3c945a",
+    "size": 426100,
+    "role": "original project copy",
+    "date_basis": "Captured 2001-06-12.",
+    "license": "Custom E4M license and external notices. Retained locally only.",
+    "retrieved_utc": "2026-12-07",
+    "training_eligible": false
+  },
+  {
+    "id": "e4m202-sig",
+    "url": "https://web.archive.org/web/20010620184807id_/http://www.e4m.net/E4M202S.ASC",
+    "sha256": "299e5b36a216d784dfea662b60f60fbb1a4e0b74f9be3a26a9a33d853647cf30",
+    "size": 292,
+    "role": "original detached signature",
+    "date_basis": "Captured 2001-06-20.",
+    "license": "Historical web page or correspondence; no general reuse grant established.",
+    "retrieved_utc": "2026-12-07",
+    "training_eligible": false
+  },
+  {
+    "id": "e4m202a-sig",
+    "url": "https://web.archive.org/web/20010624191519id_/http://www.e4m.net/e4m202as.asc",
+    "sha256": "c182571dafa62d3a0f4cad5de6a4add7be9124a540f3a63d86da8585ca79cfc2",
+    "size": 292,
+    "role": "original detached patch signature",
+    "date_basis": "Captured 2001-06-24.",
+    "license": "Historical web page or correspondence; no general reuse grant established.",
+    "retrieved_utc": "2026-12-07",
+    "training_eligible": false
+  },
+  {
+    "id": "e4m-news",
+    "url": "https://web.archive.org/web/20010617070104id_/http://www.e4m.net/news.html",
+    "sha256": "b86093db0780d9f718e15c12f37f24f6feaf2764dc04422b4784254b33faf49d",
+    "size": 13684,
+    "role": "publisher dates",
+    "date_basis": "Captured 2001-06-17.",
+    "license": "Historical web page or correspondence; no general reuse grant established.",
+    "retrieved_utc": "2026-12-07",
+    "training_eligible": false
+  },
+  {
+    "id": "drive-2001",
+    "url": "https://web.archive.org/web/20011202172238id_/http://www.e4m.net/",
+    "sha256": "23865baf070297d71656448f8484ca691adb466d7febadce4c7a80cc8154aa69",
+    "size": 3957,
+    "role": "co-creator notice already public before 2003",
+    "date_basis": "Captured 2001-12-02.",
+    "license": "Historical web page or correspondence; no general reuse grant established.",
+    "retrieved_utc": "2026-12-07",
+    "training_eligible": false
+  },
+  {
+    "id": "drive-2003",
+    "url": "https://web.archive.org/web/20030130051625id_/http://www.swprofessionals.com/",
+    "sha256": "be15040e147719ba307656dcd6aeea356798dff8d15cde40ff611a9d2c8862ca",
+    "size": 3782,
+    "role": "same attribution repeated at Software Professionals",
+    "date_basis": "Captured 2003-01-30.",
+    "license": "Historical web page or correspondence; no general reuse grant established.",
+    "retrieved_utc": "2026-12-07",
+    "training_eligible": false
+  },
+  {
+    "id": "drive-source-offer",
+    "url": "https://web.archive.org/web/20050824112531id_/http://www.securstar.com/opensource/",
+    "sha256": "46346f8a5d088821e0440a3852532fb99f81d4b4118aca92bd354b89b653056e",
+    "size": 29070,
+    "role": "publisher test site describing customer access",
+    "date_basis": "Captured 2005-08-24.",
+    "license": "Historical web page or correspondence; no general reuse grant established.",
+    "retrieved_utc": "2026-12-07",
+    "training_eligible": false
+  },
+  {
+    "id": "drive-download",
+    "url": "https://web.archive.org/web/20050824125325id_/http://www.securstar.com/opensource/downloads.php",
+    "sha256": "cddc907424a8930a1975e6ff2184f01e9707e242e68ecd0d8a2387f2e2d75d45",
+    "size": 25905,
+    "role": "publisher customer-login requirement",
+    "date_basis": "Captured 2005-08-24.",
+    "license": "Historical web page or correspondence; no general reuse grant established.",
+    "retrieved_utc": "2026-12-07",
+    "training_eligible": false
+  },
+  {
+    "id": "zorinaq-2013",
+    "url": "https://web.archive.org/web/20130524071850id_/http://www.zorinaq.com/pub/bitcoin-0.1.0.rar",
+    "sha256": "8b17eb9a5707f2519defda4cdf8d14fa1b8dee630e11e6ef85ff9f5547555b56",
+    "size": 2132686,
+    "role": "independently captured later recovery mirror",
+    "date_basis": "Captured 2013-05-24; original release attribution ambiguous.",
+    "license": "MIT/X11 and separate terms for bundled components.",
+    "retrieved_utc": "2026-12-07",
+    "training_eligible": false
+  },
+  {
+    "id": "drive40",
+    "url": "https://archive.org/download/tucows_336857_DriveCrypt/dc_40_stand_eng.zip",
+    "sha256": "05182974053aa44d438e22c1de23f379175171be6fa849d4b238957f2c51053f",
+    "size": 7090837,
+    "role": "historical distribution",
+    "date_basis": "Tucows catalog date 2003-10-19; installer member dated 2003-11-18; IA accession 2004-11-02.",
+    "license": "SecurStar proprietary distribution. Readme restricts repackaging and distribution of individual components.",
+    "retrieved_utc": "2026-12-07",
+    "training_eligible": false
+  },
+  {
+    "id": "ia-btc",
+    "url": "https://archive.org/download/bitcoin-0.1.0/bitcoin-0.1.0.rar",
+    "sha256": "8b17eb9a5707f2519defda4cdf8d14fa1b8dee630e11e6ef85ff9f5547555b56",
+    "size": 2132686,
+    "role": "direct modern IA accession",
+    "date_basis": "Uploader date field 2009-01; actually added 2025-02-26 per metadata.",
+    "license": "MIT/X11 and separate terms for bundled components.",
+    "retrieved_utc": "2026-12-07",
+    "training_eligible": false
+  },
+  {
+    "id": "e4m-key-page",
+    "url": "https://web.archive.org/web/20000619021040id_/http://www.e4m.net/download.html",
+    "sha256": "1a9db3754c4ea51bb1d9213aa9e25b571c07253549bed2a50e087ee8c58b7d8e",
+    "size": 6124,
+    "role": "re-used FORENSIC-001 witness",
+    "date_basis": "Page captured 2000-06-19. Original date unknown.",
+    "license": "Historical publisher HTML, no general reuse grant established.",
+    "retrieved_utc": "2026-12-07",
+    "training_eligible": false
+  },
+  {
+    "id": "btc010-rar",
+    "url": "https://cdn.nakamotoinstitute.org/code/bitcoin-0.1.0.rar",
+    "sha256": "8b17eb9a5707f2519defda4cdf8d14fa1b8dee630e11e6ef85ff9f5547555b56",
+    "size": 2132686,
+    "role": "re-used FORENSIC-001 witness",
+    "date_basis": "Release announced 2009-01-08 14:27 EST. Finney recovery/checksums in 2012 forum thread. Label is nominal: Finney correspondence describes a later 0.1.1 RAR with identical length and a removed code occurrence consistent with the recovered source. Exact Jan 8 package identity unverified.",
+    "license": "MIT/X11 for Bitcoin. See license.txt and third-party license terms for components and binaries.",
+    "retrieved_utc": "2026-12-07",
+    "training_eligible": false
+  },
+  {
+    "id": "btc013",
+    "url": "https://cdn.nakamotoinstitute.org/code/bitcoin-0.1.3.rar",
+    "sha256": "3d73b1a80ce775e0cec7f9476644a6bf9b361e99567fd143807ad1d1c81b1756",
+    "size": 2127418,
+    "role": "re-used FORENSIC-001 witness",
+    "date_basis": "SNI tentatively dates release 2009-01-13. Project site capture gives hard public upper bound 2009-01-31. WSJ-preserved January 11 sender message describes private transmission of a 0.1.3 executable.",
+    "license": "MIT/X11 for Bitcoin. See license.txt and third-party license terms for components and binaries.",
+    "retrieved_utc": "2026-12-07",
+    "training_eligible": false
+  },
+  {
+    "id": "btc-release-email",
+    "url": "https://www.metzdowd.com/pipermail/cryptography/2009-January/014994.html",
+    "sha256": "dc44592910e2d8e04556227a225167f2c0149b6a6bb956205cfa5adb6bd00bb4",
+    "size": 5415,
+    "role": "re-used FORENSIC-001 witness",
+    "date_basis": "List archive dates sent email 14:27:40 EST.",
+    "license": "Public list message and HTML, no general reuse grant.",
+    "retrieved_utc": "2026-12-07",
+    "training_eligible": false
+  },
+  {
+    "id": "finney-correspondence",
+    "url": "https://web.archive.org/web/20140912004017id_/http://online.wsj.com/public/resources/documents/finneynakamotoemails.pdf",
+    "sha256": "41b4fc834cb2ebf6eb87f6042f3d0d108c51f1801df8ad8d1abae660102655d2",
+    "size": 366175,
+    "role": "re-used FORENSIC-001 witness",
+    "date_basis": "PDF states Finney supplied the letters to WSJ in spring 2014; archived September 12. Original letters dated January 2009.",
+    "license": "Dow Jones PDF, third-party correspondence, no general reuse grant.",
+    "retrieved_utc": "2026-12-07",
+    "training_eligible": false
+  }
+]

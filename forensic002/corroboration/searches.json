@@ -1,0 +1,124 @@
+[
+  {
+    "query_id": "ia-leroux",
+    "url": "https://archive.org/advancedsearch.php?q=%28creator%3A%28%22Paul+Le+Roux%22+OR+%22Paul+Calder+Le+Roux%22%29+OR+title%3A%28DriveCrypt+OR+E4M%29%29+AND+date%3A%5B2003-01-01+TO+2009-12-31%5D&fl%5B%5D=identifier%2Ctitle%2Cdate%2Ccreator&rows=60&output=json",
+    "retrieved_utc": "2026-12-07",
+    "http_status": 200,
+    "snapshot_sha256": "416b19ca18d2a8e223aa16caddb98346e0e9c9cfe16ce6236edb230d6c92ee86",
+    "result": "One date-filtered catalog hit, tucows_336857_DriveCrypt. Downloaded distribution inspected."
+  },
+  {
+    "query_id": "github-drivecrypt",
+    "url": "https://api.github.com/search/repositories?q=DriveCrypt&per_page=65",
+    "retrieved_utc": "2026-12-07",
+    "http_status": 200,
+    "snapshot_sha256": "6c1237fb8dc194d25b42559ce2ab7430d4c6d81fea192b205fb4406806c00fd0",
+    "result": "Seven modern repository hits. Titles and project descriptions supplied no individually attributable historical source."
+  },
+  {
+    "query_id": "github-e4m-code",
+    "url": "https://api.github.com/search/repositories?q=%22encryption%20for%20the%20masses%22&per_page=70",
+    "retrieved_utc": "2026-12-07",
+    "http_status": 200,
+    "snapshot_sha256": "9b43d02702b3ee5c7700bdbef2c7ee5067f290e3dfdf3ed3dc50c7efe37a06a6",
+    "result": "Two repository results. One E4M mirror previously examined, one unrelated application."
+  },
+  {
+    "query_id": "gh-le",
+    "url": "https://api.github.com/search/commits?q=author-email%3Apaulca%40rocketmail.com%20author-date%3A2003-01-01..2009-12-31",
+    "retrieved_utc": "2026-12-07",
+    "http_status": 200,
+    "snapshot_sha256": "08c082fdf7ca87ba911a2aabb0f0cf2d3e482a6feeaac9713e4578c20b2600b2",
+    "result": "Zero indexed commits using exact historical email and commit date filter."
+  },
+  {
+    "query_id": "gh-paul",
+    "url": "https://api.github.com/search/commits?q=author-email%3Apaulc%40sdf.lonestar.org%20author-date%3A2003-01-01..2009-12-31",
+    "retrieved_utc": "2026-12-07",
+    "http_status": 200,
+    "snapshot_sha256": "08c082fdf7ca87ba911a2aabb0f0cf2d3e482a6feeaac9713e4578c20b2600b2",
+    "result": "Zero indexed commits using exact historical email and commit date filter."
+  },
+  {
+    "query_id": "gh-sw",
+    "url": "https://api.github.com/search/commits?q=author-email%3Apleroux%40swprofessionals.com%20author-date%3A2003-01-01..2009-12-31",
+    "retrieved_utc": "2026-12-07",
+    "http_status": 200,
+    "snapshot_sha256": "08c082fdf7ca87ba911a2aabb0f0cf2d3e482a6feeaac9713e4578c20b2600b2",
+    "result": "Zero indexed commits using exact historical email and commit date filter."
+  },
+  {
+    "query_id": "ia-bitcoin",
+    "url": "https://archive.org/advancedsearch.php?q=%28%22bitcoin-0.1.0.rar%22+OR+%22bitcoin-0.1.1.rar%22%29&fl%5B%5D=identifier%2Ctitle%2Cdate&rows=75&output=json",
+    "retrieved_utc": "2026-12-07",
+    "http_status": 200,
+    "snapshot_sha256": "460016420f5f15a48d1a0da3ea84577e24cb1867de47bab38cc151a026651cbd",
+    "result": "Zero indexed catalog hits for the two exact historic RAR filenames. A separate title query located a modern copy."
+  },
+  {
+    "query_id": "sni-repo-010",
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%22Bitcoin%200.1.0%22&output=json&fl%5B%5D=identifier%2Ctitle%2Cdate",
+    "retrieved_utc": "2026-12-07",
+    "http_status": 200,
+    "snapshot_sha256": "9791b1ad31bcadd7ce3fc8c88d8df291742b368a1c92c44b7cce8600e519e9d3",
+    "result": "One catalog item, bitcoin-0.1.0. Its metadata reports accession 2025-02-26. Full RAR compared."
+  },
+  {
+    "query_id": "bitcoin-old-ymd",
+    "url": "https://web.archive.org/cdx/search/cdx?url=sourceforge.net/projects/bitcoin/files/Bitcoin/bitcoin-0.1.0/bitcoin-0.1.0.rar&output=json&to=2012&filter=statuscode:200&collapse=digest",
+    "retrieved_utc": "2026-12-07",
+    "http_status": 200,
+    "snapshot_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "result": "Empty CDX result for successful captures at this SourceForge project/file URL through 2012. This is a different URL from the one tested in FORENSIC-001."
+  },
+  {
+    "query_id": "ia-btc-meta",
+    "url": "https://archive.org/metadata/bitcoin-0.1.0",
+    "retrieved_utc": "2026-12-07",
+    "http_status": 200,
+    "snapshot_sha256": "e30c4329a70964799f274006b8fdb00423df81c253afa8ba7c8ed588f995d67a",
+    "result": "Item reports date 2009-01, added/public 2025-02-26. Acquisition date is independent of the uploader’s historical label."
+  },
+  {
+    "query_id": "drive-meta",
+    "url": "https://archive.org/metadata/tucows_336857_DriveCrypt",
+    "retrieved_utc": "2026-12-07",
+    "http_status": 200,
+    "snapshot_sha256": "58e867f5c349f98227921a3af0d0291acb581e8cadf2951836f2d627d7646806",
+    "result": "Tucows catalog dates DriveCrypt to 2003-10-19; preservation record added 2004-11-02 and published 2004-11-08."
+  },
+  {
+    "query_id": "btc-email-first",
+    "url": "https://www.mail-archive.com/cryptography@metzdowd.com/msg10142.html",
+    "retrieved_utc": "2026-12-07",
+    "http_status": 200,
+    "snapshot_sha256": "15d87a4f5995e10929f7355d0489bf66fcdd7f5241fb2e45b1804cd2a09b2679",
+    "result": "Separately hosted copy of the same release announcement. Its display date of 2009-01-09 is later than the metzdowd list copy. Neither gives an original payload digest."
+  },
+  {
+    "query_id": "tc-dispute",
+    "url": "https://groups.google.com/g/alt.security.scramdisk/c/HYa8Wb_4acs",
+    "retrieved_utc": "2026-12-07",
+    "http_status": 200,
+    "snapshot_sha256": "7586d085a737167d80bdb1edc9f5ba20622736f7bbffd44be5ed9bf502f02ae2",
+    "result": "On 2004-02-03 the TrueCrypt Team requested a reply from Le Roux about the provenance of E4M. This public exchange gives no individually identified, later C/C++ source contribution."
+  },
+  {
+    "query_id": "ddg-btc",
+    "url": "https://html.duckduckgo.com/html/?q=%22bitcoin-0.1.1.rar%22%20original%20download",
+    "retrieved_utc": "2026-12-07",
+    "result": "HTTP 202 challenge, no search result admitted."
+  },
+  {
+    "query_id": "ddg-e4m",
+    "url": "https://html.duckduckgo.com/html/?q=%22Paul%20Le%20Roux%22%20%22source%20code%22%20%222004%22%20DriveCrypt",
+    "retrieved_utc": "2026-12-07",
+    "result": "HTTP 202 challenge, no search result admitted."
+  },
+  {
+    "query_id": "e4m-2005-file",
+    "url": "https://web.archive.org/cdx/search/cdx?url=e4m.net/*&from=2003&to=2009&output=json&filter=statuscode:200&collapse=urlkey&filter=mimetype:application/.*&limit=300",
+    "retrieved_utc": "2026-12-07",
+    "result": "Request timed out. No inference from unavailable CDX response."
+  }
+]

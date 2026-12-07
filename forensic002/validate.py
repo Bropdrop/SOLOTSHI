@@ -4,6 +4,7 @@ import argparse
 from collections import Counter, defaultdict
 from functools import lru_cache
 from hashlib import sha256
+import gzip
 import json
 from math import ceil, floor, fsum, sqrt
 from pathlib import Path
@@ -343,11 +344,23 @@ def main():
     parser.add_argument("--projects", default=".cache/forensic002/panel.json")
     parser.add_argument("--features", default=".cache/forensic002/fingerprints.json")
     parser.add_argument("--output", default="forensic002/results/validation.json")
+    parser.add_argument("--replay-recorded", action="store_true", help="use published control event counts and locked endpoint registry")
     args = parser.parse_args()
-    registry = json.loads(Path(args.projects).read_text())
-    registry = registry if isinstance(registry,list) else registry["projects"]
-    verify_control_registry(registry)
-    fps = json.loads(Path(args.features).read_text())["projects"]
+    if args.replay_recorded:
+        import sys
+        root = Path(__file__).resolve().parents[1]
+        sys.path.insert(0, str(root))
+        from forensic002.study import load_registry
+        base = root / "forensic002/results"
+        selected = set(json.loads((base / "panel.json").read_text())["selected"])
+        registry = [r for r in load_registry() if r["id"] in selected]
+        verify_control_registry(registry)
+        fps = json.loads(gzip.decompress((base / "control-fingerprints.json.gz").read_bytes()))["projects"]
+    else:
+        registry = json.loads(Path(args.projects).read_text())
+        registry = registry if isinstance(registry,list) else registry["projects"]
+        verify_control_registry(registry)
+        fps = json.loads(Path(args.features).read_text())["projects"]
     result = evaluate(registry, fps)
     output = Path(args.output)
     output.parent.mkdir(parents=True, exist_ok=True)

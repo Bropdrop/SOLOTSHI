@@ -1,0 +1,223 @@
+[
+  {
+    "id": "gnomecc1998",
+    "author": "Jonathan Blandford",
+    "project": "GNOME Control Center",
+    "lineage": "gnome-control-center",
+    "year": 1998,
+    "language": "c",
+    "domain": "desktop preferences",
+    "os": [
+      "posix"
+    ],
+    "compiler": [
+      "gcc"
+    ],
+    "libraries": [
+      "GTK+",
+      "GNOME",
+      "GLib"
+    ],
+    "url": "https://download.gnome.org/sources/control-center/0.99/control-center-0.99.tar.gz",
+    "sha256": "084ddcf6d59c9832f6c232cbeda4f601f31cca95686bc6bd09d6af66e3e5493c",
+    "size": 483447,
+    "format": "tar",
+    "files": [
+      {
+        "path": "control-center-0.99/control-center/callbacks.c",
+        "sha256": "8e73236d7f9333d9b86b6ee673d61e8f2af43b42c8ea8e090147d1f844238528",
+        "include_lines": [
+          [
+            18,
+            88
+          ]
+        ],
+        "attribution": "Blandford is the named file author on line 4. The 1998 component log names a foreign include directive only, outside all selected bodies."
+      },
+      {
+        "path": "control-center-0.99/control-center/tree.c",
+        "sha256": "e4e9d240cfcb5b381f8eafafa80f8770cdbfffb8cad15914b44eca8d662852f9",
+        "include_lines": [
+          [
+            61,
+            76
+          ],
+          [
+            86,
+            178
+          ]
+        ],
+        "attribution": "File line 4 names Blandford. The 24 August log identifies him working on the tree merging logic. Selects compare_nodes, merge_nodes and read_directory. Other functions, including the known Christopher Blizzard edit, excluded."
+      }
+    ],
+    "date_evidence": "GNOME distribution directory lists control-center-0.99.tar.gz on 1998-12-20. The control-center/ChangeLog describes new revisions and manual application code by Blandford in 1998, corroborated by the package AUTHORS.",
+    "attribution_evidence": "The package AUTHORS names Jonathan Blandford at jrb@redhat.com, as do the implementation file bylines; the component log confirms his work on the tree implementation in August 1998. The same Red Hat address identifies the Poppler author.",
+    "references": [
+      "https://download.gnome.org/sources/control-center/0.99/",
+      "https://download.gnome.org/sources/control-center/0.99/control-center-0.99.tar.gz.sha256sum"
+    ],
+    "license": "GPL as distributed in COPYING. Other components retain their notices.",
+    "environment_evidence": "The release provides configure with GCC detection, POSIX directory calls in tree.c, GNU/Linux GNOME/GTK and X11 library checks.",
+    "retrieved_utc": "2026-12-07"
+  },
+  {
+    "id": "poppler2005",
+    "author": "Jonathan Blandford",
+    "project": "Poppler",
+    "lineage": "poppler",
+    "year": 2005,
+    "language": "cpp",
+    "domain": "PDF rendering and inspection",
+    "os": [
+      "posix"
+    ],
+    "compiler": [
+      "gcc"
+    ],
+    "libraries": [
+      "GooHash"
+    ],
+    "url": "https://codeload.github.com/Distrotech/poppler/tar.gz/da3aac379f07ffedd6078707ec9923800fc0c0a5",
+    "sha256": "183cd15fc8cf0dfb5b3fcfd415dcdf4d85446f7195d5e05179d9163595f2084a",
+    "size": 456209,
+    "format": "tar",
+    "files": [
+      {
+        "path": "poppler-da3aac379f07ffedd6078707ec9923800fc0c0a5/poppler/ProfileData.cc",
+        "sha256": "4ff53eb2bfbb54aff0d0086862f3ee82f71daf7ee38f49b4b9e1078d25134d01",
+        "include_lines": [
+          [
+            23,
+            43
+          ]
+        ],
+        "attribution": "Blandford file byline at line 5, whole file first added in his 23 August changeset. Selects its constructor and addElement."
+      },
+      {
+        "path": "poppler-da3aac379f07ffedd6078707ec9923800fc0c0a5/poppler/OutputDev.cc",
+        "sha256": "f77c071846a4de3d794a30738ccd714d30d48d4bd861dda00f2bce75d01b6890",
+        "include_lines": [
+          [
+            107,
+            120
+          ]
+        ],
+        "attribution": "Only the two complete methods startProfile and endProfile added by Blandford in commit da3aac37. The existing OutputDev class belongs to the inherited PDF library."
+      }
+    ],
+    "date_evidence": "2005-08-23 original development commit and author, corroborated by the upstream release 0.5.1 ChangeLog, dated 2006-02-28, and by its retained implementation. The later 0.8.7 log preserves the commit ID, affected-file list and line-addition counts.",
+    "attribution_evidence": "ProfileData.cc explicitly names Jonathan Blandford. The commit and both release logs associate jrb@redhat.com with the same changes. PDF inspector with inherited credits, Gfx partial additions, GlobalParams accessor templates and GLib-inspired GooTimer excluded.",
+    "references": [
+      "https://gitlab.freedesktop.org/poppler/poppler/-/commit/da3aac379f07ffedd6078707ec9923800fc0c0a5",
+      "https://api.github.com/repos/Distrotech/poppler/commits/da3aac379f07ffedd6078707ec9923800fc0c0a5",
+      "https://poppler.freedesktop.org/poppler-0.5.1.tar.gz",
+      "https://archive.debian.org/debian/pool/main/p/poppler/poppler_0.8.7.orig.tar.gz"
+    ],
+    "license": "GPL per package README and COPYING. Original notices apply to inherited components.",
+    "environment_evidence": "configure.ac checks for C++ compiler, freetype, GLib, Cairo and X11 and refers explicitly to use of GCC. Debian distributed the corresponding library on Linux. Both selected filename scopes contain class methods.",
+    "retrieved_utc": "2026-12-07"
+  },
+  {
+    "id": "net2kiss1999",
+    "author": "Thomas Sailer",
+    "project": "net2kiss (AX.25 Tools)",
+    "lineage": "net2kiss",
+    "year": 1999,
+    "language": "c",
+    "domain": "packet radio network interface",
+    "os": [
+      "posix"
+    ],
+    "compiler": [
+      "gcc"
+    ],
+    "libraries": [
+      "Linux network interfaces"
+    ],
+    "url": "https://archive.debian.org/debian/dists/potato/main/source/hamradio/ax25-tools_0.0.5.orig.tar.gz",
+    "sha256": "744e153db3298199cdd85c2cfc95b7e3bcdb7dcc386e6a87edde44b4f6633e09",
+    "size": 230243,
+    "format": "tar",
+    "files": [
+      {
+        "path": "ax25-tools-0.0.5/kiss/net2kiss.c",
+        "sha256": "b052c1d0dfaf1adc14dfa936681aa4e694f8d26469e77f5a2b63e52a09d56652",
+        "include_lines": [
+          [
+            281,
+            288
+          ],
+          [
+            322,
+            385
+          ],
+          [
+            389,
+            519
+          ]
+        ],
+        "attribution": "Sailer is named at line 6. The creation history begins 18 September 1996. Selects the local interface teardown, packet reporting, socket delivery and interface/PTY forwarding loop."
+      }
+    ],
+    "date_evidence": "ChangeLog records 0.0.5 on 1999-08-23. The independent Debian potato directory entry is dated 1999-08-25. The file history documents the original C implementation from 1996.",
+    "attribution_evidence": "The AX.25 Tools AUTHORS names Thomas Sailer HB9JNX, then at ETH Zurich, specifically for net2kiss. The file contains the same byline. The release compiler, Craig Small, separately identifies the authors of other programs.",
+    "references": [
+      "https://archive.debian.org/debian/dists/potato/main/source/hamradio/",
+      "https://archive.debian.org/debian/dists/potato/main/source/hamradio/ax25-tools_0.0.5.orig.tar.gz"
+    ],
+    "license": "GPL-2.0-or-later in net2kiss.c.",
+    "environment_evidence": "Linux network interfaces, ioctl and PTY operation are explicit in the source. configure.in tests GCC and invokes AC_PROG_GCC_TRADITIONAL.",
+    "retrieved_utc": "2026-12-07"
+  },
+  {
+    "id": "vfrnav2009",
+    "author": "Thomas Sailer",
+    "project": "VFRNav",
+    "lineage": "vfrnav",
+    "year": 2009,
+    "language": "cpp",
+    "domain": "aviation flight planning",
+    "os": [
+      "posix"
+    ],
+    "compiler": [
+      "gcc"
+    ],
+    "libraries": [
+      "libxml++",
+      "Glibmm",
+      "SQLite"
+    ],
+    "url": "https://src.fedoraproject.org/repo/pkgs/vfrnav/vfrnav-0.3.tar.gz/674af747da8ea31642df815e909b2342/vfrnav-0.3.tar.gz",
+    "sha256": "24c804ae6f1653d60667b02e6845238ce30ded4ab8e4a3d33cb01aa56e6350db",
+    "size": 978580,
+    "format": "tar",
+    "files": [
+      {
+        "path": "vfrnav-0.3/utils/fplan.cc",
+        "sha256": "d3f7e8e5b876deae34ae24b2cae4c1dac041ed531178f8b0175bd9d29aca990b",
+        "include_lines": [
+          [
+            73,
+            245
+          ],
+          [
+            315,
+            380
+          ]
+        ],
+        "attribution": "Line 7 explicitly credits Sailer in 2007 and 2009. Selects the flight-plan XML importer element handlers and XmlWriter::write route export method. Excludes empty callbacks, general XML open/close boilerplate and CLI main."
+      }
+    ],
+    "date_evidence": "Fedora f12 packaging of 0.3 retains the independent source MD5 and a changelog entry on 2009-03-25 introducing version 0.3-1. The archive matches that digest. The source dates this implementation to 2007 and 2009.",
+    "attribution_evidence": "The upstream release AUTHORS names Thomas Sailer and his ETH alumni address. The selected implementation names him individually, consistent with the independently preserved Fedora changelog entry. No claim of authorship is made for the XML library or flight-plan schema.",
+    "references": [
+      "https://src.fedoraproject.org/rpms/vfrnav/raw/f12/f/vfrnav.spec",
+      "https://src.fedoraproject.org/rpms/vfrnav/raw/f12/f/sources",
+      "https://src.fedoraproject.org/repo/pkgs/vfrnav/vfrnav-0.3.tar.gz/674af747da8ea31642df815e909b2342/vfrnav-0.3.tar.gz"
+    ],
+    "license": "GPL-2.0-or-later per Fedora spec. COPYING contains GPL v2.",
+    "environment_evidence": "Upstream configure.in tests a C++ compiler, GNU debug flags and gtkmm. Fedora f12 packaged this source for Linux, with libxml++, GCC-family build tools and sqlite. The source uses C++ classes, references and Glib::ustring.",
+    "retrieved_utc": "2026-12-07"
+  }
+]

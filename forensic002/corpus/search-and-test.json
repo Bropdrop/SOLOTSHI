@@ -1,0 +1,222 @@
+[
+  {
+    "id": "coda1998",
+    "author": "Zhanyong Wan",
+    "project": "Coda distributed file system",
+    "lineage": "coda",
+    "year": 1998,
+    "language": "c",
+    "domain": "distributed file system",
+    "os": [
+      "posix"
+    ],
+    "compiler": [
+      "gcc"
+    ],
+    "libraries": [
+      "Linux kernel VFS and procfs"
+    ],
+    "url": "https://codeload.github.com/cmusatyalab/coda/tar.gz/4413c38deab2a5c3ba7f71f47abbc4c62d145c03",
+    "sha256": "d5230282bf658290d63bb5f5d5b68e957c073a321b4b7177ed889391fc15381c",
+    "size": 2630353,
+    "format": "tar",
+    "files": [
+      {
+        "path": "coda-4413c38deab2a5c3ba7f71f47abbc4c62d145c03/kernel-src/vfs/linux21/stats.c",
+        "sha256": "eabc498c516991ac0cabbd1a88152cd73a4b977f65bf72d4526d817357097663",
+        "attribution": "File header lines 2–7 credits March 1998 to Zhanyong Wan. Unchanged from the originating 1998-05-04 upstream file revision. Excludes generic mathematics, data tables and declarations.",
+        "include_lines": [
+          [
+            75,
+            144
+          ],
+          [
+            190,
+            416
+          ]
+        ]
+      }
+    ],
+    "date_evidence": "Jan Harkes announced the Coda 4.6.6 release on 1998-10-09; the reconstructed official tag is anchored at 4413c38d. In-tree Linux versions are corroboration only.",
+    "attribution_evidence": "Peter Braam assigned the Coda /proc statistics work to a group including Wan in February 1998. The particular stats.c file carries his individual name and Yale address. sysctl.c credits additional authors and was excluded.",
+    "references": [
+      "https://github.com/cmusatyalab/coda/tree/4413c38deab2a5c3ba7f71f47abbc4c62d145c03",
+      "http://www.coda.cs.cmu.edu/maillists/codalist/codalist-1998/0831.html",
+      "http://www.coda.cs.cmu.edu/maillists/codalist/codalist-1998/0258.html",
+      "https://github.com/cmusatyalab/coda/commit/9349fd27ed02a6c852984d51e23d1079e3c35fcc"
+    ],
+    "license": "Archive COPYING explicitly states that Linux kernel code comes under the GNU Public License. Original notices apply to other components.",
+    "environment_evidence": "kernel-src/vfs/linux21/Makefile lists stats.c and links a standalone coda.o module. The package includes configs/Makeconf.i386_linux2 and configs/Makeconf.linux specifying the GCC preprocessor; the module Makefile uses GCC flags for Linux headers.",
+    "retrieved_utc": "2026-12-07"
+  },
+  {
+    "id": "gtest2009",
+    "author": "Zhanyong Wan",
+    "project": "Google C++ Testing Framework",
+    "lineage": "googletest",
+    "year": 2009,
+    "language": "cpp",
+    "domain": "unit test framework",
+    "os": [
+      "posix",
+      "windows"
+    ],
+    "compiler": [
+      "gcc",
+      "msvc"
+    ],
+    "libraries": [
+      "C++ standard library"
+    ],
+    "url": "https://storage.googleapis.com/google-code-archive-downloads/v2/code.google.com/googletest/gtest-1.4.0.tar.gz",
+    "sha256": "39b7c28524eea7db87b74107d7ddd3412e8cebd8fc31de666cc815fdb0caa9a0",
+    "size": 697967,
+    "format": "tar",
+    "files": [
+      {
+        "path": "gtest-1.4.0/src/gtest.cc",
+        "sha256": "1dd8d2b4ef5dcff2a15710d2f570da395be0cf55becb9f38a36d2fa9d50b34ae",
+        "attribution": "Sole author header at line 30. Selected complete functions trace to Wan commits implementing nonfatal failure status, exception reporting and command-line help. Other contributors and imported baseline omitted.",
+        "include_lines": [
+          [
+            2087,
+            2090
+          ],
+          [
+            2489,
+            2496
+          ],
+          [
+            4427,
+            4459
+          ]
+        ]
+      },
+      {
+        "path": "gtest-1.4.0/src/gtest-port.cc",
+        "sha256": "cdf6039d3e1d70badbff702e4e5f1f46f1e5dc154e6e73a37f1d3e9d860f1f5e",
+        "attribution": "Sole author header at line 30. These complete helper and syntax-check functions retain only lines from his 2009-01-29 implementation commit c946ae60. Skip remaining matching algorithm and borrowed platform code.",
+        "include_lines": [
+          [
+            168,
+            275
+          ]
+        ]
+      }
+    ],
+    "date_evidence": "Google Code archived uploads record the 1.4.0 tarball at 2009-10-02, SHA-1 1ad14bb5a7c2118ceeeef006ecdf2288b922e9b0. Tag commit b4d333f1 names its creation on 2009-10-02. Checked both selected members byte-for-byte against that revision.",
+    "attribution_evidence": "Both source files name Wan, CONTRIBUTORS lists Wan, and originating commits identify implementation topics. The HasNonfatalFailure change explicitly credits him separately from other changes by Vlad Losev. Intervals exclude ambiguous bulk-imported work and another author’s changes to the typed-test file.",
+    "references": [
+      "https://storage.googleapis.com/google-code-archive/v2/code.google.com/googletest/downloads-page-1.json",
+      "https://github.com/google/googletest/commit/b4d333f14f977b3668de4e794d7d2e00b322d59a",
+      "https://github.com/google/googletest/commit/40e72a8a837b47cbfe2e695068c1845073ab2630",
+      "https://github.com/google/googletest/commit/87d23e45f096c91c9e722b20bf15b733dbab0f80",
+      "https://github.com/google/googletest/commit/c12f63214e9b7761d27e68353e4aaf1761c9cf88",
+      "https://github.com/google/googletest/commit/c946ae60194727ede9d3ef44754839f48541a981"
+    ],
+    "license": "BSD 3-clause under LICENSE. No source redistribution here.",
+    "environment_evidence": "README describes Linux and Windows builds and GCC/g++ commands. MSVC projects accompany the release. The simple-regex fallback was designed for death tests on Windows, a within-sample OS confound; the three gtest.cc bodies are portable. Nested classes, stream operators and std::string/String usage establish C++.",
+    "retrieved_utc": "2026-12-07"
+  },
+  {
+    "id": "survex2000",
+    "author": "Olly Betts",
+    "project": "Survex",
+    "lineage": "survex",
+    "year": 2000,
+    "language": "c",
+    "domain": "cave survey and mapping",
+    "os": [
+      "posix"
+    ],
+    "compiler": [
+      "gcc"
+    ],
+    "libraries": [
+      "C standard library"
+    ],
+    "url": "https://survex.com/software/0.95/survex-0.95.tar.gz",
+    "sha256": "8160a1fecc1ab81002401231c1cbebd93280ee64312a1f93600f164e8558c0ba",
+    "size": 509219,
+    "format": "tar",
+    "files": [
+      {
+        "path": "survex-0.95/src/filename.c",
+        "sha256": "15dd99189367797430224b3b956f2d6c4607daa4f76e610b5edc26797c2fd18d",
+        "attribution": "Sole individual copyright credit in first three lines. Source distribution ChangeLog records period edits by olly; no other contributor found in entries naming this file."
+      },
+      {
+        "path": "survex-0.95/src/str.c",
+        "sha256": "10e20db6917e472bd5e5f7c7153130109de9b82ac1bf160453e5ef35e97d5bdb",
+        "attribution": "Sole individual copyright credit in first three lines. Source distribution ChangeLog records period edits by olly; no other contributor found in entries naming this file."
+      },
+      {
+        "path": "survex-0.95/src/ini.c",
+        "sha256": "844b956c68338946122b6f7febbc6359ef9bf64f859c655527948a4e430cd1cb",
+        "attribution": "Sole individual copyright credit in first three lines. Source distribution ChangeLog records period edits by olly; no other contributor found in entries naming this file."
+      }
+    ],
+    "date_evidence": "Top ChangeLog entry 2000-10-30 expressly updates NEWS for the 0.95 release. Release directory and package NEWS identify the version.",
+    "attribution_evidence": "Three manually written C source files expressly credit Olly Betts. ChangeLog documents the development in the period. Olly is credited on the project site and the same individual signs the Xapian ChangeLog using his survex.com address.",
+    "references": [
+      "https://survex.com/",
+      "https://survex.com/software/0.95/",
+      "https://github.com/ojwb/survex",
+      "https://xapian.org/"
+    ],
+    "license": "GNU GPL v2 or later, per member headers and COPYING.",
+    "environment_evidence": "INSTALL documents Unix. configure.in explicitly checks GCC flags. Selected components implement portable C file and string processing.",
+    "retrieved_utc": "2026-12-07"
+  },
+  {
+    "id": "xapian2008",
+    "author": "Olly Betts",
+    "project": "Xapian Core",
+    "lineage": "xapian",
+    "year": 2008,
+    "language": "cpp",
+    "domain": "information retrieval and search",
+    "os": [
+      "posix",
+      "windows"
+    ],
+    "compiler": [
+      "gcc",
+      "msvc"
+    ],
+    "libraries": [
+      "C++ standard library"
+    ],
+    "url": "https://archive.debian.org/debian/pool/main/x/xapian-core/xapian-core_1.0.7.orig.tar.gz",
+    "sha256": "75f2e805399ce61c423d7945f7f0d14aac53943538345425f6a1033b9fe59631",
+    "size": 3071683,
+    "format": "tar",
+    "files": [
+      {
+        "path": "xapian-core-1.0.7/api/leafpostlist.cc",
+        "sha256": "c14a6b08dc39a63a3a71b68b5f74c1fcbe09ffd363b9ffe76618a2f28d664af3",
+        "attribution": "Individually credited to Olly Betts in header. The release ChangeLog records Betts as the only contributor in entries naming the selected filename, including addition or implementation."
+      },
+      {
+        "path": "xapian-core-1.0.7/api/sorter.cc",
+        "sha256": "2319a47b3d3abe3367fb2325545efd1e8360082103064d63f6b177bdd6b7a74e",
+        "attribution": "Individually credited to Olly Betts in header. The release ChangeLog records Betts as the only contributor in entries naming the selected filename, including addition or implementation."
+      },
+      {
+        "path": "xapian-core-1.0.7/matcher/msetcmp.cc",
+        "sha256": "197ad84efa537e516e1453a21638fdba491bd2a8086f9d3e22f94383125fa1c4",
+        "attribution": "Individually credited to Olly Betts in header. The release ChangeLog records Betts as the only contributor in entries naming the selected filename, including addition or implementation."
+      }
+    ],
+    "date_evidence": "NEWS explicitly dates 1.0.7 to 2008-07-15. ChangeLog entries that day by Olly Betts document preparation and tested platforms.",
+    "attribution_evidence": "AUTHORS identifies Betts with olly@survex.com. File credits agree with the independent project ChangeLog. Multi-author and generator files and valuerangeproc.cc (Richard Boulton also modified it) excluded.",
+    "references": [
+      "https://xapian.org/",
+      "https://archive.debian.org/debian/pool/main/x/xapian-core/",
+      "https://github.com/xapian/xapian"
+    ],
+    "license": "GNU GPL v2 or later, per member headers and COPYING.",
+    "environment_evidence": "PLATFORMS explicitly documents Linux/GCC, Windows with MinGW GCC or MSVC and actual builds. Virtual class methods and C++ comparison functors supply dialect evidence.",
+    "retrieved_utc": "2026-12-07"
+  }
+]

@@ -1,0 +1,1794 @@
+{
+  "counts": {
+    "cross_endpoint_nontrivial_body_groups": 0,
+    "cross_endpoint_raw_groups": 0,
+    "cross_endpoint_short_body_groups": 1,
+    "distinct_body_token_digests": 498,
+    "distinct_raw_member_digests": 102,
+    "endpoints": 58
+  },
+  "coverage": {
+    "admitted_functions": 523,
+    "at_least_20_tokens": 385,
+    "candidate_functions": 1563,
+    "nested_or_preprocessor_omissions": 48,
+    "outside_admission": 955,
+    "parse_omissions": 37,
+    "source_members": 102
+  },
+  "endpoints": {
+    "adler-nautilus": {
+      "author": "Darin Adler",
+      "coverage": {
+        "admitted_functions": 9,
+        "at_least_20_tokens": 7,
+        "candidate_functions": 10,
+        "outside_admission": 1,
+        "source_members": 1
+      },
+      "language": "c",
+      "lineage": "Nautilus",
+      "project": "Nautilus",
+      "sha256": "4a498eb5d2e5f4005283f372aa5fea5ee9534797e665fbc1644aad606e5051d5",
+      "year": 2000
+    },
+    "adler-webkit": {
+      "author": "Darin Adler",
+      "coverage": {
+        "admitted_functions": 8,
+        "at_least_20_tokens": 5,
+        "candidate_functions": 8,
+        "source_members": 1
+      },
+      "language": "cpp",
+      "lineage": "WebKit",
+      "project": "WebKit",
+      "sha256": "8a28430cd38fdaa5978e54a62784a68ff4ff1e85b8d611e9a03f3e0b9c3f1073",
+      "year": 2008
+    },
+    "apps-esr-fetchmail": {
+      "author": "Eric S. Raymond",
+      "coverage": {
+        "admitted_functions": 5,
+        "at_least_20_tokens": 4,
+        "candidate_functions": 6,
+        "outside_admission": 1,
+        "source_members": 1
+      },
+      "language": "c",
+      "lineage": "fetchmail",
+      "project": "fetchmail",
+      "sha256": "9f12d14b136196b315174f872640349816d376ef722c26371da927cf3e6e708d",
+      "year": 1998
+    },
+    "apps-esr-wesnoth": {
+      "author": "Eric S. Raymond",
+      "coverage": {
+        "admitted_functions": 1,
+        "at_least_20_tokens": 1,
+        "candidate_functions": 27,
+        "outside_admission": 26,
+        "source_members": 1
+      },
+      "language": "cpp",
+      "lineage": "the battle for wesnoth",
+      "project": "The Battle for Wesnoth",
+      "sha256": "fd95b1b263c2271074ddc048ca9181ae8fc0eb2f8851f12e06b0b647647505ca",
+      "year": 2007
+    },
+    "apps-kohler-click": {
+      "author": "Eddie Kohler",
+      "coverage": {
+        "admitted_functions": 3,
+        "at_least_20_tokens": 3,
+        "candidate_functions": 7,
+        "outside_admission": 4,
+        "source_members": 2
+      },
+      "language": "cpp",
+      "lineage": "click modular router",
+      "project": "Click modular router 1.8.0",
+      "sha256": "8b8e2d6bd55590b5bbada98107beb0e63a3177ae84032ebffd495ebf47b06053",
+      "year": 2010
+    },
+    "apps-kohler-gifsicle": {
+      "author": "Eddie Kohler",
+      "coverage": {
+        "admitted_functions": 9,
+        "at_least_20_tokens": 9,
+        "candidate_functions": 16,
+        "outside_admission": 7,
+        "source_members": 1
+      },
+      "language": "c",
+      "lineage": "gifsicle",
+      "project": "Gifdiff (Gifsicle 1.19)",
+      "sha256": "2248557c25444f941518b7f6475193ffb4d5f28395b8b9713a9f85a0d1ead696",
+      "year": 2000
+    },
+    "apps-mcgrath-make": {
+      "author": "Roland McGrath",
+      "coverage": {
+        "admitted_functions": 2,
+        "at_least_20_tokens": 1,
+        "candidate_functions": 20,
+        "outside_admission": 18,
+        "source_members": 2
+      },
+      "language": "c",
+      "lineage": "GNU Make",
+      "project": "GNU Make 3.75",
+      "sha256": "2bc876304905aee78abf0f7163ba55a2efcec803034f75c75d1b94650c36aba7",
+      "year": 1996
+    },
+    "apps-mcgrath-stap": {
+      "author": "Roland McGrath",
+      "coverage": {
+        "admitted_functions": 3,
+        "at_least_20_tokens": 3,
+        "candidate_functions": 143,
+        "outside_admission": 139,
+        "parse_omissions": 1,
+        "source_members": 1
+      },
+      "language": "cpp",
+      "lineage": "SystemTap",
+      "project": "SystemTap",
+      "sha256": "fe8bce5354e982067f5086bc02c72c454ce47927a9c972b17e38e7b56182ceff",
+      "year": 2006
+    },
+    "blandy-breakpad": {
+      "author": "Jim Blandy",
+      "coverage": {
+        "admitted_functions": 6,
+        "at_least_20_tokens": 3,
+        "candidate_functions": 6,
+        "source_members": 1
+      },
+      "language": "cpp",
+      "lineage": "google-breakpad",
+      "project": "Google Breakpad in Firefox 3.6.12",
+      "sha256": "dd478c653070f451b76befc798cfa1d6b61745d8badf831a3bae453c32e68c2d",
+      "year": 2010
+    },
+    "blandy-guile": {
+      "author": "Jim Blandy",
+      "coverage": {
+        "admitted_functions": 3,
+        "at_least_20_tokens": 3,
+        "candidate_functions": 52,
+        "outside_admission": 49,
+        "source_members": 3
+      },
+      "language": "c",
+      "lineage": "gnu-guile",
+      "project": "GNU Guile 1.3.4",
+      "sha256": "b3986f283070765f4e87ff7bdd5c77f2d18ed1b13a1415a77c22a21f77a9ddda",
+      "year": 1999
+    },
+    "blocks2008": {
+      "author": "Michael R. Sweet",
+      "coverage": {
+        "admitted_functions": 13,
+        "at_least_20_tokens": 9,
+        "candidate_functions": 20,
+        "nested_or_preprocessor_omissions": 3,
+        "outside_admission": 4,
+        "source_members": 1
+      },
+      "language": "cpp",
+      "lineage": "fltk",
+      "project": "FLTK Blocks",
+      "sha256": "2123b6e19043386ef2c89e0c88fcfb9961bee20748ff53f9a3df6b031e4a3659",
+      "year": 2008
+    },
+    "cagney-frysk": {
+      "author": "Andrew Cagney",
+      "coverage": {
+        "admitted_functions": 8,
+        "at_least_20_tokens": 8,
+        "candidate_functions": 8,
+        "source_members": 3
+      },
+      "language": "cpp",
+      "lineage": "frysk",
+      "project": "Frysk 0.4",
+      "sha256": "d85d419b2346c2b9011499052a893d814d6ef042a92d1b69cfb38ccd72d616b2",
+      "year": 2008
+    },
+    "cagney-psim": {
+      "author": "Andrew Cagney",
+      "coverage": {
+        "admitted_functions": 17,
+        "at_least_20_tokens": 16,
+        "candidate_functions": 17,
+        "source_members": 1
+      },
+      "language": "c",
+      "lineage": "psim",
+      "project": "PSIM in GNU GDB 5.0",
+      "sha256": "a38c8e3f2b565ebb14a7f2d7a05234df7be690e628bb24a7831f140818a2fec0",
+      "year": 2000
+    },
+    "coda1998": {
+      "author": "Zhanyong Wan",
+      "coverage": {
+        "admitted_functions": 16,
+        "at_least_20_tokens": 11,
+        "candidate_functions": 19,
+        "outside_admission": 3,
+        "source_members": 1
+      },
+      "language": "c",
+      "lineage": "coda",
+      "project": "Coda distributed file system",
+      "sha256": "d5230282bf658290d63bb5f5d5b68e957c073a321b4b7177ed889391fc15381c",
+      "year": 1998
+    },
+    "davis-alsa": {
+      "author": "Paul Davis",
+      "coverage": {
+        "admitted_functions": 12,
+        "at_least_20_tokens": 10,
+        "candidate_functions": 22,
+        "nested_or_preprocessor_omissions": 1,
+        "parse_omissions": 9,
+        "source_members": 2
+      },
+      "language": "c",
+      "lineage": "alsa-wavefront",
+      "project": "ALSA WaveFront driver 0.5.9d",
+      "sha256": "d41e073a149975dc0703ade55ece07c482b643b68c27d946aa35b15762d4cb9e",
+      "year": 2000
+    },
+    "davis-ardour": {
+      "author": "Paul Davis",
+      "coverage": {
+        "admitted_functions": 26,
+        "at_least_20_tokens": 23,
+        "candidate_functions": 26,
+        "source_members": 3
+      },
+      "language": "cpp",
+      "lineage": "ardour",
+      "project": "Ardour 2.8.11",
+      "sha256": "6a743f42b795bb66179dd467c9b8e417e99d38fa915159155dd582709b563b73",
+      "year": 2010
+    },
+    "demaille-a2ps": {
+      "author": "Akim Demaille",
+      "coverage": {
+        "admitted_functions": 1,
+        "at_least_20_tokens": 1,
+        "candidate_functions": 12,
+        "nested_or_preprocessor_omissions": 1,
+        "outside_admission": 10,
+        "source_members": 1
+      },
+      "language": "c",
+      "lineage": "GNU a2ps",
+      "project": "GNU a2ps",
+      "sha256": "ee18f089e0e72d84cf803d487a3d46ab8c3b0e4005ddd0f409a28632c04b2c8a",
+      "year": 1999
+    },
+    "demaille-vaucanson": {
+      "author": "Akim Demaille",
+      "coverage": {
+        "admitted_functions": 1,
+        "candidate_functions": 20,
+        "outside_admission": 19,
+        "source_members": 1
+      },
+      "language": "cpp",
+      "lineage": "Vaucanson",
+      "project": "Vaucanson",
+      "sha256": "0e1be12dbc8c55e47c58d34535e05dc7dc25df97cb1895dca22158397c5a4933",
+      "year": 2009
+    },
+    "gfx-cannam-rose": {
+      "author": "Chris Cannam",
+      "coverage": {
+        "admitted_functions": 53,
+        "at_least_20_tokens": 51,
+        "candidate_functions": 54,
+        "nested_or_preprocessor_omissions": 1,
+        "source_members": 3
+      },
+      "language": "c",
+      "lineage": "rosegarden-classic",
+      "project": "Rosegarden Classic 2.1pl2",
+      "sha256": "cc7cd2e2104043e2f3c228c0a77f6fb50c40a0bf937169cccfd446f5c13f7a31",
+      "year": 1999
+    },
+    "gfx-cannam-vamp": {
+      "author": "Chris Cannam",
+      "coverage": {
+        "admitted_functions": 37,
+        "at_least_20_tokens": 21,
+        "candidate_functions": 62,
+        "nested_or_preprocessor_omissions": 23,
+        "outside_admission": 2,
+        "source_members": 2
+      },
+      "language": "cpp",
+      "lineage": "vamp-plugin-sdk",
+      "project": "Vamp SDK 1.2",
+      "sha256": "d878144186e7d18007acdf955fc3263f00f0e09e627732bd55751481cce47abb",
+      "year": 2008
+    },
+    "gfx-grobgeld-fribidi": {
+      "author": "Dov Grobgeld",
+      "coverage": {
+        "admitted_functions": 2,
+        "at_least_20_tokens": 2,
+        "candidate_functions": 7,
+        "outside_admission": 4,
+        "parse_omissions": 1,
+        "source_members": 2
+      },
+      "language": "c",
+      "lineage": "fribidi",
+      "project": "FriBidi 0.1.15",
+      "sha256": "7395655fda6c42311812728e3dd7d53104b893447d8a75da9a729a87f9b0dab2",
+      "year": 2000
+    },
+    "gfx-grobgeld-giv": {
+      "author": "Dov Grobgeld",
+      "coverage": {
+        "admitted_functions": 29,
+        "at_least_20_tokens": 20,
+        "candidate_functions": 38,
+        "nested_or_preprocessor_omissions": 3,
+        "parse_omissions": 6,
+        "source_members": 2
+      },
+      "language": "cpp",
+      "lineage": "giv",
+      "project": "Giv 0.9.9",
+      "sha256": "b0e6122eb7ad637f157af51016e4b30ad59680541beb373c0a07a62b491daef1",
+      "year": 2008
+    },
+    "gfx-mcnamara-libwmf": {
+      "author": "Caolán McNamara",
+      "coverage": {
+        "admitted_functions": 12,
+        "at_least_20_tokens": 11,
+        "candidate_functions": 12,
+        "source_members": 2
+      },
+      "language": "c",
+      "lineage": "libwmf",
+      "project": "libwmf 0.1.16 bitmap conversion",
+      "sha256": "050bdb8665990848bcd537d2a4f131ff1dd4e58c6bc28ee66751dfc83f76aa6f",
+      "year": 1999
+    },
+    "gfx-mcnamara-office": {
+      "author": "Caolán McNamara",
+      "coverage": {
+        "admitted_functions": 1,
+        "at_least_20_tokens": 1,
+        "candidate_functions": 11,
+        "outside_admission": 10,
+        "source_members": 1
+      },
+      "language": "cpp",
+      "lineage": "libreoffice",
+      "project": "LibreOffice encoding conversion tests",
+      "sha256": "6dbaf79771f90cfc8f7a46c7e7dd9b2dec258bf81b8e347ced623c8038aec4ad",
+      "year": 2010
+    },
+    "gfx-meeks-bonobo": {
+      "author": "Michael Meeks",
+      "coverage": {
+        "admitted_functions": 32,
+        "at_least_20_tokens": 24,
+        "candidate_functions": 32,
+        "source_members": 3
+      },
+      "language": "c",
+      "lineage": "bonobo",
+      "project": "Bonobo 0.29",
+      "sha256": "1ff7938f6a66a3bf7960b768b273a4d2455f437bb67f41013fddcc26960967e6",
+      "year": 2000
+    },
+    "gfx-meeks-office-brand": {
+      "author": "Michael Meeks",
+      "coverage": {
+        "admitted_functions": 1,
+        "at_least_20_tokens": 1,
+        "candidate_functions": 2,
+        "outside_admission": 1,
+        "source_members": 1
+      },
+      "language": "cpp",
+      "lineage": "libreoffice",
+      "project": "LibreOffice localized artwork lookup",
+      "sha256": "16a6d6c556f6f407f5366da5d0fffc8ddfd90a76d932ac7f4980719439f570b8",
+      "year": 2010
+    },
+    "gnomecc1998": {
+      "author": "Jonathan Blandford",
+      "coverage": {
+        "admitted_functions": 10,
+        "at_least_20_tokens": 7,
+        "candidate_functions": 15,
+        "outside_admission": 5,
+        "source_members": 2
+      },
+      "language": "c",
+      "lineage": "gnome-control-center",
+      "project": "GNOME Control Center",
+      "sha256": "084ddcf6d59c9832f6c232cbeda4f601f31cca95686bc6bd09d6af66e3e5493c",
+      "year": 1998
+    },
+    "gtest2009": {
+      "author": "Zhanyong Wan",
+      "coverage": {
+        "admitted_functions": 12,
+        "at_least_20_tokens": 6,
+        "candidate_functions": 328,
+        "outside_admission": 316,
+        "source_members": 2
+      },
+      "language": "cpp",
+      "lineage": "googletest",
+      "project": "Google C++ Testing Framework",
+      "sha256": "39b7c28524eea7db87b74107d7ddd3412e8cebd8fc31de666cc815fdb0caa9a0",
+      "year": 2009
+    },
+    "haible-gperf": {
+      "author": "Bruno Haible",
+      "coverage": {
+        "admitted_functions": 1,
+        "at_least_20_tokens": 1,
+        "candidate_functions": 60,
+        "outside_admission": 59,
+        "source_members": 1
+      },
+      "language": "cpp",
+      "lineage": "GNU gperf",
+      "project": "GNU gperf",
+      "sha256": "767112a204407e62dbc3106647cf839ed544f3cf5d0f0523aaa2508623aad63e",
+      "year": 2009
+    },
+    "haible-libiconv": {
+      "author": "Bruno Haible",
+      "coverage": {
+        "admitted_functions": 1,
+        "at_least_20_tokens": 1,
+        "candidate_functions": 6,
+        "outside_admission": 5,
+        "source_members": 1
+      },
+      "language": "c",
+      "lineage": "GNU libiconv",
+      "project": "GNU libiconv",
+      "sha256": "7001a3f4a923de8a457de7546fa692fc79de06d940ca5f29831dffa489e3af3e",
+      "year": 2000
+    },
+    "janik-beast": {
+      "author": "Tim Janik",
+      "coverage": {
+        "admitted_functions": 3,
+        "at_least_20_tokens": 1,
+        "candidate_functions": 4,
+        "outside_admission": 1,
+        "source_members": 1
+      },
+      "language": "cpp",
+      "lineage": "BEAST",
+      "project": "BEAST",
+      "sha256": "62bd8f01f2da96f5af96a7f6cff950e046453c465530dc2c4d6d0bbb50b28f19",
+      "year": 2007
+    },
+    "janik-glib": {
+      "author": "Tim Janik",
+      "coverage": {
+        "admitted_functions": 4,
+        "at_least_20_tokens": 3,
+        "candidate_functions": 22,
+        "outside_admission": 18,
+        "source_members": 2
+      },
+      "language": "c",
+      "lineage": "GLib",
+      "project": "GLib",
+      "sha256": "d08c3dfd1ff9deaa7788359711d4206673053e2168518e6f2f1bf6867398dac2",
+      "year": 1999
+    },
+    "jansen-ambulant": {
+      "author": "Jack Jansen",
+      "coverage": {
+        "admitted_functions": 5,
+        "at_least_20_tokens": 4,
+        "candidate_functions": 18,
+        "outside_admission": 6,
+        "parse_omissions": 7,
+        "source_members": 1
+      },
+      "language": "cpp",
+      "lineage": "ambulant",
+      "project": "Ambulant SMIL State implementation",
+      "sha256": "71af64e1146aa3fe7830f2039b0341f59f72b878a9b2ed40d9dd47b7cf48ee1a",
+      "year": 2007
+    },
+    "jansen-binascii-1995": {
+      "author": "Jack Jansen",
+      "coverage": {
+        "candidate_functions": 1,
+        "outside_admission": 1,
+        "source_members": 1
+      },
+      "language": "c",
+      "lineage": "cpython",
+      "project": "CPython binascii module",
+      "sha256": "892a12d7360b5e6aed0f6a637f5dbdd4ea9a27ee0e2741337393b1d5711d2d33",
+      "year": 1995
+    },
+    "lukyanov-lftp": {
+      "author": "Alexander V. Lukyanov",
+      "coverage": {
+        "admitted_functions": 15,
+        "at_least_20_tokens": 9,
+        "candidate_functions": 15,
+        "source_members": 2
+      },
+      "language": "cpp",
+      "lineage": "lftp",
+      "project": "lftp 4.0.6",
+      "sha256": "55a88cc3c72e1f62fada05f78e52760cc7514015c36cff83747776b7681e30ae",
+      "year": 2010
+    },
+    "lukyanov-xrus": {
+      "author": "Alexander V. Lukyanov",
+      "coverage": {
+        "admitted_functions": 14,
+        "at_least_20_tokens": 9,
+        "candidate_functions": 17,
+        "nested_or_preprocessor_omissions": 3,
+        "source_members": 3
+      },
+      "language": "c",
+      "lineage": "xruskb",
+      "project": "Xrus 1.10.0",
+      "sha256": "29af2e8e46c660f357f1942b0c9d9ae089862c759a434bbcf991ada6ecd42859",
+      "year": 1999
+    },
+    "mc1996": {
+      "author": "Miguel de Icaza",
+      "coverage": {
+        "admitted_functions": 3,
+        "at_least_20_tokens": 2,
+        "candidate_functions": 113,
+        "outside_admission": 110,
+        "source_members": 3
+      },
+      "language": "c",
+      "lineage": "midnight-commander",
+      "project": "GNU Midnight Commander",
+      "sha256": "a2d657010a4e524503b6c9b91824de560886b580a1fcfb1ba1ecc2067f286b7f",
+      "year": 1996
+    },
+    "miller-aegis": {
+      "author": "Peter Miller",
+      "coverage": {
+        "admitted_functions": 4,
+        "at_least_20_tokens": 2,
+        "candidate_functions": 5,
+        "parse_omissions": 1,
+        "source_members": 3
+      },
+      "language": "c",
+      "lineage": "aegis-scm",
+      "project": "Aegis 3.20",
+      "sha256": "2825559f9eee5d811c6e3c5d169e2a5107627d917b91bc7f332a87a61ef715f0",
+      "year": 1999
+    },
+    "miller-srecord": {
+      "author": "Peter Miller",
+      "coverage": {
+        "admitted_functions": 12,
+        "at_least_20_tokens": 2,
+        "candidate_functions": 13,
+        "nested_or_preprocessor_omissions": 1,
+        "source_members": 3
+      },
+      "language": "cpp",
+      "lineage": "srecord",
+      "project": "SRecord 1.39",
+      "sha256": "42f9e880fa7b7c935bd6c0eb7a1ceacbed6f95e6b85db361c6b036586c248ada",
+      "year": 2008
+    },
+    "moon2008": {
+      "author": "Miguel de Icaza",
+      "coverage": {
+        "admitted_functions": 11,
+        "at_least_20_tokens": 4,
+        "candidate_functions": 31,
+        "outside_admission": 20,
+        "source_members": 4
+      },
+      "language": "cpp",
+      "lineage": "moonlight",
+      "project": "Moonlight",
+      "sha256": "2ea8eec41369a1fab8de3ba2a07c9c069f495ee5dd8f50699e9774e42c2eba06",
+      "year": 2008
+    },
+    "net2kiss1999": {
+      "author": "Thomas Sailer",
+      "coverage": {
+        "admitted_functions": 3,
+        "at_least_20_tokens": 3,
+        "candidate_functions": 10,
+        "nested_or_preprocessor_omissions": 1,
+        "outside_admission": 6,
+        "source_members": 1
+      },
+      "language": "c",
+      "lineage": "net2kiss",
+      "project": "net2kiss (AX.25 Tools)",
+      "sha256": "744e153db3298199cdd85c2cfc95b7e3bcdb7dcc386e6a87edde44b4f6633e09",
+      "year": 1999
+    },
+    "ousterhout-ramcloud": {
+      "author": "John Ousterhout",
+      "coverage": {
+        "admitted_functions": 4,
+        "at_least_20_tokens": 4,
+        "candidate_functions": 18,
+        "nested_or_preprocessor_omissions": 1,
+        "outside_admission": 13,
+        "source_members": 1
+      },
+      "language": "cpp",
+      "lineage": "ramcloud",
+      "project": "RAMCloud asynchronous TCP transport",
+      "sha256": "3b0a9ff2d5a59341a1fa18523620e24a05d5beb1a5587a753deed146e6b1f790",
+      "year": 2010
+    },
+    "ousterhout-tcl": {
+      "author": "John Ousterhout",
+      "coverage": {
+        "admitted_functions": 1,
+        "at_least_20_tokens": 1,
+        "candidate_functions": 13,
+        "outside_admission": 11,
+        "parse_omissions": 1,
+        "source_members": 2
+      },
+      "language": "c",
+      "lineage": "tcl",
+      "project": "Tcl 8.0p2 interpreter",
+      "sha256": "f273d09427915c91b68f8ba40509f393bd117c964160aa73d1a4bdab694b4b9e",
+      "year": 1997
+    },
+    "parmenter-balsa": {
+      "author": "Stuart Parmenter",
+      "coverage": {
+        "admitted_functions": 2,
+        "at_least_20_tokens": 2,
+        "candidate_functions": 4,
+        "outside_admission": 2,
+        "source_members": 1
+      },
+      "language": "c",
+      "lineage": "balsa",
+      "project": "Balsa 0.6.0",
+      "sha256": "64fba8131ab4f2ac88f5095eba5af09308d48b032fbdeaa7e3c154a19e72b17a",
+      "year": 1999
+    },
+    "parmenter-gecko": {
+      "author": "Stuart Parmenter",
+      "coverage": {
+        "admitted_functions": 5,
+        "at_least_20_tokens": 3,
+        "candidate_functions": 22,
+        "outside_admission": 17,
+        "source_members": 1
+      },
+      "language": "cpp",
+      "lineage": "gecko",
+      "project": "Gecko canvas display-list implementation",
+      "sha256": "e758f0439bf7fe752c93f199da2e6ae583ecd9a41c33ced2ff4daea51e5eb3b0",
+      "year": 2009
+    },
+    "poppler2005": {
+      "author": "Jonathan Blandford",
+      "coverage": {
+        "admitted_functions": 4,
+        "at_least_20_tokens": 1,
+        "candidate_functions": 13,
+        "outside_admission": 9,
+        "source_members": 2
+      },
+      "language": "cpp",
+      "lineage": "poppler",
+      "project": "Poppler",
+      "sha256": "183cd15fc8cf0dfb5b3fcfd415dcdf4d85446f7195d5e05179d9163595f2084a",
+      "year": 2005
+    },
+    "sharpen1999": {
+      "author": "Michael R. Sweet",
+      "coverage": {
+        "admitted_functions": 3,
+        "at_least_20_tokens": 3,
+        "candidate_functions": 20,
+        "outside_admission": 17,
+        "source_members": 1
+      },
+      "language": "c",
+      "lineage": "gimp",
+      "project": "GIMP Sharpen plug-in",
+      "sha256": "4a0a94c96a10581c70ca2562963e5f8b9b443b4f54224859c078dc3891bde1d4",
+      "year": 1999
+    },
+    "survex2000": {
+      "author": "Olly Betts",
+      "coverage": {
+        "admitted_functions": 11,
+        "at_least_20_tokens": 10,
+        "candidate_functions": 19,
+        "nested_or_preprocessor_omissions": 3,
+        "parse_omissions": 5,
+        "source_members": 3
+      },
+      "language": "c",
+      "lineage": "survex",
+      "project": "Survex",
+      "sha256": "8160a1fecc1ab81002401231c1cbebd93280ee64312a1f93600f164e8558c0ba",
+      "year": 2000
+    },
+    "taylor-gold": {
+      "author": "Ian Lance Taylor",
+      "coverage": {
+        "admitted_functions": 43,
+        "at_least_20_tokens": 32,
+        "candidate_functions": 47,
+        "nested_or_preprocessor_omissions": 3,
+        "parse_omissions": 1,
+        "source_members": 3
+      },
+      "language": "cpp",
+      "lineage": "gnu-gold",
+      "project": "gold, binutils 2.19",
+      "sha256": "bd2ea10ffc2bf62a917b05f4fbe3d02212589c2bc177fa0c51a9c874d3da528a",
+      "year": 2008
+    },
+    "taylor-uucp": {
+      "author": "Ian Lance Taylor",
+      "coverage": {
+        "admitted_functions": 1,
+        "at_least_20_tokens": 1,
+        "candidate_functions": 4,
+        "nested_or_preprocessor_omissions": 3,
+        "source_members": 3
+      },
+      "language": "c",
+      "lineage": "taylor-uucp",
+      "project": "Taylor UUCP 1.06.1",
+      "sha256": "f2c36d1a61853c61bf91f7a9b5e0e66a1798a47a413359fcea63dcc8f9ba234e",
+      "year": 1995
+    },
+    "tromey-gnome": {
+      "author": "Tom Tromey",
+      "coverage": {
+        "admitted_functions": 4,
+        "at_least_20_tokens": 4,
+        "candidate_functions": 5,
+        "parse_omissions": 1,
+        "source_members": 1
+      },
+      "language": "c",
+      "lineage": "gnome-libs",
+      "project": "GNOME desktop libraries regex cache",
+      "sha256": "fa2c06167203ea7e00be348685b1315886a42df0025c7a20dddf2a63a8bfe8fd",
+      "year": 1998
+    },
+    "tromey-libgcj": {
+      "author": "Tom Tromey",
+      "coverage": {
+        "admitted_functions": 2,
+        "at_least_20_tokens": 1,
+        "candidate_functions": 2,
+        "source_members": 2
+      },
+      "language": "cpp",
+      "lineage": "libgcj",
+      "project": "GNU libgcj 4.3.0 Java runtime",
+      "sha256": "46d6956421b776d0584cfb8be77afd9c5c4afbb21b8aee352fa93fd25ff92d9d",
+      "year": 2008
+    },
+    "vepstas-gnucash": {
+      "author": "Linas Vepstas",
+      "coverage": {
+        "admitted_functions": 2,
+        "at_least_20_tokens": 2,
+        "candidate_functions": 7,
+        "outside_admission": 5,
+        "source_members": 1
+      },
+      "language": "c",
+      "lineage": "gnucash",
+      "project": "GnuCash ledger register date cell",
+      "sha256": "0a9faab9eaffc65c9ede5bac748a1692a4dce8179308579dfa82b5ec22df7bde",
+      "year": 1998
+    },
+    "vepstas-opencog": {
+      "author": "Linas Vepstas",
+      "coverage": {
+        "admitted_functions": 3,
+        "at_least_20_tokens": 3,
+        "candidate_functions": 5,
+        "outside_admission": 2,
+        "source_members": 1
+      },
+      "language": "cpp",
+      "lineage": "opencog",
+      "project": "OpenCog NLP disambiguation graph traversal",
+      "sha256": "bacd4283f89b35f2adbf25e4d7b313b36c5e313b93038186418a928808df41e8",
+      "year": 2009
+    },
+    "vfrnav2009": {
+      "author": "Thomas Sailer",
+      "coverage": {
+        "admitted_functions": 3,
+        "at_least_20_tokens": 3,
+        "candidate_functions": 17,
+        "outside_admission": 14,
+        "source_members": 1
+      },
+      "language": "cpp",
+      "lineage": "vfrnav",
+      "project": "VFRNav",
+      "sha256": "24c804ae6f1653d60667b02e6845238ce30ded4ab8e4a3d33cb01aa56e6350db",
+      "year": 2009
+    },
+    "weinberg-gcc": {
+      "author": "Zack Weinberg",
+      "coverage": {
+        "admitted_functions": 2,
+        "at_least_20_tokens": 2,
+        "candidate_functions": 23,
+        "nested_or_preprocessor_omissions": 1,
+        "outside_admission": 20,
+        "source_members": 2
+      },
+      "language": "c",
+      "lineage": "gcc-cpp",
+      "project": "GNU CPP in GCC 2.95.2",
+      "sha256": "65e68d39ba3f2a6b23431ee361b62fe0103b35c3ccaa818d174ace80dfc587b1",
+      "year": 1999
+    },
+    "weinberg-perf": {
+      "author": "Zack Weinberg",
+      "coverage": {
+        "admitted_functions": 8,
+        "at_least_20_tokens": 3,
+        "candidate_functions": 12,
+        "parse_omissions": 4,
+        "source_members": 1
+      },
+      "language": "cpp",
+      "lineage": "spidermonkey",
+      "project": "SpiderMonkey Linux performance monitor",
+      "sha256": "721d60b4433d1927f8db310d13d7ca47ccabaccf1b52b339a1623f3550146884",
+      "year": 2010
+    },
+    "xapian2008": {
+      "author": "Olly Betts",
+      "coverage": {
+        "admitted_functions": 17,
+        "at_least_20_tokens": 8,
+        "candidate_functions": 17,
+        "source_members": 3
+      },
+      "language": "cpp",
+      "lineage": "xapian",
+      "project": "Xapian Core",
+      "sha256": "75f2e805399ce61c423d7945f7f0d14aac53943538345425f6a1033b9fe59631",
+      "year": 2008
+    }
+  },
+  "exact_nontrivial_bodies": [],
+  "exact_short_bodies": [
+    {
+      "body_token_sha256": "a46ed1a5506aed8d21d37debab7d384ba8e6889b15fc203f72fe637ca731e499",
+      "endpoint_pairs": [
+        {
+          "endpoints": [
+            "adler-webkit",
+            "gfx-grobgeld-giv"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "adler-webkit",
+            "gnomecc1998"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "adler-webkit",
+            "janik-beast"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "adler-webkit",
+            "jansen-ambulant"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "adler-webkit",
+            "lukyanov-lftp"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "adler-webkit",
+            "lukyanov-xrus"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "adler-webkit",
+            "miller-srecord"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "adler-webkit",
+            "moon2008"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "adler-webkit",
+            "taylor-gold"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "adler-webkit",
+            "weinberg-perf"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "adler-webkit",
+            "xapian2008"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "gfx-grobgeld-giv",
+            "gnomecc1998"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "gfx-grobgeld-giv",
+            "janik-beast"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "gfx-grobgeld-giv",
+            "jansen-ambulant"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "gfx-grobgeld-giv",
+            "lukyanov-lftp"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "gfx-grobgeld-giv",
+            "lukyanov-xrus"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "gfx-grobgeld-giv",
+            "miller-srecord"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "gfx-grobgeld-giv",
+            "moon2008"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "gfx-grobgeld-giv",
+            "taylor-gold"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "gfx-grobgeld-giv",
+            "weinberg-perf"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "gfx-grobgeld-giv",
+            "xapian2008"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "gnomecc1998",
+            "janik-beast"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "gnomecc1998",
+            "jansen-ambulant"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "gnomecc1998",
+            "lukyanov-lftp"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "gnomecc1998",
+            "lukyanov-xrus"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "gnomecc1998",
+            "miller-srecord"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "gnomecc1998",
+            "moon2008"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "gnomecc1998",
+            "taylor-gold"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "gnomecc1998",
+            "weinberg-perf"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "gnomecc1998",
+            "xapian2008"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "janik-beast",
+            "jansen-ambulant"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "janik-beast",
+            "lukyanov-lftp"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "janik-beast",
+            "lukyanov-xrus"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "janik-beast",
+            "miller-srecord"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "janik-beast",
+            "moon2008"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "janik-beast",
+            "taylor-gold"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "janik-beast",
+            "weinberg-perf"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "janik-beast",
+            "xapian2008"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "jansen-ambulant",
+            "lukyanov-lftp"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "jansen-ambulant",
+            "lukyanov-xrus"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "jansen-ambulant",
+            "miller-srecord"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "jansen-ambulant",
+            "moon2008"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "jansen-ambulant",
+            "taylor-gold"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "jansen-ambulant",
+            "weinberg-perf"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "jansen-ambulant",
+            "xapian2008"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "lukyanov-lftp",
+            "lukyanov-xrus"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": true
+        },
+        {
+          "endpoints": [
+            "lukyanov-lftp",
+            "miller-srecord"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "lukyanov-lftp",
+            "moon2008"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "lukyanov-lftp",
+            "taylor-gold"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "lukyanov-lftp",
+            "weinberg-perf"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "lukyanov-lftp",
+            "xapian2008"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "lukyanov-xrus",
+            "miller-srecord"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "lukyanov-xrus",
+            "moon2008"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "lukyanov-xrus",
+            "taylor-gold"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "lukyanov-xrus",
+            "weinberg-perf"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "lukyanov-xrus",
+            "xapian2008"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "miller-srecord",
+            "moon2008"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "miller-srecord",
+            "taylor-gold"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "miller-srecord",
+            "weinberg-perf"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "miller-srecord",
+            "xapian2008"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "moon2008",
+            "taylor-gold"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "moon2008",
+            "weinberg-perf"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "moon2008",
+            "xapian2008"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "taylor-gold",
+            "weinberg-perf"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "taylor-gold",
+            "xapian2008"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        },
+        {
+          "endpoints": [
+            "weinberg-perf",
+            "xapian2008"
+          ],
+          "same_declared_lineage": false,
+          "same_declared_project": false,
+          "same_person": false
+        }
+      ],
+      "occurrences": [
+        {
+          "body_lines": [
+            77,
+            78
+          ],
+          "endpoint": "adler-webkit",
+          "file_sha256": "8a28430cd38fdaa5978e54a62784a68ff4ff1e85b8d611e9a03f3e0b9c3f1073",
+          "function_lines": [
+            76,
+            78
+          ],
+          "path": "JavaScriptCore/kjs/SmallStrings.cpp",
+          "token_count": 2
+        },
+        {
+          "body_lines": [
+            36,
+            36
+          ],
+          "endpoint": "gfx-grobgeld-giv",
+          "file_sha256": "1c659330fb7112b3254e71f43169e7d7d24acbc429a38207ec03a66a0a097f1a",
+          "function_lines": [
+            36,
+            36
+          ],
+          "path": "giv-0.9.9/src/GivPainterCairo.cc",
+          "token_count": 2
+        },
+        {
+          "body_lines": [
+            56,
+            59
+          ],
+          "endpoint": "gnomecc1998",
+          "file_sha256": "8e73236d7f9333d9b86b6ee673d61e8f2af43b42c8ea8e090147d1f844238528",
+          "function_lines": [
+            54,
+            59
+          ],
+          "path": "control-center-0.99/control-center/callbacks.c",
+          "token_count": 2
+        },
+        {
+          "body_lines": [
+            38,
+            38
+          ],
+          "endpoint": "janik-beast",
+          "file_sha256": "227ee0770d4c143ab53230d562414db16ddcd4b842e33ecbc7f3f7174c26903a",
+          "function_lines": [
+            36,
+            38
+          ],
+          "path": "beast-0.7.1/plugins/bsequantizer.cc",
+          "token_count": 2
+        },
+        {
+          "body_lines": [
+            214,
+            215
+          ],
+          "endpoint": "jansen-ambulant",
+          "file_sha256": "71af64e1146aa3fe7830f2039b0341f59f72b878a9b2ed40d9dd47b7cf48ee1a",
+          "function_lines": [
+            210,
+            215
+          ],
+          "path": "xpath_stateplugin.cpp",
+          "token_count": 2
+        },
+        {
+          "body_lines": [
+            30,
+            30
+          ],
+          "endpoint": "lukyanov-lftp",
+          "file_sha256": "74689023b8db491d76caba6dec7832f071cc7cc6ffef9cbad2d0d95816d4b55c",
+          "function_lines": [
+            28,
+            30
+          ],
+          "path": "lftp-4.0.6/src/Bencode.cc",
+          "token_count": 2
+        },
+        {
+          "body_lines": [
+            33,
+            33
+          ],
+          "endpoint": "lukyanov-lftp",
+          "file_sha256": "74689023b8db491d76caba6dec7832f071cc7cc6ffef9cbad2d0d95816d4b55c",
+          "function_lines": [
+            31,
+            33
+          ],
+          "path": "lftp-4.0.6/src/Bencode.cc",
+          "token_count": 2
+        },
+        {
+          "body_lines": [
+            145,
+            145
+          ],
+          "endpoint": "lukyanov-xrus",
+          "file_sha256": "72a8396fcb724d0abf273eb6a988f132e94e4915ce4bf7adbd898f443d27729e",
+          "function_lines": [
+            145,
+            145
+          ],
+          "path": "xruskb-1.10.0.orig/menu.c",
+          "token_count": 2
+        },
+        {
+          "body_lines": [
+            25,
+            26
+          ],
+          "endpoint": "miller-srecord",
+          "file_sha256": "f082ac9f5b3a18ce6a76c599cd5f85f86a186790aedaf7b4c533ad874d5189f2",
+          "function_lines": [
+            24,
+            26
+          ],
+          "path": "srecord-1.39/lib/srec/input/filter/sequence.cc",
+          "token_count": 2
+        },
+        {
+          "body_lines": [
+            33,
+            34
+          ],
+          "endpoint": "miller-srecord",
+          "file_sha256": "f082ac9f5b3a18ce6a76c599cd5f85f86a186790aedaf7b4c533ad874d5189f2",
+          "function_lines": [
+            29,
+            34
+          ],
+          "path": "srecord-1.39/lib/srec/input/filter/sequence.cc",
+          "token_count": 2
+        },
+        {
+          "body_lines": [
+            24,
+            25
+          ],
+          "endpoint": "miller-srecord",
+          "file_sha256": "fb2f6b1fbe98cd409c4e33e6c6746ca057d753f46d3467ccf7182c9ece3e3e6e",
+          "function_lines": [
+            23,
+            25
+          ],
+          "path": "srecord-1.39/lib/srec/input/generator/constant.cc",
+          "token_count": 2
+        },
+        {
+          "body_lines": [
+            32,
+            33
+          ],
+          "endpoint": "miller-srecord",
+          "file_sha256": "fb2f6b1fbe98cd409c4e33e6c6746ca057d753f46d3467ccf7182c9ece3e3e6e",
+          "function_lines": [
+            28,
+            33
+          ],
+          "path": "srecord-1.39/lib/srec/input/generator/constant.cc",
+          "token_count": 2
+        },
+        {
+          "body_lines": [
+            226,
+            227
+          ],
+          "endpoint": "moon2008",
+          "file_sha256": "5eb577de9f1476375bda42970a2e0f1d4e9af839559edbdc05b6c7f1bc1cca3e",
+          "function_lines": [
+            225,
+            227
+          ],
+          "path": "moon-0.6/src/control.cpp",
+          "token_count": 2
+        },
+        {
+          "body_lines": [
+            230,
+            231
+          ],
+          "endpoint": "moon2008",
+          "file_sha256": "5eb577de9f1476375bda42970a2e0f1d4e9af839559edbdc05b6c7f1bc1cca3e",
+          "function_lines": [
+            229,
+            231
+          ],
+          "path": "moon-0.6/src/control.cpp",
+          "token_count": 2
+        },
+        {
+          "body_lines": [
+            53,
+            54
+          ],
+          "endpoint": "taylor-gold",
+          "file_sha256": "86f6f17ef38b52a1acd7a200ce5204a603e390c45cb1aa23e8db94308c7c9bd1",
+          "function_lines": [
+            49,
+            54
+          ],
+          "path": "binutils-2.19/gold/binary.cc",
+          "token_count": 2
+        },
+        {
+          "body_lines": [
+            44,
+            45
+          ],
+          "endpoint": "taylor-gold",
+          "file_sha256": "e624342281a5497ccd98c1d0c8503286ae636400461ddb43487601950265249c",
+          "function_lines": [
+            41,
+            45
+          ],
+          "path": "binutils-2.19/gold/errors.cc",
+          "token_count": 2
+        },
+        {
+          "body_lines": [
+            40,
+            41
+          ],
+          "endpoint": "taylor-gold",
+          "file_sha256": "dfe650f2ce9d2869d8395bdc41511dcc711214689a494f4cdb42f4de9cd3acbd",
+          "function_lines": [
+            37,
+            41
+          ],
+          "path": "binutils-2.19/gold/stringpool.cc",
+          "token_count": 2
+        },
+        {
+          "body_lines": [
+            148,
+            149
+          ],
+          "endpoint": "weinberg-perf",
+          "file_sha256": "721d60b4433d1927f8db310d13d7ca47ccabaccf1b52b339a1623f3550146884",
+          "function_lines": [
+            134,
+            149
+          ],
+          "path": "pm_linux.cpp",
+          "token_count": 2
+        },
+        {
+          "body_lines": [
+            281,
+            282
+          ],
+          "endpoint": "weinberg-perf",
+          "file_sha256": "721d60b4433d1927f8db310d13d7ca47ccabaccf1b52b339a1623f3550146884",
+          "function_lines": [
+            266,
+            282
+          ],
+          "path": "pm_linux.cpp",
+          "token_count": 2
+        },
+        {
+          "body_lines": [
+            32,
+            32
+          ],
+          "endpoint": "xapian2008",
+          "file_sha256": "2319a47b3d3abe3367fb2325545efd1e8360082103064d63f6b177bdd6b7a74e",
+          "function_lines": [
+            32,
+            32
+          ],
+          "path": "xapian-core-1.0.7/api/sorter.cc",
+          "token_count": 2
+        },
+        {
+          "body_lines": [
+            83,
+            83
+          ],
+          "endpoint": "xapian2008",
+          "file_sha256": "2319a47b3d3abe3367fb2325545efd1e8360082103064d63f6b177bdd6b7a74e",
+          "function_lines": [
+            83,
+            83
+          ],
+          "path": "xapian-core-1.0.7/api/sorter.cc",
+          "token_count": 2
+        }
+      ]
+    }
+  ],
+  "identical_raw_members": [],
+  "limitations": "A raw file match can cover disjoint attributed lines. Equal short or long bodies can arise from boilerplate or convergent conventional implementation. Absence does not screen renamed, edited, partial, generated, preprocessed, externally copied code outside this finite corpus, or parser omissions. Signatures and C++ constructor initializer lists precede the compound body and are outside the token comparison. Identical spelling can denote different behavior. Grammar-specific token boundaries can differ across dialects.",
+  "nontrivial_threshold_body_tokens_including_braces": 20,
+  "protocol": "All registered controls. First compare complete raw member bytes, even when attribution restricts line ranges. Separately compare exact source-order tree-sitter body tokens in wholly admitted functions, including punctuation, identifier spelling and literal bytes. Remove comments and inter-token layout. Hash each token's 8-byte big-endian length followed by its bytes with SHA-256. Cross-endpoint groups use distinct endpoint IDs and include same-author and shared-lineage annotations."
+}

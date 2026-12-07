@@ -1,0 +1,407 @@
+[
+  {
+    "id": "mc1996",
+    "author": "Miguel de Icaza",
+    "project": "GNU Midnight Commander",
+    "lineage": "midnight-commander",
+    "year": 1996,
+    "language": "c",
+    "domain": "file management",
+    "os": [
+      "posix"
+    ],
+    "compiler": [
+      "gcc"
+    ],
+    "libraries": [
+      "libc",
+      "curses"
+    ],
+    "url": "https://ftp.gnu.org/gnu/mc/mc-3.2.1.tar.gz",
+    "sha256": "a2d657010a4e524503b6c9b91824de560886b580a1fcfb1ba1ecc2067f286b7f",
+    "format": "tar",
+    "files": [
+      {
+        "path": "mc-3.2.1/src/dlg.c",
+        "sha256": "9c4b6755505d57719368a95f04262f2a59f90f4084969a7ac34e399fe8f4f53c",
+        "include_lines": [
+          [
+            388,
+            405
+          ]
+        ],
+        "attribution": "The release src/ChangeLog line 2281 explicitly names de Icaza introducing find_widget_type as a new function in 1995. The surviving file has additional contributors; only that complete function is admitted. Both distribution copies contain identical member bytes."
+      },
+      {
+        "path": "mc-3.2.1/src/layout.c",
+        "sha256": "971b13686a84ed02bf66782fe1cd6859ecd6354de9ea0cded40c67b44bfb96db",
+        "include_lines": [
+          [
+            645,
+            651
+          ]
+        ],
+        "attribution": "The release src/ChangeLog line 2167 explicitly names de Icaza introducing use_dash as a new function in 1995. The surviving file has additional contributors; only that complete function is admitted. Both distribution copies contain identical member bytes."
+      },
+      {
+        "path": "mc-3.2.1/src/key.c",
+        "sha256": "54fbe599de8e3ffaee8d905856375a488b56b139fb259c2133b4f5e4dc85b5fa",
+        "include_lines": [
+          [
+            594,
+            620
+          ]
+        ],
+        "attribution": "The release src/ChangeLog line 3899 explicitly names de Icaza introducing try_channels as a new function in 1995. The surviving file has additional contributors; only that complete function is admitted. Both distribution copies contain identical member bytes."
+      }
+    ],
+    "license": "GPL version 2 or later",
+    "date_evidence": "Source ChangeLog dates the three function introductions to 10 February, 11 July and 19 July 1995. Debian buzz catalogs the 3.2.1-1 archive on 25 May 1996. GNU lists its 3.2.1 source on 11 June 1996. All three selected member bytes agree across the two archives.",
+    "attribution_evidence": "Three dated, function-specific entries in the release src/ChangeLog explicitly assign the creation of these methods to de Icaza in 1995. No other entry names these functions. The file-level credit on find.c is superseded by documented changes by Janne Kukonlehto and Jakub Jelinek; find.c is excluded.",
+    "environment_evidence": "Distributed README, configure and Makefiles document Unix curses application, cc/GCC build.",
+    "references": [
+      "https://ftp.gnu.org/gnu/mc/",
+      "https://www.midnight-commander.org/",
+      "https://www.gnome.org/foundation/",
+      "https://archive.debian.org/debian/dists/buzz/main/source/misc/",
+      "https://archive.debian.org/debian/dists/buzz/main/source/misc/mc-3.2.1-1.tar.gz"
+    ]
+  },
+  {
+    "id": "moon2008",
+    "author": "Miguel de Icaza",
+    "project": "Moonlight",
+    "lineage": "moonlight",
+    "year": 2008,
+    "language": "cpp",
+    "domain": "multimedia runtime",
+    "os": [
+      "posix"
+    ],
+    "compiler": [
+      "gcc"
+    ],
+    "libraries": [
+      "GTK",
+      "GLib",
+      "Cairo",
+      "libc"
+    ],
+    "url": "https://download.mono-project.com/sources/moon/0.6/moon-0.6.tar.bz2",
+    "sha256": "2ea8eec41369a1fab8de3ba2a07c9c069f495ee5dd8f50699e9774e42c2eba06",
+    "format": "tar",
+    "files": [
+      {
+        "path": "moon-0.6/src/xap.cpp",
+        "sha256": "f12bad74b6b4c2ce44bbe95aa26ca9aaf0190a0b17e60b62f45aaaad7b068cf3",
+        "attribution": "Explicit author or original file addition plus only lines credited to Miguel de Icaza by Git blame at the 0.6 release. All mask-crossing functions discarded.",
+        "include_lines": [
+          [
+            1,
+            130
+          ]
+        ]
+      },
+      {
+        "path": "moon-0.6/src/control.cpp",
+        "sha256": "5eb577de9f1476375bda42970a2e0f1d4e9af839559edbdc05b6c7f1bc1cca3e",
+        "attribution": "Explicit author or original file addition plus only lines credited to Miguel de Icaza by Git blame at the 0.6 release. All mask-crossing functions discarded.",
+        "include_lines": [
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            20
+          ],
+          [
+            22,
+            22
+          ],
+          [
+            25,
+            25
+          ],
+          [
+            32,
+            32
+          ],
+          [
+            34,
+            35
+          ],
+          [
+            37,
+            38
+          ],
+          [
+            48,
+            48
+          ],
+          [
+            117,
+            117
+          ],
+          [
+            128,
+            128
+          ],
+          [
+            130,
+            131
+          ],
+          [
+            133,
+            136
+          ],
+          [
+            139,
+            139
+          ],
+          [
+            143,
+            145
+          ],
+          [
+            164,
+            166
+          ],
+          [
+            168,
+            169
+          ],
+          [
+            173,
+            174
+          ],
+          [
+            176,
+            176
+          ],
+          [
+            178,
+            178
+          ],
+          [
+            183,
+            184
+          ],
+          [
+            197,
+            197
+          ],
+          [
+            218,
+            241
+          ]
+        ]
+      },
+      {
+        "path": "moon-0.6/src/deployment.cpp",
+        "sha256": "b2f5741e7f7fc0612eda1d9be2f2e2ed3fc6e0a949ba33f983e07756c791dbad",
+        "attribution": "Explicit author or original file addition plus only lines credited to Miguel de Icaza by Git blame at the 0.6 release. All mask-crossing functions discarded.",
+        "include_lines": [
+          [
+            1,
+            7
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            13,
+            13
+          ],
+          [
+            15,
+            17
+          ],
+          [
+            22,
+            22
+          ],
+          [
+            24,
+            37
+          ],
+          [
+            44,
+            50
+          ],
+          [
+            64,
+            65
+          ]
+        ]
+      },
+      {
+        "path": "moon-0.6/src/openfile.cpp",
+        "sha256": "5436ec8f8b1f37f7e0d0d60ecbb2d051bec745b2fda4d36fd72ff6a7e4902306",
+        "attribution": "Explicit author or original file addition plus only lines credited to Miguel de Icaza by Git blame at the 0.6 release. All mask-crossing functions discarded.",
+        "include_lines": [
+          [
+            1,
+            3
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            7,
+            19
+          ],
+          [
+            24,
+            31
+          ],
+          [
+            71,
+            75
+          ],
+          [
+            77,
+            92
+          ]
+        ]
+      }
+    ],
+    "license": "LGPLv2 (consult release LICENSE for component-specific and linking terms)",
+    "date_evidence": "Publisher lists 0.6 source May 13, 2008; independent upstream VCS revision on that date has identical selected member bytes. Source additions and line histories date to 2007–08.",
+    "attribution_evidence": "Xap and Control C++ constructors and instance methods are present. Six-author blame on control.cpp restricts the nominal individual byline, and canvas.cpp has no remaining lines ascribed to him. Each admitted function must lie within the prefixed original member and a verified line interval.",
+    "environment_evidence": "Moonlight Unix build using GNU autotools, GCC/G++, GTK, GLib and Cairo. The separate static validation reads application code only.",
+    "references": [
+      "https://download.mono-project.com/sources/moon/0.6/",
+      "https://github.com/mono/moon/tree/df54aaabd3f60ac8c8cd67f62028156fa25ef13e",
+      "https://www.mono-project.com/docs/web/moonlight/"
+    ]
+  },
+  {
+    "id": "sharpen1999",
+    "author": "Michael R. Sweet",
+    "project": "GIMP Sharpen plug-in",
+    "lineage": "gimp",
+    "year": 1999,
+    "language": "c",
+    "domain": "image processing",
+    "os": [
+      "posix"
+    ],
+    "compiler": [
+      "gcc"
+    ],
+    "libraries": [
+      "libc",
+      "libgimp",
+      "GTK"
+    ],
+    "url": "https://archive.debian.org/debian/pool/main/g/gimp/gimp_1.0.4.orig.tar.gz",
+    "sha256": "4a0a94c96a10581c70ca2562963e5f8b9b443b4f54224859c078dc3891bde1d4",
+    "format": "tar",
+    "files": [
+      {
+        "path": "gimp-1.0.4/plug-ins/sharpen/sharpen.c",
+        "sha256": "d17ce35444341144d60c907e3f179dfb70655f844e0243a5996c3496cff07607",
+        "attribution": "The embedded upstream RCS log records Mike's LUT, shadow-buffer, row-placement and preview work in revisions 1.7–1.13. Include those three whole implementations. Exclude the separate standard convolution kernels, registration boilerplate, generic GTK callbacks and unlocalized code.",
+        "include_lines": [
+          [
+            401,
+            417
+          ],
+          [
+            424,
+            591
+          ],
+          [
+            805,
+            965
+          ]
+        ]
+      }
+    ],
+    "license": "GPL version 2 or later",
+    "date_evidence": "The Debian 1.0.4 distribution predates April 13, 1999 according to the archive index. The upstream RCS history documents 1997–98 original work; June 1998 GIMP history records integration.",
+    "attribution_evidence": "Individual copyright names Michael Sweet (Easy Software Products), with substantive first-person upstream RCS changes. The GIMP integration history was committed by maintainers including Manish Singh and Sven Neumann; those imports do not establish their authorship of Sweet’s upstream module.",
+    "environment_evidence": "GIMP 1.0, GTK and Unix GCC configured by the distributed GNU configure/Makefile.",
+    "references": [
+      "https://archive.debian.org/debian/pool/main/g/gimp/",
+      "https://github.com/GNOME/gimp/commit/8cccf33",
+      "https://www.gimp.org/about/history.html"
+    ]
+  },
+  {
+    "id": "blocks2008",
+    "author": "Michael R. Sweet",
+    "project": "FLTK Blocks",
+    "lineage": "fltk",
+    "year": 2008,
+    "language": "cpp",
+    "domain": "puzzle game",
+    "os": [
+      "posix"
+    ],
+    "compiler": [
+      "gcc"
+    ],
+    "libraries": [
+      "FLTK",
+      "X11",
+      "libc"
+    ],
+    "url": "https://archive.debian.org/debian/pool/main/f/fltk1.1/fltk1.1_1.1.9.orig.tar.gz",
+    "sha256": "2123b6e19043386ef2c89e0c88fcfb9961bee20748ff53f9a3df6b031e4a3659",
+    "format": "tar",
+    "files": [
+      {
+        "path": "fltk-1.1.9/test/blocks.cxx",
+        "sha256": "f1cd47a71efd5d408321d03b0a02f3515c67c6d9d72a33076a0be1444f17dec0",
+        "attribution": "The standalone FLTK demonstration game has a personal byline and continuing 2006 revisions by Sweet. Select only his blame intervals. Exclude the other contributor and functions crossing their lines.",
+        "include_lines": [
+          [
+            1,
+            47
+          ],
+          [
+            49,
+            385
+          ],
+          [
+            387,
+            478
+          ],
+          [
+            480,
+            737
+          ],
+          [
+            744,
+            744
+          ],
+          [
+            746,
+            850
+          ],
+          [
+            860,
+            958
+          ],
+          [
+            960,
+            1019
+          ]
+        ]
+      }
+    ],
+    "license": "GNU Library General Public License v2 or later, subject to release terms",
+    "date_evidence": "Upstream release tag and Debian source archive dated May 2008. The 2006 FLTK history records new game work, including game logic and input handling, under Sweet’s name.",
+    "attribution_evidence": "Individually credited game, original SVN updates by Sweet and tag blame at 2524f256dede0b65dde1e7beffd63026a9230d50: 999/1019 lines credited to Sweet. The other 20 lines are excluded and can disqualify enclosing functions. Uses C++ classes and virtual methods.",
+    "environment_evidence": "FLTK historical Unix GNU C++/X11 build, with its own FLTK UI/event APIs and portable audio paths.",
+    "references": [
+      "https://archive.debian.org/debian/pool/main/f/fltk1.1/",
+      "https://github.com/fltk/fltk/commit/e01c0e80790771bba1cb7a3ed5be22f81e010b5f",
+      "https://github.com/fltk/fltk/tree/2524f256dede0b65dde1e7beffd63026a9230d50"
+    ]
+  }
+]
