@@ -1,0 +1,162 @@
+[
+  {
+    "id": "KN-01",
+    "observation": "Le Roux is the named author of the signed E4M 2.01 guide. It describes file-hosted or raw encrypted volumes and password-based key derivation using HMAC, a salt and an iteration count. The volume-reading implementation calls the corresponding KDFs.",
+    "class": "primary evidence",
+    "sources": [
+      "knowledge-e4m201",
+      "knowledge-e4m-key",
+      "knowledge-e4m-sig",
+      "knowledge-e4m-news"
+    ],
+    "locator": "doc/manual.sdf 3–8, 35–64, 544–553 and common/Volumes1.c 822–852, under e4m201/. Release news 43–54.",
+    "alternatives": "The signature verifies a distribution under its historical key. A product byline alone cannot allocate every line of a collaborative implementation or establish expertise in consensus protocols.",
+    "factual_confidence": "High for named manual and signed release.",
+    "identity_relevance": "Broad applied-cryptography capability. Low specificity.",
+    "reproduction": "python forensic003/knowledge/verify.py --offline"
+  },
+  {
+    "id": "KN-02",
+    "observation": "E4M credits Gutmann and cryptlib for part of the random-number code, SFS for the sector scrambler basis, Neville for some file-volume implementation, Young for cryptographic code and Aman for Windows support. The 2001 DriveCrypt notice credits three co-creators.",
+    "class": "primary evidence",
+    "sources": [
+      "knowledge-e4m201",
+      "knowledge-drive"
+    ],
+    "locator": "doc/manual.sdf 824–841; DriveCrypt notice lines 44–47.",
+    "alternatives": "Integration still requires relevant skill. Implementing or inventing all credited techniques cannot be assigned to Le Roux.",
+    "factual_confidence": "High for actual product credits.",
+    "identity_relevance": "Prevents inflation of skill overlap.",
+    "reproduction": "python forensic003/knowledge/verify.py --offline"
+  },
+  {
+    "id": "KN-03",
+    "observation": "The 20 August message to Back and 22 August message to Dai carry the same 176-word abstract after rejoining one PDF hyphen break and folding whitespace. It describes signed payments, a proof-of-work timestamp chain, an honest-computing-power assumption, best-effort broadcast and nodes rejoining.",
+    "class": "primary evidence",
+    "sources": [
+      "knowledge-back-ab1",
+      "knowledge-back-stat",
+      "knowledge-dai-md",
+      "knowledge-dai-witness"
+    ],
+    "locator": "AB1 p. 6, statement paras 5–8, transcript lines 36–72, Dai to counsel 14 Oct 2023 point 4.",
+    "alternatives": "Separate recipient chains preserve a single authored abstract. No August draft bytes or executable accompany these public renditions. A design description demonstrates conceptual knowledge.",
+    "factual_confidence": "Substantial for the message content and sequence, with retrospective custody.",
+    "identity_relevance": "Supports pre-cutoff design competence of the pseudonymous correspondent. Cannot identify its operator.",
+    "reproduction": "python forensic003/knowledge/verify.py --offline"
+  },
+  {
+    "id": "KN-04",
+    "observation": "On 21 August Back suggested b-money. The reply says the sender had not known of that page. On 22 August Satoshi asked Dai to date it, tentatively suggesting 2006. Dai’s displayed reply supplies 1998 and has no displayed date header. Dai later expressly disclaimed having directly supplied code.",
+    "class": "primary evidence",
+    "sources": [
+      "knowledge-back-ab1",
+      "knowledge-back-stat",
+      "knowledge-dai-md",
+      "knowledge-dai-witness"
+    ],
+    "locator": "AB1 pp. 7 and 3. Gwern lines 36–55 and 224–236. Dai to counsel 14 and 19 Oct 2023, PDF pp. 3 and 1.",
+    "alternatives": "Supports recent discovery of a particular page. Private prior exposure to similar ideas, undisclosed knowledge or polite framing are possible. A citation does not timestamp intellectual dependence.",
+    "factual_confidence": "Substantial for what the messages say.",
+    "identity_relevance": "Contradicts a strong narrative of longstanding direct collaboration with Dai, without discriminating Le Roux from other candidates.",
+    "reproduction": "python forensic003/knowledge/verify.py --offline"
+  },
+  {
+    "id": "KN-05",
+    "observation": "The message to Back reports a nearly finished C++ implementation. Both August messages link the same purported pre-release draft. Back says the paper was linked rather than attached and that he could not find his copy. The specified archive URL query returned no successful capture.",
+    "class": "primary evidence",
+    "sources": [
+      "knowledge-back-ab1",
+      "knowledge-back-stat",
+      "knowledge-dai-md",
+      "knowledge-cdx"
+    ],
+    "locator": "AB1 p. 6; statement paras 5, 6, 11; transcript lines 51–55; full CDX response.",
+    "alternatives": "An inaccessible file could have existed. Neither a hyperlink nor the claim about code permits a direct test of an August implementation.",
+    "factual_confidence": "High for self-report, unknown for completion or capabilities of that software.",
+    "identity_relevance": "Claim of competence has limited independent weight.",
+    "reproduction": "python forensic003/knowledge/verify.py --offline"
+  },
+  {
+    "id": "KN-06",
+    "observation": "Back’s 2013 public post describes the b-money referral. The Sunday Times printed quotations from mail forwarded by Dai in March 2014. Back describes a Gmail export to ZIP in his statement. The publicly obtained AB1 is a five-message PDF rendition without visible Received, Message-ID, DKIM-Signature or Authentication-Results headers. The statement prints 19:38 while the exhibit displays 18:30:39 UTC+01 on 20 August.",
+    "class": "primary evidence",
+    "sources": [
+      "knowledge-back-post",
+      "knowledge-dai-press",
+      "knowledge-back-stat",
+      "knowledge-copa",
+      "knowledge-back-ab1"
+    ],
+    "locator": "Forum #13453, Sunday Times PDF p. 8, witness paras 5, 9–11 and AB1 p. 6.",
+    "alternatives": "Witnesses support transmission. Separate display or transcription conventions, a different timestamp or error may account for the time discrepancy. No original EML or private mailbox acquired.",
+    "factual_confidence": "High for documentary differences. Original transmission timestamp and operator unverified.",
+    "identity_relevance": "Limits permissible timing and location inference.",
+    "reproduction": "python forensic003/knowledge/verify.py --offline"
+  },
+  {
+    "id": "KN-07",
+    "observation": "The recovered PDF bearing an October 3 creation field has the Bitcoin title and correctly dates Dai’s reference. Its bytes match the SHA-256 published in January 2015. Its title and wording differ from the August messages.",
+    "class": "primary evidence",
+    "sources": [
+      "knowledge-draft-oct",
+      "knowledge-draft-hash",
+      "knowledge-dai-md",
+      "knowledge-back-ab1"
+    ],
+    "locator": "PDF metadata and title, references 1 and 6; 2015 Cryptography post; AB1 p. 6 and Gwern lines 49–73.",
+    "alternatives": "PDF timestamps are editable. The digest independently establishes the bytes by January 2015. Different text supplies an additional reason to distinguish the cited documents.",
+    "factual_confidence": "High for the byte and field comparisons.",
+    "identity_relevance": "Blocks substitution of a later paper as proof of August publication.",
+    "reproduction": "python forensic003/knowledge/verify.py --offline"
+  },
+  {
+    "id": "KN-08",
+    "observation": "A census of the August and September 2008 Metzdowd Cryptography public monthly archives found 0 matching messages in 216 and 126 messages respectively. October had 1 in 58, the October 31 Bitcoin P2P e-cash paper announcement.",
+    "class": "primary evidence",
+    "sources": [
+      "knowledge-mbox-august",
+      "knowledge-mbox-september",
+      "knowledge-mbox-october"
+    ],
+    "locator": "Match From containing Satoshi or Nakamoto, Subject containing bitcoin, or literal draft host and path prefix anywhere. See verifier for exact query and digest.",
+    "alternatives": "This tests one list and a specified search. Other aliases, lists, different subject matter and private correspondence can evade it. October’s public link does not retrospectively publish the August draft.",
+    "factual_confidence": "High within these three preserved mboxes.",
+    "identity_relevance": "Establishes a public/private date boundary only.",
+    "reproduction": "python forensic003/knowledge/verify.py --offline"
+  },
+  {
+    "id": "KN-09",
+    "observation": "Ratliff reports that Hafner recalled Le Roux building a casino engine before they lost contact around 2002. A later Smithsonian interview with Ratliff describes a centrally overseen online pharmaceutical operation starting in 2003 with websites, physicians, pharmacies and order fulfillment.",
+    "class": "secondary reporting",
+    "sources": [
+      "knowledge-ratliff",
+      "knowledge-rx"
+    ],
+    "locator": "The Atavist, paragraph beginning The two reconciled personally. Smithsonian archive lines 2073–2079 and 2127–2136.",
+    "alternatives": "A product proposal, conventional sales operations and coordination among people do not document an implemented consensus protocol, native digital currency, financial ledger or author-specific financial application. One journalist is the origin for both publications, with different interview contexts.",
+    "factual_confidence": "Moderate for the existence of reported business activity. Individual code and architecture unverified.",
+    "identity_relevance": "No demonstrated independent technical bridge.",
+    "reproduction": "python forensic003/knowledge/verify.py --offline"
+  },
+  {
+    "id": "KN-10",
+    "observation": "For Le Roux, this corpus supports engineering a storage-encryption product. For Satoshi, it supports having described a distributed electronic-cash protocol in private correspondence. A pre-cutoff deployed distributed protocol, currency or financial application authored by Le Roux remains unestablished. Either person’s employment developing banking, accounting or payment-processor software remains unknown.",
+    "class": "inference",
+    "sources": [
+      "knowledge-e4m201",
+      "knowledge-drive",
+      "knowledge-ratliff",
+      "knowledge-rx",
+      "knowledge-back-ab1",
+      "knowledge-dai-md",
+      "knowledge-mbox-august",
+      "knowledge-mbox-september"
+    ],
+    "locator": "Eight-cell matrix in report.md and KN-01 through KN-09.",
+    "alternatives": "Financial software can include a digital-cash implementation in a broad sense. The design and self-report are documented for Satoshi; a dated, inspectable August implementation was not recovered. Unknown skills and career history cannot exclude a candidate.",
+    "factual_confidence": "Bounded by the located public record and specific technical definitions.",
+    "identity_relevance": "Insufficient to discriminate identity.",
+    "reproduction": "python forensic003/knowledge/verify.py --offline"
+  }
+]

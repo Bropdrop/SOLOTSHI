@@ -1,0 +1,748 @@
+[
+  {
+    "id": "POKER3-01",
+    "class": "primary evidence",
+    "observation": "November inventory testing and peer disconnection manipulate table hashes/advertising sources. Four declared identifier substitutions convert the complete 50-token cleanup fragment into the adjacent marketplace product fragment. The corresponding 13-token lookup also converts exactly. Generic inventory handling requests missing data and can forward previously cached payloads.",
+    "alternatives": "Partial preview omits the object definition, payload producer, and remaining modules. A hash-tagged advert and a cache relay do not imply a table-join, game or payment implementation. Shared local implementation supports reuse within Bitcoin; neither direction of copying nor an external author is established.",
+    "locator": "November main.cpp:1330–1338,1495–1510,1515–1545; node.cpp:201–221. Whitespace, comments and string literals excluded in the token measurement.",
+    "sources": [
+      "poker-nov"
+    ],
+    "anchors": [
+      {
+        "source": "poker-nov",
+        "member_sha256": "b248c1b8e1eb8d6a69f2f43d2f8c46a856749d40e3049d8dea890d5f23077285",
+        "lines": [
+          1,
+          6
+        ],
+        "pattern": "pre-release",
+        "member": "readme.txt"
+      },
+      {
+        "source": "poker-nov",
+        "member_sha256": "f2f3ec5440b6832fe4a23b8e8898d336e77af54b17d384c738e0cbe68050cf62",
+        "lines": [
+          210,
+          216
+        ],
+        "pattern": "AdvertRemoveSource",
+        "member": "node.cpp"
+      },
+      {
+        "source": "poker-nov",
+        "member_sha256": "b15744d2478999fd3fd646f505a72e28752a9a0a9fb87e5d9dd3e379250dd498",
+        "lines": [
+          1330,
+          1338
+        ],
+        "pattern": "MSG_TABLE",
+        "member": "main.cpp"
+      },
+      {
+        "source": "poker-nov",
+        "member_sha256": "b15744d2478999fd3fd646f505a72e28752a9a0a9fb87e5d9dd3e379250dd498",
+        "lines": [
+          1495,
+          1510
+        ],
+        "pattern": "AskFor",
+        "member": "main.cpp"
+      },
+      {
+        "source": "poker-nov",
+        "member_sha256": "b15744d2478999fd3fd646f505a72e28752a9a0a9fb87e5d9dd3e379250dd498",
+        "lines": [
+          1515,
+          1545
+        ],
+        "pattern": "inv.GetCommand",
+        "member": "main.cpp"
+      }
+    ],
+    "reproduce": "python forensic003/poker/verify.py --offline"
+  },
+  {
+    "id": "POKER3-02",
+    "class": "primary evidence",
+    "observation": "January retains the table inventory type and string. Neither January dispatch chain has a literal branch for any of its four outgoing publication/subscription verbs; the specializations declared/implemented in market are for CProduct. AlreadyHave returns true for the unhandled table type, unlike November.",
+    "alternatives": "Count concerns direct string comparisons in the preserved main message dispatcher. November and January are correlated versions; the later nominal January patch number remains disputed. Generic cached relay can still send a known inventory command.",
+    "locator": "January main.cpp:1592–1603; net.h:301–318,811–855; net.cpp:227–267,350–362. See measurements.json for each release and outbound line.",
+    "sources": [
+      "poker-jan",
+      "poker-013"
+    ],
+    "anchors": [
+      {
+        "source": "poker-jan",
+        "member_sha256": "c89f44185df7ff5d68342e5f533ae1282d5cf1259306d14c1c79315e973e0e1c",
+        "lines": [
+          1592,
+          1603
+        ],
+        "pattern": "return true",
+        "member": "bitcoin/src/main.cpp"
+      },
+      {
+        "source": "poker-jan",
+        "member_sha256": "500a513e1bf5503241a800fbd501646886d68334ab5cc29669b3496ea7b49442",
+        "lines": [
+          301,
+          318
+        ],
+        "pattern": "MSG_TABLE",
+        "member": "bitcoin/src/net.h"
+      },
+      {
+        "source": "poker-jan",
+        "member_sha256": "500a513e1bf5503241a800fbd501646886d68334ab5cc29669b3496ea7b49442",
+        "lines": [
+          811,
+          855
+        ],
+        "pattern": "setSources.empty",
+        "member": "bitcoin/src/net.h"
+      },
+      {
+        "source": "poker-jan",
+        "member_sha256": "fbaf9b912f7fedd87c8a1f1e232cb04dd567e41007abe900772579cf1e29dcbe",
+        "lines": [
+          227,
+          267
+        ],
+        "pattern": "sub-cancel",
+        "member": "bitcoin/src/net.cpp"
+      },
+      {
+        "source": "poker-jan",
+        "member_sha256": "85aa4b054d749e094e641d41233384c1e7b58c84696b7be145ab53e6c0fbdbc4",
+        "lines": [
+          11,
+          16
+        ],
+        "pattern": "AdvertInsert.*CProduct",
+        "member": "bitcoin/src/market.h"
+      },
+      {
+        "source": "poker-jan",
+        "member_sha256": "fbaf9b912f7fedd87c8a1f1e232cb04dd567e41007abe900772579cf1e29dcbe",
+        "lines": [
+          350,
+          362
+        ],
+        "pattern": "MSG_PRODUCT",
+        "member": "bitcoin/src/net.cpp"
+      },
+      {
+        "source": "poker-013",
+        "member_sha256": "c7357a9bece0a9efc19de966f6a2c1c6a708918359b27a9c992a7a2873b2057a",
+        "lines": [
+          1592,
+          1603
+        ],
+        "pattern": "MSG_PRODUCT",
+        "member": "original-bitcoin-92ee8d9a994391d148733da77e2bbc2f4acc43cd/src/main.cpp"
+      }
+    ],
+    "reproduce": "python forensic003/poker/verify.py --offline"
+  },
+  {
+    "id": "POKER3-03",
+    "class": "primary evidence",
+    "observation": "January’s form-design project defines the poker windows and deal/fold controls. In both releases, generated code registers 32 callbacks, disconnects 32, and supplies 20 default handlers that only skip the event. No inheritance/instantiation or table-type declaration matched the specified manual-source patterns. The inspectable wallet request path belongs to the sending dialogue.",
+    "alternatives": "GUI design decisions have unknown individual provenance; names, TODO comments, generated glue and general wallet handling do not establish poker rules, escrow, wagering, settlement or third-party code descent.",
+    "locator": "Examine form project, generated header, generation banner, manual sending dialog and 24 other C/C++ files per January snapshot.",
+    "sources": [
+      "poker-jan",
+      "poker-013"
+    ],
+    "anchors": [
+      {
+        "source": "poker-jan",
+        "member_sha256": "60a494786f42edd610c7cf23c6a6427f2897cf78fc99604a5d0a471859ae2305",
+        "lines": [
+          10417,
+          10417
+        ],
+        "pattern": "CPokerLobby",
+        "member": "bitcoin/src/uiproject.fbp"
+      },
+      {
+        "source": "poker-jan",
+        "member_sha256": "60a494786f42edd610c7cf23c6a6427f2897cf78fc99604a5d0a471859ae2305",
+        "lines": [
+          10795,
+          10857
+        ],
+        "pattern": "OnButtonDealHand",
+        "member": "bitcoin/src/uiproject.fbp"
+      },
+      {
+        "source": "poker-jan",
+        "member_sha256": "a6270e7d73012541cd086a5ca1d9b06ad8ec3422e2e3ce1c9ce0a064f0c350da",
+        "lines": [
+          1,
+          9
+        ],
+        "pattern": "generated",
+        "member": "bitcoin/src/uibase.cpp"
+      },
+      {
+        "source": "poker-jan",
+        "member_sha256": "945c2abf4280518a6d1ede7319e835fb3df82674e8a907ec4a2d1e8c74674eab",
+        "lines": [
+          659,
+          678
+        ],
+        "pattern": "OnButtonFold",
+        "member": "bitcoin/src/uibase.h"
+      },
+      {
+        "source": "poker-jan",
+        "member_sha256": "bec80418526c9fe45f3b83c99c0a708363942df271d3f048c18fec6ebff8fa63",
+        "lines": [
+          1594,
+          1598
+        ],
+        "pattern": "checkorder",
+        "member": "bitcoin/src/ui.cpp"
+      },
+      {
+        "source": "poker-jan",
+        "member_sha256": "bec80418526c9fe45f3b83c99c0a708363942df271d3f048c18fec6ebff8fa63",
+        "lines": [
+          1686,
+          1692
+        ],
+        "pattern": "submitorder",
+        "member": "bitcoin/src/ui.cpp"
+      },
+      {
+        "source": "poker-013",
+        "member_sha256": "945c2abf4280518a6d1ede7319e835fb3df82674e8a907ec4a2d1e8c74674eab",
+        "lines": [
+          659,
+          678
+        ],
+        "pattern": "OnButtonFold",
+        "member": "original-bitcoin-92ee8d9a994391d148733da77e2bbc2f4acc43cd/src/uibase.h"
+      }
+    ],
+    "reproduce": "python forensic003/poker/verify.py --offline"
+  },
+  {
+    "id": "POKER3-04",
+    "class": "primary evidence",
+    "observation": "Three distinct pre-November poker implementations expose explicit game operations. PokerTH specifies a numeric message type/length, join request and player action; its server dispatches joins and takes actions. PokerSource dispatches buy-in, fold, raise and table join. OpenPoker implements watch, join, fold and a bet path. Its author announced released source on 22 September 2005.",
+    "alternatives": "These establish historical alternatives and positive controls for recognizing a poker protocol. They do not demonstrate availability of any particular bytes to Satoshi, authorship of every function, or external financial settlement. The later OpenPoker mirror commit has separate evidence for the project’s earlier availability.",
+    "locator": "PokerTH specification and server; PokerSource avatar dispatch; OpenPoker game.erl and contemporary author announcement.",
+    "sources": [
+      "poker-th",
+      "poker-ps",
+      "poker-op",
+      "poker-opmail"
+    ],
+    "anchors": [
+      {
+        "source": "poker-th",
+        "member_sha256": "5750c57c15a9965921902ed287f2c11f74252e383b8776b0a0dc903be5f84081",
+        "lines": [
+          17,
+          26
+        ],
+        "pattern": "Message Type",
+        "member": "PokerTH-0.6.2-src/docs/net_protocol.txt"
+      },
+      {
+        "source": "poker-th",
+        "member_sha256": "5750c57c15a9965921902ed287f2c11f74252e383b8776b0a0dc903be5f84081",
+        "lines": [
+          416,
+          429
+        ],
+        "pattern": "Join Game",
+        "member": "PokerTH-0.6.2-src/docs/net_protocol.txt"
+      },
+      {
+        "source": "poker-th",
+        "member_sha256": "5750c57c15a9965921902ed287f2c11f74252e383b8776b0a0dc903be5f84081",
+        "lines": [
+          626,
+          655
+        ],
+        "pattern": "Player.s Action",
+        "member": "PokerTH-0.6.2-src/docs/net_protocol.txt"
+      },
+      {
+        "source": "poker-th",
+        "member_sha256": "864b5980905a057a1e0949305a93b4f758ded67c7d43cca0d302b2f5c3072c88",
+        "lines": [
+          691,
+          707
+        ],
+        "pattern": "gameId",
+        "member": "PokerTH-0.6.2-src/src/net/common/serverlobbythread.cpp"
+      },
+      {
+        "source": "poker-th",
+        "member_sha256": "b154b2b44ed5071ed8ec6979d3a73de8990470dd253b98f9319801c42b39e0f9",
+        "lines": [
+          905,
+          925
+        ],
+        "pattern": "PLAYER_ACTION_FOLD",
+        "member": "PokerTH-0.6.2-src/src/net/common/servergamestate.cpp"
+      },
+      {
+        "source": "poker-ps",
+        "member_sha256": "ba7538f1e846bc3178e2a99a1354dd13fb0f1868808a0f34b58338e68f4ebac4",
+        "lines": [
+          373,
+          385
+        ],
+        "pattern": "BUY_IN",
+        "member": "poker-network-1.0.30/pokernetwork/pokeravatar.py"
+      },
+      {
+        "source": "poker-ps",
+        "member_sha256": "ba7538f1e846bc3178e2a99a1354dd13fb0f1868808a0f34b58338e68f4ebac4",
+        "lines": [
+          471,
+          510
+        ],
+        "pattern": "TABLE_JOIN",
+        "member": "poker-network-1.0.30/pokernetwork/pokeravatar.py"
+      },
+      {
+        "source": "poker-op",
+        "member_sha256": "33997f20df332e810f05a87ed60b914383d99e5437e1b1e9b7eabc5a29d11e04",
+        "lines": [
+          166,
+          218
+        ],
+        "pattern": "handle_cast_fold",
+        "member": "openpoker-12b95205985027cc917e51d8aca172d20e0d3441/src/game.erl"
+      },
+      {
+        "source": "poker-op",
+        "member_sha256": "33997f20df332e810f05a87ed60b914383d99e5437e1b1e9b7eabc5a29d11e04",
+        "lines": [
+          613,
+          637
+        ],
+        "pattern": "handle_cast_add_bet",
+        "member": "openpoker-12b95205985027cc917e51d8aca172d20e0d3441/src/game.erl"
+      },
+      {
+        "source": "poker-opmail",
+        "member_sha256": "dcf52688f74bfb489e955149734492854049cc1928898dda7bf1cf20146b2196",
+        "lines": [
+          38,
+          48
+        ],
+        "pattern": "released OpenPoker"
+      }
+    ],
+    "reproduce": "python forensic003/poker/verify.py --offline"
+  },
+  {
+    "id": "POKER3-05",
+    "class": "inference",
+    "observation": "Across 66 PokerTH, 23 PokerSource, 49 OpenPoker and 15 SecureSkat scoped source files, none contains any of the eight exact Bitcoin table/advertisement identifiers. For the 50-token November cleanup query, the longest exact shared substring contains 5 tokens in each C++ comparator. Masking identifiers gives maxima of 11 tokens in PokerTH and 22 in SecureSkat; both are iterator syntax. The immediate local product analogue recovers all 50 tokens.",
+    "alternatives": "Bounded lexical comparison. Absence of an exact symbol or long contiguous run cannot rule out an unexamined project, translated game logic, substantial edits or private source. Cross-language normalized token scores were deliberately omitted. The four comparison projects are a purposive set.",
+    "locator": "All scanned members and hashes, positive internal-reuse control and maxima with original locations are in measurements.json.",
+    "sources": [
+      "poker-nov",
+      "poker-th",
+      "poker-skat",
+      "poker-ps",
+      "poker-op"
+    ],
+    "anchors": [
+      {
+        "source": "poker-nov",
+        "member_sha256": "f2f3ec5440b6832fe4a23b8e8898d336e77af54b17d384c738e0cbe68050cf62",
+        "lines": [
+          211,
+          216
+        ],
+        "pattern": "mapTables",
+        "member": "node.cpp"
+      },
+      {
+        "source": "poker-th",
+        "member_sha256": "53ef7d4bb1757b36389f34653ec98deafa9215db6ab74316ca1141c71106f304",
+        "lines": [
+          289,
+          290
+        ],
+        "pattern": "const_reverse_iterator",
+        "member": "PokerTH-0.6.2-src/src/net/common/clientthread.cpp"
+      },
+      {
+        "source": "poker-skat",
+        "member_sha256": "da832ca1a5e34adf9817ef11060f94a8507f2b65f86a8b85bbe0472b2bec0459",
+        "lines": [
+          1208,
+          1209
+        ],
+        "pattern": "games_tnr2pid",
+        "member": "SecureSkat-2.8/SecureSkat.cc"
+      }
+    ],
+    "reproduce": "python forensic003/poker/verify.py --offline"
+  },
+  {
+    "id": "POKER3-06",
+    "class": "primary evidence",
+    "observation": "RFC 1459 directly defines JOIN, WHO and reply 352. January Bitcoin sends JOIN and WHO to the Bitcoin IRC channel, parses 352/JOIN, and attempts to decode a peer address from a nickname. SecureSkat uses the same public commands on game-specific channels and sends game advertisements with IRC PRIVMSG.",
+    "alternatives": "This identifies a real public protocol source for shared command spelling. Bitcoin’s IRC bootstrap is a peer-discovery path. Its separate inventory/table path does not use these commands. SecureSkat plays Skat; common IRC behavior is not evidence of a poker implementation or source descent.",
+    "locator": "RFC sections 4.2.1, 4.5.1 and numerical reply list; Bitcoin irc.cpp; SecureSkat.cc.",
+    "sources": [
+      "poker-irc",
+      "poker-jan",
+      "poker-skat"
+    ],
+    "anchors": [
+      {
+        "source": "poker-irc",
+        "member_sha256": "d1fdc86169252b234b17c2f501c0ba7f512ba697ddf8a13b3da7ee4491a76799",
+        "lines": [
+          1050,
+          1064
+        ],
+        "pattern": "Command: JOIN"
+      },
+      {
+        "source": "poker-irc",
+        "member_sha256": "d1fdc86169252b234b17c2f501c0ba7f512ba697ddf8a13b3da7ee4491a76799",
+        "lines": [
+          1836,
+          1845
+        ],
+        "pattern": "Command: WHO"
+      },
+      {
+        "source": "poker-irc",
+        "member_sha256": "d1fdc86169252b234b17c2f501c0ba7f512ba697ddf8a13b3da7ee4491a76799",
+        "lines": [
+          2814,
+          2822
+        ],
+        "pattern": "352"
+      },
+      {
+        "source": "poker-jan",
+        "member_sha256": "1713317ea55c88d5a0a61e2b72845d273eb8ca9a409b6a567fd5090eb2d5a2ff",
+        "lines": [
+          168,
+          182
+        ],
+        "pattern": "WHO #bitcoin",
+        "member": "bitcoin/src/irc.cpp"
+      },
+      {
+        "source": "poker-jan",
+        "member_sha256": "1713317ea55c88d5a0a61e2b72845d273eb8ca9a409b6a567fd5090eb2d5a2ff",
+        "lines": [
+          200,
+          225
+        ],
+        "pattern": "DecodeAddress",
+        "member": "bitcoin/src/irc.cpp"
+      },
+      {
+        "source": "poker-skat",
+        "member_sha256": "da832ca1a5e34adf9817ef11060f94a8507f2b65f86a8b85bbe0472b2bec0459",
+        "lines": [
+          343,
+          351
+        ],
+        "pattern": "PRIVMSG",
+        "member": "SecureSkat-2.8/SecureSkat.cc"
+      },
+      {
+        "source": "poker-skat",
+        "member_sha256": "da832ca1a5e34adf9817ef11060f94a8507f2b65f86a8b85bbe0472b2bec0459",
+        "lines": [
+          895,
+          900
+        ],
+        "pattern": "WHO",
+        "member": "SecureSkat-2.8/SecureSkat.cc"
+      }
+    ],
+    "reproduce": "python forensic003/poker/verify.py --offline"
+  },
+  {
+    "id": "POKER3-07",
+    "class": "inference",
+    "observation": "Terpstra et al. describe independent query/data dissemination with rendezvous at intersecting recipient sets in 2007. Section 2.1 gives the large-population approximation 1−exp(−rg/n). January Bitcoin comments describe meeting random sender and subscriber sets; evaluating both formulas at its example population and set sizes yields about 99.995%.",
+    "alternatives": "Documented conceptual and mathematical analogue, not a source-code match. The relation follows a standard occupancy calculation. The paper uses random multigraph bubblecast and an explicit replication target; the inspected Bitcoin code tests hop/channel subscription and relays to connected peers. No citation, transfer trail or practical measurement of uniformly random reachable peers was found.",
+    "locator": "BubbleStorm PDF page 2, figure 1 and section 2.1; compare January net.cpp:201–216,227–239 and net.h:817–843.",
+    "sources": [
+      "poker-bubble",
+      "poker-jan",
+      "poker-013"
+    ],
+    "anchors": [
+      {
+        "source": "poker-bubble",
+        "pdf_page": 2,
+        "member_sha256": "d5bd2604e3c8fa63b99d1f383efc73cfd08684bb3512d730866f8628ded2b970",
+        "pattern": "rendezvous nodes"
+      },
+      {
+        "source": "poker-jan",
+        "member_sha256": "fbaf9b912f7fedd87c8a1f1e232cb04dd567e41007abe900772579cf1e29dcbe",
+        "lines": [
+          201,
+          206
+        ],
+        "pattern": "100,000",
+        "member": "bitcoin/src/net.cpp"
+      },
+      {
+        "source": "poker-jan",
+        "member_sha256": "fbaf9b912f7fedd87c8a1f1e232cb04dd567e41007abe900772579cf1e29dcbe",
+        "lines": [
+          227,
+          239
+        ],
+        "pattern": "foreach",
+        "member": "bitcoin/src/net.cpp"
+      },
+      {
+        "source": "poker-jan",
+        "member_sha256": "500a513e1bf5503241a800fbd501646886d68334ab5cc29669b3496ea7b49442",
+        "lines": [
+          824,
+          843
+        ],
+        "pattern": "PUBLISH_HOPS",
+        "member": "bitcoin/src/net.h"
+      },
+      {
+        "source": "poker-013",
+        "member_sha256": "8fadb290c8ff9245fbbda7e246ea283be14438156e9935894d53a830889568a3",
+        "lines": [
+          260,
+          266
+        ],
+        "pattern": "100,000",
+        "member": "original-bitcoin-92ee8d9a994391d148733da77e2bbc2f4acc43cd/src/net.cpp"
+      }
+    ],
+    "reproduce": "python forensic003/poker/verify.py --offline"
+  },
+  {
+    "id": "POKER3-08",
+    "class": "inference",
+    "observation": "SIP already used SUBSCRIBE for event state in 2002 and PUBLISH with initial/refresh/modify/remove operations in 2004. Bitcoin sends lower-case verbs with separate cancellation messages and tracks sources by address, with removal after the last source disappears.",
+    "alternatives": "This dates a general design vocabulary. SIP dialog/expiry and entity-tag mechanisms differ. No SIP wire compatibility, dependency, prior reading or author relationship follows.",
+    "locator": "RFC 3265 section 3.1; RFC 3903 Table 1; Bitcoin net.h/net.cpp.",
+    "sources": [
+      "poker-sip-sub",
+      "poker-sip-pub",
+      "poker-jan"
+    ],
+    "anchors": [
+      {
+        "source": "poker-sip-sub",
+        "member_sha256": "b830d3f3d8612d26fa81502fa6b8597eadb6d456e077baae5128ece2f318b1c5",
+        "lines": [
+          289,
+          302
+        ],
+        "pattern": "Expires"
+      },
+      {
+        "source": "poker-sip-pub",
+        "member_sha256": "39b3cb7db4ebb325ed17e33b22b8c79a2d31627b383e0b074784f4050e695e15",
+        "lines": [
+          348,
+          364
+        ],
+        "pattern": "Remove"
+      },
+      {
+        "source": "poker-jan",
+        "member_sha256": "500a513e1bf5503241a800fbd501646886d68334ab5cc29669b3496ea7b49442",
+        "lines": [
+          834,
+          856
+        ],
+        "pattern": "pub-cancel",
+        "member": "bitcoin/src/net.h"
+      },
+      {
+        "source": "poker-jan",
+        "member_sha256": "fbaf9b912f7fedd87c8a1f1e232cb04dd567e41007abe900772579cf1e29dcbe",
+        "lines": [
+          244,
+          264
+        ],
+        "pattern": "sub-cancel",
+        "member": "bitcoin/src/net.cpp"
+      }
+    ],
+    "reproduce": "python forensic003/poker/verify.py --offline"
+  },
+  {
+    "id": "POKER3-09",
+    "class": "secondary reporting",
+    "observation": "Ratliff reports that Le Roux built casino software. The cited 2019 item does not identify an independently verifiable source distribution, dated commit or implementation by him. The cousin’s attributed account in the same paragraph concerns a claimed business association, not code authorship.",
+    "alternatives": "Reporting, attributed recollection and speculation about Bitcoin belong to distinct evidentiary links. Casino software need not implement multiplayer poker. Commercial or private code could exist without surviving indexed artifacts.",
+    "locator": "Archived WIRED story, paragraph containing “casino software”; named relation is not a separate source of code.",
+    "sources": [
+      "poker-wired"
+    ],
+    "anchors": [
+      {
+        "source": "poker-wired",
+        "member_sha256": "55b93c3c0f55f0b0c9c394551ecc73dc61d3d9fb3cb6f22ed6d84f9fcc44b044",
+        "lines": [
+          169,
+          169
+        ],
+        "pattern": "built his own casino software"
+      }
+    ],
+    "reproduce": "python forensic003/poker/verify.py --offline"
+  },
+  {
+    "id": "POKER3-10",
+    "class": "primary evidence",
+    "observation": "Historical E4M author/publisher records identify Le Roux and offer disk-encryption products. The search of four precedents’ 153 scoped source files found no match for his full or shortened name. Separate public repository searches combining his exact name with casino and gambling returned zero indexed repositories on the recorded date.",
+    "alternatives": "E4M and control-source credits have a project-specific scope. Repository metadata and readmes are indexed imperfectly. Even a name hit would require independent provenance. The retained search observation is not an assertion that gambling code never existed.",
+    "locator": "Original E4M site and download catalogue; case-insensitive bounded full-name search and exact saved GitHub API queries. Read searches.json for the expanded catalog search.",
+    "sources": [
+      "poker-e4msite",
+      "poker-e4mnav",
+      "poker-e4mdl",
+      "poker-corp-e4mcontact",
+      "poker-corp-people",
+      "poker-corp-products",
+      "poker-th",
+      "poker-ps",
+      "poker-op",
+      "poker-skat"
+    ],
+    "anchors": [
+      {
+        "source": "poker-e4msite",
+        "member_sha256": "64fb1787e5e5e1d0a743df468709e880a0c9a3d22ee8c529ca867e8fc55a77c9",
+        "lines": [
+          4,
+          16
+        ],
+        "pattern": "Paul Le Roux"
+      },
+      {
+        "source": "poker-e4mnav",
+        "member_sha256": "6d3f4bf192897a291a12663b7750cbd1fcb30d951b686ef3e5ae28fb945a6384",
+        "lines": [
+          162,
+          185
+        ],
+        "pattern": "download.html"
+      },
+      {
+        "source": "poker-e4mdl",
+        "member_sha256": "93b7e20d353638fda4535b4e1111e6c05b37845b4c3332ebef344f9f2b6162d6",
+        "lines": [
+          1,
+          1
+        ],
+        "pattern": "Downloading Encryption"
+      },
+      {
+        "source": "poker-corp-e4mcontact",
+        "member_sha256": "7b99d918cb299d2f763a78f85dc3151685bdafc98bb07333aad23a88458b7748",
+        "lines": [
+          104,
+          109
+        ],
+        "pattern": "Managing Director"
+      },
+      {
+        "source": "poker-corp-people",
+        "member_sha256": "214145fcf8f326658b7493d3571e15577c5006b613b5af28f4ae7c1875f4fc75",
+        "lines": [
+          256,
+          264
+        ],
+        "pattern": "Director"
+      },
+      {
+        "source": "poker-corp-products",
+        "member_sha256": "d369acae1d17d0e49cde85b781b9daf7d765d7bcd3df6ecf258dc628f55e6e64",
+        "lines": [
+          258,
+          270
+        ],
+        "pattern": "on-the-fly disk encryption"
+      }
+    ],
+    "reproduce": "python forensic003/poker/verify.py --offline"
+  },
+  {
+    "id": "POKER3-11",
+    "class": "primary evidence",
+    "observation": "The E4M contact identifies Le Roux as managing director of Software Professionals Ltd. The company personnel page names him Director. Its separately preserved product section links and advertises E4M; ten inspected company pages contain no whole-word poker, casino, gambling, gaming, betting, sportsbook or lottery term under the published search.",
+    "alternatives": "This is the same corporate origin through different pages and snapshots. The services site is an incomplete marketing sample; contracts, customer work or a later company may leave no public catalogue item. It bounds a possible acquisition trail without contradicting Ratliff’s account.",
+    "locator": "E4M contact lines 104–109; company personnel lines 256–264; product lines 258–270. Verifier recomputes the ten-page search.",
+    "sources": [
+      "poker-corp-e4mcontact",
+      "poker-corp-people",
+      "poker-corp-products",
+      "poker-corp-cohome",
+      "poker-corp-services",
+      "poker-corp-profile",
+      "poker-corp-pki",
+      "poker-corp-java",
+      "poker-corp-perl",
+      "poker-corp-cpp",
+      "poker-corp-mission"
+    ],
+    "anchors": [
+      {
+        "source": "poker-corp-e4mcontact",
+        "member_sha256": "7b99d918cb299d2f763a78f85dc3151685bdafc98bb07333aad23a88458b7748",
+        "lines": [
+          104,
+          109
+        ],
+        "pattern": "Managing Director"
+      },
+      {
+        "source": "poker-corp-people",
+        "member_sha256": "214145fcf8f326658b7493d3571e15577c5006b613b5af28f4ae7c1875f4fc75",
+        "lines": [
+          256,
+          264
+        ],
+        "pattern": "Director"
+      },
+      {
+        "source": "poker-corp-products",
+        "member_sha256": "d369acae1d17d0e49cde85b781b9daf7d765d7bcd3df6ecf258dc628f55e6e64",
+        "lines": [
+          258,
+          270
+        ],
+        "pattern": "on-the-fly disk encryption"
+      },
+      {
+        "source": "poker-corp-cohome",
+        "member_sha256": "6c06a257cd77deaee32d6d247d85e14d7082cba5e3997e6a62a05834d30c6415",
+        "lines": [
+          287,
+          293
+        ],
+        "pattern": "Cryptography"
+      }
+    ],
+    "reproduce": "python forensic003/poker/verify.py --offline"
+  }
+]

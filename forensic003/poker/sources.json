@@ -1,0 +1,302 @@
+[
+  {
+    "id": "poker-nov",
+    "url": "https://cdn.nakamotoinstitute.org/code/bitcoin-nov08.tgz",
+    "sha256": "ababfeb72cf82ede27fd86a0eb330f3738afd7c5c9595e44a43570f32fcba5d7",
+    "title": "Early Bitcoin btc-nov08",
+    "date_basis": "SNI dates source to November 15; recipient gives November 16; public four-file posting was December 23, 2013. This TGZ is a later SNI repack.",
+    "origin": "Satoshi early Bitcoin code; repeated release witnesses are dependent.",
+    "license": "MIT-style grant in all four C++ files. The readme separately credits OpenSSL and Eric Young.",
+    "description": "Reuses FORENSIC-001 container bytes. November preview is partial.",
+    "retrieved_utc": "2026-12-07"
+  },
+  {
+    "id": "poker-jan",
+    "url": "https://cdn.nakamotoinstitute.org/code/bitcoin-0.1.0.tgz",
+    "sha256": "ce9da46516e3042741224a7f9061e3181a5a4d17abba72b6e82922af3753d756",
+    "title": "Early Bitcoin btc010",
+    "date_basis": "Release announcement 2009-01-08 14:27 EST linked RAR. SNI catalogs release Jan 9. Exact first TGZ publication unestablished. Label is nominal: Finney correspondence describes a later 0.1.1 RAR with identical length and a removed code occurrence consistent with the recovered source. Exact Jan 8 package identity unverified.",
+    "origin": "Satoshi early Bitcoin code; repeated release witnesses are dependent.",
+    "license": "MIT/X11 for Bitcoin. See license.txt and third-party license terms for components and binaries.",
+    "description": "Reuses FORENSIC-001 container bytes. Nominal 0.1.0 archive; January patch-level provenance remains disputed.",
+    "retrieved_utc": "2026-12-07",
+    "mirrors": [
+      "https://www.zorinaq.com/pub/bitcoin-0.1.0.tgz"
+    ]
+  },
+  {
+    "id": "poker-013",
+    "url": "https://codeload.github.com/trottier/original-bitcoin/tar.gz/92ee8d9a994391d148733da77e2bbc2f4acc43cd",
+    "sha256": "3f06730e49ae5be8b56dc3921a0372616072b97e903767f09e77b86be7b16bf9",
+    "title": "Early Bitcoin trottier",
+    "date_basis": "Later Git import. Raw selected files match v0.1.3.",
+    "origin": "Satoshi early Bitcoin code; repeated release witnesses are dependent.",
+    "license": "MIT/X11 for Bitcoin. See license.txt and third-party license terms for components and binaries.",
+    "description": "Reuses FORENSIC-001 container bytes. Post hoc v0.1.3 Git mirror reconciled with the historical archive by FORENSIC-001.",
+    "retrieved_utc": "2026-12-07"
+  },
+  {
+    "id": "poker-th",
+    "url": "https://archive.debian.org/debian/pool/main/p/pokerth/pokerth_0.6.2.orig.tar.gz",
+    "sha256": "bf00029006ae1472149e8f5487c2810fa96e8223eaf51a454e291c5e6b481761",
+    "title": "PokerTH 0.6.2",
+    "date_basis": "Debian archive lists 2008-05-23. The bundled wire specification includes dated 2007 changes.",
+    "origin": "PokerTH software project",
+    "license": "GPL; see COPYING and individual notices.",
+    "description": "C++ client/server poker. Measure first-party src/net, not bundled library or generated forms.",
+    "retrieved_utc": "2026-12-07"
+  },
+  {
+    "id": "poker-ps",
+    "url": "https://archive.debian.org/debian/pool/main/p/poker-network/poker-network_1.0.30.orig.tar.gz",
+    "sha256": "738333fbcb7eec631bc0f04820d165e40c9d914df417aef940416302490c77c9",
+    "title": "PokerSource poker-network 1.0.30",
+    "date_basis": "Debian archive lists 2006-11-11. See enclosed ChangeLog and NEWS.",
+    "origin": "PokerSource project",
+    "license": "GPL; see COPYING and individual notices.",
+    "description": "Python network protocol and server-side poker table.",
+    "retrieved_utc": "2026-12-07"
+  },
+  {
+    "id": "poker-op",
+    "url": "https://codeload.github.com/russ/openpoker/tar.gz/12b95205985027cc917e51d8aca172d20e0d3441",
+    "sha256": "5092a50029df4c7bef96dc0e91a34657b4c77121211cd97e32b38ababb5921cb",
+    "title": "OpenPoker October 2008 revision",
+    "date_basis": "Dated public VCS revision 2008-10-09 mirrored on GitHub. A September 2005 author announcement independently corroborates the project and license, not the exact revision digest.",
+    "origin": "Wager Labs / Joel Reymont project",
+    "license": "README states dual GPL/commercial licensing.",
+    "description": "Erlang game message definitions and implementations.",
+    "retrieved_utc": "2026-12-07"
+  },
+  {
+    "id": "poker-opmail",
+    "url": "https://erlang.org/pipermail/erlang-questions/2005-September/017206.html",
+    "sha256": "dcf52688f74bfb489e955149734492854049cc1928898dda7bf1cf20146b2196",
+    "title": "OpenPoker is now truly open",
+    "date_basis": "Dated September 2005 within the Erlang mailing list archive.",
+    "origin": "Joel Reymont release announcement",
+    "license": "Author/list archive; no redistribution.",
+    "description": "Contemporary original participant announcement.",
+    "retrieved_utc": "2026-12-07"
+  },
+  {
+    "id": "poker-skat",
+    "url": "https://download.savannah.nongnu.org/releases/secureskat/SecureSkat-2.8.tar.gz",
+    "sha256": "ae0f8fcec694ee71c3dff85380631e1a0e03b24bee52512b1a450b5495120ce8",
+    "title": "SecureSkat 2.8",
+    "date_basis": "Upstream Savannah release directory lists 2007-05-09; see package ChangeLog.",
+    "origin": "SecureSkat project",
+    "license": "GPL; see COPYING and implementation notices.",
+    "description": "C++ distributed card-game implementation using IRC. Skat, not poker.",
+    "retrieved_utc": "2026-12-07"
+  },
+  {
+    "id": "poker-irc",
+    "url": "https://www.rfc-editor.org/rfc/rfc1459.txt",
+    "sha256": "d1fdc86169252b234b17c2f501c0ba7f512ba697ddf8a13b3da7ee4491a76799",
+    "title": "RFC 1459, Internet Relay Chat Protocol",
+    "date_basis": "RFC published May 1993.",
+    "origin": "Jarkko Oikarinen and Darren Reed; IRC specification",
+    "license": "RFC Editor distribution; text not copied.",
+    "description": "Registration, JOIN, WHO and reply 352 define protocol vocabulary.",
+    "retrieved_utc": "2026-12-07"
+  },
+  {
+    "id": "poker-bubble",
+    "url": "https://web.archive.org/web/20160809180038id_/http://www.sigcomm.org/sites/default/files/ccr/papers/2007/October/1282427-1282387.pdf",
+    "sha256": "d5bd2604e3c8fa63b99d1f383efc73cfd08684bb3512d730866f8628ded2b970",
+    "title": "BubbleStorm: Resilient, Probabilistic, and Exhaustive Peer-to-Peer Search",
+    "date_basis": "SIGCOMM 2007, pp. 49–60, section 2.1; publisher PDF captured in 2016. The conference program and DOI 10.1145/1282380.1282387 corroborate publication.",
+    "origin": "Terpstra, Kangasharju, Leng and Buchmann; original publication.",
+    "license": "ACM and paper authors. Do not redistribute.",
+    "description": "A pre-Bitcoin rendezvous design and probability calculation.",
+    "retrieved_utc": "2026-12-07"
+  },
+  {
+    "id": "poker-e4mnav",
+    "url": "https://web.archive.org/web/20010118173200id_/http://www.e4m.net/content.html",
+    "sha256": "6d3f4bf192897a291a12663b7750cbd1fcb30d951b686ef3e5ae28fb945a6384",
+    "title": "E4M original navigation frame",
+    "date_basis": "Original publisher navigation captured 2001-01-18.",
+    "origin": "Le Roux E4M project website",
+    "license": "Original website rights.",
+    "description": "Project links and public download route; no personal contact information republished.",
+    "retrieved_utc": "2026-12-07"
+  },
+  {
+    "id": "poker-e4mdl",
+    "url": "https://web.archive.org/web/20001014005359id_/http://www.e4m.net/download.html",
+    "sha256": "93b7e20d353638fda4535b4e1111e6c05b37845b4c3332ebef344f9f2b6162d6",
+    "title": "E4M project historical downloads",
+    "date_basis": "Original publisher list captured 2000-10-14.",
+    "origin": "Le Roux E4M project website",
+    "license": "Original website rights.",
+    "description": "Direct artifact inventory, contemporary to E4M.",
+    "retrieved_utc": "2026-12-07"
+  },
+  {
+    "id": "poker-sip-sub",
+    "url": "https://www.rfc-editor.org/rfc/rfc3265.txt",
+    "sha256": "b830d3f3d8612d26fa81502fa6b8597eadb6d456e077baae5128ece2f318b1c5",
+    "title": "RFC 3265, SIP-specific event notification",
+    "date_basis": "RFC published June 2002.",
+    "origin": "A. B. Roach; SIP event specification",
+    "license": "RFC notice; text not copied.",
+    "description": "Public vocabulary and subscription lifecycle predating Bitcoin.",
+    "retrieved_utc": "2026-12-07"
+  },
+  {
+    "id": "poker-sip-pub",
+    "url": "https://www.rfc-editor.org/rfc/rfc3903.txt",
+    "sha256": "39b3cb7db4ebb325ed17e33b22b8c79a2d31627b383e0b074784f4050e695e15",
+    "title": "RFC 3903, SIP extension for event state publication",
+    "date_basis": "RFC published October 2004.",
+    "origin": "A. Niemi, editor; SIP publication specification",
+    "license": "RFC notice; text not copied.",
+    "description": "Positive conceptual comparator; not a poker wire protocol.",
+    "retrieved_utc": "2026-12-07"
+  },
+  {
+    "id": "poker-wired",
+    "url": "https://web.archive.org/web/20191013091647id_/https://www.wired.com/story/was-bitcoin-created-by-this-international-drug-dealer-maybe/",
+    "sha256": "55b93c3c0f55f0b0c9c394551ecc73dc61d3d9fb3cb6f22ed6d84f9fcc44b044",
+    "title": "Evan Ratliff, WIRED investigation",
+    "date_basis": "Published July 2019, preserved October 13 2019.",
+    "origin": "Ratliff reporting; nested attribution to Le Roux’s cousin for the association claim.",
+    "license": "WIRED copyright; archived read-only evidence.",
+    "description": "Distinguish reported casino activity from personally attributable published source code.",
+    "retrieved_utc": "2026-12-07"
+  },
+  {
+    "id": "poker-e4msite",
+    "url": "https://web.archive.org/web/20001204162700id_/http://www.e4m.net/",
+    "sha256": "64fb1787e5e5e1d0a743df468709e880a0c9a3d22ee8c529ca867e8fc55a77c9",
+    "title": "E4M historical project homepage",
+    "date_basis": "Wayback capture 2000-12-04.",
+    "origin": "Le Roux E4M project web publication",
+    "license": "Original site notice.",
+    "description": "Authentic encryption project home page against which to check scope of attribution.",
+    "retrieved_utc": "2026-12-07"
+  },
+  {
+    "id": "poker-corp-cohome",
+    "url": "https://web.archive.org/web/20001204202200id_/http://www.swprofessionals.com/",
+    "sha256": "6c06a257cd77deaee32d6d247d85e14d7082cba5e3997e6a62a05834d30c6415",
+    "title": "Historical publisher page: cohome",
+    "date_basis": "Wayback capture 2000-12-04.",
+    "origin": "Software Professionals Ltd and its E4M project, shared publisher; these pages do not constitute independent witnesses.",
+    "license": "Original website, no redistribution.",
+    "description": "Public corporate product and service trail. Individual private contact details are not reproduced.",
+    "retrieved_utc": "2026-12-07"
+  },
+  {
+    "id": "poker-corp-products",
+    "url": "https://web.archive.org/web/20000925063035id_/http://www.swprofessionals.com/products.html",
+    "sha256": "d369acae1d17d0e49cde85b781b9daf7d765d7bcd3df6ecf258dc628f55e6e64",
+    "title": "Historical publisher page: products",
+    "date_basis": "Wayback capture 2000-09-25.",
+    "origin": "Software Professionals Ltd and its E4M project, shared publisher; these pages do not constitute independent witnesses.",
+    "license": "Original website, no redistribution.",
+    "description": "Public corporate product and service trail. Individual private contact details are not reproduced.",
+    "retrieved_utc": "2026-12-07"
+  },
+  {
+    "id": "poker-corp-people",
+    "url": "https://web.archive.org/web/20010124104500id_/http://www.swprofessionals.com/people.html",
+    "sha256": "214145fcf8f326658b7493d3571e15577c5006b613b5af28f4ae7c1875f4fc75",
+    "title": "Historical publisher page: people",
+    "date_basis": "Wayback capture 2001-01-24.",
+    "origin": "Software Professionals Ltd and its E4M project, shared publisher; these pages do not constitute independent witnesses.",
+    "license": "Original website, no redistribution.",
+    "description": "Public corporate product and service trail. Individual private contact details are not reproduced.",
+    "retrieved_utc": "2026-12-07"
+  },
+  {
+    "id": "poker-corp-services",
+    "url": "https://web.archive.org/web/20000925063030id_/http://www.swprofessionals.com/services.html",
+    "sha256": "b9c1be781b2ad97c82c7d6bc94743fc1ea0d1591678f716247d7164bc5cb0ed4",
+    "title": "Historical publisher page: services",
+    "date_basis": "Wayback capture 2000-09-25.",
+    "origin": "Software Professionals Ltd and its E4M project, shared publisher; these pages do not constitute independent witnesses.",
+    "license": "Original website, no redistribution.",
+    "description": "Public corporate product and service trail. Individual private contact details are not reproduced.",
+    "retrieved_utc": "2026-12-07"
+  },
+  {
+    "id": "poker-corp-profile",
+    "url": "https://web.archive.org/web/20000925063054id_/http://www.swprofessionals.com/profile.html",
+    "sha256": "0d59024d90924f9bb528a007376e456fce02b3c9510ead0a6bf62902dfe1d53b",
+    "title": "Historical publisher page: profile",
+    "date_basis": "Wayback capture 2000-09-25.",
+    "origin": "Software Professionals Ltd and its E4M project, shared publisher; these pages do not constitute independent witnesses.",
+    "license": "Original website, no redistribution.",
+    "description": "Public corporate product and service trail. Individual private contact details are not reproduced.",
+    "retrieved_utc": "2026-12-07"
+  },
+  {
+    "id": "poker-corp-pki",
+    "url": "https://web.archive.org/web/20010124145500id_/http://www.swprofessionals.com/pki.html",
+    "sha256": "c840232a195ccee9f9c425b49c48574a46b2927840ec2b5d41599de3d19bb516",
+    "title": "Historical publisher page: pki",
+    "date_basis": "Wayback capture 2001-01-24.",
+    "origin": "Software Professionals Ltd and its E4M project, shared publisher; these pages do not constitute independent witnesses.",
+    "license": "Original website, no redistribution.",
+    "description": "Public corporate product and service trail. Individual private contact details are not reproduced.",
+    "retrieved_utc": "2026-12-07"
+  },
+  {
+    "id": "poker-corp-java",
+    "url": "https://web.archive.org/web/20000925063135id_/http://www.swprofessionals.com/java.html",
+    "sha256": "6ef8642ebccf1ce9e96b490d82c786f87a9f419f6d017126e6b292e7cbc6db9b",
+    "title": "Historical publisher page: java",
+    "date_basis": "Wayback capture 2000-09-25.",
+    "origin": "Software Professionals Ltd and its E4M project, shared publisher; these pages do not constitute independent witnesses.",
+    "license": "Original website, no redistribution.",
+    "description": "Public corporate product and service trail. Individual private contact details are not reproduced.",
+    "retrieved_utc": "2026-12-07"
+  },
+  {
+    "id": "poker-corp-perl",
+    "url": "https://web.archive.org/web/20000925063140id_/http://www.swprofessionals.com/perl.html",
+    "sha256": "4884ee108e961b141fbcf4fc519c8cac88720c72e8779a92d1ef7e9471d569b1",
+    "title": "Historical publisher page: perl",
+    "date_basis": "Wayback capture 2000-09-25.",
+    "origin": "Software Professionals Ltd and its E4M project, shared publisher; these pages do not constitute independent witnesses.",
+    "license": "Original website, no redistribution.",
+    "description": "Public corporate product and service trail. Individual private contact details are not reproduced.",
+    "retrieved_utc": "2026-12-07"
+  },
+  {
+    "id": "poker-corp-cpp",
+    "url": "https://web.archive.org/web/20010124103900id_/http://www.swprofessionals.com/cpp.html",
+    "sha256": "5ea8c0ff72e95cf7e0e2b615e127dc3f6bd70802f53c0abf675ae165b98e25b3",
+    "title": "Historical publisher page: cpp",
+    "date_basis": "Wayback capture 2001-01-24.",
+    "origin": "Software Professionals Ltd and its E4M project, shared publisher; these pages do not constitute independent witnesses.",
+    "license": "Original website, no redistribution.",
+    "description": "Public corporate product and service trail. Individual private contact details are not reproduced.",
+    "retrieved_utc": "2026-12-07"
+  },
+  {
+    "id": "poker-corp-mission",
+    "url": "https://web.archive.org/web/20000925063110id_/http://www.swprofessionals.com/mission.html",
+    "sha256": "b681bb3d477b32b5b9891c759a1f0a0c98e9a8da977a64f9c0ac932c4d03f936",
+    "title": "Historical publisher page: mission",
+    "date_basis": "Wayback capture 2000-09-25.",
+    "origin": "Software Professionals Ltd and its E4M project, shared publisher; these pages do not constitute independent witnesses.",
+    "license": "Original website, no redistribution.",
+    "description": "Public corporate product and service trail. Individual private contact details are not reproduced.",
+    "retrieved_utc": "2026-12-07"
+  },
+  {
+    "id": "poker-corp-e4mcontact",
+    "url": "https://web.archive.org/web/20001204162500id_/http://www.e4m.net/contact.html",
+    "sha256": "7b99d918cb299d2f763a78f85dc3151685bdafc98bb07333aad23a88458b7748",
+    "title": "Historical publisher page: e4mcontact",
+    "date_basis": "Wayback capture 2000-12-04.",
+    "origin": "Software Professionals Ltd and its E4M project, shared publisher; these pages do not constitute independent witnesses.",
+    "license": "Original website, no redistribution.",
+    "description": "Public corporate product and service trail. Individual private contact details are not reproduced.",
+    "retrieved_utc": "2026-12-07"
+  }
+]

@@ -1,0 +1,798 @@
+{
+  "bitcoin": {
+    "013": {
+      "code_files": 26,
+      "dispatch_string_literals": [
+        "addr",
+        "block",
+        "checkorder",
+        "getaddr",
+        "getblocks",
+        "getdata",
+        "inv",
+        "reply",
+        "review",
+        "submitorder",
+        "tx",
+        "version"
+      ],
+      "generated_poker_classes": {
+        "connect": 32,
+        "disconnect": 32,
+        "handler_declarations": 20,
+        "skip_only": 20
+      },
+      "manual_identifiers": {
+        "AdvertRemoveSource": {
+          "original-bitcoin-92ee8d9a994391d148733da77e2bbc2f4acc43cd/src/net.cpp": [
+            420
+          ],
+          "original-bitcoin-92ee8d9a994391d148733da77e2bbc2f4acc43cd/src/net.h": [
+            848
+          ]
+        },
+        "AdvertStartPublish": {
+          "original-bitcoin-92ee8d9a994391d148733da77e2bbc2f4acc43cd/src/net.h": [
+            819
+          ],
+          "original-bitcoin-92ee8d9a994391d148733da77e2bbc2f4acc43cd/src/ui.cpp": [
+            2322
+          ]
+        },
+        "AdvertStopPublish": {
+          "original-bitcoin-92ee8d9a994391d148733da77e2bbc2f4acc43cd/src/net.h": [
+            835,
+            855
+          ]
+        },
+        "CTable": {
+          "original-bitcoin-92ee8d9a994391d148733da77e2bbc2f4acc43cd/src/net.h": [
+            815
+          ]
+        },
+        "MSG_TABLE": {
+          "original-bitcoin-92ee8d9a994391d148733da77e2bbc2f4acc43cd/src/net.cpp": [
+            260
+          ],
+          "original-bitcoin-92ee8d9a994391d148733da77e2bbc2f4acc43cd/src/net.h": [
+            307
+          ]
+        },
+        "cs_mapTables": {},
+        "mapTables": {},
+        "wxEVT_TABLEADDED": {
+          "original-bitcoin-92ee8d9a994391d148733da77e2bbc2f4acc43cd/src/ui.cpp": [
+            16
+          ],
+          "original-bitcoin-92ee8d9a994391d148733da77e2bbc2f4acc43cd/src/ui.h": [
+            12
+          ]
+        }
+      },
+      "manual_search_files_including_libraries": 24,
+      "outbound_publication_calls": {
+        "pub-cancel": [
+          [
+            "original-bitcoin-92ee8d9a994391d148733da77e2bbc2f4acc43cd/src/net.h",
+            842
+          ]
+        ],
+        "publish": [
+          [
+            "original-bitcoin-92ee8d9a994391d148733da77e2bbc2f4acc43cd/src/net.h",
+            831
+          ]
+        ],
+        "sub-cancel": [
+          [
+            "original-bitcoin-92ee8d9a994391d148733da77e2bbc2f4acc43cd/src/net.cpp",
+            318
+          ]
+        ],
+        "subscribe": [
+          [
+            "original-bitcoin-92ee8d9a994391d148733da77e2bbc2f4acc43cd/src/net.cpp",
+            296
+          ],
+          [
+            "original-bitcoin-92ee8d9a994391d148733da77e2bbc2f4acc43cd/src/net.cpp",
+            818
+          ]
+        ]
+      },
+      "poker_window_subclass_or_instantiation": {},
+      "publication_literals_dispatched": [],
+      "table_type_defining_class_head": {}
+    },
+    "jan": {
+      "code_files": 26,
+      "dispatch_string_literals": [
+        "addr",
+        "block",
+        "checkorder",
+        "getaddr",
+        "getblocks",
+        "getdata",
+        "inv",
+        "reply",
+        "review",
+        "submitorder",
+        "tx",
+        "version"
+      ],
+      "generated_poker_classes": {
+        "connect": 32,
+        "disconnect": 32,
+        "handler_declarations": 20,
+        "skip_only": 20
+      },
+      "manual_identifiers": {
+        "AdvertRemoveSource": {
+          "bitcoin/src/net.cpp": [
+            357
+          ],
+          "bitcoin/src/net.h": [
+            848
+          ]
+        },
+        "AdvertStartPublish": {
+          "bitcoin/src/net.h": [
+            819
+          ],
+          "bitcoin/src/ui.cpp": [
+            2322
+          ]
+        },
+        "AdvertStopPublish": {
+          "bitcoin/src/net.h": [
+            835,
+            855
+          ]
+        },
+        "CTable": {
+          "bitcoin/src/net.h": [
+            815
+          ]
+        },
+        "MSG_TABLE": {
+          "bitcoin/src/net.cpp": [
+            202
+          ],
+          "bitcoin/src/net.h": [
+            307
+          ]
+        },
+        "cs_mapTables": {},
+        "mapTables": {},
+        "wxEVT_TABLEADDED": {
+          "bitcoin/src/ui.cpp": [
+            16
+          ],
+          "bitcoin/src/ui.h": [
+            12
+          ]
+        }
+      },
+      "manual_search_files_including_libraries": 24,
+      "outbound_publication_calls": {
+        "pub-cancel": [
+          [
+            "bitcoin/src/net.h",
+            842
+          ]
+        ],
+        "publish": [
+          [
+            "bitcoin/src/net.h",
+            831
+          ]
+        ],
+        "sub-cancel": [
+          [
+            "bitcoin/src/net.cpp",
+            260
+          ]
+        ],
+        "subscribe": [
+          [
+            "bitcoin/src/net.cpp",
+            238
+          ],
+          [
+            "bitcoin/src/net.cpp",
+            782
+          ]
+        ]
+      },
+      "poker_window_subclass_or_instantiation": {},
+      "publication_literals_dispatched": [],
+      "table_type_defining_class_head": {}
+    },
+    "nov": {
+      "code_files": 4,
+      "dispatch_string_literals": [
+        "addr",
+        "block",
+        "checkorder",
+        "getaddr",
+        "getblocks",
+        "getdata",
+        "getmywtxes",
+        "inv",
+        "reply",
+        "submitorder",
+        "tx",
+        "version",
+        "wtx"
+      ],
+      "manual_identifiers": {
+        "AdvertRemoveSource": {
+          "node.cpp": [
+            213,
+            216
+          ]
+        },
+        "AdvertStartPublish": {},
+        "AdvertStopPublish": {},
+        "CTable": {
+          "node.cpp": [
+            212
+          ]
+        },
+        "MSG_TABLE": {
+          "main.cpp": [
+            1336
+          ],
+          "node.cpp": [
+            213
+          ],
+          "node.h": [
+            276
+          ]
+        },
+        "cs_mapTables": {
+          "node.cpp": [
+            211
+          ]
+        },
+        "mapTables": {
+          "main.cpp": [
+            1336
+          ],
+          "node.cpp": [
+            212
+          ]
+        },
+        "wxEVT_TABLEADDED": {}
+      },
+      "manual_search_files_including_libraries": 4,
+      "outbound_publication_calls": {
+        "subscribe": [
+          [
+            "node.cpp",
+            625
+          ]
+        ]
+      },
+      "poker_window_subclass_or_instantiation": {},
+      "publication_literals_dispatched": [],
+      "table_type_defining_class_head": {}
+    }
+  },
+  "company_page_term_search": {
+    "matched_lines": {
+      "poker-corp-cohome": [],
+      "poker-corp-cpp": [],
+      "poker-corp-java": [],
+      "poker-corp-mission": [],
+      "poker-corp-people": [],
+      "poker-corp-perl": [],
+      "poker-corp-pki": [],
+      "poker-corp-products": [],
+      "poker-corp-profile": [],
+      "poker-corp-services": []
+    },
+    "pattern": "(?i)\\b(?:poker|casino|gambling|gaming|betting|sportsbook|lottery)\\b"
+  },
+  "control_sources": {
+    "op": {
+      "exact_identifier_files": {
+        "AdvertRemoveSource": [],
+        "AdvertStartPublish": [],
+        "AdvertStopPublish": [],
+        "CTable": [],
+        "MSG_TABLE": [],
+        "cs_mapTables": [],
+        "mapTables": [],
+        "wxEVT_TABLEADDED": []
+      },
+      "le_roux_author_name_files": [],
+      "sha256_by_member": {
+        "openpoker-12b95205985027cc917e51d8aca172d20e0d3441/src/barrier.erl": "3b49f3cb6a4c7e6157fe7d306b92f655a9efd54a8921adfbb4b0059dbd6a3860",
+        "openpoker-12b95205985027cc917e51d8aca172d20e0d3441/src/barrier_start.erl": "98691b72779a459b2a02fd6649e0362b675c0ed669771463d7a87e71e1c121ab",
+        "openpoker-12b95205985027cc917e51d8aca172d20e0d3441/src/bb.erl": "df7ad59e26110d0c5a06a9bacd0ca1d6811d94091be6676095d2070bd31dfae0",
+        "openpoker-12b95205985027cc917e51d8aca172d20e0d3441/src/betting.erl": "e1b1a9ef00eb85ea8cc565c96cc6c71f3468906d49d9c41edb1e6ee1081031fe",
+        "openpoker-12b95205985027cc917e51d8aca172d20e0d3441/src/bits.erl": "ad1886c03b7fa6ceca96dbf4155707b5c45cf3c558467c919346beb25dea2b15",
+        "openpoker-12b95205985027cc917e51d8aca172d20e0d3441/src/blinds.erl": "621d46181ba6bcb7dc770b9cdcf3569cb01905408bfd476532b4ffe318f34cd9",
+        "openpoker-12b95205985027cc917e51d8aca172d20e0d3441/src/bot.erl": "9365fbcf98779ac6ac6ba444c404104124893f9cfacc2b9d838bcfa9faa6f24b",
+        "openpoker-12b95205985027cc917e51d8aca172d20e0d3441/src/cardgame.erl": "713db827682d83418cf3d7a74a82ecb672181c51a6988b7794643f84bec1705f",
+        "openpoker-12b95205985027cc917e51d8aca172d20e0d3441/src/common.hrl": "a24f1682f3be61067051f924838a461619818de87907610373ec63a1a8db2a66",
+        "openpoker-12b95205985027cc917e51d8aca172d20e0d3441/src/counter.erl": "1e1c054cfc9977d39467fb05f235e21abbe7266fa9d23a8f8df31fdb09357dfc",
+        "openpoker-12b95205985027cc917e51d8aca172d20e0d3441/src/db.erl": "9bb1fccc7c19867d1231befff968dfe989b70e8860e51194b54e42a4d2091f9b",
+        "openpoker-12b95205985027cc917e51d8aca172d20e0d3441/src/deal_cards.erl": "ae7ce0bc1bddd2726704e19d1c8580c1deaedf65fbea5eeb95a13fd27bba5d9a",
+        "openpoker-12b95205985027cc917e51d8aca172d20e0d3441/src/deck.erl": "05b631fd92105b6f159a1097f8ca61d0c497eb492a5cb49559c84ed2df8f3a52",
+        "openpoker-12b95205985027cc917e51d8aca172d20e0d3441/src/delayed_exit.erl": "5a65a3a0702b69c7a35c2ba280a08ed580e14a6838898aba99fabd6f88bb2fa0",
+        "openpoker-12b95205985027cc917e51d8aca172d20e0d3441/src/delayed_start.erl": "db6374745fbfb8cd941e733166b0802e1e35352fa723cdcba45006a5f3928dce",
+        "openpoker-12b95205985027cc917e51d8aca172d20e0d3441/src/dmb.erl": "68c00d49a9266f325dfdf6266ca8cb693c8009be517e9abe0ae2a8cdc8d9c980",
+        "openpoker-12b95205985027cc917e51d8aca172d20e0d3441/src/fixed_limit.erl": "5f1b15a44a9d2cdb278dc71b06fd64ea837789be7805ffb12264dd14c370c281",
+        "openpoker-12b95205985027cc917e51d8aca172d20e0d3441/src/game.erl": "33997f20df332e810f05a87ed60b914383d99e5437e1b1e9b7eabc5a29d11e04",
+        "openpoker-12b95205985027cc917e51d8aca172d20e0d3441/src/gateway.erl": "3b4e23c29fb95e35913bc1550b5ffeda06f5b6cd25e26de71b4daff24383f4ea",
+        "openpoker-12b95205985027cc917e51d8aca172d20e0d3441/src/hand.erl": "d14cdc6f810c62684512c078fac8b3bd5f36ad302be9bee98d8e0bac39a4adb7",
+        "openpoker-12b95205985027cc917e51d8aca172d20e0d3441/src/id.erl": "c6cb15afa00105d27afd40905187bf304096ffa6f99007dd294179890b71eb0c",
+        "openpoker-12b95205985027cc917e51d8aca172d20e0d3441/src/ircdb.erl": "6693c90d3d248d0b3fd1335c9600df7d8ec4e75a4b3505393777ab5f96933f0d",
+        "openpoker-12b95205985027cc917e51d8aca172d20e0d3441/src/ircdb.hrl": "cc97612681ea54e888b4b494b0586d5348c166620ccfb7734482ce28731eca20",
+        "openpoker-12b95205985027cc917e51d8aca172d20e0d3441/src/lang.erl": "20eae50637d162ff370b068672898e15e695ef531f458e321f011af761a35f34",
+        "openpoker-12b95205985027cc917e51d8aca172d20e0d3441/src/lang.hrl": "37ac8331e7845513896ce32a3a5f800ee1028492385e5490260bc68bca001c41",
+        "openpoker-12b95205985027cc917e51d8aca172d20e0d3441/src/login.erl": "c383ea9dd60b23462fafea63464d44010b918269798a170eacb6d2e11d131f77",
+        "openpoker-12b95205985027cc917e51d8aca172d20e0d3441/src/mb.erl": "65ed3e90c8948a8c5a628026d58faf4e1787ca05c5811da3310c2fa986cc97c4",
+        "openpoker-12b95205985027cc917e51d8aca172d20e0d3441/src/mbu.erl": "d0999c1e01d6b98a5ae04782ff63765bd6990f1aef230ef8571700a7c2421036",
+        "openpoker-12b95205985027cc917e51d8aca172d20e0d3441/src/no_limit.erl": "f8301c9637e6aa1228c8e6bb841b308bc9fdd63fd99c13c32e650167f315f937",
+        "openpoker-12b95205985027cc917e51d8aca172d20e0d3441/src/observer.erl": "89e79429c098906044717aa1596a3df9e814fc1b6cdc84f273bf271da9d3c37e",
+        "openpoker-12b95205985027cc917e51d8aca172d20e0d3441/src/pickle.erl": "eda5ae8c851e0bc374610d2b8ef1ce62ed5bb18d9e3e4c44742e3eaf9d89fe93",
+        "openpoker-12b95205985027cc917e51d8aca172d20e0d3441/src/player.erl": "da4df38a6785e36decc421cc2f4fcc6c58ca8d20b762faebcd5aa94f23532ba1",
+        "openpoker-12b95205985027cc917e51d8aca172d20e0d3441/src/pot.erl": "6bb7973265c4140572cba516e5a641d6ce6dcca8d8fab204d9b2653175de7e78",
+        "openpoker-12b95205985027cc917e51d8aca172d20e0d3441/src/pot_limit.erl": "599effe7a83ae438e754ef7eab534e6cfb7954b3d4ac17d1b7b3a25486730345",
+        "openpoker-12b95205985027cc917e51d8aca172d20e0d3441/src/pp.erl": "0224cdcb69b567ca0ff5f24d2c7332c7628cf6577e018629c121e5c7b8dc9285",
+        "openpoker-12b95205985027cc917e51d8aca172d20e0d3441/src/pp.hrl": "74c5fbcedd9d932266ad84db872e412b0a9aaa54acae613b507ea2ce51bd32fc",
+        "openpoker-12b95205985027cc917e51d8aca172d20e0d3441/src/restart.erl": "5c1ece2ab1fa1d2c1ffca845e5c3fc707e8cff4fdc6580db307db894abb396b7",
+        "openpoker-12b95205985027cc917e51d8aca172d20e0d3441/src/schema.erl": "d0f0db8b9d817a20e9d570a8ac252c9fdbebf8566958a8a957e7c98a31b3801a",
+        "openpoker-12b95205985027cc917e51d8aca172d20e0d3441/src/schema.hrl": "7b1c95debea481757dfb3e96fbe359f31bb5869b03a86bbf93076ebca9537ab0",
+        "openpoker-12b95205985027cc917e51d8aca172d20e0d3441/src/server.erl": "82fccf041af928fdfd66583d829fc82b6ced7fe78902a6f013403608612a1573",
+        "openpoker-12b95205985027cc917e51d8aca172d20e0d3441/src/showdown.erl": "f5e901dbf3212402a8539f0ec12b96b214a6403e63e3deed63994ce5a08bb243",
+        "openpoker-12b95205985027cc917e51d8aca172d20e0d3441/src/stats.erl": "36ee8c3c322f8adb369c275495411f8e3caa3686a5b22bd36e575f273abeb1de",
+        "openpoker-12b95205985027cc917e51d8aca172d20e0d3441/src/t.erl": "7427484ebba6392d50feef11f4da90e16b3fd58814bd59a99b716de6e1c3ab23",
+        "openpoker-12b95205985027cc917e51d8aca172d20e0d3441/src/tcp_server.erl": "c1e070b7378346b54240e70521bfbd6029b17f22b7bf57afb56f9b8ad0699893",
+        "openpoker-12b95205985027cc917e51d8aca172d20e0d3441/src/test.erl": "68b9046fa0759501c1109ab0f6b5a0eca4f3e23ff90f7af6b9a50d13b74f3b78",
+        "openpoker-12b95205985027cc917e51d8aca172d20e0d3441/src/test.hrl": "16e65b3913c44a6620472994a0198cf0c32e84b559038acfe1cd81d92516b941",
+        "openpoker-12b95205985027cc917e51d8aca172d20e0d3441/src/texas.hrl": "904582f0f4ae98573663231c00393dc7553c5f13dbd3b4e8aed23e4cfe37d255",
+        "openpoker-12b95205985027cc917e51d8aca172d20e0d3441/src/util.erl": "04be6d7d5cbf3d684d410b2821d930b114b84f04089fd30051ac669add67bae7",
+        "openpoker-12b95205985027cc917e51d8aca172d20e0d3441/src/visitor.erl": "71ce6fd5fd5a135f785696528f152903a69ae573421d6e8c59e02fbd58807f2f"
+      },
+      "source_file_count": 49
+    },
+    "ps": {
+      "exact_identifier_files": {
+        "AdvertRemoveSource": [],
+        "AdvertStartPublish": [],
+        "AdvertStopPublish": [],
+        "CTable": [],
+        "MSG_TABLE": [],
+        "cs_mapTables": [],
+        "mapTables": [],
+        "wxEVT_TABLEADDED": []
+      },
+      "le_roux_author_name_files": [],
+      "sha256_by_member": {
+        "poker-network-1.0.30/pokernetwork/__init__.py": "bd1a65bd3ded79e0e31a6597bfff99192a06cc917b6cd54a2e287e843e57946e",
+        "poker-network-1.0.30/pokernetwork/client.py": "166526a98da063859c79dbb2737cdf44e52ae35824d3ebd8ec7179cc890c6e0f",
+        "poker-network-1.0.30/pokernetwork/currencyclient.py": "958d2b76f90b4b1949c088ddcc1b344a1a8c16c291a1a30d4eeba259d97ac56f",
+        "poker-network-1.0.30/pokernetwork/dispatch.py": "7e6e9676d6004c41cca91bc95d3c27571d3a27d034b05481cd393e0a175020ae",
+        "poker-network-1.0.30/pokernetwork/packets.py": "a0510bf75c3c68369a3a88237c116355db39b629302202e719a0672db632383c",
+        "poker-network-1.0.30/pokernetwork/pokeravatar.py": "ba7538f1e846bc3178e2a99a1354dd13fb0f1868808a0f34b58338e68f4ebac4",
+        "poker-network-1.0.30/pokernetwork/pokerbot.py": "1e84626309e7aaf76ebc2296b75f29b987205b8451baec3a6a9f68278aa0f015",
+        "poker-network-1.0.30/pokernetwork/pokercashier.py": "33c887a586b0f3866d843a78743e835cb0efd22efcd78832eb0cc8c8946e1c11",
+        "poker-network-1.0.30/pokernetwork/pokerchildren.py": "6413978db143c5cc60462dc19d5e245ab7f014ede3fbf8821ca4ba20ad029226",
+        "poker-network-1.0.30/pokernetwork/pokerclient.py": "e968e2e4c4f820e1ac071e67f3ddf0a58abd7498ac64b7f024a8d7c00630d8dc",
+        "poker-network-1.0.30/pokernetwork/pokerdatabase.py": "a673f00229cda5d44134ba45c3f3fcaa5bc0a045f206517d154bcb1693c9dcaf",
+        "poker-network-1.0.30/pokernetwork/pokerlock.py": "cf167c43c51ed500a668b76a170bf25a6032286d031c57b8617dfce0f17ee08a",
+        "poker-network-1.0.30/pokernetwork/pokernetworkconfig.py": "bbf5b83744b0671e3e894a9355a2de781fb56303b53c0f963418bdfdbcf27021",
+        "poker-network-1.0.30/pokernetwork/pokerpackets.py": "690fc4ad973e65c51fc2dd379a6aaa74f633d19945e5fc914f07d4dd6d8ddcd3",
+        "poker-network-1.0.30/pokernetwork/pokerserver.py": "45c043ad70de14ea0264a6e39f3acd760ffe9e4117f7e2813eb492f5931630ad",
+        "poker-network-1.0.30/pokernetwork/pokerservice.py": "236c0c186f7dc913e66ad2e226906ffe000301675ca26a54f991e904833c2588",
+        "poker-network-1.0.30/pokernetwork/pokertable.py": "bb76639edc1ec919162a0b24b801878720f3d9cc1573147c95dca0dffb19a8af",
+        "poker-network-1.0.30/pokernetwork/protocol.py": "00d28a7df4525b562cdbc472d4ed832f4667d3ad4413e6b4f6d8461941e7e60a",
+        "poker-network-1.0.30/pokernetwork/proxy.py": "bf37ae56d1312165f097645ce8097d0fe0ed2d0d7682c674f209556003781998",
+        "poker-network-1.0.30/pokernetwork/server.py": "f61083366adc818962025fa3b0008400938f0348547b6ac2660d834e95514982",
+        "poker-network-1.0.30/pokernetwork/upgrade.py": "7043fe5f1d6217a41ad3cfb4586a756112690f989292531ea8060a623478702e",
+        "poker-network-1.0.30/pokernetwork/user.py": "e995abc0d8d021ce225b6afe96a930b75e15f222b3ed4ac0978bd0edfbe8f49c",
+        "poker-network-1.0.30/pokernetwork/version.py": "1cbea612bf430fd5b2b32ef17c8ede40f9fcd23a572302ceb79bfe3e5b3173ef"
+      },
+      "source_file_count": 23
+    },
+    "skat": {
+      "exact_identifier_files": {
+        "AdvertRemoveSource": [],
+        "AdvertStartPublish": [],
+        "AdvertStopPublish": [],
+        "CTable": [],
+        "MSG_TABLE": [],
+        "cs_mapTables": [],
+        "mapTables": [],
+        "wxEVT_TABLEADDED": []
+      },
+      "le_roux_author_name_files": [],
+      "november_cleanup_clone_search": {
+        "exact_tokens": {
+          "best_members": [
+            {
+              "lines": [
+                269,
+                269
+              ],
+              "member": "SecureSkat-2.8/SecureSkat.cc",
+              "member_token_offset": 1498,
+              "query_token_offset": 17
+            },
+            {
+              "lines": [
+                716,
+                716
+              ],
+              "member": "SecureSkat-2.8/SecureSkat_game.cc",
+              "member_token_offset": 4681,
+              "query_token_offset": 17
+            },
+            {
+              "lines": [
+                348,
+                348
+              ],
+              "member": "SecureSkat-2.8/SecureSkat_pki.cc",
+              "member_token_offset": 1725,
+              "query_token_offset": 17
+            },
+            {
+              "lines": [
+                246,
+                246
+              ],
+              "member": "SecureSkat-2.8/SecureSkat_random.cc",
+              "member_token_offset": 1612,
+              "query_token_offset": 17
+            },
+            {
+              "lines": [
+                60,
+                60
+              ],
+              "member": "SecureSkat-2.8/SecureSkat_rnk.cc",
+              "member_token_offset": 254,
+              "query_token_offset": 17
+            },
+            {
+              "lines": [
+                462,
+                462
+              ],
+              "member": "SecureSkat-2.8/SecureSkat_skat.cc",
+              "member_token_offset": 3205,
+              "query_token_offset": 17
+            },
+            {
+              "lines": [
+                185,
+                185
+              ],
+              "member": "SecureSkat-2.8/SecureSkat_vote.cc",
+              "member_token_offset": 1360,
+              "query_token_offset": 17
+            }
+          ],
+          "full_match_files": 0,
+          "max_contiguous_tokens": 5,
+          "query_tokens": 50
+        },
+        "identifier_masked": {
+          "best_members": [
+            {
+              "lines": [
+                1208,
+                1209
+              ],
+              "member": "SecureSkat-2.8/SecureSkat.cc",
+              "member_token_offset": 9329,
+              "query_token_offset": 8
+            },
+            {
+              "lines": [
+                347,
+                348
+              ],
+              "member": "SecureSkat-2.8/SecureSkat_pki.cc",
+              "member_token_offset": 1716,
+              "query_token_offset": 8
+            }
+          ],
+          "full_match_files": 0,
+          "max_contiguous_tokens": 22,
+          "query_tokens": 50
+        }
+      },
+      "sha256_by_member": {
+        "SecureSkat-2.8/SecureSkat.cc": "da832ca1a5e34adf9817ef11060f94a8507f2b65f86a8b85bbe0472b2bec0459",
+        "SecureSkat-2.8/SecureSkat_defs.hh": "79f76b87dd15451c44004083ff3ff65b66baf0e09e79ad540a2a7811765012b3",
+        "SecureSkat-2.8/SecureSkat_game.cc": "b624e13801e96bcd3b32cce4f639ce0740c3e45e13586e84cf867994dc2e03b9",
+        "SecureSkat-2.8/SecureSkat_game.hh": "aa063da55802044242e33ed37411d1eb4020480644b21f00dd2f2b1a67a61995",
+        "SecureSkat-2.8/SecureSkat_misc.cc": "786ed1b1a197aa94fb3cace1660c77f1241994a497f6510186a2d72c8d8c9dd3",
+        "SecureSkat-2.8/SecureSkat_misc.hh": "eabbb16ad066cae5c832972d1be2aed79ff84a1409bda1fe47a32b28f8b3eacf",
+        "SecureSkat-2.8/SecureSkat_pki.cc": "4374a24eabf74f51c58b22e56213ec7efd0de5a8cfe76bd84a9c20364628ff7d",
+        "SecureSkat-2.8/SecureSkat_pki.hh": "61aad2635038ae7912d7f8715340b0f71987f9d572cce7dbc99a41f6bdab9374",
+        "SecureSkat-2.8/SecureSkat_random.cc": "534f1f59cbfb750d1dea131fd11f516c14c7f5a26790b5c340c253e151f2f808",
+        "SecureSkat-2.8/SecureSkat_rnk.cc": "1b30add47484899633d2a86d34c3f7551aa602d6b359c117b34a3fcd79b90510",
+        "SecureSkat-2.8/SecureSkat_rnk.hh": "74df97f109543f2a59e55083db6053c02ff7e28a3da6dc14ffe52cebd0ccbd24",
+        "SecureSkat-2.8/SecureSkat_skat.cc": "7962ece8bd93fbf8c44f351e267d10f8d836d0368f49b6b0bd62aeb1788e8efe",
+        "SecureSkat-2.8/SecureSkat_skat.hh": "68f1cd1b713df8724aa001b4b197370758640714fb1b68b7e97700299bc17187",
+        "SecureSkat-2.8/SecureSkat_vote.cc": "63c4792599adddcf810c346b5cf49838c00d84f6040d9bdbe2cdcc704c862869",
+        "SecureSkat-2.8/SecureSkat_vote.hh": "a1af0f8b35a096c3f4d885e3fa6a1f8555c4919ec00bcf284a7633271efd30c3"
+      },
+      "source_file_count": 15
+    },
+    "th": {
+      "exact_identifier_files": {
+        "AdvertRemoveSource": [],
+        "AdvertStartPublish": [],
+        "AdvertStopPublish": [],
+        "CTable": [],
+        "MSG_TABLE": [],
+        "cs_mapTables": [],
+        "mapTables": [],
+        "wxEVT_TABLEADDED": []
+      },
+      "le_roux_author_name_files": [],
+      "november_cleanup_clone_search": {
+        "exact_tokens": {
+          "best_members": [
+            {
+              "lines": [
+                723,
+                723
+              ],
+              "member": "PokerTH-0.6.2-src/src/net/common/clientstate.cpp",
+              "member_token_offset": 3162,
+              "query_token_offset": 17
+            },
+            {
+              "lines": [
+                383,
+                383
+              ],
+              "member": "PokerTH-0.6.2-src/src/net/common/clientthread.cpp",
+              "member_token_offset": 1828,
+              "query_token_offset": 17
+            },
+            {
+              "lines": [
+                592,
+                592
+              ],
+              "member": "PokerTH-0.6.2-src/src/net/common/netpacket.cpp",
+              "member_token_offset": 1592,
+              "query_token_offset": 17
+            },
+            {
+              "lines": [
+                121,
+                121
+              ],
+              "member": "PokerTH-0.6.2-src/src/net/common/senderthread.cpp",
+              "member_token_offset": 548,
+              "query_token_offset": 17
+            },
+            {
+              "lines": [
+                309,
+                309
+              ],
+              "member": "PokerTH-0.6.2-src/src/net/common/servergamestate.cpp",
+              "member_token_offset": 1449,
+              "query_token_offset": 17
+            },
+            {
+              "lines": [
+                156,
+                156
+              ],
+              "member": "PokerTH-0.6.2-src/src/net/common/servergamethread.cpp",
+              "member_token_offset": 733,
+              "query_token_offset": 17
+            },
+            {
+              "lines": [
+                804,
+                804
+              ],
+              "member": "PokerTH-0.6.2-src/src/net/common/serverlobbythread.cpp",
+              "member_token_offset": 3910,
+              "query_token_offset": 17
+            },
+            {
+              "lines": [
+                191,
+                191
+              ],
+              "member": "PokerTH-0.6.2-src/src/net/common/servermanager.cpp",
+              "member_token_offset": 981,
+              "query_token_offset": 17
+            },
+            {
+              "lines": [
+                93,
+                93
+              ],
+              "member": "PokerTH-0.6.2-src/src/net/common/sessionmanager.cpp",
+              "member_token_offset": 342,
+              "query_token_offset": 17
+            }
+          ],
+          "full_match_files": 0,
+          "max_contiguous_tokens": 5,
+          "query_tokens": 50
+        },
+        "identifier_masked": {
+          "best_members": [
+            {
+              "lines": [
+                289,
+                290
+              ],
+              "member": "PokerTH-0.6.2-src/src/net/common/clientthread.cpp",
+              "member_token_offset": 1423,
+              "query_token_offset": 12
+            },
+            {
+              "lines": [
+                121,
+                122
+              ],
+              "member": "PokerTH-0.6.2-src/src/net/common/senderthread.cpp",
+              "member_token_offset": 543,
+              "query_token_offset": 12
+            },
+            {
+              "lines": [
+                309,
+                310
+              ],
+              "member": "PokerTH-0.6.2-src/src/net/common/servergamestate.cpp",
+              "member_token_offset": 1444,
+              "query_token_offset": 12
+            },
+            {
+              "lines": [
+                156,
+                157
+              ],
+              "member": "PokerTH-0.6.2-src/src/net/common/servergamethread.cpp",
+              "member_token_offset": 728,
+              "query_token_offset": 12
+            },
+            {
+              "lines": [
+                804,
+                805
+              ],
+              "member": "PokerTH-0.6.2-src/src/net/common/serverlobbythread.cpp",
+              "member_token_offset": 3905,
+              "query_token_offset": 12
+            },
+            {
+              "lines": [
+                191,
+                192
+              ],
+              "member": "PokerTH-0.6.2-src/src/net/common/servermanager.cpp",
+              "member_token_offset": 976,
+              "query_token_offset": 12
+            },
+            {
+              "lines": [
+                93,
+                94
+              ],
+              "member": "PokerTH-0.6.2-src/src/net/common/sessionmanager.cpp",
+              "member_token_offset": 337,
+              "query_token_offset": 12
+            }
+          ],
+          "full_match_files": 0,
+          "max_contiguous_tokens": 11,
+          "query_tokens": 50
+        }
+      },
+      "sha256_by_member": {
+        "PokerTH-0.6.2-src/src/net/clientcallback.h": "cf2b8f5ca3365ce43bb6943ac434a7fdb31df0cd6834c0d537bdb74d0eae304c",
+        "PokerTH-0.6.2-src/src/net/clientcontext.h": "f9f7a2e49e0baa61d2e5f416415e871a88f7891838167dce776c070f62cd0ada",
+        "PokerTH-0.6.2-src/src/net/clientexception.h": "a7d3416552c2f14c3d1590b0490b10d29d613f40f25468a5a978299c0e937755",
+        "PokerTH-0.6.2-src/src/net/clientstate.h": "784803980e3eaa3eb170dcc3f0d323d07bcd6ea7e31dba9518f7ae58de97696c",
+        "PokerTH-0.6.2-src/src/net/clientthread.h": "806100a777247a074f9dd7f4292695df89f9bd177887af7729fbb62b35964b7e",
+        "PokerTH-0.6.2-src/src/net/common/clientcallback.cpp": "f6aa29f65d9ce4d162fe361128d91ae6dfb3e1aba81c9a2ca8372b37d3274fb0",
+        "PokerTH-0.6.2-src/src/net/common/clientcontext.cpp": "81d7caed9dea1c06a612ee5ba7aeb7a8655f724eaef01a351425c7266bee281d",
+        "PokerTH-0.6.2-src/src/net/common/clientexception.cpp": "32e0a63a9b3a230564454e085f393e34dd8c4ad4a184032acdc13e307000822f",
+        "PokerTH-0.6.2-src/src/net/common/clientstate.cpp": "f1c2deda5fe1eb8003885a53e55fe41566b64623a700e2c6fe1d35cd0ba97729",
+        "PokerTH-0.6.2-src/src/net/common/clientthread.cpp": "53ef7d4bb1757b36389f34653ec98deafa9215db6ab74316ca1141c71106f304",
+        "PokerTH-0.6.2-src/src/net/common/connectdata.cpp": "a838603fc3e493080594997df5e00662cc21b1f37a025562e45709eb68d36a81",
+        "PokerTH-0.6.2-src/src/net/common/downloadhelper.cpp": "d0f855a949fbb35aeeef9c5cb52c6b7628ca5d5049ee402c08360b4cd843d2de",
+        "PokerTH-0.6.2-src/src/net/common/irccallback.cpp": "fc73bc087e9b3097c9f4df8bf50248bd89322018ebc6461d55d4d038ca8ca6e2",
+        "PokerTH-0.6.2-src/src/net/common/ircthread.cpp": "38aa8d3c5d7a306e218843ee905545a7c475c5f6330ea07dba757891105f9b2d",
+        "PokerTH-0.6.2-src/src/net/common/net_helper_client.cpp": "6316befacdfcc00b5bc7c83c069e69d93a0038ba82bf086d41e4a380a4c87b26",
+        "PokerTH-0.6.2-src/src/net/common/net_helper_server.cpp": "938010e70272d3e31a7618fcad984bb4433bcdc9f85d4289cc5e22927ad352b0",
+        "PokerTH-0.6.2-src/src/net/common/netcontext.cpp": "9510458f1248b3b2334c2aa9e887f097d29c4a47c69e1736a4ace20bf957b5b2",
+        "PokerTH-0.6.2-src/src/net/common/netexception.cpp": "d58b8bd4dbeddf1c774b762a92dfa65e77133fab1fac7113b55f5599f199aa83",
+        "PokerTH-0.6.2-src/src/net/common/netpacket.cpp": "6f2c7640f9fdae6936dbd59422c982548f7473d9c3ab8104d1d00de904b63907",
+        "PokerTH-0.6.2-src/src/net/common/receiverhelper.cpp": "167fb1ea54a5d3d859514d56099e77c660fe2d268a32acd0f136c3ef37e81290",
+        "PokerTH-0.6.2-src/src/net/common/resolverthread.cpp": "fa3bc7603357c34065e52da0820781edabfe898a10c6535814ac0b18fcf1d7ee",
+        "PokerTH-0.6.2-src/src/net/common/sendercallback.cpp": "240a685b8365859e17cb0771aec61f650218619224863d11f71997b1e9c80013",
+        "PokerTH-0.6.2-src/src/net/common/senderthread.cpp": "f08e10e0564bce99273538aaee69492503af554f79f070057da09ab8e23fd728",
+        "PokerTH-0.6.2-src/src/net/common/serveracceptthread.cpp": "dc334f09da0813db5e764ac8bdffee4d65b335992c9bcfccf3772cee48727f2c",
+        "PokerTH-0.6.2-src/src/net/common/servercallback.cpp": "cb54d1df6e4d27042858d19512bcf316303ad045797c3f5560a57d18ac015f34",
+        "PokerTH-0.6.2-src/src/net/common/servercontext.cpp": "72503c4555359d792fc12973341dddf69cd65c3b51cd9f6ea57330d631dcc6ba",
+        "PokerTH-0.6.2-src/src/net/common/serverexception.cpp": "813deb37b6bbf8249932e1ac493f26de27ed3b790373d7d9ec869c674a66d0b5",
+        "PokerTH-0.6.2-src/src/net/common/servergamestate.cpp": "b154b2b44ed5071ed8ec6979d3a73de8990470dd253b98f9319801c42b39e0f9",
+        "PokerTH-0.6.2-src/src/net/common/servergamethread.cpp": "f44cac710e3c4a01f5ce6eac1ccddb614df39644b0ce5f17b45c2b85576ec17b",
+        "PokerTH-0.6.2-src/src/net/common/serverlobbythread.cpp": "864b5980905a057a1e0949305a93b4f758ded67c7d43cca0d302b2f5c3072c88",
+        "PokerTH-0.6.2-src/src/net/common/servermanager.cpp": "c5352db78d466f117473b58d6d34b0aee574531168080c6e7b222e2cc8512fcb",
+        "PokerTH-0.6.2-src/src/net/common/sessiondata.cpp": "d684d8e9d34613960e3ff76235473e332448acd5c48c135d9dbe3830db311ef5",
+        "PokerTH-0.6.2-src/src/net/common/sessionmanager.cpp": "c92a9cec872250b283b67423bc5f93cc207936cb98e44696f83eb34bd547284c",
+        "PokerTH-0.6.2-src/src/net/common/socket_helper_cmn.cpp": "942099136648b0a93835562a07e052cd7b0e4a84c137829e503f16b7fcee6ae0",
+        "PokerTH-0.6.2-src/src/net/common/socket_startup_cmn.cpp": "4ca109675035b05aeae1bb08a8f44f705f645a3a2ac3a4b0aa16c1a0fc2f4de7",
+        "PokerTH-0.6.2-src/src/net/connectdata.h": "9ec9e7c33d29227de54f0366991d229ea8f489cf763d5d0e9514c57c07726f18",
+        "PokerTH-0.6.2-src/src/net/downloadhelper.h": "dd951c9285b9eaef7a33ea62571bbb546506288df073aacefe644ea180827a44",
+        "PokerTH-0.6.2-src/src/net/genericsocket.h": "59b706e6582bcdf9e745bd1cf6caa4f71d50946d72ed8510a20ddaf219eb84ef",
+        "PokerTH-0.6.2-src/src/net/irccallback.h": "0247b4a99f208834cde4b8bd9eb75fc4f4596653693d83e54d2c3707a5d064e6",
+        "PokerTH-0.6.2-src/src/net/ircthread.h": "da5e05c884e4b71980c672855596e56727c030065b841aadde8ee810fec8c674",
+        "PokerTH-0.6.2-src/src/net/linux/socket_helper.cpp": "874d9a3cb2aacbceb39d9b4b760eace7493d11bb68e9f1f50b0b634f8edca894",
+        "PokerTH-0.6.2-src/src/net/linux/socket_startup.cpp": "261b1df05c9fb2049858e555b31897db9207820bc9fecd0dbec32355458da8ef",
+        "PokerTH-0.6.2-src/src/net/net_helper.h": "a3dd0f486051f84016d8b84ba070d82a1713cd1ded8348abb907d9414fd3307f",
+        "PokerTH-0.6.2-src/src/net/netcontext.h": "4872de050b170d5556ab3fb92405b84f907d74bcc648fbf8b4d0c21b75e51050",
+        "PokerTH-0.6.2-src/src/net/netexception.h": "dff7bb50772499ea31eb8690c5673b73926ffb44affd94662f6690bd2a67277f",
+        "PokerTH-0.6.2-src/src/net/netpacket.h": "050279b22d40ba054bf44d679092e48985c99c65ee87f2751b54ab74bfe6426b",
+        "PokerTH-0.6.2-src/src/net/receivebuffer.h": "0c35b700df21dbe65652df251a4dde7cb067cc6d8294c26b7f1ac1e471739927",
+        "PokerTH-0.6.2-src/src/net/receiverhelper.h": "bd6f58b49c80de7457def1c955937d54c90860ef8f048f6b33511c99dadef76e",
+        "PokerTH-0.6.2-src/src/net/resolverthread.h": "04e28c9aa6b1fe5430549fb93a0a39479d60c2090b98c82b2ccbbc79c9c6ea6a",
+        "PokerTH-0.6.2-src/src/net/sendercallback.h": "a70cb41bd7e9862a64164ba08b2ac576c732d28a85919e5b7e4254d03d3c482e",
+        "PokerTH-0.6.2-src/src/net/senderthread.h": "657605eacd194e7dbfa52cf1cc4f6ff332e8ae9c0b0ede8cec932f998ec4bc1c",
+        "PokerTH-0.6.2-src/src/net/serveracceptthread.h": "cae8e1578ce7381a86018a56d19e9d479c6de64289d1d3d44780a1c679e13f46",
+        "PokerTH-0.6.2-src/src/net/servercallback.h": "c26359a0fb29bf1d439a9f269764fe6baf650dae5cbb0f5ff0aaaa51336c057b",
+        "PokerTH-0.6.2-src/src/net/servercontext.h": "91082b727215727a4d378991b16f7452831afd6ca5d06618f671447c0169060f",
+        "PokerTH-0.6.2-src/src/net/serverexception.h": "b01103d7b7529a7eda95e400ba4ad625dc0f9fd6356643a62134ab5a3f1a2e2f",
+        "PokerTH-0.6.2-src/src/net/servergamestate.h": "2299cde335d49abb525a3a62471a46d039631c817ed8318b30b6e234adc3ba9b",
+        "PokerTH-0.6.2-src/src/net/servergamethread.h": "6bdf196467e6e428fd53e192d9b130b17b25b9ea6920d9fdac9d3b15da51d4e4",
+        "PokerTH-0.6.2-src/src/net/serverlobbythread.h": "c908955dc118df08088fa92f0d4dd83c47fdfe58d48e98ee702b2f0e9eaee9d0",
+        "PokerTH-0.6.2-src/src/net/servermanager.h": "083e4238b0df4785c26e09e5754390a1c0003f285f7ba93e01744fb7d9d0d566",
+        "PokerTH-0.6.2-src/src/net/sessiondata.h": "c8a1bec63d538a19fd5f159bb43532680db6e6dd3c1a7ef6e01d3867982aa7c9",
+        "PokerTH-0.6.2-src/src/net/sessionmanager.h": "fa880cf4f404d205e9ddb1baeb73effc8df88c562233034e3220138770112f88",
+        "PokerTH-0.6.2-src/src/net/socket_helper.h": "87fab3f1258f75ba63dd84bee0f452cc631bf6a2d202693fc5df89e86a34c077",
+        "PokerTH-0.6.2-src/src/net/socket_msg.h": "509ad1393fe165a97244ed0d55464ead8b8514a1bb1b95cd518e85f915142e1e",
+        "PokerTH-0.6.2-src/src/net/socket_startup.h": "4ab03597f1a094c57661b37c3c7fa9f3e8b4050aa87371bedb642301c0b7831f",
+        "PokerTH-0.6.2-src/src/net/win32/socket_helper.cpp": "7b753caf47633ac839a08094e205f45782c822853d50b6dd985b07d6dddd04ff",
+        "PokerTH-0.6.2-src/src/net/win32/socket_startup.cpp": "f90f2075397036993b71ffefae8798ed2541ddf9254f41a648bc723fd46f8132"
+      },
+      "source_file_count": 66
+    }
+  },
+  "november_within_source": {
+    "cleanup": {
+      "equal_after_four_declared_substitutions": true,
+      "equal_after_masking_identifiers": true,
+      "tokens": 50
+    },
+    "inventory_lookup": {
+      "equal_after_four_declared_substitutions": true,
+      "equal_after_masking_identifiers": true,
+      "tokens": 13
+    },
+    "substitutions": {
+      "CTable": "CProduct",
+      "MSG_TABLE": "MSG_PRODUCT",
+      "cs_mapTables": "cs_mapProducts",
+      "mapTables": "mapProducts"
+    }
+  },
+  "rendezvous_example": {
+    "bitcoin_comment_model": 0.999956828753,
+    "bubblestorm_approximation": 0.99995460007,
+    "population": 100000,
+    "publisher_reach": 1000,
+    "subscriber_reach": 1000
+  }
+}

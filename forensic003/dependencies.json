@@ -1,0 +1,62 @@
+[
+  {
+    "id":"e4m",
+    "origin":"E4M project, its named documentation and the associated publisher",
+    "channels":["correspondence","knowledge","poker","alias","timeline"],
+    "relationship":"The release license, manual, corporate pages and contact record give different facts about one project. A vendor page linking E4M also helps interpret bylines. Neither repeated downloads nor publisher pages turn the project into multiple independent cryptographic careers."
+  },
+  {
+    "id":"august-abstract",
+    "origin":"The electronic-cash abstract transmitted by the Nakamoto persona in August 2008",
+    "channels":["knowledge","alias","timeline"],
+    "relationship":"Back and Dai are separate recipients and have independent custody evidence. The same abstract is one proposed design. Back's statement, exhibit and a judicial account of his evidence are linked. The judge's account dates a pseudonymous contact, not the choice of name."
+  },
+  {
+    "id":"bitcoin-mail",
+    "origin":"Original Nakamoto messages on the Cryptography and P2P Research lists",
+    "channels":["correspondence","knowledge","timeline","release"],
+    "relationship":"A monthly mbox, web rendering, search index and personal-mailbox delivery of the same Message-ID represent one sender event. A distinct response or recipient observation can contribute different evidence. They do not independently identify the sender."
+  },
+  {
+    "id":"early-software",
+    "origin":"The November preview and subsequent Bitcoin release lineage",
+    "channels":["poker","release","timeline"],
+    "relationship":"Original source, generated interface, compiled binary, reconstructed RAR/TGZ and mirror may reflect the same development choice. The executable is informative about what the package displays. Neither its two call sites nor a second container create independent authors."
+  },
+  {
+    "id":"recipient-witnesses",
+    "origin":"Finney and Trammell's distinct accounts of their respective copies",
+    "channels":["release","timeline","correspondence"],
+    "relationship":"Their communications have separate participant provenance. Finney's later recovered source archive, a forum thread, repeated digests, and two later forum captures share a recovery chain. Trammell's signatures authenticate what he reported; they do not provide the hash of his installed program."
+  },
+  {
+    "id":"passport",
+    "origin":"Reported DRC document, first public reproduction recovered through The Atavist",
+    "channels":["alias","timeline"],
+    "relationship":"The 2016 reader transcription, spelling analogy, dependent Wikipedia edits and later press coverage follow the same reported document. The courier's later reported account addresses name selection and has its own testimonial limits. No independent issuing-office record was recovered."
+  },
+  {
+    "id":"ratliff-interviews",
+    "origin":"Evan Ratliff's investigations and 2019 retrospective article",
+    "channels":["knowledge","poker","alias","timeline"],
+    "relationship":"Multiple claims have one publishing source and different reported informants. A story about a casino product or an office conversation remains testimony at its described remove. It cannot become source code or corroborate another claim solely because the two appear in different channels."
+  },
+  {
+    "id":"somalia-custody",
+    "origin":"UN Monitoring Group report and, separately, later criminal-proceeding accounts",
+    "channels":["timeline"],
+    "relationship":"A corporate agreement, interview and official belief in one UN report require separate treatment. Two reports of the custody timeline draw on overlapping government proceedings. Neither group gives the coordinates of the person sending Bitcoin messages."
+  },
+  {
+    "id":"bitcoin-payment",
+    "origin":"Block 9, the actual transfer in block 170, Finney's 2013 recollection and a 2022 signed claim",
+    "channels":["timeline"],
+    "relationship":"The blocks are on one chain. Two explorers serve the same transaction. The send and receive keys are distinct. The recipient's retrospective account and later signed text have separate origins and dates. Cryptographic verification against an output key does not authenticate the claimed payer identity or date of signing."
+  },
+  {
+    "id":"control-mail",
+    "origin":"Independent developer-list controls",
+    "channels":["linguistics","correspondence"],
+    "relationship":"Unique control messages and threads are distinct from the target-message inventories. Negative control comparisons sharing authors or messages are dependent. Validation rates describe the control genre. No source-code measurements enter the linguistic score."
+  }
+]

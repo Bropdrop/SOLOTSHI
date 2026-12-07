@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ALIAS-01",
+    "observation": "Ratliff reports that the birth-record copy said the child would be known as Paul Calder Le Roux. Solotshi is absent from that reported entry.",
+    "class": "secondary reporting",
+    "sources": [
+      "alias-atavist-2016",
+      "alias-hn-name"
+    ],
+    "locator": "Original chapter, birth-entry paragraph; HN item 11382941.",
+    "alternatives": "Reporter and reader are describing copies of the same material. No civil-register attestation or later legal change was independently established.",
+    "event_time": "Birth entry described retrospectively in 2016",
+    "factual_confidence": "moderate for the quoted entry",
+    "authorship_relevance": "No evidence of a birth name containing Solotshi.",
+    "reproduction": "python forensic003/alias/verify.py --offline"
+  },
+  {
+    "id": "ALIAS-02",
+    "observation": "The E4M 2.01 readme and license name Paul Le Roux. Neither contains Solotshi or Satoshi.",
+    "class": "primary evidence",
+    "sources": [
+      "alias-e4m"
+    ],
+    "locator": "readme.txt lines 4, 6 and 163; doc/license.txt lines 3 and 24.",
+    "alternatives": "These identify how the software was credited. A byline need not list every legal name or online alias.",
+    "event_time": "1999-09-19 release",
+    "factual_confidence": "high for the byline",
+    "authorship_relevance": "No pre-Bitcoin bridge in these items.",
+    "reproduction": "python forensic003/alias/verify.py --offline"
+  },
+  {
+    "id": "ALIAS-03",
+    "observation": "The reported DRC diplomatic document is the earliest dated use recovered in this channel. Ratliff dates it to August 2008 and supplies the extra name in 2019. His 2016 article says a correspondent sent a copy.",
+    "class": "secondary reporting",
+    "sources": [
+      "alias-atavist-2016",
+      "alias-ratliff-2019",
+      "alias-hn-name"
+    ],
+    "locator": "Article paragraphs about the forwarded copy; WIRED, Reconsidering the passport; HN item 11382941.",
+    "alternatives": "The purported issue month is retrospective evidence. There is no independent DRC issuer record, custody history ending in a verified 2008 original, or 2008 public posting in this collection.",
+    "event_time": "2008-08 reported issue; 2016 and 2019 public accounts",
+    "factual_confidence": "moderate for reported use, uncertain for issue procedure",
+    "authorship_relevance": "Chronology only.",
+    "reproduction": "python forensic003/alias/verify.py --offline"
+  },
+  {
+    "id": "ALIAS-04",
+    "observation": "A March 25, 2016 archival capture preserves the original publisher’s report and caption. Its HTML gives March 24 as publication date. The migrated CMS instead gives March 18. The prose says the copy was in his own name and does not contain the extra spelling.",
+    "class": "primary evidence",
+    "sources": [
+      "alias-atavist-2016",
+      "alias-atavist-migrated"
+    ],
+    "locator": "Original article:published_time and DRC caption; migrated JSON date_gmt.",
+    "alternatives": "Neither publisher metadata field establishes the day of original first posting conclusively. The independently timestamped capture establishes public availability by March 25. Image content was not downloaded.",
+    "event_time": "2016-03-18 or 2016-03-24 publisher metadata; captured 2016-03-25 07:06:57 UTC",
+    "factual_confidence": "high for the captured text and date discrepancy",
+    "authorship_relevance": "Establishes timing of the report, no link between programmers.",
+    "reproduction": "python forensic003/alias/verify.py --offline"
+  },
+  {
+    "id": "ALIAS-05",
+    "observation": "At 17:06:48 UTC on March 29, 2016, a reader explicitly transcribed Solotshi from the document discussed in the thread. At 17:23:25 a direct reply asked whether anyone else first read it as Satoshi.",
+    "class": "primary evidence",
+    "sources": [
+      "alias-hn-story",
+      "alias-hn-parent",
+      "alias-hn-name",
+      "alias-hn-reply",
+      "alias-atavist-2016"
+    ],
+    "locator": "HN submission 11381625, parent 11382503, comment 11382941 and direct reply 11383075.",
+    "alternatives": "Earliest exact public text and analogy located. Both are readers of the same article. A separate platform timestamps the reaction without independently authenticating the document.",
+    "event_time": "2016-03-29",
+    "factual_confidence": "high for the posted text and dates",
+    "authorship_relevance": "Analogy demonstrably arose after public disclosure.",
+    "reproduction": "python forensic003/alias/verify.py --offline"
+  },
+  {
+    "id": "ALIAS-06",
+    "observation": "The May 3, 2016 Wikipedia revision adds the spelling and cites Ratliff’s original chapter. Its immediate predecessor lacks the term. The May 2019 Bitcoin News article repeats the resemblance and attributes the identity theory to a forum post.",
+    "class": "secondary reporting",
+    "sources": [
+      "alias-wiki-change",
+      "alias-bitcoin-news",
+      "alias-atavist-2016"
+    ],
+    "locator": "Revision 718463698 vs parent 718224733, ref06; Bitcoin News section on Satoshi and Solotshi.",
+    "alternatives": "These public restatements document circulation. They supply no independent issuer confirmation or witness to the choice of name.",
+    "event_time": "2016-05-03 and 2019-05-13",
+    "factual_confidence": "high for source dependence",
+    "authorship_relevance": "No independent increase in weight.",
+    "reproduction": "python forensic003/alias/verify.py --offline"
+  },
+  {
+    "id": "ALIAS-07",
+    "observation": "Ratliff reports that one courier said Le Roux had not chosen Solotshi. The same passage describes selection by an issuing official only as likely. The speaker responsible for that last inference is ambiguous.",
+    "class": "hearsay",
+    "sources": [
+      "alias-ratliff-2019"
+    ],
+    "locator": "WIRED, paragraph beginning Perhaps Le Roux had reused.",
+    "alternatives": "The courier’s reported firsthand participation covered transport of payment. Direct observation of the naming decision is unestablished. The official is not quoted, and no application, instruction or registry entry was recovered.",
+    "event_time": "Interview date unspecified; reported 2019-07-16",
+    "factual_confidence": "limited for non-selection, low for official selection",
+    "authorship_relevance": "Weakens confident self-selection claims. Does not identify either software author.",
+    "reproduction": "python forensic003/alias/verify.py --offline"
+  },
+  {
+    "id": "ALIAS-08",
+    "observation": "Public docket snapshots from two SDNY cases use Paul Calder Leroux or Paul Calder Le Roux. The exact word Solotshi occurs zero times in both snapshots.",
+    "class": "primary evidence",
+    "sources": [
+      "alias-docket-2012",
+      "alias-docket-2014"
+    ],
+    "locator": "1:12-cr-00489 entries 16–17, and 1:14-cr-00075 entry 5 and June 12, 2020 sentencing minute; full JSON literal count.",
+    "alternatives": "The examined material is docket-level metadata. A charging caption does not settle civil name changes or list every identity. It supplies no finding by a court about who chose the DRC name.",
+    "event_time": "2012–2020 court events; RECAP mirror snapshots in 2020",
+    "factual_confidence": "high for bounded text search",
+    "authorship_relevance": "No official alias or identity bridge in these two sources.",
+    "reproduction": "python forensic003/alias/verify.py --offline"
+  },
+  {
+    "id": "ALIAS-09",
+    "observation": "The High Court records that Satoshi emailed Adam Back on August 20, 2008 and that the messages had not been public before the proceedings. The judgment considers Back a truthful witness.",
+    "class": "primary evidence",
+    "sources": [
+      "alias-uk-judgment"
+    ],
+    "locator": "COPA v Wright [2024] EWHC 1198 (Ch), paragraphs 23.2, 255–256.",
+    "alternatives": "This is a formal finding on an email attributed to the pseudonym. It does not identify who chose either name or when the Bitcoin pseudonym was conceived.",
+    "event_time": "2008-08-20 email; 2024-05-20 written judgment",
+    "factual_confidence": "high for the correspondence and finding",
+    "authorship_relevance": "Independent date only.",
+    "reproduction": "python forensic003/alias/verify.py --offline"
+  },
+  {
+    "id": "ALIAS-10",
+    "observation": "Ratliff explicitly tests a theory that Solotshi inspired Satoshi. No pre-Bitcoin communication or naming instruction linking the two was recovered. The dated public reaction follows the 2016 publication.",
+    "class": "speculation",
+    "sources": [
+      "alias-ratliff-2019",
+      "alias-hn-reply",
+      "alias-uk-judgment",
+      "alias-archive-query",
+      "alias-hn-query",
+      "alias-e4m"
+    ],
+    "locator": "WIRED, Reconsidering the passport; HN reply 11383075; official judgment paragraph 23.2; paired pre-announcement registry queries.",
+    "alternatives": "A coincidental resemblance, a later misreading and borrowing are all compatible with the observed chronology. The two exact prepublication queries have incomplete index coverage. A start date for private use of either name remains unknown.",
+    "event_time": "No established bridge on or before 2008-10-30",
+    "factual_confidence": "high for the bounded negative result, unknown beyond searched holdings",
+    "authorship_relevance": "Insufficient to distinguish common authorship from unrelated authorship.",
+    "reproduction": "python forensic003/alias/verify.py --offline"
+  }
+]

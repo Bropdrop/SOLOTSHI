@@ -1,0 +1,152 @@
+[
+  {
+    "id": "TL-01",
+    "observation": "The E4M publisher listed 2.00 on 19 June 1999, 2.01 on 19 September 1999, and 2.02a on 18 November 2000.",
+    "class": "primary evidence",
+    "sources": [
+      "timeline-e4m"
+    ],
+    "locator": "Publisher Date/Event table; separate signature verifications in earlier studies.",
+    "limitations": "Project activity and original authorship of particular files are different propositions. This does not place the publisher at a location.",
+    "authorship_relevance": "Dated independent Le Roux-associated project sequence.",
+    "reproduce": "python forensic003/timeline/verify.py --offline"
+  },
+  {
+    "id": "TL-02",
+    "observation": "The mailing-list archive records the Bitcoin paper announcement on 31 October 2008 and the first-release announcement on 8 January 2009 US Eastern time.",
+    "class": "primary evidence",
+    "sources": [
+      "timeline-whitepaper",
+      "timeline-release"
+    ],
+    "locator": "Pipermail Date, subject and first paragraphs in each message.",
+    "limitations": "Displayed bylines identify a pseudonymous public correspondent. Neither message authenticates a personal name, time zone of residence or specific binary digest.",
+    "authorship_relevance": "Firm Bitcoin-side sequence; no authorship bridge.",
+    "reproduce": "python forensic003/timeline/verify.py --offline"
+  },
+  {
+    "id": "TL-03",
+    "observation": "The UN Monitoring Group names Le Roux as a silent partner in Southern Ace, records a company proposal in January 2009, and identifies another man as signing the 22 April 2009 agreement.",
+    "class": "secondary reporting",
+    "sources": [
+      "timeline-un"
+    ],
+    "locator": "S/2011/433 annex 6.2 paragraphs 1–2 including notes 1–4; compare main report paragraphs 170–172.",
+    "limitations": "The 2011 investigation used registration records, an agreement and interviews. Some underlying material is not publicly inspectable. Company events are not personal attendance records.",
+    "authorship_relevance": "Refutes treating these corporate events as day-specific proof of Le Roux’s whereabouts.",
+    "reproduce": "python forensic003/timeline/verify.py --offline"
+  },
+  {
+    "id": "TL-04",
+    "observation": "The same report distinguishes the silent-partner attribution from law-enforcement officials’ belief that Le Roux was the actual owner.",
+    "class": "hearsay",
+    "sources": [
+      "timeline-un"
+    ],
+    "locator": "Annex 6.2 paragraph 1, final sentence and footnote 2.",
+    "limitations": "A stated official belief is not independent evidence of physical location or hands-on activity for a given day.",
+    "authorship_relevance": "Qualifies a frequently flattened inference about personal activity.",
+    "reproduce": "python forensic003/timeline/verify.py --offline"
+  },
+  {
+    "id": "TL-05",
+    "observation": "The archived Bitcoin Forum shows a 12 December 2010 update by the satoshi account; Mike Hearn’s published correspondence attributes a handoff message to Satoshi on 23 April 2011.",
+    "class": "primary evidence",
+    "sources": [
+      "timeline-forum",
+      "timeline-hearn"
+    ],
+    "locator": "Topic 2228, opening post #29479; recipient thread5 response headed Sat, Apr 23, 2011.",
+    "limitations": "Different communication channels. The recipient’s copy is a later publication of private correspondence, without a personal signature. Neither record proves a last-ever message.",
+    "authorship_relevance": "Contradicts equating the December forum update with the end of all attributed correspondence.",
+    "reproduce": "python forensic003/timeline/verify.py --offline"
+  },
+  {
+    "id": "TL-06",
+    "observation": "The Minnesota newspaper and the reporter who attended a pretrial hearing place Le Roux’s custody in September 2012. At the hearing a DEA agent said he was present in Liberia.",
+    "class": "secondary reporting",
+    "sources": [
+      "timeline-tribune",
+      "timeline-hearing"
+    ],
+    "locator": "Star Tribune paragraph beginning Finally, in September 2012; Atavist’s paragraphs on custody and the testimony of agent Stouch.",
+    "limitations": "The accounts draw on related government proceedings. We rely on month precision and distinguish courtroom reporting from an authenticated arrest document.",
+    "authorship_relevance": "Anchors physical custody after the digital handoff.",
+    "reproduce": "python forensic003/timeline/verify.py --offline"
+  },
+  {
+    "id": "TL-07",
+    "observation": "The reported custody month begins 497 days and ends 526 days after the attributed April 2011 handoff. Arrest in September 2012 cannot be the immediate event which caused that already-recorded handoff.",
+    "class": "inference",
+    "sources": [
+      "timeline-hearn",
+      "timeline-hearing",
+      "timeline-tribune",
+      "timeline-retrospective"
+    ],
+    "locator": "results.json handoff_to_reported_arrest_min_max_days; WIRED distinguishes its coin-inactivity conjecture from the 2011 departure.",
+    "limitations": "Applies to this specific timing explanation. Earlier fears, voluntary withdrawal and later inactivity are separate propositions. We have not authenticated a personal hoard, proof of access or access loss.",
+    "authorship_relevance": "Material contradiction to a causal narrative; no exclusion of a common author.",
+    "reproduce": "python forensic003/timeline/verify.py --offline"
+  },
+  {
+    "id": "TL-08",
+    "observation": "Block 170 spends output 0 of the block 9 coinbase. Its payment transaction has outputs of 10 and 40 BTC. Finney later wrote that Satoshi sent him ten coins as a test.",
+    "class": "primary evidence",
+    "sources": [
+      "timeline-block9",
+      "timeline-block170",
+      "timeline-finney"
+    ],
+    "locator": "Both block headers, Merkle roots, previous output reference and two pay-to-public-key outputs; Finney opening post, March 2013.",
+    "limitations": "Block-header time is miner-supplied. The chain identifies scripts and keys; the name of a recipient is supplied by the separate retrospective account. Two blockchain explorers are copies of one ledger.",
+    "authorship_relevance": "Independent kinds of evidence for an early payment; no civil identity of the sender.",
+    "reproduce": "python forensic003/timeline/verify.py --offline"
+  },
+  {
+    "id": "TL-09",
+    "observation": "A publicly archived December 2022 post supplies a compact signature and text naming Paul Leroux. The signature verifies against the 10-BTC output’s recipient public key; verification fails under the key spent by the sending transaction and for a changed message.",
+    "class": "primary evidence",
+    "sources": [
+      "timeline-block9",
+      "timeline-block170",
+      "timeline-claim"
+    ],
+    "locator": "2022 post, displayed address/signature/message; results.json transaction.ecdsa_verification and transaction ID.",
+    "limitations": "The public-key test verifies signature scalars against actual on-chain keys. It cannot date signing, establish exclusive possession, or establish the signed claim as true. The archived assertion is publicly witnessed in 2022.",
+    "authorship_relevance": "Contradicts the interpretation that this is a dated attestation by the 2009 sender.",
+    "reproduce": "python forensic003/timeline/verify.py --offline"
+  },
+  {
+    "id": "TL-10",
+    "observation": "Dating the signature to the payment solely because its message mentions January 2009, or attributing it to the 2009 sender, supplies no independent identity evidence.",
+    "class": "speculation",
+    "sources": [
+      "timeline-claim",
+      "timeline-block9",
+      "timeline-block170",
+      "timeline-finney"
+    ],
+    "locator": "Archived message text versus direction of funds and separate Finney testimony.",
+    "limitations": "A later signature by any controller of the recipient key is consistent with the observed bytes. The investigator did not establish who made it or when.",
+    "authorship_relevance": "Unusable as a personal identity or location link.",
+    "reproduce": "python forensic003/timeline/verify.py --offline"
+  },
+  {
+    "id": "TL-11",
+    "observation": "The dated materials reviewed provide no matched physical-presence conflict between a person independently identified as Le Roux and the operator of the Satoshi correspondence.",
+    "class": "inference",
+    "sources": [
+      "timeline-un",
+      "timeline-tribune",
+      "timeline-hearing",
+      "timeline-hearn",
+      "timeline-forum",
+      "timeline-whitepaper"
+    ],
+    "locator": "Timeline chronology and precision columns; UN report annex 6.2; displayed timestamps.",
+    "limitations": "Not an exhaustive itinerary. Public posts, block timestamps, company records, and incomplete archive coverage do not continuously locate an individual.",
+    "authorship_relevance": "Neither evidence of common authorship nor an exclusion.",
+    "reproduce": "python forensic003/timeline/verify.py --offline"
+  }
+]

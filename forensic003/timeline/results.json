@@ -1,0 +1,39 @@
+{
+  "handoff_to_reported_arrest_min_max_days": [
+    497,
+    526
+  ],
+  "identity_or_location_authenticated_by_transaction": false,
+  "message_claim_first_observed_capture_utc": "2022-12-13T21:16:40+00:00",
+  "release_announcement_utc": "2009-01-08T19:27:40+00:00",
+  "transaction": {
+    "ecdsa_verification": {
+      "one_byte_changed_message": false,
+      "recipient_key": true,
+      "spent_input_key": false
+    },
+    "encoded_signature_message_sha256": "ecc3ccf3a84b069a2b2c7c981a1ff8902955bc633fa6d782bcf9b52260cb7c7a",
+    "input_block": 9,
+    "input_block_header_utc": "2009-01-09T03:54:39+00:00",
+    "output_satoshis": [
+      1000000000,
+      4000000000
+    ],
+    "payment_block": 170,
+    "payment_block_header_utc": "2009-01-12T03:30:25+00:00",
+    "published_address_matches": "10 BTC output recipient",
+    "transaction_id": "f4184fc596403b9d638783cf57adfe4c75c605f6356fbc91338530e9831e9e16"
+  },
+  "un_annex": "6.2 paragraphs 1\u20132",
+  "verified_text_anchor_counts": {
+    "timeline-e4m": 3,
+    "timeline-finney": 2,
+    "timeline-forum": 2,
+    "timeline-hearing": 2,
+    "timeline-hearn": 3,
+    "timeline-release": 2,
+    "timeline-retrospective": 2,
+    "timeline-tribune": 2,
+    "timeline-whitepaper": 2
+  }
+}

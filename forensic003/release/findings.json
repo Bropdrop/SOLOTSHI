@@ -1,0 +1,120 @@
+[
+  {
+    "id": "F003-RELEASE-01",
+    "observation": "On 6 January the archived SourceForge file-release table for group 244765 lists the Research Paper package and bitcoin.pdf. The public January mailing-list mbox dates the announcement to 8 January 19:27:40 UTC and links a bitcoin-0.1.0.rar URL. The January 31 publisher page links a bitcoin-0.1.3.rar URL.",
+    "class": "primary evidence",
+    "sources": [
+      "release-sf-jan6",
+      "release-january-list",
+      "release-bitcoin-site-jan31"
+    ],
+    "alternatives": "The prelaunch snapshot has no program archive entry. A link alone cannot authenticate what a particular download request returned.",
+    "locator": "Jan 6 release table lines 310–315; first matching mbox message; Jan 31 release hyperlink",
+    "reproduction": "python forensic003/release/verify.py --offline"
+  },
+  {
+    "id": "F003-RELEASE-02",
+    "observation": "The preserved source attributed to the nominal 0.1.0 package defines VERSION 101. The About constructor formats version 0.1.1 Alpha. Both README files instead say BitCoin v0.01 ALPHA. The comparator 0.1.3 package defines 103 and displays 0.1.3.",
+    "class": "primary evidence",
+    "sources": [
+      "release-nominal-010",
+      "release-013"
+    ],
+    "alternatives": "An inconsistent early label, a later rebuild under a public name or later recataloging can explain the mismatch. Internal numbering alone does not date the first publication.",
+    "locator": "Both archives: src/serialize.h:22, src/ui.cpp:1241, readme.txt:1 and src/readme.txt:1",
+    "reproduction": "python forensic003/release/verify.py --offline"
+  },
+  {
+    "id": "F003-RELEASE-03",
+    "observation": "Static PE inspection found exactly one About format string in each executable and two machine-code references to it in an executable section. Both sites in the nominal 0.1.0 image supply integers 1 and 1. Both in the 0.1.3 image supply 1 and 3. The binary corroborates the corresponding code-level display.",
+    "class": "primary evidence",
+    "sources": [
+      "release-nominal-010",
+      "release-013"
+    ],
+    "alternatives": "The two compiler-generated sites duplicate a single implementation decision. The version marker is authentic to the examined bytes, regardless of who redistributed them.",
+    "locator": "bitcoin.exe format-string and pointer file offsets 5848295 and 315089/315953 (nominal 0.1.0), 5846175 and 315985/316849 (0.1.3)",
+    "reproduction": "python forensic003/release/verify.py --offline"
+  },
+  {
+    "id": "F003-RELEASE-04",
+    "observation": "All 11 outgoing signed messages among Trammell’s 21 individual mailbox files (20 distinct Message-IDs) verify against public fingerprint D3027CC21FEA4A5DB809BA9FF73B1993C40AC6B9. His signed report at 03:29:37 UTC on 13 January calls the running software 0.1.1. The next signed report at 03:40:54 UTC says Help displayed 0.1.1, says he thought the software might actually have been 0.1.0, and describes opening 0.1.3.",
+    "class": "primary evidence",
+    "sources": [
+      "release-trammell-mailbox",
+      "release-trammell-post",
+      "release-trammell-public-key"
+    ],
+    "alternatives": "RFC 3156 signatures cover the report and its uncertainty. The signature clock is the signer’s clock; outer routing headers are not signed. The signed messages contain no attachment or digest for the program. The original public ZIP is bounded by its 2013 capture.",
+    "locator": "Mailbox members beginning 2009.01.12 21:29 and 21:40, decoded signed first MIME part, lines 44 and 7–12 respectively",
+    "reproduction": "python forensic003/release/verify.py --offline"
+  },
+  {
+    "id": "F003-RELEASE-05",
+    "observation": "The mailbox message attributed to Nakamoto with Date 12 January 18:33:28 UTC recommends an upgrade to 0.1.3. Trammell quotes this recommendation in his signed response. The Jan 31 official website subsequently links an archive with the 0.1.3 name.",
+    "class": "primary evidence",
+    "sources": [
+      "release-trammell-mailbox",
+      "release-bitcoin-site-jan31"
+    ],
+    "alternatives": "The inbound mail is unsigned. A party’s response authenticates what they report receiving, not the personal identity of the sender, exact byte stream, or date on which the public file changed.",
+    "locator": "Mailbox 2009.01.12 12:52, decoded body line 30; 21:29, body lines 41–44; January 31 hyperlink",
+    "reproduction": "python forensic003/release/verify.py --offline"
+  },
+  {
+    "id": "F003-RELEASE-06",
+    "observation": "The Finney-provided correspondence describes a privately named bitcoin-0.1.1.rar of 2,132,686 bytes on January 10, the same size as the nominal surviving 0.1.0 RAR. It discusses a 0.1.2 upgrade and a 0.1.3 EXE attachment on January 11. The 0.1.0-labelled image’s COFF timestamp gives 10 January 23:16:00 UTC, after the public release announcement.",
+    "class": "primary evidence",
+    "sources": [
+      "release-finney-mails",
+      "release-nominal-010",
+      "release-january-list"
+    ],
+    "alternatives": "The correspondence is a 2014 facsimile of earlier mail. It does not supply the original attachments or byte digests. A linker field is mutable and printed private-message times omit their zone.",
+    "locator": "PDF messages headed January 10 6:55 PM, 7:11 PM and January 11 4:36 PM and 9:31 PM; executable COFF field at offset 136",
+    "reproduction": "python forensic003/release/verify.py --offline"
+  },
+  {
+    "id": "F003-RELEASE-07",
+    "observation": "A 2011 forum member reports that SourceForge-related mirror/catalog entries for 0.1.0 and 0.1.3 had equal sizes and MD5 values. The two actual preserved RARs tested here have different MD5s and sizes (2,132,686 and 2,127,418 bytes).",
+    "class": "secondary reporting",
+    "sources": [
+      "release-forum-2011",
+      "release-nominal-010",
+      "release-013"
+    ],
+    "alternatives": "A mirror may have served a later package under an earlier filename. A mistaken or duplicated catalog entry is also possible. The underlying late-2011 catalog payload and a 2009 checksum were not recovered.",
+    "locator": "BitcoinTalk topic 49815, message discussing same md5sum; complete RAR hashes and lengths",
+    "reproduction": "python forensic003/release/verify.py --offline"
+  },
+  {
+    "id": "F003-RELEASE-08",
+    "observation": "The 2012 recovery report, as preserved in April 2014 and March 2019, listed matching SHA-1 and MD5 for the nominal RAR. The newer capture in August 2022 includes its matching SHA-256 after a post edit dated August 2019.",
+    "class": "primary evidence",
+    "sources": [
+      "release-forum-2012",
+      "release-forum-march2019",
+      "release-forum-august2022",
+      "release-nominal-010"
+    ],
+    "alternatives": "All three are snapshots of the same recovery thread, not independent original downloads. A later checksum can strengthen present byte matching but does not become an original 2009 or 2012 timestamped commitment.",
+    "locator": "Topic 68121 post #1, hash blocks and last-edit field, archived 2014-04-06, 2019-03-30, 2022-08-26",
+    "reproduction": "python forensic003/release/verify.py --offline"
+  },
+  {
+    "id": "F003-RELEASE-09",
+    "observation": "A distribution internally identifying itself as 0.1.1 is represented by the surviving nominal 0.1.0 bytes, and a separate participant observed that same internal label in January 2009. No verified attachment, original uploader checksum or contemporaneous complete server copy identifies the exact byte stream served on January 8.",
+    "class": "inference",
+    "sources": [
+      "release-nominal-010",
+      "release-trammell-mailbox",
+      "release-finney-mails",
+      "release-sf-jan6",
+      "release-january-list",
+      "release-forum-2012"
+    ],
+    "alternatives": "The later build could have replaced an earlier public file, travelled privately, or regained an early label during later recovery. Trammell’s bytes may have only shared the same display code. None of these alternatives establishes a concealed identity.",
+    "locator": "Joint interpretation of RELEASE-01 through RELEASE-08; source and executable agree with signed observed display",
+    "reproduction": "python forensic003/release/verify.py --offline"
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "id": "repo-casino",
+    "index": "GitHub repository names, descriptions, READMEs",
+    "schema": "github",
+    "url": "https://api.github.com/search/repositories?q=%22Paul%20Le%20Roux%22%20casino%20in%3Aname%2Cdescription%2Creadme&per_page=30",
+    "observed_date": "2026-12-07",
+    "response_sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+    "projected": {
+      "reported_hits": 0,
+      "returned_record_ids": [],
+      "incomplete": false
+    }
+  },
+  {
+    "id": "repo-gambling",
+    "index": "GitHub repository names, descriptions, READMEs",
+    "schema": "github",
+    "url": "https://api.github.com/search/repositories?q=%22Paul%20Le%20Roux%22%20gambling%20in%3Aname%2Cdescription%2Creadme&per_page=30",
+    "observed_date": "2026-12-07",
+    "response_sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+    "projected": {
+      "reported_hits": 0,
+      "returned_record_ids": [],
+      "incomplete": false
+    }
+  },
+  {
+    "id": "commit-casino",
+    "index": "GitHub commit author-name and subject index",
+    "schema": "github",
+    "url": "https://api.github.com/search/commits?q=author-name%3A%22Paul%20Le%20Roux%22%20casino&per_page=30",
+    "observed_date": "2026-12-07",
+    "response_sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+    "projected": {
+      "reported_hits": 0,
+      "returned_record_ids": [],
+      "incomplete": false
+    }
+  },
+  {
+    "id": "software-text",
+    "index": "Internet Archive software metadata",
+    "schema": "ia",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Asoftware%20AND%20%28poker%20OR%20casino%20OR%20gambling%29%20AND%20%28%22Paul%20Le%20Roux%22%20OR%20%22Paul%20Calder%20Le%20Roux%22%20OR%20%22Paul%20LeRoux%22%20OR%20%22E4M%22%29&output=json&rows=25&fl[]=identifier&fl[]=title",
+    "observed_date": "2026-12-07",
+    "response_sha256": "3b315f6e1a75d2df5451e305214124bc9e81e82e00a8e112f2c180d746fdf5bf",
+    "projected": {
+      "reported_hits": 0,
+      "returned_record_ids": [],
+      "incomplete": null
+    }
+  }
+]
